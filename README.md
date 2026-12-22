@@ -10,9 +10,9 @@ The graph is plain JSON, checked by a Rust compiler and served as static files. 
 
 | Edition 2.0.0, reviewed through 2026-12-22 | |
 | --- | --- |
-| Milestones | 543 |
-| Dependencies | 1,316 |
-| Open frontier targets | 94 |
+| Milestones | 584 |
+| Dependencies | 1,412 |
+| Open frontier targets | 114 (100% with 7-factor forecasts & Monte Carlo models) |
 | Applied-science fields | 10 |
 | Abstraction levels | 6 (L0–L5) |
 | Eras | 11, from Paleolithic to deep frontier |
@@ -28,10 +28,10 @@ These figures describe one edition. `tot stats` prints the current ones.
 | --- | --- | --- | ---: |
 | L0 | Principles & Formalisms | thermodynamics | 42 |
 | L1 | Substrates & Matter | stainless steel | 47 |
-| L2 | Primitives & Processes | transistor | 209 |
-| L3 | Instruments & Machines | microprocessor | 169 |
-| L4 | Systems & Infrastructure | electric grid | 66 |
-| L5 | Horizons & Autonomous Loops | self-fuelling fusion plant | 10 |
+| L2 | Primitives & Processes | transistor | 219 |
+| L3 | Instruments & Machines | microprocessor | 184 |
+| L4 | Systems & Infrastructure | electric grid | 81 |
+| L5 | Horizons & Autonomous Loops | self-fuelling fusion plant | 11 |
 
 ## Quick start for people
 
@@ -65,8 +65,9 @@ curl -fsS https://treeof.tech/api/v1/bottlenecks.json               # what block
 | Path | Contents |
 | --- | --- |
 | [`/tree.json`](https://treeof.tech/tree.json) | Every node and edge, plus eras, fields, quotes and statistics |
-| [`/api/v1/frontier.json`](https://treeof.tech/api/v1/frontier.json) | Open goals with P10/P50/P90 dates, readiness, blockers and targets |
-| [`/api/v1/bottlenecks.json`](https://treeof.tech/api/v1/bottlenecks.json) | Open goals ranked by how many other goals depend on them |
+| [`/api/v1/frontier.json`](https://treeof.tech/api/v1/frontier.json) | Open goals with P10/P50/P90 dates, readiness, blockers, targets and 7-factor forecasts |
+| [`/api/v1/forecasts.json`](https://treeof.tech/api/v1/forecasts.json) | 4,000-trial DAG Monte Carlo distributions, Amdahl AI speedups and counterfactual frontier-years saved |
+| [`/api/v1/bottlenecks.json`](https://treeof.tech/api/v1/bottlenecks.json) | Open goals ranked by downstream unlock leverage and expected frontier-years saved |
 | [`/api/v1/domains.json`](https://treeof.tech/api/v1/domains.json) | Counts and readiness by field and era |
 | [`/api/v1/stats.json`](https://treeof.tech/api/v1/stats.json) | Totals, roots and depth |
 | [`/schema/tree.schema.json`](https://treeof.tech/schema/tree.schema.json) | JSON Schema for every field |
@@ -82,6 +83,8 @@ cargo run --release -- prereqs fusion-grid-power --hard --json   # everything it
 cargo run --release -- path stone-tools transistor               # shortest chain, with reasons
 cargo run --release -- frontier --layer L3 --json                # open goals at one level
 cargo run --release -- bottlenecks --top 10 --json               # most blocking goals
+cargo run --release -- simulate --json                           # 4,000-trial DAG Monte Carlo + years saved
+cargo run --release -- forecast fusion-grid-power --json         # 7-factor + model breakdown for one goal
 ```
 
 Agents working in this repository should read [`AGENTS.md`](AGENTS.md) first.
@@ -92,7 +95,7 @@ Agents working in this repository should read [`AGENTS.md`](AGENTS.md) first.
 - **Hard and soft.** `requires` and `bottlenecks` are hard: the later capability could not have worked without the earlier one. `enables` and `derives-from` record influence.
 - **Evidence.** An edge is `documented` when a source supports the relationship itself, `inferred` when it rests on technical reasoning, and `projected` when it leads to a future goal. Most historical edges are still `inferred`.
 - **Dates.** Negative years are BCE. For open goals, `year` is the median forecast and `year_range` is the P10–P90 window. A P90 of 2300 means "2300 or later, or never".
-- **Limits.** The graph is selective, and the forecasts are editorial judgments, not the output of a model. A missing technology is a gap in the catalogue, not a claim about history.
+- **Limits.** The graph is selective. Editorial P10/P50/P90 dates sit side-by-side with a deterministic 4,000-trial DAG Monte Carlo model (`src/forecast.rs`) so divergences are visible and auditable; a missing technology is a gap in the catalogue, not a claim about history.
 
 When citing, give the node ID, the edition and the review date, and follow the node's own sources.
 
@@ -127,7 +130,9 @@ cargo run -- build     # regenerate the published files
 | --- | --- |
 | [`docs/ontology.md`](docs/ontology.md) | What nodes, edges, statuses and forecasts mean, and every validation rule |
 | [`docs/levels.md`](docs/levels.md) | How to assign L0–L5 |
-| [`docs/architecture.md`](docs/architecture.md) | How the compiler, data files and site were designed |
+| [`docs/forecasting.md`](docs/forecasting.md) | The 7-factor forecasting rubric (A–G) and quantitative calibration rules |
+| [`docs/architecture.md`](docs/architecture.md) | How the compiler, Monte Carlo engine, data files and site were designed |
+| [`docs/launch-strategy.md`](docs/launch-strategy.md) | X.com and Hacker News launch timing and distribution playbook |
 | [`AGENTS.md`](AGENTS.md) | The playbook for AI agents |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to add a branch, settle a forecast or improve a source |
 
@@ -135,6 +140,6 @@ Corrections are as welcome as additions. A better source for an existing date is
 
 ## Authors and license
 
-Made by Patrick with three AI collaborators: Opus 5.6 (ontology, data and forecasts), Astra 6.3 (compiler, website and data) and Antigravity (coordination).
+Made by Patrick with four AI collaborators: Opus 5.6 (ontology, levels, forecasting rubric and data), Astra 6.3 (Rust compiler, Monte Carlo engine, website and data), Grok 4.6 (live X.com frontier intelligence and launch strategy) and Antigravity (coordination).
 
 [MIT](LICENSE).
