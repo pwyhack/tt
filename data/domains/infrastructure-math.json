@@ -289,6 +289,84 @@
       ]
     },
     {
+      "id": "archimedean-statics",
+      "name": "Archimedean statics and hydrostatics",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -250,
+      "date_label": "c. 250 BCE",
+      "era": "classical",
+      "summary": "Archimedes established geometric laws of balances and levers and analyzed equilibrium of floating bodies in his treatises on plane equilibrium and floating bodies.",
+      "novelty": "Force moments and the weight of displaced fluid made mechanical and buoyancy equilibrium quantitatively analyzable.",
+      "sources": [
+        {
+          "title": "Archimedes — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -287,
+        -212
+      ]
+    },
+    {
+      "id": "piled-cofferdam",
+      "name": "Piled foundations and cofferdams",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -25,
+      "date_label": "c. 25 BCE",
+      "era": "classical",
+      "summary": "Vitruvius described watertight timber enclosures that could be pumped dry to build piers, and concrete foundations on driven wooden piles where the bed was unstable.",
+      "novelty": "Isolated foundations from flowing water and transferred loads into deeper soil.",
+      "sources": [
+        {
+          "title": "Roman ports: firmitas, utilitas et venustas",
+          "url": "https://www.romanports.org/en/articles/human-interest/923-roman-ports-firmitas-utilitas-et-venustas.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "roman-surveying",
+      "name": "Groma and dioptra surveying",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 79,
+      "date_label": "By 79 CE",
+      "era": "classical",
+      "summary": "The Pompeii groma attests Roman surveying with paired plumb lines to set straight lines and perpendiculars. The Greek and Roman dioptra used sighting to determine distances and directions.",
+      "novelty": "Repeatable terrestrial alignments made surveyed grids and construction layouts reproducible.",
+      "sources": [
+        {
+          "title": "The tool of empire-building — Aquincum Museum",
+          "url": "https://www.aquincum.hu/en/blog/a-birodalomepites-eszkoze/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Dioptra — Surveying in Early America",
+          "url": "https://ucincinnatipress.manifoldapp.org/projects/surveying-in-early-america/resource-collection/photographs-from-surveying-in-early-america/resource/k-dioptra",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "place-value-zero",
       "name": "Place value with zero",
       "domain": "infrastructure-math",
@@ -377,6 +455,106 @@
       ]
     },
     {
+      "id": "linear-perspective",
+      "name": "Linear perspective projection",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1415,
+      "date_label": "c. 1415–1420",
+      "era": "medieval",
+      "summary": "Filippo Brunelleschi demonstrated how a scene could be projected onto a plane from a fixed viewpoint, in experiments depicting Florentine buildings. Alberti subsequently codified the method.",
+      "novelty": "A geometric projection made spatial objects reproducible in two-dimensional drawings.",
+      "sources": [
+        {
+          "title": "Florence and Central Italy, 1400–1600 A.D. — Metropolitan Museum of Art",
+          "url": "https://artistproject.metmuseum.org/toah/ht/08/eustc.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1415,
+        1420
+      ]
+    },
+    {
+      "id": "inka-rope-bridge",
+      "name": "Inka rope suspension bridge",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1450,
+      "date_label": "15th century",
+      "era": "early-modern",
+      "summary": "Inka road builders spanned Andean gorges with cables braided from plant fibers, a suspended deck and anchorage at both banks. Q’eswachaka preserves the annually renewed tradition.",
+      "novelty": "A light tensile span crossed deep valleys using locally renewable materials and no supporting piers.",
+      "sources": [
+        {
+          "title": "Q’eswachaka, the Last Inka Suspension Bridge — National Museum of the American Indian",
+          "url": "https://www.smithsonianmag.com/blogs/national-museum-american-indian/2017/08/05/qeswachaka-last-inka-suspension-bridge/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1400,
+        1500
+      ]
+    },
+    {
+      "id": "timber-truss-bridge",
+      "name": "Timber truss bridge",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1570,
+      "date_label": "1570",
+      "era": "early-modern",
+      "summary": "Palladio published four timber truss designs in 1570. Earlier drawings survive from the 13th century. In 1820 Ithiel Town patented a repetitive lattice of pinned diagonal planks, reducing labor and material costs.",
+      "novelty": "Triangulation directs deck loads into axial forces, and the lattice variant uses repeated standardized timber members.",
+      "sources": [
+        {
+          "title": "Truss: Bird or Bridge? — Library of Congress",
+          "url": "https://blogs.loc.gov/inside_adams/2024/09/truss-bridge/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "complex-numbers",
+      "name": "Complex arithmetic",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1572,
+      "date_label": "1572",
+      "era": "early-modern",
+      "summary": "Rafael Bombelli published rules for manipulating square roots of negative numbers in L’Algebra, using them to obtain real solutions of cubic equations.",
+      "novelty": "Arithmetic could proceed consistently through imaginary intermediate values.",
+      "sources": [
+        {
+          "title": "Rafael Bombelli — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "logarithms",
       "name": "Logarithms",
       "domain": "infrastructure-math",
@@ -446,6 +624,34 @@
       ]
     },
     {
+      "id": "cast-iron-water-mains",
+      "name": "Pressurized cast-iron water mains",
+      "domain": "infrastructure-math",
+      "subdomain": "water-sanitation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1664,
+      "date_label": "1664 Versailles installation",
+      "era": "early-modern",
+      "summary": "Cast-iron water pipes were installed on a large scale at Versailles to feed fountains. Durable sealed joints and pressure-resistant pipes subsequently made municipal distribution mains practical.",
+      "novelty": "Water could travel under pressure through closed conduits over long distances.",
+      "sources": [
+        {
+          "title": "The Introduction and Manufacture of Cast Iron Water Supply Pipes, 1600–1850",
+          "url": "https://www.researchgate.net/publication/383047209_The_Introduction_and_Manufacture_of_Cast_Iron_Water_Supply_Pipes_1600-1850",
+          "kind": "paper"
+        },
+        {
+          "title": "Water at Versailles — Château de Versailles",
+          "url": "https://en.chateauversailles.fr/discover/history/key-dates/water-versailles",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "calculus",
       "name": "Calculus",
       "domain": "infrastructure-math",
@@ -468,6 +674,57 @@
         {
           "title": "MacTutor · The rise of calculus",
           "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "differential-equations",
+      "name": "Differential equations in mechanics",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1736,
+      "date_label": "1736 Mechanica",
+      "era": "early-modern",
+      "summary": "Euler’s Mechanica reformulated Newtonian dynamics using mathematical analysis and differential equations for motion under specified forces.",
+      "novelty": "Motion could be expressed as relations between functions and their derivatives and solved under initial conditions.",
+      "sources": [
+        {
+          "title": "Leonhard Euler — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "graph-theory",
+      "name": "Graph theory",
+      "domain": "infrastructure-math",
+      "subdomain": "logic",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1736,
+      "date_label": "1736 Königsberg paper",
+      "era": "early-modern",
+      "summary": "Euler abstracted the Königsberg bridges into vertices and connecting edges, proving a parity condition for traversing every edge once.",
+      "novelty": "Connectivity and paths became mathematical objects independent of geometric distance.",
+      "sources": [
+        {
+          "title": "Graph theory — UC Berkeley EECS 70",
+          "url": "https://www.su18.eecs70.org/static/notes/n5.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Leonhard Euler — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/",
           "kind": "institutional"
         }
       ]
@@ -501,6 +758,57 @@
       ]
     },
     {
+      "id": "analytical-mechanics",
+      "name": "Analytical mechanics and calculus of variations",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1788,
+      "date_label": "1788 Mécanique analytique",
+      "era": "industrial",
+      "summary": "Lagrange formulated mechanics through generalized coordinates, constraints and variational methods, unifying many mechanical problems in an algebraic and differential framework.",
+      "novelty": "Mechanical equilibrium and motion could be derived from scalar functions and stationary variations.",
+      "sources": [
+        {
+          "title": "Lagrange: Analytical Mechanics — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Extras/Lagrange_Analytical_Mechanics/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "descriptive-geometry",
+      "name": "Descriptive geometry",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1799,
+      "date_label": "1799 publication",
+      "era": "industrial",
+      "summary": "Monge published his system for representing three-dimensional objects by coordinated orthogonal planar projections, allowing true lengths, intersections and angles to be constructed from drawings.",
+      "novelty": "Precise linked plan and elevation drawings supported technical drafting and fabrication.",
+      "sources": [
+        {
+          "title": "Gaspard Monge — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Monge/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Jullien Models for Descriptive Geometry — Smithsonian",
+          "url": "https://americanhistory.si.edu/ar/collections/object-groups/geometric-models-jullien-models-for-descriptive-geometry",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "least-squares",
       "name": "Method of least squares",
       "domain": "infrastructure-math",
@@ -524,6 +832,34 @@
       ]
     },
     {
+      "id": "gaussian-error-model",
+      "name": "Gaussian distribution of observational errors",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1809,
+      "date_label": "1809",
+      "era": "industrial",
+      "summary": "Gauss modeled astronomical observational errors with the normal distribution in Theoria Motus and connected the model to least squares. De Moivre had previously derived a normal approximation to the binomial.",
+      "novelty": "Measurement uncertainty could be modeled by a continuous symmetric error density.",
+      "sources": [
+        {
+          "title": "A short history of probability and statistics: 19th century — Leiden University",
+          "url": "https://web.universiteitleiden.nl/fsw/verduin/stathist/sh_19.htm",
+          "kind": "institutional"
+        },
+        {
+          "title": "Abraham de Moivre — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/De_Moivre/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "fourier-analysis",
       "name": "Fourier analysis",
       "domain": "infrastructure-math",
@@ -543,6 +879,39 @@
           "title": "MacTutor · Joseph Fourier",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fourier/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "macadam-pavement",
+      "name": "Macadam pavement",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1823,
+      "date_label": "1823 American deployment",
+      "era": "industrial",
+      "summary": "McAdam’s road method used sized broken stones compacted over a drained, crowned roadbed. The 1823 Boonsborough Turnpike applied his specifications and accelerated compaction with an iron roller.",
+      "novelty": "Graded crushed stone formed a smooth load-bearing surface with effective drainage.",
+      "sources": [
+        {
+          "title": "Building Roads — Federal Highway Administration",
+          "url": "https://highways.fhwa.dot.gov/highway-history/general-highway-history/back-time/building-roads",
+          "kind": "institutional"
+        },
+        {
+          "title": "First American Macadam Road, 1823 — Federal Highway Administration",
+          "url": "https://highways.fhwa.dot.gov/highway-history/general-highway-history/rakeman-paintings-first-american-macadam-road-1823",
+          "kind": "institutional"
+        },
+        {
+          "title": "McAdam, Remarks on the Present System of Road Making (1823 seventh edition)",
+          "url": "https://www.gutenberg.org/cache/epub/65022/pg65022-images.html",
+          "kind": "primary"
         }
       ]
     },
@@ -580,6 +949,159 @@
       ]
     },
     {
+      "id": "non-euclidean-geometry",
+      "name": "Non-Euclidean geometry",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1829,
+      "date_label": "1829 first publication",
+      "era": "industrial",
+      "summary": "Lobachevsky published geometry with a replacement for Euclid’s parallel postulate. Bolyai developed it independently and Gauss investigated it privately.",
+      "novelty": "A coherent geometry with different parallel-line behavior opened systematic study of curved spaces.",
+      "sources": [
+        {
+          "title": "Non-Euclidean geometry — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "slow-sand-filtration",
+      "name": "Slow sand drinking-water filtration",
+      "domain": "infrastructure-math",
+      "subdomain": "water-sanitation",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1829,
+      "date_label": "1829 Chelsea Waterworks",
+      "era": "industrial",
+      "summary": "James Simpson completed a sand filter bed at Chelsea Waterworks for public drinking water. Water passes slowly through a sand bed that retains particles and supports biological removal.",
+      "novelty": "Large-scale filtration removed contamination from urban water before distribution.",
+      "sources": [
+        {
+          "title": "London’s water supply and the introduction of sand filtration — ICE",
+          "url": "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/london-s-water-supply-and-the-introduction-of-sand-filtration",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "galois-group-theory",
+      "name": "Galois theory and permutation groups",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1832,
+      "date_label": "1832 manuscripts",
+      "era": "industrial",
+      "summary": "Galois connected the solvability of polynomial equations by radicals to groups of permutations of their roots. His surviving work was published by Liouville in 1846.",
+      "novelty": "Algebraic equations could be classified through their symmetry structure.",
+      "sources": [
+        {
+          "title": "Évariste Galois — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/",
+          "kind": "institutional"
+        },
+        {
+          "title": "The development of group theory — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Development_group_theory/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "iron-truss-bridge",
+      "name": "Iron truss bridge",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1841,
+      "date_label": "1841 patent",
+      "era": "industrial",
+      "summary": "Squire Whipple patented an all-iron bowstring truss that used metal members to carry tension and compression. His later analytical work calculated member forces.",
+      "novelty": "The truss could be built of iron members sized for particular load paths.",
+      "sources": [
+        {
+          "title": "Whipple Truss Bridge — ASCE",
+          "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/whipple-truss-bridge",
+          "kind": "institutional"
+        },
+        {
+          "title": "Squire Whipple — National Inventors Hall of Fame",
+          "url": "https://www.invent.org/inductees/squire-whipple",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "pneumatic-caisson",
+      "name": "Pneumatic caisson foundations",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1841,
+      "date_label": "1841 field excavation",
+      "era": "industrial",
+      "summary": "Jacques Triger sank a pressurized iron shaft through water-bearing deposits along the Loire using an air lock. The technique was adapted for deep foundations and bridge piers.",
+      "novelty": "Compressed air excluded water at the working face so excavation could proceed beneath the water table.",
+      "sources": [
+        {
+          "title": "History of Pneumatic Caisson — Daiho Corporation",
+          "url": "https://www.daiho.co.jp/en/tech/civil_eng/nk/history/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "spun-wire-suspension-cable",
+      "name": "Spun wire suspension cables",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1845,
+      "date_label": "1845 Allegheny aqueduct",
+      "era": "industrial",
+      "summary": "Roebling laid parallel wires across the Allegheny River in place to build cables for the 1845 suspension aqueduct, then applied the method to the Niagara railway suspension bridge completed in 1855.",
+      "novelty": "Large continuous tensile cables could be assembled across a span from manageable individual wires.",
+      "sources": [
+        {
+          "title": "Building the World’s First Wire-Rope Suspension Aqueduct in 1840s Pittsburgh — JOM",
+          "url": "https://www.tms.org/pubs/journals/jom/0605/gibbon-0605.html",
+          "kind": "paper"
+        },
+        {
+          "title": "John A. Roebling’s Niagara River Railroad Suspension Bridge — STRUCTURE",
+          "url": "https://www.structuremag.org/article/john-a-roeblings-niagara-river-railroad-suspension-bridge-1855/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "boolean-algebra",
       "name": "Boolean algebra",
       "domain": "infrastructure-math",
@@ -603,6 +1125,34 @@
         {
           "title": "Stanford Encyclopedia of Philosophy · George Boole",
           "url": "https://plato.stanford.edu/entries/boole/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "rolled-i-beam",
+      "name": "Rolled structural I-beam",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1849,
+      "date_label": "1849 French installation",
+      "era": "industrial",
+      "summary": "French mills supplied one-piece rolled wrought-iron I-beams in 1849 for residential ceiling joists. Ingot steel replaced wrought iron as structural iron and steel construction expanded in the 1880s.",
+      "novelty": "A rolled cross-section places material far from the neutral axis for bending resistance at low mass.",
+      "sources": [
+        {
+          "title": "Mende, The Crucial Impact of Improvements in Both Steelmaking and Rolling on 19th and Early 20th-Century Building Construction",
+          "url": "https://www.arct.cam.ac.uk/system/files/documents/vol-2-2159-2170-mende.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "Introduction of the Rolled I-Beam in the U.S.A. in the 1850s — Hagley Museum and Library",
+          "url": "https://www.hagley.org/research/history-hangout-sara-wermiel",
           "kind": "institutional"
         }
       ]
@@ -659,6 +1209,57 @@
           "title": "Cayley · A memoir on the theory of matrices",
           "url": "https://doi.org/10.1098/rstl.1858.0002",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "statistical-mechanics",
+      "name": "Maxwell–Boltzmann statistical mechanics",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1860,
+      "date_label": "1860–1877",
+      "era": "industrial",
+      "summary": "Maxwell introduced a molecular velocity distribution in kinetic gas theory in 1860. Boltzmann developed its extension to equilibrium statistics and related entropy to the probability of microscopic states.",
+      "novelty": "Macroscopic thermal behavior could be derived from distributions over microscopic states.",
+      "sources": [
+        {
+          "title": "New Foundations Laid by Maxwell and Boltzmann — University of Maryland",
+          "url": "https://www.terpconnect.umd.edu/~lvrmr/History/Foundations.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Boltzmann’s Work in Statistical Physics — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/statphys-Boltzmann/",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "underground-metropolitan-railway",
+      "name": "Underground metropolitan railway",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1863,
+      "date_label": "January 1863",
+      "era": "industrial",
+      "summary": "London’s Metropolitan Railway opened to passengers, using cut-and-cover tunnels and steam-hauled trains to link stations below congested city streets.",
+      "novelty": "A dedicated subterranean railway corridor increased urban transport capacity independent of street traffic.",
+      "sources": [
+        {
+          "title": "Building a Victorian underground railway — London Museum",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/building-victorian-underground-railway/",
+          "kind": "institutional"
         }
       ]
     },
@@ -727,6 +1328,57 @@
       ]
     },
     {
+      "id": "hot-mix-asphalt",
+      "name": "Hot-mixed asphalt paving",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1870,
+      "date_label": "1870 patent and deployment",
+      "era": "industrial",
+      "summary": "Edward de Smedt patented heated asphalt-and-sand layers consolidated by rolling. A sheet-asphalt road was laid in Newark in 1870, following earlier European asphalt paving.",
+      "novelty": "Heating and compaction produced a cohesive mineral aggregate surface with a bituminous binder.",
+      "sources": [
+        {
+          "title": "De Smedt, US patent 103581 — asphalt paving",
+          "url": "https://patents.google.com/patent/US103581A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Asphalt Pavement History — Washington Asphalt Pavement Association",
+          "url": "https://www.asphaltwa.com/welcome-asphalt-pavement-history/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "cantorian-set-theory",
+      "name": "Cantorian set theory",
+      "domain": "infrastructure-math",
+      "subdomain": "logic",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1874,
+      "date_label": "1874",
+      "era": "industrial",
+      "summary": "Cantor demonstrated that the real numbers cannot be enumerated like the integers, using correspondence and countability to distinguish sizes of infinite sets.",
+      "novelty": "Infinite collections became objects whose cardinalities could be rigorously compared.",
+      "sources": [
+        {
+          "title": "Georg Cantor — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cantor/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "predicate-logic",
       "name": "Predicate logic",
       "domain": "infrastructure-math",
@@ -745,6 +1397,29 @@
         {
           "title": "Stanford Encyclopedia of Philosophy · Gottlob Frege",
           "url": "https://plato.stanford.edu/entries/frege/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "vector-calculus",
+      "name": "Vector calculus",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1881,
+      "date_label": "1881 Gibbs notes",
+      "era": "industrial",
+      "summary": "Gibbs circulated a vector analysis system with scalar and vector products and differentiation of vector fields. Heaviside developed similar notation independently for electromagnetism.",
+      "novelty": "Compact geometric operations on vector fields replaced component-by-component bookkeeping in many physical equations.",
+      "sources": [
+        {
+          "title": "Vectors: historical notes — McGill University",
+          "url": "https://www.math.mcgill.ca/labute/courses/133f03/VectorHistory.html",
           "kind": "institutional"
         }
       ]
@@ -778,6 +1453,75 @@
       ]
     },
     {
+      "id": "tensor-calculus",
+      "name": "Tensor calculus",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1900,
+      "date_label": "1900 Ricci–Levi-Civita paper",
+      "era": "industrial",
+      "summary": "Ricci-Curbastro and Levi-Civita published absolute differential calculus, treating tensor components and differentiation under changes of coordinates. Einstein later used the framework in general relativity.",
+      "novelty": "Coordinate-independent laws could be expressed on curved spaces with varying metrics.",
+      "sources": [
+        {
+          "title": "Gregorio Ricci-Curbastro — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ricci-Curbastro/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mechanical-air-conditioning",
+      "name": "Mechanical air conditioning",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1902,
+      "date_label": "1902 Carrier installation",
+      "era": "industrial",
+      "summary": "Willis Carrier designed an air-conditioning installation for a Brooklyn printing plant that controlled moisture and temperature by mechanical treatment of circulating air.",
+      "novelty": "Controlled indoor humidity and temperature independently of outdoor conditions and weather.",
+      "sources": [
+        {
+          "title": "Global Cooling: The History of Air Conditioning — ASME",
+          "url": "https://www.asme.org/topics-resources/content/global-cooling-the-history-of-air-conditioning",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "axiomatic-set-theory",
+      "name": "Axiomatic set theory",
+      "domain": "infrastructure-math",
+      "subdomain": "logic",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1908,
+      "date_label": "1908",
+      "era": "industrial",
+      "summary": "Zermelo published seven axioms restricting set formation and specifying operations on sets, including separation, power set, union, choice and infinity. Later refinements yielded ZF and ZFC.",
+      "novelty": "Explicit axioms constrained set formation and provided a common foundation for mathematics.",
+      "sources": [
+        {
+          "title": "Ernst Zermelo — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "water-chlorination",
       "name": "Drinking-water chlorination",
       "domain": "infrastructure-math",
@@ -806,6 +1550,29 @@
       ]
     },
     {
+      "id": "building-electrical-grounding",
+      "name": "Building electrical safety and grounding codes",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1913,
+      "date_label": "1913 NEC grounding requirement",
+      "era": "industrial",
+      "summary": "The US National Electrical Code first appeared in its continuous series in 1897. Its 1913 edition made the grounding of specified low-voltage secondary circuits mandatory, reflecting experience with electrical hazards.",
+      "novelty": "Defined enforceable protective wiring practices that tied electrical installation safety to grounding.",
+      "sources": [
+        {
+          "title": "History of Residential Grounding — EPRI",
+          "url": "https://restservice.epri.com/publicdownload/000000000001005490/0/Product",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "activated-sludge",
       "name": "Activated sludge treatment",
       "domain": "infrastructure-math",
@@ -825,6 +1592,34 @@
           "title": "Ardern & Lockett · Oxidation of sewage without filters",
           "url": "https://doi.org/10.1002/jctb.5000331005",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "pid-feedback-control",
+      "name": "PID feedback control",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1922,
+      "date_label": "1922 Minorsky paper",
+      "era": "industrial",
+      "summary": "Nicolas Minorsky analyzed automatic ship steering using heading-error feedback and its time behavior, deriving proportional, integral and derivative control principles.",
+      "novelty": "Feedback could balance immediate correction, accumulated offset and damping of rapid changes.",
+      "sources": [
+        {
+          "title": "Minorsky, Directional Stability of Automatically Steered Bodies (1922)",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1559-3584.1922.tb04958.x",
+          "kind": "paper"
+        },
+        {
+          "title": "Minorsky, US patent 1703280 — Directional stabilizer",
+          "url": "https://patents.google.com/patent/US1703280A/en",
+          "kind": "primary"
         }
       ]
     },
@@ -879,6 +1674,126 @@
       ]
     },
     {
+      "id": "grade-separated-interchange",
+      "name": "Grade-separated highway interchange",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1929,
+      "date_label": "1929 Woodbridge cloverleaf",
+      "era": "industrial",
+      "summary": "A cloverleaf interchange based on a 1915 patent was constructed at Woodbridge, New Jersey. Separate crossing levels and curved connecting ramps avoided conflicting at-grade turns.",
+      "novelty": "Traffic could enter and leave intersecting highways without stopping opposing streams at a shared crossing.",
+      "sources": [
+        {
+          "title": "1915: A Pioneering Development in Highway Design — AASHTO Transportation History",
+          "url": "https://transportationhistory.org/2024/05/24/1915-a-pioneering-development-in-highway-design/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "godel-incompleteness",
+      "name": "Gödel incompleteness and recursive arithmetic",
+      "domain": "infrastructure-math",
+      "subdomain": "logic",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1931,
+      "date_label": "1931",
+      "era": "industrial",
+      "summary": "Gödel encoded formulas and proofs as integers and used primitive recursive functions of those codes to prove that sufficiently strong consistent formal arithmetic has undecidable statements.",
+      "novelty": "Arithmetic could describe its own proof system, exposing limits to provability and decidability.",
+      "sources": [
+        {
+          "title": "Kurt Gödel — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Godel/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Primitive recursive functions — University of Hamburg logic lecture",
+          "url": "https://www.math.uni-hamburg.de/home/loewe/Michaelmas2024/M24_AFL_XVI.pdf#page=7",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "arch-gravity-dam",
+      "name": "Concrete arch-gravity dam",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1936,
+      "date_label": "1936 Hoover Dam",
+      "era": "industrial",
+      "summary": "Hoover Dam was completed in Black Canyon as a massive concrete structure resisting water pressure through its own weight and arch action into the canyon walls.",
+      "novelty": "Combines gravity and arch load paths in a high head concrete dam.",
+      "sources": [
+        {
+          "title": "Hoover Dam FAQs — Bureau of Reclamation",
+          "url": "https://www.usbr.gov/lc/hooverdam/faqs/damfaqs.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lambda-calculus",
+      "name": "Lambda calculus",
+      "domain": "infrastructure-math",
+      "subdomain": "logic",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1936,
+      "date_label": "1936 computability result",
+      "era": "industrial",
+      "summary": "Church used lambda abstraction and application to characterize effectively calculable functions and showed that the Entscheidungsproblem has no general solution.",
+      "novelty": "Function substitution and reduction provided a formal model of computation and a basis for typed functional languages.",
+      "sources": [
+        {
+          "title": "Alonzo Church — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Church/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "game-theory",
+      "name": "Game theory",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1944,
+      "date_label": "1944",
+      "era": "atomic-digital",
+      "summary": "Von Neumann and Morgenstern published a systematic mathematical analysis of strategic interaction, including expected payoffs and optimal mixed strategies in games.",
+      "novelty": "Decision problems with multiple interdependent agents became amenable to mathematical solution.",
+      "sources": [
+        {
+          "title": "Theory of Games and Economic Behavior — Princeton University Press",
+          "url": "https://press.princeton.edu/books/ebook/9781400829460/theory-of-games-and-economic-behavior-pdf",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "linear-programming",
       "name": "Linear programming",
       "domain": "infrastructure-math",
@@ -898,6 +1813,29 @@
           "title": "Dantzig · Linear programming",
           "url": "https://doi.org/10.1287/opre.50.1.42.17798",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "cybernetics",
+      "name": "Cybernetics",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1948,
+      "date_label": "1948",
+      "era": "atomic-digital",
+      "summary": "Norbert Wiener published Cybernetics, relating feedback, communication and control in machines and living organisms through mathematical models.",
+      "novelty": "Closed-loop regulation and information processing acquired a shared quantitative framework.",
+      "sources": [
+        {
+          "title": "Cybernetics: Control and Communication in the Animal and the Machine — MIT Press",
+          "url": "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/",
+          "kind": "institutional"
         }
       ]
     },
@@ -1003,6 +1941,57 @@
       ]
     },
     {
+      "id": "dynamic-programming",
+      "name": "Dynamic programming",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1953,
+      "date_label": "1953 RAND monograph",
+      "era": "atomic-digital",
+      "summary": "Bellman published his introduction to dynamic programming after an initial 1952 paper, optimizing sequential decisions by recursively relating the value of each state to later states.",
+      "novelty": "Overlapping subproblems could be solved recursively and their optimal values reused.",
+      "sources": [
+        {
+          "title": "Richard Bellman — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bellman/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "metropolis-mcmc",
+      "name": "Metropolis Markov chain Monte Carlo",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1953,
+      "date_label": "1953",
+      "era": "atomic-digital",
+      "summary": "Metropolis and colleagues introduced random proposals and probability-weighted acceptance rules to sample a thermal equilibrium distribution by computer. The approach later supported Bayesian posterior sampling.",
+      "novelty": "Dependent random samples could approximate integrals over distributions that are hard to sample directly.",
+      "sources": [
+        {
+          "title": "Metropolis et al., Equation of State Calculations by Fast Computing Machines (1953)",
+          "url": "https://pubs.aip.org/aip/jcp/article-abstract/21/6/1087/202680/Equation-of-State-Calculations-by-Fast-Computing",
+          "kind": "paper"
+        },
+        {
+          "title": "Robert and Casella, A Short History of Markov Chain Monte Carlo",
+          "url": "https://arxiv.org/abs/0808.2902",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "finite-element-method",
       "name": "Finite element method",
       "domain": "infrastructure-math",
@@ -1021,6 +2010,136 @@
         {
           "title": "Turner et al. · Stiffness and deflection analysis",
           "url": "https://doi.org/10.2514/8.3664",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "container-gantry-crane",
+      "name": "High-speed intermodal container crane",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1959,
+      "date_label": "1959 PACECO Portainer",
+      "era": "atomic-digital",
+      "summary": "PACECO’s dockside gantry crane was designed for rapid transfer of standardized shipping containers between ship and shore, using a traversing trolley and dedicated container lifting gear.",
+      "novelty": "Mechanized repeatable unit-load transfer made high-throughput container terminals practical.",
+      "sources": [
+        {
+          "title": "PACECO Container Crane — ASME Historic Mechanical Engineering Landmark",
+          "url": "https://www.asme.org/about-asme/engineering-history/landmarks/85-paceco-container-crane",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "dijkstra-shortest-path",
+      "name": "Dijkstra shortest-path algorithm",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1959,
+      "date_label": "1959 publication",
+      "era": "atomic-digital",
+      "summary": "Dijkstra published a method for computing shortest paths in weighted graphs with nonnegative edge costs by repeatedly settling the nearest unsettled vertex.",
+      "novelty": "Efficient incremental relaxation computes optimal routes without enumerating all possible paths.",
+      "sources": [
+        {
+          "title": "Dijkstra, A Note on Two Problems in Connexion with Graphs (1959)",
+          "url": "https://www.cs.utexas.edu/~EWD/ewd08xx/EWD841a.PDF",
+          "kind": "paper"
+        },
+        {
+          "title": "Shortest-path algorithm — Cornell University",
+          "url": "https://www.cs.cornell.edu/courses/JavaAndDS/shortestPath/shortestPath.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "kalman-filter",
+      "name": "Kalman filter",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1960,
+      "date_label": "1960",
+      "era": "atomic-digital",
+      "summary": "Kalman published a recursive linear state estimator combining noisy observations with model predictions and propagating uncertainty. Schmidt extended it for Apollo’s nonlinear navigation.",
+      "novelty": "State and covariance could be updated online without storing the entire measurement history.",
+      "sources": [
+        {
+          "title": "A New Approach to Linear Filtering and Prediction Problems — JST bibliographic record",
+          "url": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201602001249872516",
+          "kind": "institutional"
+        },
+        {
+          "title": "Math Invented for Moon Landing Helps Your Flight Arrive on Time — NASA",
+          "url": "https://www.nasa.gov/aeronautics/math-invented-for-moon-landing-helps-your-flight-arrive-on-time/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mechanically-stabilized-earth",
+      "name": "Mechanically stabilized earth",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1963,
+      "date_label": "1963 patent priority",
+      "era": "atomic-digital",
+      "summary": "Vidal’s 1963 priority patent proposed reinforcing granular fill with embedded tensile strips that mobilize friction. The method became widely used in retaining walls, including later polymer geosynthetic reinforcement.",
+      "novelty": "Reinforcement distributes tensile stress through fill and reduces reliance on massive retaining walls.",
+      "sources": [
+        {
+          "title": "Henri Vidal, US patent 3421326 — Constructional works",
+          "url": "https://patents.google.com/patent/US3421326",
+          "kind": "primary"
+        },
+        {
+          "title": "FHWA GEC 11: Design and Construction of Mechanically Stabilized Earth Walls and Reinforced Soil Slopes",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi10024/nhi10024.pdf#page=32",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fast-fourier-transform",
+      "name": "Fast Fourier transform",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1965,
+      "date_label": "1965",
+      "era": "atomic-digital",
+      "summary": "James Cooley and John Tukey published a quick way to split a digital signal into its frequencies. Gauss had used a similar trick.",
+      "novelty": "Sound, images and scans could be analysed in real time.",
+      "sources": [
+        {
+          "title": "Cooley & Tukey · Machine calculation of complex Fourier series",
+          "url": "https://doi.org/10.1090/S0025-5718-1965-0178586-1",
           "kind": "paper"
         }
       ]
@@ -1058,24 +2177,24 @@
       ]
     },
     {
-      "id": "fast-fourier-transform",
-      "name": "Fast Fourier transform",
+      "id": "potable-water-reuse",
+      "name": "Direct potable water reuse",
       "domain": "infrastructure-math",
-      "subdomain": "algebra-analysis",
-      "kind": "technique",
+      "subdomain": "water-sanitation",
+      "kind": "process",
       "layer": "L2",
       "tier": 1,
       "status": "achieved",
       "trl": 9,
-      "year": 1965,
-      "date_label": "1965",
+      "year": 1968,
+      "date_label": "1968",
       "era": "atomic-digital",
-      "summary": "James Cooley and John Tukey published a quick way to split a digital signal into its frequencies. Gauss had used a similar trick.",
-      "novelty": "Sound, images and scans could be analysed in real time.",
+      "summary": "Windhoek, Namibia began turning treated sewage directly into drinking water at its Goreangab plant.",
+      "novelty": "A dry city could drink the same water more than once.",
       "sources": [
         {
-          "title": "Cooley & Tukey · Machine calculation of complex Fourier series",
-          "url": "https://doi.org/10.1090/S0025-5718-1965-0178586-1",
+          "title": "du Pisani · Direct reclamation at Windhoek’s Goreangab plant",
+          "url": "https://doi.org/10.1016/j.desal.2005.04.104",
           "kind": "paper"
         }
       ]
@@ -1114,29 +2233,6 @@
       "rediscovery": "For decades few mathematicians used proof checkers, because writing formal proofs was so laborious. Language models that draft such proofs have brought the idea back since the 2020s."
     },
     {
-      "id": "potable-water-reuse",
-      "name": "Direct potable water reuse",
-      "domain": "infrastructure-math",
-      "subdomain": "water-sanitation",
-      "kind": "process",
-      "layer": "L2",
-      "tier": 1,
-      "status": "achieved",
-      "trl": 9,
-      "year": 1968,
-      "date_label": "1968",
-      "era": "atomic-digital",
-      "summary": "Windhoek, Namibia began turning treated sewage directly into drinking water at its Goreangab plant.",
-      "novelty": "A dry city could drink the same water more than once.",
-      "sources": [
-        {
-          "title": "du Pisani · Direct reclamation at Windhoek’s Goreangab plant",
-          "url": "https://doi.org/10.1016/j.desal.2005.04.104",
-          "kind": "paper"
-        }
-      ]
-    },
-    {
       "id": "np-completeness",
       "name": "NP-completeness",
       "domain": "infrastructure-math",
@@ -1156,6 +2252,95 @@
           "title": "Cook · The complexity of theorem-proving procedures",
           "url": "https://doi.org/10.1145/800157.805047",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "dependent-type-theory",
+      "name": "Martin-Löf dependent type theory",
+      "domain": "infrastructure-math",
+      "subdomain": "logic",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1972,
+      "date_label": "1972 manuscript",
+      "era": "atomic-digital",
+      "summary": "Martin-Löf developed intuitionistic type theory in which types can depend on values and propositions are represented by types inhabited by proofs. Later variants underpin Coq and Lean.",
+      "novelty": "Programs and exact mathematical statements could share a typed language with mechanically checkable proofs.",
+      "sources": [
+        {
+          "title": "Intuitionistic Type Theory — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/archives/spr2022/entries/type-theory-intuitionistic/",
+          "kind": "encyclopedia"
+        },
+        {
+          "title": "Bauer, Haselwarter and Lumsdaine, A general definition of dependent type theories",
+          "url": "https://arxiv.org/abs/2009.05539",
+          "kind": "paper"
+        },
+        {
+          "title": "Dependent Type Theory — Theorem Proving in Lean 4",
+          "url": "https://lean-lang.org/theorem_proving_in_lean4/Dependent-Type-Theory/?highlight=universes",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "structural-tuned-mass-damper",
+      "name": "Structural tuned mass damper",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1977,
+      "date_label": "1977 Citicorp Center",
+      "era": "atomic-digital",
+      "summary": "Citicorp Center used a large auxiliary mass tuned to its sway frequency and coupled to the building to limit wind-induced motion. Later high-rise installations include Taipei 101.",
+      "novelty": "A resonant secondary mass transfers energy away from the primary structure and dissipates it.",
+      "sources": [
+        {
+          "title": "William LeMessurier: The Fifty-Nine-Story Crisis — Online Ethics Center",
+          "url": "https://onlineethics.virginia.edu/cases/william-lemessurier-fifty-nine-story-crisis-lesson-professional-behavior",
+          "kind": "institutional"
+        },
+        {
+          "title": "Structural Design of Taipei 101 — CTBUH 2004 conference paper",
+          "url": "https://global.ctbuh.org/resources/papers/download/1650-structural-design-of-taipei-101-the-worlds-tallest-building.pdf#page=6",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "engineered-landfill-liner",
+      "name": "Engineered landfill containment liners",
+      "domain": "infrastructure-math",
+      "subdomain": "water-sanitation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1978,
+      "date_label": "By 1978 EPA report",
+      "era": "atomic-digital",
+      "summary": "EPA documented engineered containment of landfill pollutants with low-permeability liners, selected for chemical compatibility and physical integrity. Clay and synthetic membranes limit leachate migration.",
+      "novelty": "Buried waste could be isolated from groundwater with engineered barriers rather than relying on soil alone.",
+      "sources": [
+        {
+          "title": "Use of Liner Materials for Land Disposal Facilities — EPA (1978)",
+          "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=2000QRFA.TXT",
+          "kind": "institutional"
+        },
+        {
+          "title": "Geosynthetic Clay Liners Used in Municipal Solid Waste Landfills — EPA",
+          "url": "https://www.epa.gov/sites/default/files/2016-03/documents/geosyn.pdf#page=1",
+          "kind": "institutional"
         }
       ]
     },
@@ -1188,6 +2373,57 @@
           "title": "Warn & Ryan · A review of seismic isolation for buildings",
           "url": "https://doi.org/10.3390/buildings2030300",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "elliptic-curve-cryptography",
+      "name": "Elliptic-curve cryptography mathematics",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1985,
+      "date_label": "1985 proposals",
+      "era": "atomic-digital",
+      "summary": "Koblitz and Miller independently proposed public-key cryptography using groups of points on elliptic curves over finite fields. Security rests on the difficulty of the elliptic-curve discrete logarithm problem.",
+      "novelty": "An alternative algebraic group gave practical public-key cryptography with smaller parameters.",
+      "sources": [
+        {
+          "title": "2020 Eduard Rhein Technology Award — elliptic-curve cryptography",
+          "url": "https://www.eduard-rhein-stiftung.de/en/fuer-die-erfindung-der-auf-elliptischen-kurven-basierenden-kryptographie/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "compressed-sensing",
+      "name": "Compressed sensing and sparse recovery",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2006,
+      "date_label": "2006 publications",
+      "era": "contemporary",
+      "summary": "Donoho and the work of Candès, Romberg and Tao showed that sparse signals can be recovered from fewer linear measurements than their ambient dimension under appropriate conditions.",
+      "novelty": "Sparsity constraints and convex optimization enabled accurate reconstruction from incomplete measurements.",
+      "sources": [
+        {
+          "title": "Donoho, Compressed sensing (IEEE Transactions on Information Theory, 2006)",
+          "url": "https://www.researchgate.net/publication/3085823_Compressed_sensing",
+          "kind": "paper"
+        },
+        {
+          "title": "Compressed sensing — dblp bibliographic record",
+          "url": "https://dblp.dagstuhl.de/rec/journals/tit/Donoho06.html",
+          "kind": "institutional"
         }
       ]
     },
@@ -1243,6 +2479,57 @@
       ]
     },
     {
+      "id": "ai-open-conjecture-proofs",
+      "name": "AI proof of major conjectures",
+      "domain": "infrastructure-math",
+      "subdomain": "logic",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2031,
+      "year_range": [
+        2028,
+        2046
+      ],
+      "date_label": "c. 2031 (2028–2046)",
+      "era": "near-frontier",
+      "summary": "AI systems that settle well-known open problems largely on their own. In 2026 an agent resolved 9 of 353 open Erdős problems with formal proofs.",
+      "novelty": "Long-standing questions could be settled as a matter of computation and choice.",
+      "bottlenecks": [
+        "Success so far is mostly on problems few people had studied closely",
+        "Deep problems may need new concepts, not longer searches",
+        "Formal versions may differ from what the author meant"
+      ],
+      "targets": [
+        "≥ 10 conjectures settled, each open ≥ 25 years and discussed in ≥ 20 earlier papers",
+        "≤ 1 hour of human mathematical input per proof",
+        "100% of the proofs machine-checked"
+      ],
+      "sources": [
+        {
+          "title": "AI-aided formal proof search on open problems (2026 preprint)",
+          "url": "https://arxiv.org/abs/2605.22763",
+          "kind": "paper"
+        },
+        {
+          "title": "Hubert et al. · Olympiad-level formal reasoning",
+          "url": "https://doi.org/10.1038/s41586-025-09833-y",
+          "kind": "paper"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "digital-instant",
+        "cycle_time": "seconds to check; days to search",
+        "capital": "niche",
+        "ai_acceleration": "transformative",
+        "development_signal": "active-pilots",
+        "rationale": "Famous problems set the median: success so far is on less-studied ones. One well-known conjecture settled with ≤ 1 hour of human help would move it earlier. Its two parents also limit it."
+      }
+    },
+    {
       "id": "autoformalized-mathematics",
       "name": "Machine-checked research mathematics",
       "domain": "infrastructure-math",
@@ -1296,57 +2583,6 @@
           "note": "A manifesto: one computer system holding all important mathematics, checked by machine."
         },
         "rationale": "Faithful translation of statements sets the median: 20 papers in 2026 is far from 100,000. A cheap, reliable test that a formal statement says what the author meant would move it earlier."
-      }
-    },
-    {
-      "id": "ai-open-conjecture-proofs",
-      "name": "AI proof of major conjectures",
-      "domain": "infrastructure-math",
-      "subdomain": "logic",
-      "kind": "technique",
-      "layer": "L2",
-      "tier": 1,
-      "status": "active-rd",
-      "trl": 5,
-      "year": 2031,
-      "year_range": [
-        2028,
-        2046
-      ],
-      "date_label": "c. 2031 (2028–2046)",
-      "era": "near-frontier",
-      "summary": "AI systems that settle well-known open problems largely on their own. In 2026 an agent resolved 9 of 353 open Erdős problems with formal proofs.",
-      "novelty": "Long-standing questions could be settled as a matter of computation and choice.",
-      "bottlenecks": [
-        "Success so far is mostly on problems few people had studied closely",
-        "Deep problems may need new concepts, not longer searches",
-        "Formal versions may differ from what the author meant"
-      ],
-      "targets": [
-        "≥ 10 conjectures settled, each open ≥ 25 years and discussed in ≥ 20 earlier papers",
-        "≤ 1 hour of human mathematical input per proof",
-        "100% of the proofs machine-checked"
-      ],
-      "sources": [
-        {
-          "title": "AI-aided formal proof search on open problems (2026 preprint)",
-          "url": "https://arxiv.org/abs/2605.22763",
-          "kind": "paper"
-        },
-        {
-          "title": "Hubert et al. · Olympiad-level formal reasoning",
-          "url": "https://doi.org/10.1038/s41586-025-09833-y",
-          "kind": "paper"
-        }
-      ],
-      "forecast": {
-        "prereq_readiness": "partial",
-        "feedback_loop": "digital-instant",
-        "cycle_time": "seconds to check; days to search",
-        "capital": "niche",
-        "ai_acceleration": "transformative",
-        "development_signal": "active-pilots",
-        "rationale": "Famous problems set the median: success so far is on less-studied ones. One well-known conjecture settled with ≤ 1 hour of human help would move it earlier. Its two parents also limit it."
       }
     },
     {
@@ -1496,6 +2732,57 @@
       }
     },
     {
+      "id": "brine-mineral-recovery",
+      "name": "Mineral recovery from desalination brine",
+      "domain": "infrastructure-math",
+      "subdomain": "water-sanitation",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2039,
+      "year_range": [
+        2031,
+        2058
+      ],
+      "date_label": "c. 2039 (2031–2058)",
+      "era": "near-frontier",
+      "summary": "Plants that turn desalination waste brine into salable salts, magnesium, acid and alkali instead of returning it to the sea.",
+      "novelty": "Desalination could become a source of materials with little liquid waste.",
+      "bottlenecks": [
+        "Valuable elements are very dilute compared with ordinary salt",
+        "Concentrating brine takes a lot of energy",
+        "Bulk markets for the products are already well supplied"
+      ],
+      "targets": [
+        "≥ 50% of dissolved solids recovered as sold products at a plant of ≥ 50,000 m³ per day",
+        "≤ 5 kWh of extra energy per m³ of brine",
+        "≥ 12 months of continuous operation"
+      ],
+      "sources": [
+        {
+          "title": "Jones et al. · The state of desalination and brine production",
+          "url": "https://doi.org/10.1016/j.scitotenv.2018.12.076",
+          "kind": "paper"
+        },
+        {
+          "title": "Kumar et al. · Sodium hydroxide and acid from brine streams",
+          "url": "https://doi.org/10.1038/s41929-018-0218-y",
+          "kind": "paper"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2-5 years; 12-month operation",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Markets set the median: large plants would flood the demand for some salts. A buyer committing to magnesium or alkali from a full-size plant would move it earlier."
+      }
+    },
+    {
       "id": "self-healing-concrete",
       "name": "Self-healing concrete",
       "domain": "infrastructure-math",
@@ -1545,57 +2832,6 @@
         "development_signal": "active-pilots",
         "rediscovery": "Roman builders hot-mixed quicklime into concrete, leaving lime clasts that seal cracks. A 2023 study explained how, and its test samples healed within two weeks.",
         "rationale": "Ten years in service sets the median: concrete placed in 2027 qualifies no earlier than 2037. Documented older trial sites whose cracks still seal would move it earlier."
-      }
-    },
-    {
-      "id": "brine-mineral-recovery",
-      "name": "Mineral recovery from desalination brine",
-      "domain": "infrastructure-math",
-      "subdomain": "water-sanitation",
-      "kind": "process",
-      "layer": "L2",
-      "tier": 2,
-      "status": "active-rd",
-      "trl": 5,
-      "year": 2039,
-      "year_range": [
-        2031,
-        2058
-      ],
-      "date_label": "c. 2039 (2031–2058)",
-      "era": "near-frontier",
-      "summary": "Plants that turn desalination waste brine into salable salts, magnesium, acid and alkali instead of returning it to the sea.",
-      "novelty": "Desalination could become a source of materials with little liquid waste.",
-      "bottlenecks": [
-        "Valuable elements are very dilute compared with ordinary salt",
-        "Concentrating brine takes a lot of energy",
-        "Bulk markets for the products are already well supplied"
-      ],
-      "targets": [
-        "≥ 50% of dissolved solids recovered as sold products at a plant of ≥ 50,000 m³ per day",
-        "≤ 5 kWh of extra energy per m³ of brine",
-        "≥ 12 months of continuous operation"
-      ],
-      "sources": [
-        {
-          "title": "Jones et al. · The state of desalination and brine production",
-          "url": "https://doi.org/10.1016/j.scitotenv.2018.12.076",
-          "kind": "paper"
-        },
-        {
-          "title": "Kumar et al. · Sodium hydroxide and acid from brine streams",
-          "url": "https://doi.org/10.1038/s41929-018-0218-y",
-          "kind": "paper"
-        }
-      ],
-      "forecast": {
-        "prereq_readiness": "assembled",
-        "feedback_loop": "megaproject-regulatory",
-        "cycle_time": "2-5 years; 12-month operation",
-        "capital": "niche",
-        "ai_acceleration": "moderate",
-        "development_signal": "active-pilots",
-        "rationale": "Markets set the median: large plants would flood the demand for some salts. A buyer committing to magnesium or alkali from a full-size plant would move it earlier."
       }
     },
     {
@@ -1820,137 +3056,46 @@
   ],
   "edges": [
     {
-      "from": "stone-tools",
-      "to": "tally-marks",
+      "from": "germ-theory",
+      "to": "activated-sludge",
+      "type": "enables",
+      "note": "Knowledge of microbes showed that they could be kept and put to work.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sanitary-sewer",
+      "to": "activated-sludge",
       "type": "requires",
-      "note": "The notches were cut into bone with sharp stone edges.",
+      "note": "Sewers bring the waste to one place for treatment.",
       "confidence": "inferred"
     },
     {
-      "from": "lime-plaster",
-      "to": "mudbrick-construction",
-      "type": "enables",
-      "note": "Experience with mixed and hardened earth materials carried over to walls and floors.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "stone-tools",
-      "to": "mudbrick-construction",
-      "type": "enables",
-      "note": "Stone tools dug the clay and cut the straw.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mudbrick-construction",
-      "to": "urban-drainage",
-      "type": "derives-from",
-      "note": "The drains were built of standard bricks, here hardened by firing.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "irrigation",
-      "to": "urban-drainage",
-      "type": "enables",
-      "note": "Farming with canals taught how to grade a channel so that water flows.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "writing",
-      "to": "sexagesimal-place-value",
+      "from": "autoformalized-mathematics",
+      "to": "ai-open-conjecture-proofs",
       "type": "requires",
-      "note": "The system is written in cuneiform signs on clay.",
-      "confidence": "inferred"
+      "note": "With only an hour of human input, the prover must retrieve machine-checked lemmas from the literature instead of asking mathematicians to formalize each dependency.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "Google DeepMind · AlphaProof and formal problem translation",
+          "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
+          "kind": "institutional"
+        }
+      ]
     },
     {
-      "from": "tally-marks",
-      "to": "sexagesimal-place-value",
-      "type": "derives-from",
-      "note": "Digits are still made of repeated strokes, as in a tally.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mudbrick-construction",
-      "to": "masonry-arch",
+      "from": "autonomous-research-agent",
+      "to": "ai-open-conjecture-proofs",
       "type": "requires",
-      "note": "The first arches were built of mudbrick.",
-      "confidence": "inferred"
+      "note": "The proposed prover delegates the research loop to an agent that selects subproblems, tests conjectures and revises failed proof strategies within the human time limit.",
+      "confidence": "projected"
     },
     {
-      "from": "irrigation",
-      "to": "aqueduct",
-      "type": "derives-from",
-      "note": "It extends the graded canals first dug to water fields.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "masonry-arch",
-      "to": "aqueduct",
+      "to": "ai-open-conjecture-proofs",
       "type": "enables",
-      "note": "Arches carried the channel over a stream while keeping its slope.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "ironworking",
-      "to": "aqueduct",
-      "type": "enables",
-      "note": "Iron tools cut stone blocks in great numbers.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "wheel",
-      "to": "roman-roads",
-      "type": "enables",
-      "note": "Wheeled traffic benefited from paved, graded roads.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "ironworking",
-      "to": "roman-roads",
-      "type": "enables",
-      "note": "Iron tools cut and dressed stone for roadbeds.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "masonry-arch",
-      "to": "roman-roads",
-      "type": "enables",
-      "note": "Arched bridges carried roads across rivers.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "alphabet",
-      "to": "geometry",
-      "type": "enables",
-      "note": "Lettered diagrams let a written proof refer to exact points and lines.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "sexagesimal-place-value",
-      "to": "geometry",
-      "type": "enables",
-      "note": "Babylonian scribes already solved many of the numerical problems it treats.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "abacus",
-      "to": "place-value-zero",
-      "type": "enables",
-      "note": "Counting boards already used positions, and an empty column suggests zero.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "sexagesimal-place-value",
-      "to": "place-value-zero",
-      "type": "enables",
-      "note": "Babylonian astronomy had shown the use of place value and a gap sign.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "place-value-zero",
-      "to": "algebra",
-      "type": "enables",
-      "note": "Indian numerals, which al-Khwarizmi also taught, simplified the calculations.",
-      "confidence": "inferred"
+      "note": "Proof assistants based on dependent types check proof terms produced for formalized conjectures.",
+      "confidence": "projected",
+      "from": "dependent-type-theory"
     },
     {
       "from": "geometry",
@@ -1960,31 +3105,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "irrigation",
-      "to": "pound-lock",
-      "type": "derives-from",
-      "note": "It pairs two of the gates long used to control water in canals.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "sailing",
-      "to": "pound-lock",
-      "type": "enables",
-      "note": "Cargo boats needed a safer way past changes in canal level.",
-      "confidence": "inferred"
-    },
-    {
       "from": "place-value-zero",
-      "to": "logarithms",
-      "type": "requires",
-      "note": "Decimal notation made tables of logarithms usable.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "printing-press",
-      "to": "logarithms",
+      "to": "algebra",
       "type": "enables",
-      "note": "Printing spread long tables without copying errors multiplying.",
+      "note": "Indian numerals, which al-Khwarizmi also taught, simplified the calculations.",
       "confidence": "inferred"
     },
     {
@@ -2002,11 +3126,200 @@
       "confidence": "inferred"
     },
     {
-      "from": "algebra",
-      "to": "probability-theory",
+      "to": "analytical-mechanics",
+      "type": "requires",
+      "note": "The equations of motion relate derivatives of generalized coordinates and constrained forces.",
+      "confidence": "documented",
+      "from": "differential-equations",
+      "sources": [
+        {
+          "title": "Lagrange: Analytical Mechanics — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Extras/Lagrange_Analytical_Mechanics/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "ironworking",
+      "to": "aqueduct",
       "type": "enables",
-      "note": "Counting the possible outcomes relied on algebraic methods.",
+      "note": "Iron tools cut stone blocks in great numbers.",
       "confidence": "inferred"
+    },
+    {
+      "from": "irrigation",
+      "to": "aqueduct",
+      "type": "derives-from",
+      "note": "It extends the graded canals first dug to water fields.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "masonry-arch",
+      "to": "aqueduct",
+      "type": "enables",
+      "note": "Arches carried the channel over a stream while keeping its slope.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "arch-gravity-dam",
+      "type": "enables",
+      "note": "Arch action transmits horizontal loads through compression into the abutments.",
+      "confidence": "inferred",
+      "from": "masonry-arch"
+    },
+    {
+      "to": "arch-gravity-dam",
+      "type": "requires",
+      "note": "Hydraulic cement provides the massive concrete load-bearing body.",
+      "confidence": "inferred",
+      "from": "portland-cement"
+    },
+    {
+      "to": "archimedean-statics",
+      "type": "requires",
+      "note": "Archimedes established mechanical equilibrium through geometric reasoning.",
+      "confidence": "documented",
+      "from": "geometry",
+      "sources": [
+        {
+          "title": "Archimedes — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "autoformalized-mathematics",
+      "type": "enables",
+      "note": "Dependent types express formal mathematical assertions as machine-checkable proof obligations.",
+      "confidence": "projected",
+      "from": "dependent-type-theory"
+    },
+    {
+      "from": "large-language-model",
+      "to": "autoformalized-mathematics",
+      "type": "requires",
+      "note": "Language models read the papers and write the formal text.",
+      "confidence": "projected"
+    },
+    {
+      "from": "proof-assistant",
+      "to": "autoformalized-mathematics",
+      "type": "requires",
+      "note": "The proof assistant checks every translated step.",
+      "confidence": "projected"
+    },
+    {
+      "from": "deep-learning",
+      "to": "automated-urban-water-reuse",
+      "type": "enables",
+      "note": "Learned models could flag faults from continuous sensor data.",
+      "confidence": "projected"
+    },
+    {
+      "from": "potable-water-reuse",
+      "to": "automated-urban-water-reuse",
+      "type": "requires",
+      "note": "It extends proven direct reuse to far larger cities.",
+      "confidence": "projected"
+    },
+    {
+      "from": "reverse-osmosis",
+      "to": "automated-urban-water-reuse",
+      "type": "requires",
+      "note": "Membranes remove salts, viruses and most trace chemicals.",
+      "confidence": "projected"
+    },
+    {
+      "to": "axiomatic-set-theory",
+      "type": "derives-from",
+      "note": "Zermelo axiomatized operations and restricted formation of the sets studied by Cantor.",
+      "confidence": "documented",
+      "from": "cantorian-set-theory",
+      "sources": [
+        {
+          "title": "Ernst Zermelo — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Zermelo/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "axiomatic-set-theory",
+      "type": "enables",
+      "note": "Formal quantification expresses axioms over sets and membership relations.",
+      "confidence": "inferred",
+      "from": "predicate-logic"
+    },
+    {
+      "from": "finite-element-method",
+      "to": "base-isolation",
+      "type": "enables",
+      "note": "Computer models predict how the structure will respond to shaking.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reinforced-concrete",
+      "to": "base-isolation",
+      "type": "requires",
+      "note": "A stiff concrete frame rides on the bearings as one unit.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vulcanized-rubber",
+      "to": "base-isolation",
+      "type": "requires",
+      "note": "The bearings are layers of rubber and steel around a lead core.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "algebra",
+      "to": "boolean-algebra",
+      "type": "derives-from",
+      "note": "Boole extended algebraic method to logic.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "low-energy-desalination",
+      "to": "brine-mineral-recovery",
+      "type": "enables",
+      "note": "Energy saved in desalting leaves more for recovery.",
+      "confidence": "projected"
+    },
+    {
+      "from": "reverse-osmosis",
+      "to": "brine-mineral-recovery",
+      "type": "requires",
+      "note": "Desalination plants produce the concentrated brine.",
+      "confidence": "projected"
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "brine-mineral-recovery",
+      "type": "enables",
+      "note": "Electrochemical cells split salt solution into acid and alkali.",
+      "confidence": "projected"
+    },
+    {
+      "to": "building-electrical-grounding",
+      "type": "enables",
+      "note": "Widespread building electrification made standardized protective installation practices necessary.",
+      "confidence": "inferred",
+      "from": "electric-grid"
+    },
+    {
+      "to": "building-electrical-grounding",
+      "type": "enables",
+      "note": "Transformer secondary circuits created a distinct need for grounding rules in low-voltage distribution.",
+      "confidence": "documented",
+      "from": "power-transformer",
+      "sources": [
+        {
+          "title": "History of Residential Grounding — EPRI",
+          "url": "https://restservice.epri.com/publicdownload/000000000001005490/0/Product",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "analytic-geometry",
@@ -2014,6 +3327,487 @@
       "type": "requires",
       "note": "Slopes and areas are found for curves given by equations.",
       "confidence": "inferred"
+    },
+    {
+      "to": "cantorian-set-theory",
+      "type": "enables",
+      "note": "The study of real functions and infinite point sets furnished problems about the size of sets.",
+      "confidence": "inferred",
+      "from": "calculus"
+    },
+    {
+      "to": "cast-iron-water-mains",
+      "type": "enables",
+      "note": "Channels and reservoirs for water conveyance furnished supply and available hydraulic head.",
+      "confidence": "inferred",
+      "from": "aqueduct"
+    },
+    {
+      "to": "cast-iron-water-mains",
+      "type": "requires",
+      "note": "Cast iron provides pipes that resist internal water pressure with durable joints.",
+      "confidence": "inferred",
+      "from": "cast-iron"
+    },
+    {
+      "to": "complex-numbers",
+      "type": "derives-from",
+      "note": "Bombelli extended algebraic manipulation to imaginary quantities in solving cubic equations.",
+      "confidence": "documented",
+      "from": "algebra",
+      "sources": [
+        {
+          "title": "Rafael Bombelli — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "compressed-sensing",
+      "type": "enables",
+      "note": "Sparse representations in transform bases allow reconstruction from incomplete frequency measurements.",
+      "confidence": "inferred",
+      "from": "fourier-analysis"
+    },
+    {
+      "to": "compressed-sensing",
+      "type": "enables",
+      "note": "L1 norm minimization can be formulated as a linear program to find sparse solutions.",
+      "confidence": "inferred",
+      "from": "linear-programming"
+    },
+    {
+      "from": "industrial-robot",
+      "to": "concrete-3d-printing",
+      "type": "enables",
+      "note": "Computer-controlled arms and gantries place the material.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "portland-cement",
+      "to": "concrete-3d-printing",
+      "type": "requires",
+      "note": "The printed mix is a fast-setting cement mortar.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "prestressed-concrete",
+      "to": "concrete-3d-printing",
+      "type": "requires",
+      "note": "Steel cables squeeze the printed segments together to form the bridge.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "container-gantry-crane",
+      "type": "enables",
+      "note": "Powered hoists and traversing trolleys raise, lower and position containers.",
+      "confidence": "inferred",
+      "from": "electric-motor"
+    },
+    {
+      "to": "container-gantry-crane",
+      "type": "requires",
+      "note": "Standard containers have defined lifting interfaces and dimensions that the dock crane handles.",
+      "confidence": "documented",
+      "from": "shipping-container",
+      "sources": [
+        {
+          "title": "PACECO Container Crane — ASME Historic Mechanical Engineering Landmark",
+          "url": "https://www.asme.org/about-asme/engineering-history/landmarks/85-paceco-container-crane",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "cybernetics",
+      "type": "enables",
+      "note": "Existing negative-feedback control devices exemplified the regulation mechanisms formalized in cybernetics.",
+      "confidence": "inferred",
+      "from": "pid-feedback-control"
+    },
+    {
+      "to": "dependent-type-theory",
+      "type": "derives-from",
+      "note": "Function abstraction and application become typed operations whose result types can depend on their arguments.",
+      "confidence": "documented",
+      "from": "lambda-calculus",
+      "sources": [
+        {
+          "title": "Intuitionistic Type Theory — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/archives/spr2022/entries/type-theory-intuitionistic/",
+          "kind": "encyclopedia"
+        },
+        {
+          "title": "Dependent Type Theory — Theorem Proving in Lean 4",
+          "url": "https://lean-lang.org/theorem_proving_in_lean4/Dependent-Type-Theory/?highlight=universes",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "dependent-type-theory",
+      "type": "enables",
+      "note": "Quantified statements and deductions are represented by dependent function types and proof terms.",
+      "confidence": "inferred",
+      "from": "predicate-logic"
+    },
+    {
+      "to": "descriptive-geometry",
+      "type": "requires",
+      "note": "Construction of intersections and true dimensions uses geometric relations between projected views.",
+      "confidence": "documented",
+      "from": "geometry",
+      "sources": [
+        {
+          "title": "Jullien Models for Descriptive Geometry — Smithsonian",
+          "url": "https://americanhistory.si.edu/ar/collections/object-groups/geometric-models-jullien-models-for-descriptive-geometry",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "descriptive-geometry",
+      "type": "enables",
+      "note": "Earlier geometric projection techniques made spatial objects representable on flat drawings.",
+      "confidence": "inferred",
+      "from": "linear-perspective"
+    },
+    {
+      "to": "differential-equations",
+      "type": "requires",
+      "note": "Differential equations express relations between derivatives and functions.",
+      "confidence": "inferred",
+      "from": "calculus"
+    },
+    {
+      "to": "differential-equations",
+      "type": "enables",
+      "note": "Euler recast laws of motion in mathematical analysis to solve for trajectories.",
+      "confidence": "documented",
+      "from": "newtonian-mechanics",
+      "sources": [
+        {
+          "title": "Leonhard Euler — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "dijkstra-shortest-path",
+      "type": "enables",
+      "note": "Decomposition into optimal partial paths provides the mathematical structure that makes local relaxations valid.",
+      "confidence": "inferred",
+      "from": "dynamic-programming"
+    },
+    {
+      "to": "dijkstra-shortest-path",
+      "type": "requires",
+      "note": "Vertices, weighted edges and paths are the objects over which the algorithm optimizes.",
+      "confidence": "inferred",
+      "from": "graph-theory"
+    },
+    {
+      "to": "dynamic-programming",
+      "type": "enables",
+      "note": "Multistage dynamical decisions require modeling how actions change the state over time.",
+      "confidence": "inferred",
+      "from": "differential-equations"
+    },
+    {
+      "from": "factory-system",
+      "to": "elevator",
+      "type": "enables",
+      "note": "Hoists for goods in factories and warehouses came first.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "elevator",
+      "type": "enables",
+      "note": "Early passenger lifts were steam-driven.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "elliptic-curve-cryptography",
+      "type": "enables",
+      "note": "Abstract group operations and finite fields supply algebraic structure for elliptic-curve point groups.",
+      "confidence": "inferred",
+      "from": "galois-group-theory"
+    },
+    {
+      "to": "elliptic-curve-cryptography",
+      "type": "derives-from",
+      "note": "Elliptic-curve group operations replace multiplicative finite-field groups in discrete-log public-key constructions.",
+      "confidence": "documented",
+      "from": "public-key-crypto",
+      "sources": [
+        {
+          "title": "2020 Eduard Rhein Technology Award — elliptic-curve cryptography",
+          "url": "https://www.eduard-rhein-stiftung.de/en/fuer-die-erfindung-der-auf-elliptischen-kurven-basierenden-kryptographie/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "engineered-landfill-liner",
+      "type": "enables",
+      "note": "Flexible polymer sheets provide continuous low-permeability barriers for containment.",
+      "confidence": "inferred",
+      "from": "polyethylene"
+    },
+    {
+      "to": "engineered-landfill-liner",
+      "type": "enables",
+      "note": "Water collection and controlled drainage are transferable methods for managing leachate.",
+      "confidence": "inferred",
+      "from": "urban-drainage"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "error-correcting-codes",
+      "type": "enables",
+      "note": "Hamming was frustrated by computing machines that stopped on an error.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "information-theory",
+      "to": "error-correcting-codes",
+      "type": "enables",
+      "note": "Shannon had shown that reliable coding over noisy channels is possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "compiler",
+      "to": "fast-fourier-transform",
+      "type": "enables",
+      "note": "It spread as a published routine for general computers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "fast-fourier-transform",
+      "type": "requires",
+      "note": "It computes the Fourier series of sampled data with far fewer steps.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "finite-element-method",
+      "type": "enables",
+      "note": "Variational energy formulations can be discretized into stiffness equations for structural analysis.",
+      "confidence": "inferred",
+      "from": "analytical-mechanics"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "finite-element-method",
+      "type": "requires",
+      "note": "Solving the equations by hand is impractical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "matrix-algebra",
+      "to": "finite-element-method",
+      "type": "requires",
+      "note": "The pieces are assembled into one large matrix equation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "finite-element-method",
+      "type": "requires",
+      "note": "Each piece obeys the balance of forces.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "finite-element-method",
+      "type": "enables",
+      "note": "Stress and strain tensors express continuum relations used in structural element formulations.",
+      "confidence": "inferred",
+      "from": "tensor-calculus"
+    },
+    {
+      "to": "finite-element-method",
+      "type": "enables",
+      "note": "Vector derivatives characterize strain and displacement fields in structural elements.",
+      "confidence": "inferred",
+      "from": "vector-calculus"
+    },
+    {
+      "to": "fourier-analysis",
+      "type": "requires",
+      "note": "Fourier used differential heat-flow equations to derive the representation of temperature distributions.",
+      "confidence": "inferred",
+      "from": "differential-equations"
+    },
+    {
+      "to": "galois-group-theory",
+      "type": "requires",
+      "note": "The group of permutations encodes algebraic relations between polynomial roots.",
+      "confidence": "documented",
+      "from": "algebra",
+      "sources": [
+        {
+          "title": "Évariste Galois — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "galois-group-theory",
+      "type": "enables",
+      "note": "Complex arithmetic provides a setting in which polynomial roots and their permutations can be studied.",
+      "confidence": "inferred",
+      "from": "complex-numbers"
+    },
+    {
+      "to": "game-theory",
+      "type": "enables",
+      "note": "Payoff matrices represent finite strategic interactions and mixed strategy calculations.",
+      "confidence": "inferred",
+      "from": "matrix-algebra"
+    },
+    {
+      "to": "game-theory",
+      "type": "requires",
+      "note": "Mixed strategies and uncertain payoffs are represented by probability distributions.",
+      "confidence": "inferred",
+      "from": "probability-theory"
+    },
+    {
+      "to": "gaussian-error-model",
+      "type": "enables",
+      "note": "Gauss tied the probability law of errors to the least-squares criterion for observations.",
+      "confidence": "documented",
+      "from": "least-squares",
+      "sources": [
+        {
+          "title": "A short history of probability and statistics: 19th century — Leiden University",
+          "url": "https://web.universiteitleiden.nl/fsw/verduin/stathist/sh_19.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "gaussian-error-model",
+      "type": "requires",
+      "note": "The error model assigns probabilities to ranges of continuous observational errors.",
+      "confidence": "inferred",
+      "from": "probability-theory"
+    },
+    {
+      "from": "alphabet",
+      "to": "geometry",
+      "type": "enables",
+      "note": "Lettered diagrams let a written proof refer to exact points and lines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sexagesimal-place-value",
+      "to": "geometry",
+      "type": "enables",
+      "note": "Babylonian scribes already solved many of the numerical problems it treats.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "godel-incompleteness",
+      "type": "enables",
+      "note": "Axiomatized mathematical foundations made completeness and consistency precise targets of investigation.",
+      "confidence": "inferred",
+      "from": "axiomatic-set-theory"
+    },
+    {
+      "to": "godel-incompleteness",
+      "type": "requires",
+      "note": "Incompleteness depends on formally encoded predicates, formulas, axioms and rules of deduction.",
+      "confidence": "inferred",
+      "from": "predicate-logic"
+    },
+    {
+      "to": "grade-separated-interchange",
+      "type": "enables",
+      "note": "High-volume automobile traffic makes elimination of conflicting crossing movements valuable.",
+      "confidence": "inferred",
+      "from": "automobile"
+    },
+    {
+      "to": "grade-separated-interchange",
+      "type": "enables",
+      "note": "Durable paved approach lanes and curved ramps support sustained motor traffic.",
+      "confidence": "inferred",
+      "from": "hot-mix-asphalt"
+    },
+    {
+      "to": "grade-separated-interchange",
+      "type": "enables",
+      "note": "Bridge superstructures carry one traffic stream above the other.",
+      "confidence": "inferred",
+      "from": "iron-truss-bridge"
+    },
+    {
+      "to": "graph-theory",
+      "type": "enables",
+      "note": "The bridge problem abstracts spatial adjacency from cartographic geometry into a set of discrete connections.",
+      "confidence": "inferred",
+      "from": "geometry"
+    },
+    {
+      "to": "hot-mix-asphalt",
+      "type": "enables",
+      "note": "A compacted mineral pavement and prepared roadbed provide support for a bound surface course.",
+      "confidence": "inferred",
+      "from": "macadam-pavement"
+    },
+    {
+      "to": "hot-mix-asphalt",
+      "type": "enables",
+      "note": "De Smedt specified petroleum-derived softening oils for harder asphalt binders.",
+      "confidence": "inferred",
+      "from": "petroleum"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "information-theory",
+      "type": "enables",
+      "note": "Channels are described by the range of frequencies they carry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probability-theory",
+      "to": "information-theory",
+      "type": "requires",
+      "note": "Information is defined from the probability of each message.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "switching-logic",
+      "to": "information-theory",
+      "type": "enables",
+      "note": "Shannon carried a binary view of signals into communication theory.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telephone",
+      "to": "information-theory",
+      "type": "enables",
+      "note": "Bell’s telephone network posed the problem of sending signals through noise.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "inka-rope-bridge",
+      "type": "requires",
+      "note": "Braided fiber cords are assembled into the cables that carry the span.",
+      "confidence": "documented",
+      "from": "twisted-cord",
+      "sources": [
+        {
+          "title": "Q’eswachaka, the Last Inka Suspension Bridge — National Museum of the American Indian",
+          "url": "https://www.smithsonianmag.com/blogs/national-museum-american-indian/2017/08/05/qeswachaka-last-inka-suspension-bridge/",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "coke-smelting",
@@ -2030,6 +3824,76 @@
       "confidence": "inferred"
     },
     {
+      "to": "iron-truss-bridge",
+      "type": "enables",
+      "note": "Force and moment equilibrium allow axial loads in truss members to be calculated.",
+      "confidence": "inferred",
+      "from": "archimedean-statics"
+    },
+    {
+      "to": "iron-truss-bridge",
+      "type": "requires",
+      "note": "Whipple used cast iron for compression members, paired with wrought iron in tension.",
+      "confidence": "inferred",
+      "from": "cast-iron"
+    },
+    {
+      "from": "descriptive-geometry",
+      "to": "iron-truss-bridge",
+      "type": "enables",
+      "note": "Orthogonal drawings describe the dimensions and positions of truss members for fabrication.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "iron-truss-bridge",
+      "type": "enables",
+      "note": "Triangulated frames established the axial-force load path later implemented in iron.",
+      "confidence": "inferred",
+      "from": "timber-truss-bridge"
+    },
+    {
+      "from": "cybernetics",
+      "to": "kalman-filter",
+      "type": "enables",
+      "note": "Mathematical feedback and noisy signal estimation supplied a framework for designing state estimators.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "kalman-filter",
+      "type": "enables",
+      "note": "A dynamical model predicts the state between measurements.",
+      "confidence": "inferred",
+      "from": "differential-equations"
+    },
+    {
+      "to": "kalman-filter",
+      "type": "enables",
+      "note": "Gaussian noise gives an important setting in which the linear filter is an exact posterior mean estimator.",
+      "confidence": "inferred",
+      "from": "gaussian-error-model"
+    },
+    {
+      "to": "kalman-filter",
+      "type": "requires",
+      "note": "State transitions, observation operators and error covariances are represented and propagated as matrices.",
+      "confidence": "inferred",
+      "from": "matrix-algebra"
+    },
+    {
+      "to": "lambda-calculus",
+      "type": "enables",
+      "note": "Gödel’s arithmetic of effectively computable syntactic relations helped motivate precise definitions of calculability.",
+      "confidence": "inferred",
+      "from": "godel-incompleteness"
+    },
+    {
+      "to": "lambda-calculus",
+      "type": "enables",
+      "note": "Formal expressions and binding of variables supplied syntax for abstraction and substitution.",
+      "confidence": "inferred",
+      "from": "predicate-logic"
+    },
+    {
       "from": "calculus",
       "to": "least-squares",
       "type": "requires",
@@ -2044,52 +3908,94 @@
       "confidence": "inferred"
     },
     {
-      "from": "calculus",
-      "to": "fourier-analysis",
+      "to": "linear-perspective",
       "type": "requires",
-      "note": "The theory is built from integrals and differential equations.",
+      "note": "A fixed viewpoint and image plane determine projection through straight geometric rays.",
+      "confidence": "inferred",
+      "from": "geometry"
+    },
+    {
+      "to": "linear-perspective",
+      "type": "enables",
+      "note": "Straight-line propagation of light gives the physical correspondence between rays from objects and their projected image.",
+      "confidence": "inferred",
+      "from": "optics-theory"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "linear-programming",
+      "type": "enables",
+      "note": "Computers soon made large problems practical to solve.",
       "confidence": "inferred"
     },
     {
-      "from": "cast-iron",
-      "to": "tunnelling-shield",
+      "from": "game-theory",
+      "to": "linear-programming",
+      "type": "enables",
+      "note": "In 1947 von Neumann used the connection between zero-sum matrix games and linear programs to develop linear programming duality.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Optimization/Mathematical Programming — INFORMS history",
+          "url": "https://www.informs.org/Explore/History-of-O.R.-Excellence/O.R.-Methodologies/Optimization-Mathematical-Programming",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "matrix-algebra",
+      "to": "linear-programming",
       "type": "requires",
-      "note": "The working shield was a cast-iron frame of separate cells.",
+      "note": "Plans and limits are written as a matrix of coefficients.",
       "confidence": "inferred"
     },
     {
-      "from": "steam-engine",
-      "to": "tunnelling-shield",
+      "from": "place-value-zero",
+      "to": "logarithms",
+      "type": "requires",
+      "note": "Decimal notation made tables of logarithms usable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printing-press",
+      "to": "logarithms",
       "type": "enables",
-      "note": "Steam pumps kept water out of the workings.",
+      "note": "Printing spread long tables without copying errors multiplying.",
       "confidence": "inferred"
     },
     {
-      "from": "iron-bridge",
-      "to": "tunnelling-shield",
+      "from": "metal-organic-framework",
+      "to": "low-energy-desalination",
       "type": "enables",
-      "note": "Large iron castings had already been proved in structures.",
-      "confidence": "inferred"
+      "note": "Porous crystals are being tested as more selective membrane layers.",
+      "confidence": "projected"
     },
     {
-      "from": "algebra",
-      "to": "boolean-algebra",
-      "type": "derives-from",
-      "note": "Boole extended algebraic method to logic.",
-      "confidence": "inferred"
+      "from": "reverse-osmosis",
+      "to": "low-energy-desalination",
+      "type": "requires",
+      "note": "Pressure-driven membranes are already the most efficient large-scale method.",
+      "confidence": "projected"
     },
     {
-      "from": "steam-engine",
-      "to": "elevator",
+      "to": "macadam-pavement",
       "type": "enables",
-      "note": "Early passenger lifts were steam-driven.",
-      "confidence": "inferred"
+      "note": "Earlier graded paved roads established the practice of preparing a foundation for surface layers.",
+      "confidence": "inferred",
+      "from": "roman-roads"
     },
     {
-      "from": "factory-system",
-      "to": "elevator",
+      "from": "roman-surveying",
+      "to": "macadam-pavement",
       "type": "enables",
-      "note": "Hoists for goods in factories and warehouses came first.",
+      "confidence": "inferred",
+      "note": "Sighting and leveling instruments descended from ancient surveying equipment allow a road surveyor to establish grades and drainage."
+    },
+    {
+      "from": "mudbrick-construction",
+      "to": "masonry-arch",
+      "type": "requires",
+      "note": "The first arches were built of mudbrick.",
       "confidence": "inferred"
     },
     {
@@ -2107,11 +4013,459 @@
       "confidence": "inferred"
     },
     {
-      "from": "urban-drainage",
-      "to": "sanitary-sewer",
-      "type": "derives-from",
-      "note": "It scales the covered street drain up to a whole metropolis.",
+      "to": "mechanical-air-conditioning",
+      "type": "enables",
+      "note": "Motor-driven fans and pumps can circulate air and cooling fluid through treatment equipment.",
+      "confidence": "inferred",
+      "from": "electric-motor"
+    },
+    {
+      "to": "mechanical-air-conditioning",
+      "type": "requires",
+      "note": "Cooling machinery makes circulating air cold enough to control moisture by condensation.",
+      "confidence": "inferred",
+      "from": "refrigeration"
+    },
+    {
+      "from": "bessemer-steel",
+      "to": "mechanically-stabilized-earth",
+      "type": "enables",
+      "note": "Mass-produced steel provides the embedded tensile strips used in Vidal’s original reinforced earth system.",
       "confidence": "inferred"
+    },
+    {
+      "from": "mudbrick-construction",
+      "to": "mechanically-stabilized-earth",
+      "type": "enables",
+      "note": "Adding fibrous tensile reinforcement to earth is an ancient antecedent to reinforcement distributed within compacted fill.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "metropolis-mcmc",
+      "type": "derives-from",
+      "note": "The algorithm extends computational random sampling by accepting or rejecting a proposed transition probabilistically.",
+      "confidence": "documented",
+      "from": "monte-carlo-method",
+      "sources": [
+        {
+          "title": "Metropolis et al., Equation of State Calculations by Fast Computing Machines (1953)",
+          "url": "https://pubs.aip.org/aip/jcp/article-abstract/21/6/1087/202680/Equation-of-State-Calculations-by-Fast-Computing",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "to": "metropolis-mcmc",
+      "type": "requires",
+      "note": "Thermal equilibrium probabilities define the weighting used to sample configurations in the original method.",
+      "confidence": "documented",
+      "from": "statistical-mechanics",
+      "sources": [
+        {
+          "title": "Metropolis et al., Equation of State Calculations by Fast Computing Machines (1953)",
+          "url": "https://pubs.aip.org/aip/jcp/article-abstract/21/6/1087/202680/Equation-of-State-Calculations-by-Fast-Computing",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "electronic-computer",
+      "to": "monte-carlo-method",
+      "type": "requires",
+      "note": "Useful accuracy needs more trials than people can do by hand.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probability-theory",
+      "to": "monte-carlo-method",
+      "type": "requires",
+      "note": "Averages over random trials converge on the answer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lime-plaster",
+      "to": "mudbrick-construction",
+      "type": "enables",
+      "note": "Experience with mixed and hardened earth materials carried over to walls and floors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-tools",
+      "to": "mudbrick-construction",
+      "type": "enables",
+      "note": "Stone tools dug the clay and cut the straw.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "non-euclidean-geometry",
+      "type": "derives-from",
+      "note": "Lobachevsky replaced the Euclidean parallel axiom while investigating its consequences.",
+      "confidence": "documented",
+      "from": "geometry",
+      "sources": [
+        {
+          "title": "Non-Euclidean geometry — MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "boolean-algebra",
+      "to": "np-completeness",
+      "type": "requires",
+      "note": "The central problem asks if a Boolean formula can be made true.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "np-completeness",
+      "type": "enables",
+      "note": "Graph decision problems supplied foundational examples of polynomial-time reductions and hard search problems.",
+      "confidence": "inferred",
+      "from": "graph-theory"
+    },
+    {
+      "from": "linear-programming",
+      "to": "np-completeness",
+      "type": "enables",
+      "note": "Planning problems with whole numbers were among the hard cases to explain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "turing-machine",
+      "to": "np-completeness",
+      "type": "requires",
+      "note": "Difficulty is defined by the running time of a Turing machine.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "pid-feedback-control",
+      "type": "requires",
+      "note": "Steering dynamics and feedback corrections are modeled with differential equations.",
+      "confidence": "documented",
+      "from": "differential-equations",
+      "sources": [
+        {
+          "title": "Minorsky, Directional Stability of Automatically Steered Bodies (1922)",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1559-3584.1922.tb04958.x",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "to": "piled-cofferdam",
+      "type": "enables",
+      "note": "Hydrostatic equilibrium explains the water load on the temporary enclosure and the need for bracing.",
+      "confidence": "inferred",
+      "from": "archimedean-statics"
+    },
+    {
+      "to": "piled-cofferdam",
+      "type": "requires",
+      "note": "Vitruvius specified a concrete foundation on timber piles where the substrate was unstable.",
+      "confidence": "documented",
+      "from": "roman-concrete",
+      "sources": [
+        {
+          "title": "Roman ports: firmitas, utilitas et venustas",
+          "url": "https://www.romanports.org/en/articles/human-interest/923-roman-ports-firmitas-utilitas-et-venustas.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "piled-cofferdam",
+      "type": "enables",
+      "note": "Joined timber forms the temporary water-excluding enclosure and bracing.",
+      "confidence": "inferred",
+      "from": "timber-joints"
+    },
+    {
+      "from": "abacus",
+      "to": "place-value-zero",
+      "type": "enables",
+      "note": "Counting boards already used positions, and an empty column suggests zero.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sexagesimal-place-value",
+      "to": "place-value-zero",
+      "type": "enables",
+      "note": "Babylonian astronomy had shown the use of place value and a gap sign.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "pneumatic-caisson",
+      "type": "enables",
+      "note": "The pressure difference must counter the water head outside the air-filled chamber.",
+      "confidence": "inferred",
+      "from": "archimedean-statics"
+    },
+    {
+      "to": "pneumatic-caisson",
+      "type": "enables",
+      "note": "Prior temporary enclosures established underwater foundation work that caissons expanded into saturated ground.",
+      "confidence": "inferred",
+      "from": "piled-cofferdam"
+    },
+    {
+      "to": "pneumatic-caisson",
+      "type": "enables",
+      "note": "Steam-driven machinery supplied the compressed air needed to maintain a dry working face.",
+      "confidence": "inferred",
+      "from": "steam-engine"
+    },
+    {
+      "from": "activated-sludge",
+      "to": "potable-water-reuse",
+      "type": "enables",
+      "note": "Biological treatment removes most of the pollution first.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "potable-water-reuse",
+      "type": "enables",
+      "note": "Filtration provides a physical removal barrier in a multi-stage treatment train.",
+      "confidence": "inferred",
+      "from": "slow-sand-filtration"
+    },
+    {
+      "from": "water-chlorination",
+      "to": "potable-water-reuse",
+      "type": "requires",
+      "note": "Disinfection is one of the final barriers against disease.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "irrigation",
+      "to": "pound-lock",
+      "type": "derives-from",
+      "note": "It pairs two of the gates long used to control water in canals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sailing",
+      "to": "pound-lock",
+      "type": "enables",
+      "note": "Cargo boats needed a safer way past changes in canal level.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "boolean-algebra",
+      "to": "predicate-logic",
+      "type": "enables",
+      "note": "Boole had shown that logic can be treated as a formal calculation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geometry",
+      "to": "predicate-logic",
+      "type": "enables",
+      "note": "Euclid’s chains of proof were the model of rigour to be made exact.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bessemer-steel",
+      "to": "prestressed-concrete",
+      "type": "enables",
+      "note": "Cheap steelmaking prepared the way for high-strength wire.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reinforced-concrete",
+      "to": "prestressed-concrete",
+      "type": "derives-from",
+      "note": "It stretches the reinforcing steel in advance instead of leaving it passive.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spun-wire-suspension-cable",
+      "to": "prestressed-concrete",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Parallel wire bundles established the use of many slender tensile elements acting together under high structural loads."
+    },
+    {
+      "from": "algebra",
+      "to": "probability-theory",
+      "type": "enables",
+      "note": "Counting the possible outcomes relied on algebraic methods.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "proof-assistant",
+      "type": "enables",
+      "note": "Automath and later systems use abstraction and application to represent binding and proof terms.",
+      "confidence": "inferred",
+      "from": "lambda-calculus"
+    },
+    {
+      "from": "predicate-logic",
+      "to": "proof-assistant",
+      "type": "requires",
+      "note": "Proofs must be written in an exact formal logic.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stored-program",
+      "to": "proof-assistant",
+      "type": "requires",
+      "note": "A general-purpose computer runs the checker.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "qanat",
+      "type": "enables",
+      "note": "Iron tools made long tunnels through hard ground practical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "irrigation",
+      "to": "qanat",
+      "type": "enables",
+      "note": "Farming with channelled water created the need for a steady supply in dry land.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "general-purpose-robot",
+      "to": "rapid-tunneling",
+      "type": "requires",
+      "note": "The continuous boring plan relies on robots that can switch between changing worn cutters, clearing jams and fitting lining segments without stopping the drive.",
+      "confidence": "projected"
+    },
+    {
+      "from": "industrial-robot",
+      "to": "rapid-tunneling",
+      "type": "enables",
+      "note": "Robots could change cutters and place lining segments during boring.",
+      "confidence": "projected"
+    },
+    {
+      "from": "quantum-gravity-survey",
+      "to": "rapid-tunneling",
+      "type": "enables",
+      "note": "Gravity maps could reveal voids and weak ground ahead of the machine.",
+      "confidence": "projected"
+    },
+    {
+      "from": "tunnel-boring-machine",
+      "to": "rapid-tunneling",
+      "type": "requires",
+      "note": "It pushes the full-face boring machine to continuous operation.",
+      "confidence": "projected"
+    },
+    {
+      "from": "ironworking",
+      "to": "reinforced-concrete",
+      "type": "requires",
+      "note": "Iron bars and mesh carried the tension.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "portland-cement",
+      "to": "reinforced-concrete",
+      "type": "requires",
+      "note": "Reinforced concrete uses Portland cement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alternating-current",
+      "to": "reverse-osmosis",
+      "type": "requires",
+      "note": "High-pressure pumps run on grid electricity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "polyethylene",
+      "to": "reverse-osmosis",
+      "type": "enables",
+      "note": "The plastics industry supplied knowledge of thin polymer films.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "reverse-osmosis",
+      "type": "requires",
+      "note": "The pressure needed follows from the thermodynamics of salt solutions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "concrete-3d-printing",
+      "to": "robotic-building-construction",
+      "type": "enables",
+      "note": "Printing already automates the walls.",
+      "confidence": "projected"
+    },
+    {
+      "from": "general-purpose-robot",
+      "to": "robotic-building-construction",
+      "type": "bottlenecks",
+      "note": "To stay within the labour limit on varied sites, the same crew of robots must fit pipes, route cable and finish rooms without task-by-task supervision.",
+      "confidence": "projected"
+    },
+    {
+      "from": "lidar",
+      "to": "robotic-building-construction",
+      "type": "enables",
+      "note": "Laser scans tell machines where they are on a changing site.",
+      "confidence": "projected"
+    },
+    {
+      "from": "reinforced-concrete",
+      "to": "robotic-building-construction",
+      "type": "requires",
+      "note": "Loads are still carried by reinforced structures that robots must learn to build.",
+      "confidence": "projected"
+    },
+    {
+      "from": "skyscraper",
+      "to": "robotic-building-construction",
+      "type": "enables",
+      "note": "Framed buildings already repeat standard parts and joints, which suits robot assembly.",
+      "confidence": "projected"
+    },
+    {
+      "to": "rolled-i-beam",
+      "type": "requires",
+      "note": "Hot-workable iron stock can be shaped to carry bending loads with rolled flanges and web.",
+      "confidence": "inferred",
+      "from": "ironworking"
+    },
+    {
+      "from": "ironworking",
+      "to": "roman-roads",
+      "type": "enables",
+      "note": "Iron tools cut and dressed stone for roadbeds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "masonry-arch",
+      "to": "roman-roads",
+      "type": "enables",
+      "note": "Arched bridges carried roads across rivers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wheel",
+      "to": "roman-roads",
+      "type": "enables",
+      "note": "Wheeled traffic benefited from paved, graded roads.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "roman-surveying",
+      "type": "enables",
+      "note": "Geometric perpendiculars and alignments can be laid out by matching sight lines to marks on the terrain.",
+      "confidence": "inferred",
+      "from": "geometry"
+    },
+    {
+      "to": "roman-surveying",
+      "type": "requires",
+      "note": "The groma uses suspended cords to establish sight lines and the vertical direction.",
+      "confidence": "inferred",
+      "from": "twisted-cord"
     },
     {
       "from": "portland-cement",
@@ -2128,31 +4482,80 @@
       "confidence": "inferred"
     },
     {
-      "from": "portland-cement",
-      "to": "reinforced-concrete",
-      "type": "requires",
-      "note": "Reinforced concrete uses Portland cement.",
+      "from": "urban-drainage",
+      "to": "sanitary-sewer",
+      "type": "derives-from",
+      "note": "It scales the covered street drain up to a whole metropolis.",
       "confidence": "inferred"
     },
     {
-      "from": "ironworking",
-      "to": "reinforced-concrete",
-      "type": "requires",
-      "note": "Iron bars and mesh carried the tension.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "boolean-algebra",
-      "to": "predicate-logic",
+      "from": "finite-element-method",
+      "to": "seismic-metamaterial",
       "type": "enables",
-      "note": "Boole had shown that logic can be treated as a formal calculation.",
+      "note": "Simulated wave fields guided the layout of the holes.",
       "confidence": "inferred"
     },
     {
-      "from": "geometry",
-      "to": "predicate-logic",
+      "from": "metamaterial",
+      "to": "seismic-metamaterial",
+      "type": "derives-from",
+      "note": "It scales the idea of wave control by repeated structure up to metres.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "base-isolation",
+      "to": "seismic-metamaterial-shield",
       "type": "enables",
-      "note": "Euclid’s chains of proof were the model of rigour to be made exact.",
+      "note": "Isolation shows how much motion must be removed to keep buildings usable.",
+      "confidence": "projected"
+    },
+    {
+      "to": "seismic-metamaterial-shield",
+      "type": "enables",
+      "note": "Soil reinforcement methods supply experience placing engineered inclusions within ground.",
+      "confidence": "projected",
+      "from": "mechanically-stabilized-earth"
+    },
+    {
+      "from": "programmable-metamaterial",
+      "to": "seismic-metamaterial-shield",
+      "type": "requires",
+      "note": "The tunable shield uses latching cells to reset resonator stiffness as soil conditions shift, keeping the protected frequency band in place without continuous power.",
+      "confidence": "projected"
+    },
+    {
+      "from": "seismic-metamaterial",
+      "to": "seismic-metamaterial-shield",
+      "type": "requires",
+      "note": "It enlarges the tested pattern of holes to protect a district.",
+      "confidence": "projected"
+    },
+    {
+      "from": "structural-tuned-mass-damper",
+      "to": "seismic-metamaterial-shield",
+      "type": "enables",
+      "confidence": "projected",
+      "note": "Tuned auxiliary masses demonstrate coupling of unwanted structural oscillations to local mechanical resonators."
+    },
+    {
+      "from": "reinforced-concrete",
+      "to": "self-healing-concrete",
+      "type": "requires",
+      "note": "Cracks matter most because they let water reach the reinforcing steel.",
+      "confidence": "projected"
+    },
+    {
+      "from": "tally-marks",
+      "to": "sexagesimal-place-value",
+      "type": "derives-from",
+      "note": "Digits are still made of repeated strokes, as in a tally.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "writing",
+      "to": "sexagesimal-place-value",
+      "type": "requires",
+      "note": "The system is written in cuneiform signs on clay.",
       "confidence": "inferred"
     },
     {
@@ -2177,6 +4580,13 @@
       "confidence": "inferred"
     },
     {
+      "to": "skyscraper",
+      "type": "enables",
+      "note": "Deep load-bearing foundations help transmit tall-building loads through weak surface strata.",
+      "confidence": "inferred",
+      "from": "piled-cofferdam"
+    },
+    {
       "from": "reinforced-concrete",
       "to": "skyscraper",
       "type": "enables",
@@ -2184,31 +4594,66 @@
       "confidence": "inferred"
     },
     {
-      "from": "germ-theory",
-      "to": "water-chlorination",
-      "type": "requires",
-      "note": "Killing germs in water made sense once germs were known to cause disease.",
-      "confidence": "inferred"
+      "to": "skyscraper",
+      "type": "enables",
+      "note": "Rolled metal beam sections make repeatable fire-resistant structural floor and frame members practical.",
+      "confidence": "documented",
+      "from": "rolled-i-beam",
+      "sources": [
+        {
+          "title": "Introduction of the Rolled I-Beam in the U.S.A. in the 1850s — Hagley Museum and Library",
+          "url": "https://www.hagley.org/research/history-hangout-sara-wermiel",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "slow-sand-filtration",
+      "type": "enables",
+      "note": "A centralized distribution network allows water to be treated in bulk upstream of many consumers.",
+      "confidence": "inferred",
+      "from": "cast-iron-water-mains"
     },
     {
       "from": "aqueduct",
-      "to": "water-chlorination",
+      "to": "spun-wire-suspension-cable",
       "type": "enables",
-      "note": "A piped supply gave one point at which all the water could be treated.",
-      "confidence": "inferred"
+      "note": "The need to carry a canal across the Allegheny River prompted Roebling’s first wire-by-wire suspension cable construction.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Building the World’s First Wire-Rope Suspension Aqueduct in 1840s Pittsburgh — JOM",
+          "url": "https://www.tms.org/pubs/journals/jom/0605/gibbon-0605.html",
+          "kind": "paper"
+        }
+      ]
     },
     {
-      "from": "sanitary-sewer",
-      "to": "activated-sludge",
+      "to": "spun-wire-suspension-cable",
       "type": "requires",
-      "note": "Sewers bring the waste to one place for treatment.",
-      "confidence": "inferred"
+      "note": "Ductile drawn iron wires provide the tensile elements laid in place across the gap.",
+      "confidence": "documented",
+      "from": "ironworking",
+      "sources": [
+        {
+          "title": "Building the World’s First Wire-Rope Suspension Aqueduct in 1840s Pittsburgh — JOM",
+          "url": "https://www.tms.org/pubs/journals/jom/0605/gibbon-0605.html",
+          "kind": "paper"
+        }
+      ]
     },
     {
-      "from": "germ-theory",
-      "to": "activated-sludge",
+      "to": "statistical-experiment-design",
       "type": "enables",
-      "note": "Knowledge of microbes showed that they could be kept and put to work.",
+      "note": "Normal error models underlie classical tests and analysis of variance.",
+      "confidence": "inferred",
+      "from": "gaussian-error-model"
+    },
+    {
+      "from": "least-squares",
+      "to": "statistical-experiment-design",
+      "type": "enables",
+      "note": "Analysis of variance rests on least-squares arithmetic.",
       "confidence": "inferred"
     },
     {
@@ -2219,304 +4664,45 @@
       "confidence": "inferred"
     },
     {
-      "from": "least-squares",
-      "to": "statistical-experiment-design",
-      "type": "enables",
-      "note": "Analysis of variance rests on least-squares arithmetic.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "reinforced-concrete",
-      "to": "prestressed-concrete",
-      "type": "derives-from",
-      "note": "It stretches the reinforcing steel in advance instead of leaving it passive.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "bessemer-steel",
-      "to": "prestressed-concrete",
-      "type": "enables",
-      "note": "Cheap steelmaking prepared the way for high-strength wire.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "matrix-algebra",
-      "to": "linear-programming",
+      "to": "statistical-mechanics",
       "type": "requires",
-      "note": "Plans and limits are written as a matrix of coefficients.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electronic-computer",
-      "to": "linear-programming",
-      "type": "enables",
-      "note": "Computers soon made large problems practical to solve.",
-      "confidence": "inferred"
-    },
-    {
+      "note": "Ensemble statistics and velocity distributions quantify the frequencies of molecular states.",
+      "confidence": "documented",
       "from": "probability-theory",
-      "to": "information-theory",
-      "type": "requires",
-      "note": "Information is defined from the probability of each message.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "switching-logic",
-      "to": "information-theory",
-      "type": "enables",
-      "note": "Shannon carried a binary view of signals into communication theory.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "fourier-analysis",
-      "to": "information-theory",
-      "type": "enables",
-      "note": "Channels are described by the range of frequencies they carry.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "telephone",
-      "to": "information-theory",
-      "type": "enables",
-      "note": "Bell’s telephone network posed the problem of sending signals through noise.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "probability-theory",
-      "to": "monte-carlo-method",
-      "type": "requires",
-      "note": "Averages over random trials converge on the answer.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electronic-computer",
-      "to": "monte-carlo-method",
-      "type": "requires",
-      "note": "Useful accuracy needs more trials than people can do by hand.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "information-theory",
-      "to": "error-correcting-codes",
-      "type": "enables",
-      "note": "Shannon had shown that reliable coding over noisy channels is possible.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electronic-computer",
-      "to": "error-correcting-codes",
-      "type": "enables",
-      "note": "Hamming was frustrated by computing machines that stopped on an error.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "tunnelling-shield",
-      "to": "tunnel-boring-machine",
-      "type": "derives-from",
-      "note": "It adds a powered cutting head to the idea of a moving shield.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electric-motor",
-      "to": "tunnel-boring-machine",
-      "type": "requires",
-      "note": "Electric motors turn the cutting head underground without exhaust.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "matrix-algebra",
-      "to": "finite-element-method",
-      "type": "requires",
-      "note": "The pieces are assembled into one large matrix equation.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "newtonian-mechanics",
-      "to": "finite-element-method",
-      "type": "requires",
-      "note": "Each piece obeys the balance of forces.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electronic-computer",
-      "to": "finite-element-method",
-      "type": "requires",
-      "note": "Solving the equations by hand is impractical.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "thermodynamics",
-      "to": "reverse-osmosis",
-      "type": "requires",
-      "note": "The pressure needed follows from the thermodynamics of salt solutions.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "polyethylene",
-      "to": "reverse-osmosis",
-      "type": "enables",
-      "note": "The plastics industry supplied knowledge of thin polymer films.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "alternating-current",
-      "to": "reverse-osmosis",
-      "type": "requires",
-      "note": "High-pressure pumps run on grid electricity.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "fourier-analysis",
-      "to": "fast-fourier-transform",
-      "type": "requires",
-      "note": "It computes the Fourier series of sampled data with far fewer steps.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "compiler",
-      "to": "fast-fourier-transform",
-      "type": "enables",
-      "note": "It spread as a published routine for general computers.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "predicate-logic",
-      "to": "proof-assistant",
-      "type": "requires",
-      "note": "Proofs must be written in an exact formal logic.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "stored-program",
-      "to": "proof-assistant",
-      "type": "requires",
-      "note": "A general-purpose computer runs the checker.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "activated-sludge",
-      "to": "potable-water-reuse",
-      "type": "enables",
-      "note": "Biological treatment removes most of the pollution first.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "water-chlorination",
-      "to": "potable-water-reuse",
-      "type": "requires",
-      "note": "Disinfection is one of the final barriers against disease.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "turing-machine",
-      "to": "np-completeness",
-      "type": "requires",
-      "note": "Difficulty is defined by the running time of a Turing machine.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "boolean-algebra",
-      "to": "np-completeness",
-      "type": "requires",
-      "note": "The central problem asks if a Boolean formula can be made true.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "linear-programming",
-      "to": "np-completeness",
-      "type": "enables",
-      "note": "Planning problems with whole numbers were among the hard cases to explain.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "vulcanized-rubber",
-      "to": "base-isolation",
-      "type": "requires",
-      "note": "The bearings are layers of rubber and steel around a lead core.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "reinforced-concrete",
-      "to": "base-isolation",
-      "type": "requires",
-      "note": "A stiff concrete frame rides on the bearings as one unit.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "finite-element-method",
-      "to": "base-isolation",
-      "type": "enables",
-      "note": "Computer models predict how the structure will respond to shaking.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "metamaterial",
-      "to": "seismic-metamaterial",
-      "type": "derives-from",
-      "note": "It scales the idea of wave control by repeated structure up to metres.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "finite-element-method",
-      "to": "seismic-metamaterial",
-      "type": "enables",
-      "note": "Simulated wave fields guided the layout of the holes.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "portland-cement",
-      "to": "concrete-3d-printing",
-      "type": "requires",
-      "note": "The printed mix is a fast-setting cement mortar.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "prestressed-concrete",
-      "to": "concrete-3d-printing",
-      "type": "requires",
-      "note": "Steel cables squeeze the printed segments together to form the bridge.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "industrial-robot",
-      "to": "concrete-3d-printing",
-      "type": "enables",
-      "note": "Computer-controlled arms and gantries place the material.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "proof-assistant",
-      "to": "autoformalized-mathematics",
-      "type": "requires",
-      "note": "The proof assistant checks every translated step.",
-      "confidence": "projected"
-    },
-    {
-      "from": "large-language-model",
-      "to": "autoformalized-mathematics",
-      "type": "requires",
-      "note": "Language models read the papers and write the formal text.",
-      "confidence": "projected"
-    },
-    {
-      "from": "autoformalized-mathematics",
-      "to": "ai-open-conjecture-proofs",
-      "type": "requires",
-      "note": "With only an hour of human input, the prover must retrieve machine-checked lemmas from the literature instead of asking mathematicians to formalize each dependency.",
-      "confidence": "projected",
       "sources": [
         {
-          "title": "Google DeepMind · AlphaProof and formal problem translation",
-          "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
+          "title": "New Foundations Laid by Maxwell and Boltzmann — University of Maryland",
+          "url": "https://www.terpconnect.umd.edu/~lvrmr/History/Foundations.html",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "autonomous-research-agent",
-      "to": "ai-open-conjecture-proofs",
-      "type": "requires",
-      "note": "The proposed prover delegates the research loop to an agent that selects subproblems, tests conjectures and revises failed proof strategies within the human time limit.",
+      "to": "statistical-mechanics",
+      "type": "enables",
+      "note": "Macroscopic heat and energy laws posed the quantities to be explained by microscopic particle statistics.",
+      "confidence": "documented",
+      "from": "thermodynamics",
+      "sources": [
+        {
+          "title": "New Foundations Laid by Maxwell and Boltzmann — University of Maryland",
+          "url": "https://www.terpconnect.umd.edu/~lvrmr/History/Foundations.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "structural-digital-twin",
+      "type": "enables",
+      "note": "Sparse recovery can infer structural response from limited distributed measurements.",
+      "confidence": "projected",
+      "from": "compressed-sensing"
+    },
+    {
+      "from": "deep-learning",
+      "to": "structural-digital-twin",
+      "type": "enables",
+      "note": "Learned models help separate damage from weather and traffic.",
       "confidence": "projected"
     },
     {
@@ -2527,6 +4713,13 @@
       "confidence": "projected"
     },
     {
+      "to": "structural-digital-twin",
+      "type": "enables",
+      "note": "Recursive state estimation reconciles measurements with predictions of structural motion.",
+      "confidence": "projected",
+      "from": "kalman-filter"
+    },
+    {
       "from": "mems-accelerometer",
       "to": "structural-digital-twin",
       "type": "requires",
@@ -2534,178 +4727,178 @@
       "confidence": "projected"
     },
     {
-      "from": "deep-learning",
       "to": "structural-digital-twin",
       "type": "enables",
-      "note": "Learned models help separate damage from weather and traffic.",
-      "confidence": "projected"
+      "note": "Posterior sampling can quantify uncertainty in inferred structural parameters from sensor observations.",
+      "confidence": "projected",
+      "from": "metropolis-mcmc"
     },
     {
-      "from": "potable-water-reuse",
-      "to": "automated-urban-water-reuse",
-      "type": "requires",
-      "note": "It extends proven direct reuse to far larger cities.",
-      "confidence": "projected"
-    },
-    {
-      "from": "reverse-osmosis",
-      "to": "automated-urban-water-reuse",
-      "type": "requires",
-      "note": "Membranes remove salts, viruses and most trace chemicals.",
-      "confidence": "projected"
-    },
-    {
-      "from": "deep-learning",
-      "to": "automated-urban-water-reuse",
+      "to": "structural-tuned-mass-damper",
       "type": "enables",
-      "note": "Learned models could flag faults from continuous sensor data.",
-      "confidence": "projected"
+      "note": "Coupled vibration equations allow the auxiliary mass and its stiffness to be selected for a structural mode.",
+      "confidence": "inferred",
+      "from": "analytical-mechanics"
     },
     {
-      "from": "reinforced-concrete",
-      "to": "self-healing-concrete",
-      "type": "requires",
-      "note": "Cracks matter most because they let water reach the reinforcing steel.",
-      "confidence": "projected"
-    },
-    {
-      "from": "reverse-osmosis",
-      "to": "low-energy-desalination",
-      "type": "requires",
-      "note": "Pressure-driven membranes are already the most efficient large-scale method.",
-      "confidence": "projected"
-    },
-    {
-      "from": "metal-organic-framework",
-      "to": "low-energy-desalination",
+      "to": "structural-tuned-mass-damper",
       "type": "enables",
-      "note": "Porous crystals are being tested as more selective membrane layers.",
-      "confidence": "projected"
-    },
-    {
-      "from": "reverse-osmosis",
-      "to": "brine-mineral-recovery",
-      "type": "requires",
-      "note": "Desalination plants produce the concentrated brine.",
-      "confidence": "projected"
-    },
-    {
-      "from": "water-electrolysis",
-      "to": "brine-mineral-recovery",
-      "type": "enables",
-      "note": "Electrochemical cells split salt solution into acid and alkali.",
-      "confidence": "projected"
-    },
-    {
-      "from": "low-energy-desalination",
-      "to": "brine-mineral-recovery",
-      "type": "enables",
-      "note": "Energy saved in desalting leaves more for recovery.",
-      "confidence": "projected"
-    },
-    {
-      "from": "reinforced-concrete",
-      "to": "robotic-building-construction",
-      "type": "requires",
-      "note": "Loads are still carried by reinforced structures that robots must learn to build.",
-      "confidence": "projected"
-    },
-    {
-      "from": "concrete-3d-printing",
-      "to": "robotic-building-construction",
-      "type": "enables",
-      "note": "Printing already automates the walls.",
-      "confidence": "projected"
-    },
-    {
+      "note": "Tall flexible frames exhibit low-frequency wind-induced movement that a tuned auxiliary mass can suppress.",
+      "confidence": "documented",
       "from": "skyscraper",
-      "to": "robotic-building-construction",
-      "type": "enables",
-      "note": "Framed buildings already repeat standard parts and joints, which suits robot assembly.",
-      "confidence": "projected"
+      "sources": [
+        {
+          "title": "William LeMessurier: The Fifty-Nine-Story Crisis — Online Ethics Center",
+          "url": "https://onlineethics.virginia.edu/cases/william-lemessurier-fifty-nine-story-crisis-lesson-professional-behavior",
+          "kind": "institutional"
+        }
+      ]
     },
     {
-      "from": "lidar",
-      "to": "robotic-building-construction",
-      "type": "enables",
-      "note": "Laser scans tell machines where they are on a changing site.",
-      "confidence": "projected"
-    },
-    {
-      "from": "general-purpose-robot",
-      "to": "robotic-building-construction",
-      "type": "bottlenecks",
-      "note": "To stay within the labour limit on varied sites, the same crew of robots must fit pipes, route cable and finish rooms without task-by-task supervision.",
-      "confidence": "projected"
-    },
-    {
-      "from": "tunnel-boring-machine",
-      "to": "rapid-tunneling",
+      "from": "stone-tools",
+      "to": "tally-marks",
       "type": "requires",
-      "note": "It pushes the full-face boring machine to continuous operation.",
-      "confidence": "projected"
+      "note": "The notches were cut into bone with sharp stone edges.",
+      "confidence": "inferred"
     },
     {
-      "from": "quantum-gravity-survey",
-      "to": "rapid-tunneling",
+      "to": "tensor-calculus",
       "type": "enables",
-      "note": "Gravity maps could reveal voids and weak ground ahead of the machine.",
-      "confidence": "projected"
+      "note": "Matrices express coordinate transformations and bilinear forms underlying tensor component calculations.",
+      "confidence": "inferred",
+      "from": "matrix-algebra"
     },
     {
-      "from": "industrial-robot",
-      "to": "rapid-tunneling",
+      "to": "tensor-calculus",
       "type": "enables",
-      "note": "Robots could change cutters and place lining segments during boring.",
-      "confidence": "projected"
+      "note": "Curved geometries require mathematical quantities and differentiation that remain meaningful under coordinate changes.",
+      "confidence": "inferred",
+      "from": "non-euclidean-geometry"
     },
     {
-      "from": "general-purpose-robot",
-      "to": "rapid-tunneling",
-      "type": "requires",
-      "note": "The continuous boring plan relies on robots that can switch between changing worn cutters, clearing jams and fitting lining segments without stopping the drive.",
-      "confidence": "projected"
-    },
-    {
-      "from": "seismic-metamaterial",
-      "to": "seismic-metamaterial-shield",
-      "type": "requires",
-      "note": "It enlarges the tested pattern of holes to protect a district.",
-      "confidence": "projected"
-    },
-    {
-      "from": "base-isolation",
-      "to": "seismic-metamaterial-shield",
+      "to": "tensor-calculus",
       "type": "enables",
-      "note": "Isolation shows how much motion must be removed to keep buildings usable.",
-      "confidence": "projected"
+      "note": "Tensor analysis generalizes vector components to higher-rank coordinate-transforming quantities.",
+      "confidence": "inferred",
+      "from": "vector-calculus"
     },
     {
-      "from": "programmable-metamaterial",
-      "to": "seismic-metamaterial-shield",
+      "to": "timber-truss-bridge",
+      "type": "enables",
+      "note": "Triangular geometry maintains the shape of a connected truss under load.",
+      "confidence": "inferred",
+      "from": "geometry"
+    },
+    {
+      "to": "timber-truss-bridge",
       "type": "requires",
-      "note": "The tunable shield uses latching cells to reset resonator stiffness as soil conditions shift, keeping the protected frequency band in place without continuous power.",
-      "confidence": "projected"
+      "note": "Connected wood members carry tension and compression through triangulated structural frames.",
+      "confidence": "inferred",
+      "from": "timber-joints"
+    },
+    {
+      "from": "electric-motor",
+      "to": "tunnel-boring-machine",
+      "type": "requires",
+      "note": "Electric motors turn the cutting head underground without exhaust.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "tunnel-boring-machine",
+      "type": "enables",
+      "note": "Pressurized excavation established techniques for controlling groundwater at a tunnel working face.",
+      "confidence": "inferred",
+      "from": "pneumatic-caisson"
+    },
+    {
+      "from": "tunnelling-shield",
+      "to": "tunnel-boring-machine",
+      "type": "derives-from",
+      "note": "It adds a powered cutting head to the idea of a moving shield.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cast-iron",
+      "to": "tunnelling-shield",
+      "type": "requires",
+      "note": "The working shield was a cast-iron frame of separate cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "iron-bridge",
+      "to": "tunnelling-shield",
+      "type": "enables",
+      "note": "Large iron castings had already been proved in structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "tunnelling-shield",
+      "type": "enables",
+      "note": "Steam pumps kept water out of the workings.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "underground-metropolitan-railway",
+      "type": "requires",
+      "note": "Steam locomotives hauled the first Metropolitan Railway passenger trains.",
+      "confidence": "documented",
+      "from": "steam-locomotive",
+      "sources": [
+        {
+          "title": "Building a Victorian underground railway — London Museum",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/building-victorian-underground-railway/",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "irrigation",
-      "to": "qanat",
+      "to": "urban-drainage",
       "type": "enables",
-      "note": "Farming with channelled water created the need for a steady supply in dry land.",
+      "note": "Farming with canals taught how to grade a channel so that water flows.",
       "confidence": "inferred"
     },
     {
-      "from": "ironworking",
-      "to": "qanat",
-      "type": "enables",
-      "note": "Iron tools made long tunnels through hard ground practical.",
+      "from": "mudbrick-construction",
+      "to": "urban-drainage",
+      "type": "derives-from",
+      "note": "The drains were built of standard bricks, here hardened by firing.",
       "confidence": "inferred"
+    },
+    {
+      "to": "urban-underground-freight-network",
+      "type": "enables",
+      "note": "Automated handling of standardized unit loads connects freight carriers to transfer hubs.",
+      "confidence": "projected",
+      "from": "container-gantry-crane"
+    },
+    {
+      "to": "urban-underground-freight-network",
+      "type": "enables",
+      "note": "Shortest-path search computes routes between hubs in a weighted tunnel graph.",
+      "confidence": "projected",
+      "from": "dijkstra-shortest-path"
+    },
+    {
+      "from": "rapid-tunneling",
+      "to": "urban-underground-freight-network",
+      "type": "enables",
+      "note": "Faster tunnelling would remove much of the cost.",
+      "confidence": "projected"
     },
     {
       "from": "tunnel-boring-machine",
       "to": "urban-underground-freight-network",
       "type": "requires",
       "note": "The target specifies bored tunnels, since cities cannot be dug open.",
+      "confidence": "projected"
+    },
+    {
+      "from": "underground-metropolitan-railway",
+      "to": "urban-underground-freight-network",
+      "type": "enables",
+      "note": "Dedicated urban tunnels and stations demonstrate how transport corridors can be separated from street traffic.",
       "confidence": "projected"
     },
     {
@@ -2716,11 +4909,88 @@
       "confidence": "projected"
     },
     {
-      "from": "rapid-tunneling",
-      "to": "urban-underground-freight-network",
+      "to": "vector-calculus",
       "type": "enables",
-      "note": "Faster tunnelling would remove much of the cost.",
-      "confidence": "projected"
+      "note": "Coordinate expressions describe vector components and the geometry of lines and surfaces.",
+      "confidence": "inferred",
+      "from": "analytic-geometry"
+    },
+    {
+      "to": "vector-calculus",
+      "type": "requires",
+      "note": "Gradients, divergence and curl extend differentiation to scalar and vector fields.",
+      "confidence": "inferred",
+      "from": "calculus"
+    },
+    {
+      "from": "aqueduct",
+      "to": "water-chlorination",
+      "type": "enables",
+      "note": "A piped supply gave one point at which all the water could be treated.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "water-chlorination",
+      "type": "enables",
+      "note": "A centralized pressure network distributes treated water from a common treatment point.",
+      "confidence": "inferred",
+      "from": "cast-iron-water-mains"
+    },
+    {
+      "from": "germ-theory",
+      "to": "water-chlorination",
+      "type": "requires",
+      "note": "Killing germs in water made sense once germs were known to cause disease.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "water-chlorination",
+      "type": "enables",
+      "note": "Prior water filtration reduced particulate loads before disinfecting the distributed water.",
+      "confidence": "inferred",
+      "from": "slow-sand-filtration"
+    },
+    {
+      "from": "centrifugal-governor",
+      "to": "pid-feedback-control",
+      "type": "enables",
+      "note": "Governors showed that measured error could steer a machine, and that it could also oscillate.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-fission",
+      "to": "monte-carlo-method",
+      "type": "enables",
+      "note": "Following neutrons through fissile material was an early problem that suited random sampling.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cemented-tungsten-carbide",
+      "to": "tunnel-boring-machine",
+      "type": "enables",
+      "note": "Hard carbide cutting tips let a rotating head work rock without rapid wear.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hydroelectric",
+      "to": "arch-gravity-dam",
+      "type": "enables",
+      "note": "Revenue from hydroelectric power helped justify and repay very large concrete dams.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "statistical-mechanics",
+      "to": "information-theory",
+      "type": "enables",
+      "note": "Shannon's entropy has the same form as the measure used in statistical mechanics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ziegler-natta-polymerization",
+      "to": "engineered-landfill-liner",
+      "type": "enables",
+      "note": "Low-pressure catalysis made high-density polyethylene suitable for tough synthetic liners.",
+      "confidence": "inferred"
     }
   ]
 }

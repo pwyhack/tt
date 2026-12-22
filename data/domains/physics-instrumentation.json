@@ -66,33 +66,6 @@
       ]
     },
     {
-      "id": "optics-theory",
-      "name": "Theory of vision and light",
-      "domain": "physics-instrumentation",
-      "subdomain": "optics",
-      "kind": "theory",
-      "layer": "L0",
-      "tier": 1,
-      "status": "achieved",
-      "trl": 9,
-      "year": 1021,
-      "year_range": [
-        1011,
-        1021
-      ],
-      "date_label": "c. 1011–1021",
-      "era": "medieval",
-      "summary": "Ibn al-Haytham’s Book of Optics argued that sight depends on light entering the eye, and tested claims about reflection and refraction by experiment.",
-      "novelty": "Lenses, mirrors and images could be reasoned about with geometry and checked by experiment.",
-      "sources": [
-        {
-          "title": "Al-Khalili · In retrospect: Book of Optics",
-          "url": "https://doi.org/10.1038/518164a",
-          "kind": "paper"
-        }
-      ]
-    },
-    {
       "id": "camera-obscura",
       "name": "Camera obscura in optics",
       "domain": "physics-instrumentation",
@@ -116,6 +89,33 @@
           "title": "MacTutor, University of St Andrews · Ibn al-Haytham",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "optics-theory",
+      "name": "Theory of vision and light",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1021,
+      "year_range": [
+        1011,
+        1021
+      ],
+      "date_label": "c. 1011–1021",
+      "era": "medieval",
+      "summary": "Ibn al-Haytham’s Book of Optics argued that sight depends on light entering the eye, and tested claims about reflection and refraction by experiment.",
+      "novelty": "Lenses, mirrors and images could be reasoned about with geometry and checked by experiment.",
+      "sources": [
+        {
+          "title": "Al-Khalili · In retrospect: Book of Optics",
+          "url": "https://doi.org/10.1038/518164a",
+          "kind": "paper"
         }
       ]
     },
@@ -304,6 +304,57 @@
       ]
     },
     {
+      "id": "vernier-scale",
+      "name": "Vernier scale",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1631,
+      "date_label": "1631",
+      "era": "early-modern",
+      "summary": "Vernier published a quadrant with a subsidiary graduated scale in 1631. The alignment of one mark on each scale reveals a fraction of a main-scale division.",
+      "novelty": "Finer readings from two offset scales without having to engrave arbitrarily fine individual marks.",
+      "sources": [
+        {
+          "title": "Linda Hall Library · Pierre Vernier",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/pierre-vernier/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mercury-barometer",
+      "name": "Mercury barometer",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1643,
+      "date_label": "1643",
+      "era": "early-modern",
+      "summary": "Torricelli's 1643 barometer used a mercury column in an inverted glass tube to measure atmospheric pressure. His surviving letter describing the experiment dates from 1644.",
+      "novelty": "Made air pressure measurable and provided experimental evidence for a vacuum.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Replica of Torricelli's first barometer, 1643",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co54518/replica-of-torricellis-first-barometer-1643",
+          "kind": "institutional"
+        },
+        {
+          "title": "Museo Galileo · Torricelli's barometric experiment",
+          "url": "https://catalogue.museogalileo.it/multimedia/TorricellisBarometricExperimentBis.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "vacuum-pump",
       "name": "Air pump",
       "domain": "physics-instrumentation",
@@ -332,6 +383,29 @@
           "title": "Wikipedia · Vacuum pump",
           "url": "https://en.wikipedia.org/wiki/Vacuum_pump",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "pendulum-clock",
+      "name": "Pendulum clock",
+      "domain": "physics-instrumentation",
+      "subdomain": "timekeeping",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1656,
+      "date_label": "1656",
+      "era": "early-modern",
+      "summary": "Christiaan Huygens built the first successful pendulum clock in December 1656, coupling a pendulum to the escapement of a mechanical clock.",
+      "novelty": "A regular mechanical oscillator greatly reduced everyday clock rate errors.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Early pendulum clock by Salomon Coster",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co1031",
+          "kind": "institutional"
         }
       ]
     },
@@ -391,6 +465,29 @@
       ]
     },
     {
+      "id": "achromatic-lens",
+      "name": "Achromatic lens",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1758,
+      "date_label": "1758",
+      "era": "early-modern",
+      "summary": "John Dollond patented an achromatic objective in 1758. Combining crown and flint glasses with different dispersion brings two wavelengths to a common focus.",
+      "novelty": "Reduces color fringes and improves image sharpness in refracting optical instruments.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Dollond achromatic refracting telescope",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co3725",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "marine-chronometer",
       "name": "Marine chronometer",
       "domain": "physics-instrumentation",
@@ -409,6 +506,80 @@
         {
           "title": "Royal Museums Greenwich · Harrison’s clocks and the longitude problem",
           "url": "https://www.rmg.co.uk/stories/topics/harrisons-clocks-longitude-problem",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "torsion-balance",
+      "name": "Precision torsion balance",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1798,
+      "date_label": "1798",
+      "era": "industrial",
+      "summary": "Cavendish published a measurement of Earth's mean density in 1798, using a suspended balance whose twist registered the mutual attraction of masses.",
+      "novelty": "A weak force could be quantified through the repeatable angular displacement of a torsion suspension.",
+      "sources": [
+        {
+          "title": "University of Toronto · The Cavendish Experiment",
+          "url": "https://www.physics.utoronto.ca/~phy224_324/LabManuals/OLD_CavendishExperiment.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fraunhofer-spectrometer",
+      "name": "Fraunhofer spectrometer and diffraction grating",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1814,
+      "date_label": "1814 (spectral lines)",
+      "era": "industrial",
+      "summary": "Fraunhofer mapped solar absorption lines with a precision optical instrument in 1814. He later used diffraction gratings to establish wavelength measurements.",
+      "novelty": "Repeatable spectral reference lines and wavelength measurements made precision spectroscopy feasible.",
+      "sources": [
+        {
+          "title": "Smithsonian · Diffraction grating replica",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_1840029",
+          "kind": "institutional"
+        },
+        {
+          "title": "Deutsches Museum · Fraunhofer optical surveying",
+          "url": "https://www.deutsches-museum.de/en/museum-island/exhibitions/classical-optics/tracing-fraunhofer/surveying",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "galvanometer",
+      "name": "Galvanometer",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1820,
+      "date_label": "1820",
+      "era": "industrial",
+      "summary": "Schweigger developed an early galvanometer in 1820, multiplying the magnetic effect of a current with a coil and reading the deflection of a magnetic needle.",
+      "novelty": "Previously weak electric currents could be measured through a magnetic deflection.",
+      "sources": [
+        {
+          "title": "National High Magnetic Field Laboratory · Galvanometer (1820)",
+          "url": "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/museum/galvanometer-1820/",
           "kind": "institutional"
         }
       ]
@@ -465,6 +636,29 @@
       ]
     },
     {
+      "id": "mechanical-equivalent-of-heat",
+      "name": "Mechanical equivalent of heat",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1843,
+      "date_label": "1843",
+      "era": "industrial",
+      "summary": "Joule reported in 1843 that mechanical work and heat are quantitatively convertible, following experiments with electromagnetic power and liquid flow. Later paddle-wheel experiments refined the value.",
+      "novelty": "Established a common quantitative energy measure for work and heating.",
+      "sources": [
+        {
+          "title": "Joule · On the Mechanical Equivalent of Heat (1850)",
+          "url": "https://www2.lawrence.edu/fast/STONEKIM/COURSES/Joule_1850.pdf#page=4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "spectroscopy",
       "name": "Chemical spectroscopy",
       "domain": "physics-instrumentation",
@@ -511,6 +705,29 @@
       ]
     },
     {
+      "id": "hall-effect",
+      "name": "Hall effect",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1879,
+      "date_label": "1879",
+      "era": "industrial",
+      "summary": "Edwin Hall discovered a voltage across a current-carrying conductor placed in a perpendicular magnetic field in 1879.",
+      "novelty": "Electrical measurements can discriminate the sign and density of mobile charge carriers and measure magnetic fields.",
+      "sources": [
+        {
+          "title": "NIST · Hall effect measurements introduction",
+          "url": "https://www.nist.gov/pml/nanoscale-device-characterization-division/popular-links/hall-effect/hall-effect-measurements-3",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "piezoelectricity",
       "name": "Piezoelectric effect",
       "domain": "physics-instrumentation",
@@ -530,6 +747,52 @@
           "title": "Curie & Curie · Développement de l’électricité polaire dans les cristaux",
           "url": "https://doi.org/10.3406/bulmi.1880.1564",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "michelson-interferometer",
+      "name": "Michelson interferometer",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1881,
+      "date_label": "1881",
+      "era": "industrial",
+      "summary": "Albert Michelson invented his interferometer in 1881, splitting a light beam and recombining the reflected beams to measure differences in optical path length.",
+      "novelty": "Interference converts changes much smaller than a wavelength into measurable intensity changes.",
+      "sources": [
+        {
+          "title": "Optica · Albert Michelson",
+          "url": "https://www.optica.org/history/biographies/bios/albert-michelson/?lang=en-US",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "radioactivity",
+      "name": "Spontaneous radioactivity",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1896,
+      "date_label": "1896",
+      "era": "industrial",
+      "summary": "Henri Becquerel discovered in 1896 that uranium salts expose a covered photographic plate without needing prior illumination.",
+      "novelty": "Established that atoms can spontaneously emit penetrating radiation.",
+      "sources": [
+        {
+          "title": "Becquerel · On radioactivity, a new property of matter",
+          "url": "https://www.nobelprize.org/uploads/2018/06/becquerel-lecture.pdf#page=1",
+          "kind": "primary"
         }
       ]
     },
@@ -562,6 +825,98 @@
       ]
     },
     {
+      "id": "electron-discovery",
+      "name": "Cathode-ray electron discovery",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1897,
+      "date_label": "1897",
+      "era": "industrial",
+      "summary": "J. J. Thomson showed in 1897 that cathode rays carry negatively charged particles with a much larger charge-to-mass ratio than ions of known elements.",
+      "novelty": "Identified a constituent of atoms and made charged-particle beam experiments interpretable.",
+      "sources": [
+        {
+          "title": "APS · The discovery of the electron",
+          "url": "https://www.aps.org/apsnews/2000/10/discovery-of-the-electron?trk=article-ssr-frontend-pulse_little-text-block",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "radiochemistry",
+      "name": "Radiochemistry and discovery of radium and polonium",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1898,
+      "date_label": "1898 (discoveries)",
+      "era": "industrial",
+      "summary": "Marie and Pierre Curie identified polonium and radium in 1898 by measuring activity in chemically separated mineral fractions. Isolation of pure radium compounds followed in later years.",
+      "novelty": "Radioactivity became an analytical tracer for identifying and separating elements in mixtures.",
+      "sources": [
+        {
+          "title": "Pierre Curie · Radioactive substances, especially radium",
+          "url": "https://www.nobelprize.org/uploads/2018/06/pierre-curie-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "planck-quantum-hypothesis",
+      "name": "Planck quantum hypothesis",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1900,
+      "date_label": "1900",
+      "era": "industrial",
+      "summary": "Max Planck introduced discrete energy elements proportional to frequency in his 1900 derivation of the blackbody radiation spectrum.",
+      "novelty": "Quantized energy exchange explained the spectrum where classical thermal physics failed.",
+      "sources": [
+        {
+          "title": "University of St Andrews · The quantum age begins",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_Quantum_age_begins/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "photoelectric-effect",
+      "name": "Quantum explanation of the photoelectric effect",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1905,
+      "date_label": "1905",
+      "era": "industrial",
+      "summary": "In 1905 Einstein extended Planck's idea to light itself, explaining electron emission from irradiated surfaces by quanta whose energy depends on frequency.",
+      "novelty": "Connected the energy of an emitted electron to the incident light frequency.",
+      "sources": [
+        {
+          "title": "Technical University of Denmark · Key moments in the birth of quantum mechanics",
+          "url": "https://www.dtu.dk/english/news/all-news/nyhed?id=9d91c264-d607-4940-aae5-3914c7a95b30",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "special-relativity",
       "name": "Special relativity",
       "domain": "physics-instrumentation",
@@ -581,6 +936,75 @@
           "title": "Einstein · Zur Elektrodynamik bewegter Körper",
           "url": "https://doi.org/10.1002/andp.19053221004",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "atomic-nucleus",
+      "name": "Rutherford atomic nucleus",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1911,
+      "date_label": "1911",
+      "era": "industrial",
+      "summary": "Rutherford interpreted large-angle alpha scattering observed by Geiger and Marsden in 1911 as evidence that atomic charge is concentrated in a very small central region.",
+      "novelty": "Replaced diffuse atomic-charge models with a nucleus that could be investigated by particle scattering.",
+      "sources": [
+        {
+          "title": "AIP · Rutherford's Nuclear World: alpha particles and the atom",
+          "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "cloud-chamber",
+      "name": "Wilson cloud chamber",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1911,
+      "date_label": "1911",
+      "era": "industrial",
+      "summary": "C. T. R. Wilson photographed particle tracks in an expansion cloud chamber in 1911. Droplets condense around ions left by charged particles in supersaturated vapor.",
+      "novelty": "Invisible trajectories of subatomic particles became photographable evidence.",
+      "sources": [
+        {
+          "title": "Wilson · Nobel lecture on condensation and particle tracks",
+          "url": "https://www.nobelprize.org/uploads/2018/06/wilson-lecture.pdf#page=7",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "bohr-atomic-model",
+      "name": "Bohr atomic model",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1913,
+      "date_label": "1913",
+      "era": "industrial",
+      "summary": "Niels Bohr proposed quantized electron states around Rutherford's nucleus in 1913, accounting for the hydrogen spectrum through transitions between states.",
+      "novelty": "Explained the discrete wavelengths of atomic spectra through quantized atomic energies.",
+      "sources": [
+        {
+          "title": "Technical University of Denmark · Key moments in the birth of quantum mechanics",
+          "url": "https://www.dtu.dk/english/news/all-news/nyhed?id=9d91c264-d607-4940-aae5-3914c7a95b30",
+          "kind": "institutional"
         }
       ]
     },
@@ -636,6 +1060,98 @@
       ]
     },
     {
+      "id": "stimulated-emission",
+      "name": "Stimulated emission",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1917,
+      "date_label": "1917",
+      "era": "industrial",
+      "summary": "Einstein predicted in 1917 that radiation can induce an excited atom to emit radiation into the incident mode, in addition to absorption and spontaneous emission.",
+      "novelty": "Established the physical mechanism by which a radiation field can be coherently amplified.",
+      "sources": [
+        {
+          "title": "Institute of Physics · The laser",
+          "url": "https://www.iop.org/explore-physics/big-ideas-physics/laser",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "artificial-nuclear-transmutation",
+      "name": "Artificial nuclear transmutation",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1919,
+      "date_label": "1919",
+      "era": "industrial",
+      "summary": "Rutherford reported in 1919 that bombarding nitrogen with alpha particles produced hydrogen nuclei. The experiment established that nuclear bombardment can change one element into another.",
+      "novelty": "Demonstrated induced nuclear change, establishing nuclear reactions as an experimental field.",
+      "sources": [
+        {
+          "title": "Fermi · Artificial radioactivity produced by neutron bombardment",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "mass-spectrometry",
+      "name": "Aston mass spectrograph and isotopes",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1919,
+      "date_label": "1919",
+      "era": "industrial",
+      "summary": "Francis Aston built his first mass spectrograph in 1919, using electric and magnetic fields to separate ions by mass-to-charge ratio and identify isotopes.",
+      "novelty": "Distinguished atoms with the same chemical identity but differing masses.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Aston's first mass spectrograph",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co5659/astons-first-mass-spectrograph-c-1919-mass-spectrograph",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "matter-waves",
+      "name": "de Broglie matter waves",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1924,
+      "date_label": "1924",
+      "era": "industrial",
+      "summary": "Louis de Broglie proposed in 1924 that material particles have an associated wavelength inversely proportional to momentum.",
+      "novelty": "Extended wave-particle duality to matter, supplying a basis for wave mechanics and electron optics.",
+      "sources": [
+        {
+          "title": "International Union of Crystallography · Louis de Broglie",
+          "url": "https://www.iucr.org/what-we-do/awards-and-prizes/nobel-prize/debroglie",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "quantum-mechanics",
       "name": "Quantum mechanics",
       "domain": "physics-instrumentation",
@@ -668,6 +1184,29 @@
       ]
     },
     {
+      "id": "pulse-radio-ranging",
+      "name": "Pulsed radio echo ranging",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1926,
+      "date_label": "1926",
+      "era": "industrial",
+      "summary": "Gregory Breit and Merle Tuve published tests of the conducting layer above Earth in 1926, measuring the time delay of a reflected pulsed radio signal.",
+      "novelty": "Established time-of-flight ranging through radio echoes.",
+      "sources": [
+        {
+          "title": "Breit and Tuve · A Test of the Existence of the Conducting Layer",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.28.554",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "quartz-clock",
       "name": "Quartz clock",
       "domain": "physics-instrumentation",
@@ -692,6 +1231,52 @@
           "title": "Wikipedia · Quartz clock",
           "url": "https://en.wikipedia.org/wiki/Quartz_clock",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "geiger-muller-counter",
+      "name": "Geiger–Müller counter",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1928,
+      "date_label": "1928",
+      "era": "industrial",
+      "summary": "Hans Geiger and Walther Müller developed a gas-filled counting tube in 1928 that registers ionizing events as electrical pulses.",
+      "novelty": "Individual radiation events could be counted electronically instead of being observed by eye.",
+      "sources": [
+        {
+          "title": "Europa-Universität Flensburg · Geiger Müller counter tube",
+          "url": "https://www.uni-flensburg.de/en/working-group-physics/histolab/thematical-subsections/particle-physics-and-radioactivity/geiger-mueller-counter-tube",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "band-theory-solids",
+      "name": "Electronic band theory of solids",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1931,
+      "date_label": "1931",
+      "era": "industrial",
+      "summary": "Felix Bloch developed quantum wave states in periodic lattices in 1928. Alan Wilson applied band occupancy and gaps to explain conductors, insulators and semiconductors in 1931.",
+      "novelty": "Explained macroscopic electron transport through the allowed energies of electrons in a crystalline solid.",
+      "sources": [
+        {
+          "title": "National Academies Press · True Genius, chapter 5",
+          "url": "https://www.nationalacademies.org/read/10372/chapter/5",
+          "kind": "institutional"
         }
       ]
     },
@@ -751,6 +1336,85 @@
       ]
     },
     {
+      "id": "cockcroft-walton-accelerator",
+      "name": "Cockcroft–Walton accelerator",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1932,
+      "date_label": "1932",
+      "era": "industrial",
+      "summary": "John Cockcroft and Ernest Walton demonstrated electrically accelerated particle-induced nuclear disintegration in 1932, confirming that an accelerator could initiate nuclear reactions.",
+      "novelty": "Gave experimenters controllable particle beams for nuclear research.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Cockcroft and Walton's Accelerator",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co5130/cockroft-and-waltons-accelerator",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "neutron-discovery",
+      "name": "Neutron discovery",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1932,
+      "date_label": "1932",
+      "era": "industrial",
+      "summary": "James Chadwick identified the neutron in 1932 by interpreting radiation-induced recoils as collisions with an uncharged particle of roughly proton mass.",
+      "novelty": "Added a neutral nuclear constituent and a new probe of nuclear reactions.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Chadwick's neutron detector",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co5504",
+          "kind": "institutional"
+        },
+        {
+          "title": "Chadwick · Possible Existence of a Neutron (Nature, 1932)",
+          "url": "https://web.mit.edu/22.54/resources/Chadwick.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "induced-radioactivity",
+      "name": "Induced radioactivity and slow-neutron activation",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1934,
+      "date_label": "1934",
+      "era": "industrial",
+      "summary": "Frédéric and Irène Joliot-Curie demonstrated artificial radioactivity in 1934. Fermi's group extended activation to neutrons that year and found that slower neutrons often increased reaction probability.",
+      "novelty": "Established controlled production of radioactive nuclei and identified a new regime of nuclear reactions.",
+      "sources": [
+        {
+          "title": "Fermi · Artificial radioactivity produced by neutron bombardment",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=1",
+          "kind": "primary"
+        },
+        {
+          "title": "Fermi · Nobel lecture: slow neutrons",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "radar",
       "name": "Radar",
       "domain": "physics-instrumentation",
@@ -775,6 +1439,57 @@
           "title": "Wikipedia · Radar",
           "url": "https://en.wikipedia.org/wiki/Radar",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "liquid-drop-nuclear-model",
+      "name": "Liquid-drop and compound-nucleus model",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1936,
+      "date_label": "1936 (compound nucleus)",
+      "era": "industrial",
+      "summary": "Gamow developed the liquid-drop picture of nuclear binding from 1928. Bohr's 1936 compound-nucleus theory extended nuclear reaction models to energy shared among nuclear constituents.",
+      "novelty": "Provided a collective physical picture for interpreting nuclear deformation and fission.",
+      "sources": [
+        {
+          "title": "Max Planck Research Library · The Meitner-Frisch interpretation of nuclear fission",
+          "url": "https://www.mprl-series.mpg.de/proceedings/5/11/index.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "molecular-beam-resonance",
+      "name": "Molecular-beam magnetic resonance",
+      "domain": "physics-instrumentation",
+      "subdomain": "quantum-sensing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1938,
+      "date_label": "1938",
+      "era": "atomic-digital",
+      "summary": "I. I. Rabi's group introduced molecular-beam magnetic resonance in 1938, using oscillating fields to induce transitions between magnetic energy states.",
+      "novelty": "Made magnetic moments and transition frequencies measurable with frequency-selective excitation.",
+      "sources": [
+        {
+          "title": "NIST · A Brief History of Atomic Time",
+          "url": "https://www.nist.gov/atomic-clocks/brief-history-atomic-time",
+          "kind": "institutional"
+        },
+        {
+          "title": "Rabi et al. · A New Method of Measuring Nuclear Magnetic Moment",
+          "url": "https://mri-q.com/uploads/3/4/5/7/34572113/1938_rabi_physrev.53.318.pdf#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -807,24 +1522,47 @@
       ]
     },
     {
-      "id": "nuclear-magnetic-resonance",
-      "name": "Nuclear magnetic resonance",
+      "id": "pn-junction",
+      "name": "p–n junction physics",
       "domain": "physics-instrumentation",
-      "subdomain": "imaging",
-      "kind": "technique",
+      "subdomain": "theory",
+      "kind": "theory",
       "layer": "L0",
       "tier": 1,
       "status": "achieved",
       "trl": 9,
-      "year": 1946,
-      "date_label": "1946",
+      "year": 1940,
+      "date_label": "1940",
       "era": "atomic-digital",
-      "summary": "Teams led by Edward Purcell and Felix Bloch detected atomic nuclei absorbing radio waves in a magnetic field.",
-      "novelty": "The surroundings of atoms inside solids and liquids could be probed without damage.",
+      "summary": "Russell Ohl discovered a barrier in silicon between regions with different impurity types in 1940, producing rectification and a photovoltaic response.",
+      "novelty": "Identified the interface controlling carrier flow in junction diodes and many later semiconductor devices.",
       "sources": [
         {
-          "title": "Purcell, Torrey & Pound · Resonance absorption in a solid",
-          "url": "https://doi.org/10.1103/PhysRev.69.37",
+          "title": "Computer History Museum · Discovery of the p-n junction",
+          "url": "https://www.computerhistory.org/siliconengine/discovery-of-the-p-n-junction/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "synchrotron-principle",
+      "name": "Synchrotron phase-stability principle",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1945,
+      "date_label": "1945",
+      "era": "atomic-digital",
+      "summary": "Vladimir Veksler and Edwin McMillan independently formulated the synchrotron principle in 1944 and 1945, respectively. The RF phase stabilizes the acceleration while the guide field changes.",
+      "novelty": "Allows a beam to stay synchronized during repeated acceleration beyond fixed-frequency cyclotron limits.",
+      "sources": [
+        {
+          "title": "Phys. Rev. Accelerators and Beams · Particle accelerators and colliders",
+          "url": "https://cds.cern.ch/record/2751241/files/PhysRevAccelBeams.23.124802.pdf#page=2",
           "kind": "paper"
         }
       ]
@@ -857,6 +1595,52 @@
         {
           "title": "Nobel Prize in Physics 1994",
           "url": "https://www.nobelprize.org/prizes/physics/1994/summary/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "nuclear-magnetic-resonance",
+      "name": "Nuclear magnetic resonance",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "technique",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1946,
+      "date_label": "1946",
+      "era": "atomic-digital",
+      "summary": "Teams led by Edward Purcell and Felix Bloch detected atomic nuclei absorbing radio waves in a magnetic field.",
+      "novelty": "The surroundings of atoms inside solids and liquids could be probed without damage.",
+      "sources": [
+        {
+          "title": "Purcell, Torrey & Pound · Resonance absorption in a solid",
+          "url": "https://doi.org/10.1103/PhysRev.69.37",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "bubble-chamber",
+      "name": "Bubble chamber",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1952,
+      "date_label": "1952",
+      "era": "atomic-digital",
+      "summary": "Donald Glaser developed the bubble chamber in 1952, recording tracks of charged particles as strings of bubbles in a superheated liquid.",
+      "novelty": "Made dense-target particle collisions visible as tracks with measurable geometries.",
+      "sources": [
+        {
+          "title": "University of California Berkeley · Donald Glaser and his bubble chamber",
+          "url": "https://mcb.berkeley.edu/news-and-events/department-news/glaser-bubble-chamber",
           "kind": "institutional"
         }
       ]
@@ -908,6 +1692,29 @@
       ]
     },
     {
+      "id": "mossbauer-spectroscopy",
+      "name": "Mössbauer spectroscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1958,
+      "date_label": "1958",
+      "era": "atomic-digital",
+      "summary": "Rudolf Mössbauer established recoil-free nuclear gamma-ray resonance in solids in 1958. Resonance shifts reveal small changes in nuclear energy levels.",
+      "novelty": "Made nuclear transitions sensitive probes of chemical environments and magnetic and gravitational effects.",
+      "sources": [
+        {
+          "title": "Mössbauer · Nobel lecture on recoil-free nuclear resonance",
+          "url": "https://atomfizika.elte.hu/akos/orak/archive/atfsz/mosb/mossbauer-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "laser",
       "name": "Laser",
       "domain": "physics-instrumentation",
@@ -927,6 +1734,34 @@
           "title": "Maiman · Stimulated optical radiation in ruby",
           "url": "https://doi.org/10.1038/187493a0",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "high-field-superconducting-magnet",
+      "name": "High-field superconducting magnet technology",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1961,
+      "date_label": "1961 (high-field conductor)",
+      "era": "atomic-digital",
+      "summary": "In 1961 Kunzler and colleagues demonstrated large transport currents in Nb3Sn under strong applied magnetic fields, establishing a practical conductor for high-field superconducting magnets.",
+      "novelty": "Made persistent high magnetic fields attainable in compact electromagnetic devices.",
+      "sources": [
+        {
+          "title": "Phys. Rev. Lett. · Superconductivity in Nb3Sn at high current density",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.7.215",
+          "kind": "paper"
+        },
+        {
+          "title": "CERN · Superconductivity from discovery to applications",
+          "url": "https://indico.cern.ch/event/243569/contributions/1560483/attachments/415124/576813/Superconductivity_from_discovery_to_applications.pdf#page=21",
+          "kind": "institutional"
         }
       ]
     },
@@ -963,6 +1798,29 @@
       ]
     },
     {
+      "id": "josephson-junction",
+      "name": "Josephson junction physics",
+      "domain": "physics-instrumentation",
+      "subdomain": "quantum-sensing",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962 (prediction)",
+      "era": "atomic-digital",
+      "summary": "Brian Josephson predicted tunneling of superconducting pairs between superconductors across a weak link in 1962. Experiments subsequently confirmed the effect.",
+      "novelty": "Linked superconducting phase, voltage and current through a quantum relation.",
+      "sources": [
+        {
+          "title": "Josephson · Possible New Effects in Superconducting Tunnelling",
+          "url": "https://physics.umd.edu/courses/Phys798S/AnlageSpring16/Josephson-1962-Possible%20New%20Effects.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "lidar",
       "name": "Lidar",
       "domain": "physics-instrumentation",
@@ -981,6 +1839,98 @@
         {
           "title": "Smullin & Fiocco · Optical echoes from the Moon",
           "url": "https://doi.org/10.1038/1941267a0",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "ring-laser-gyroscope",
+      "name": "Ring laser gyroscope",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1963,
+      "date_label": "1963",
+      "era": "atomic-digital",
+      "summary": "Warren Macek and collaborators demonstrated a ring laser gyroscope in 1963. Counterpropagating optical waves produce a rotation-dependent frequency difference.",
+      "novelty": "Measures angular rotation optically without a spinning mechanical rotor.",
+      "sources": [
+        {
+          "title": "Institute of Navigation · The ION Historian: ring laser gyroscope",
+          "url": "https://www.ion.org/museum/upload/historian_winter_0607.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "squid-magnetometer",
+      "name": "SQUID magnetometer",
+      "domain": "physics-instrumentation",
+      "subdomain": "quantum-sensing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1964,
+      "date_label": "1964",
+      "era": "atomic-digital",
+      "summary": "Jaklevic and colleagues demonstrated magnetic-flux-dependent quantum interference in a superconducting loop with Josephson junctions in 1964, establishing the SQUID sensor.",
+      "novelty": "Converts extremely small magnetic flux changes into a measurable electrical response.",
+      "sources": [
+        {
+          "title": "Jaklevic et al. · Quantum Interference Effects in Josephson Tunneling",
+          "url": "https://painterlab.caltech.edu/wp-content/uploads/2019/06/iqd_quantum_interference_effects_josephson_tunneling.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "vlbi",
+      "name": "Very-long-baseline radio interferometry",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967",
+      "era": "atomic-digital",
+      "summary": "Radio observatories demonstrated VLBI in 1967, recording radio signals at widely separated antennas using independent stable clocks and correlating the records later.",
+      "novelty": "Achieved angular resolution set by inter-observatory separation rather than a single physical aperture.",
+      "sources": [
+        {
+          "title": "NSF · EHT VLBI history fact sheet",
+          "url": "https://nsf-gov-resources.nsf.gov/2022-04/EHT_VLBI_History_v1.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "synchrotron-light-source",
+      "name": "Dedicated synchrotron radiation light source",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1968,
+      "date_label": "1968",
+      "era": "atomic-digital",
+      "summary": "The Tantalus storage ring began operating in 1968 as the first storage ring dedicated to synchrotron radiation production, supplying experimental photon beams.",
+      "novelty": "Made intense, tunable radiation available as a shared resource for materials and structural research.",
+      "sources": [
+        {
+          "title": "Tantalus, a dedicated source of synchrotron radiation, 1968–1986",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16699248/",
           "kind": "paper"
         }
       ]
@@ -1027,6 +1977,52 @@
         {
           "title": "Roylance & Angell · A batch-fabricated silicon accelerometer",
           "url": "https://doi.org/10.1109/T-ED.1979.19795",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "quantum-hall-resistance",
+      "name": "Quantum Hall resistance standard",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "standard",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1980,
+      "date_label": "1980",
+      "era": "atomic-digital",
+      "summary": "Klaus von Klitzing discovered quantized Hall resistance in a two-dimensional electron system in 1980. It supplied a resistance reference tied to fundamental constants.",
+      "novelty": "Established a reproducible electrical resistance standard insensitive to ordinary sample imperfections.",
+      "sources": [
+        {
+          "title": "von Klitzing · Nobel lecture on the quantized Hall effect",
+          "url": "https://www.nobelprize.org/uploads/2018/06/klitzing-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "femtosecond-mode-locked-laser",
+      "name": "Mode-locked femtosecond laser",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1981,
+      "date_label": "1981",
+      "era": "atomic-digital",
+      "summary": "Fork, Greene and Shank demonstrated optical pulses shorter than 100 femtoseconds using colliding-pulse mode locking in 1981.",
+      "novelty": "Coherent laser modes produced pulses brief enough for ultrafast measurements.",
+      "sources": [
+        {
+          "title": "Optica · Generation of optical pulses shorter than 0.1 psec",
+          "url": "https://opg.optica.org/abstract.cfm?uri=cleo-1981-WL1",
           "kind": "paper"
         }
       ]
@@ -1105,6 +2101,75 @@
       ]
     },
     {
+      "id": "atomic-force-microscope",
+      "name": "Atomic force microscope",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1986,
+      "date_label": "1986",
+      "era": "atomic-digital",
+      "summary": "Gerd Binnig, Calvin Quate and Christoph Gerber reported the AFM in 1986. A compliant probe senses surface forces while it scans, producing a topographic image.",
+      "novelty": "Atomic-scale scanning no longer requires an electrically conductive sample.",
+      "sources": [
+        {
+          "title": "Binnig, Quate and Gerber · Atomic Force Microscope",
+          "url": "https://web.mit.edu/cortiz/www/3.052/3.052CourseReader/12_BinningQuatePRL1986.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "optical-tweezers",
+      "name": "Optical tweezers",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1986,
+      "date_label": "1986",
+      "era": "atomic-digital",
+      "summary": "Arthur Ashkin pioneered optical manipulation in 1970 and demonstrated a single-beam optical trap with colleagues in 1986, using the gradient force of focused light.",
+      "novelty": "Traps and moves microscopic particles without direct mechanical contact.",
+      "sources": [
+        {
+          "title": "Royal Swedish Academy of Sciences · Scientific background to the 2018 physics prize",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-physicsprize2018.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "adaptive-optics",
+      "name": "Astronomical adaptive optics",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1989,
+      "date_label": "1989",
+      "era": "atomic-digital",
+      "summary": "ESO and collaborators demonstrated an adaptive optics prototype on a telescope in October 1989, measuring atmospheric wavefront distortion and correcting it with a deformable mirror.",
+      "novelty": "Ground-based telescopes could approach diffraction-limited resolution through turbulent air.",
+      "sources": [
+        {
+          "title": "ESO · Catching a Twinkling Star: Successful Tests of Adaptive Optics",
+          "url": "https://eso.org/public/unitedkingdom/news/eso8908/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "atom-interferometry",
       "name": "Atom interferometry",
       "domain": "physics-instrumentation",
@@ -1124,6 +2189,29 @@
           "title": "Kasevich & Chu · Atomic interferometry using Raman transitions",
           "url": "https://doi.org/10.1103/PhysRevLett.67.181",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "bose-einstein-condensate",
+      "name": "Bose–Einstein condensation in dilute atomic gas",
+      "domain": "physics-instrumentation",
+      "subdomain": "quantum-sensing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1995,
+      "date_label": "1995",
+      "era": "contemporary",
+      "summary": "Eric Cornell and Carl Wieman's team created the first dilute atomic-gas Bose–Einstein condensate in 1995 using laser and evaporative cooling.",
+      "novelty": "Large ensembles of trapped atoms could occupy one coherent quantum state.",
+      "sources": [
+        {
+          "title": "NIST · Bose-Einstein Condensate: A New Form of Matter",
+          "url": "https://www.nist.gov/news-events/news/2001/10/bose-einstein-condensate-new-form-matter",
+          "kind": "institutional"
         }
       ]
     },
@@ -1178,6 +2266,29 @@
         {
           "title": "Hentschel et al. · Attosecond metrology",
           "url": "https://doi.org/10.1038/35107000",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "silicon-photomultiplier",
+      "name": "Silicon photomultiplier",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2001,
+      "date_label": "2001",
+      "era": "contemporary",
+      "summary": "A 2001 detector report described silicon photomultipliers consisting of many photon-sensitive avalanche microcells operated in Geiger mode, with their signals summed.",
+      "novelty": "Combines single-photon sensitivity with solid-state array readout.",
+      "sources": [
+        {
+          "title": "ICFA Instrumentation Bulletin · Silicon Photomultiplier",
+          "url": "https://icfa-iid.physics.ox.ac.uk/Assets/icfabulletin/volume23-fall-2001-paper3.pdf#page=1",
           "kind": "paper"
         }
       ]
@@ -1247,6 +2358,34 @@
         {
           "title": "Emma et al. · First lasing of an ångström-wavelength free-electron laser",
           "url": "https://doi.org/10.1038/nphoton.2010.176",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "cryo-electron-microscopy",
+      "name": "Single-particle cryo-electron microscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2013,
+      "date_label": "2013 (near-atomic resolution)",
+      "era": "contemporary",
+      "summary": "Dubochet's vitrification methods, Frank's image reconstruction and Henderson's high-resolution electron imaging established cryo-EM. Around 2013 improved detectors enabled near-atomic single-particle structures.",
+      "novelty": "Reconstructs biomolecular structure from images of many frozen-hydrated particles.",
+      "sources": [
+        {
+          "title": "Royal Swedish Academy of Sciences · Scientific background to the 2017 chemistry prize",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2017-1.pdf#page=3",
+          "kind": "institutional"
+        },
+        {
+          "title": "eLife · Direct detection pays off for electron cryo-microscopy",
+          "url": "https://elifesciences.org/articles/00573",
           "kind": "paper"
         }
       ]
@@ -1810,409 +2949,101 @@
   ],
   "edges": [
     {
-      "from": "pottery",
-      "to": "water-clock",
-      "type": "enables",
-      "note": "Clay and stone vessels gave a container whose outflow could be marked off.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "geometry",
-      "to": "optics-theory",
-      "type": "requires",
-      "note": "The theory traces light along straight lines and angles, in the manner of Greek geometry.",
-      "confidence": "inferred"
-    },
-    {
       "from": "glassmaking",
-      "to": "optics-theory",
-      "type": "enables",
-      "note": "Glass and polished surfaces supplied test pieces for refraction and reflection.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "ironworking",
-      "to": "compass",
+      "to": "achromatic-lens",
       "type": "requires",
-      "note": "The needle is a piece of iron or steel that keeps its magnetization.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "glassmaking",
-      "to": "eyeglasses",
-      "type": "requires",
-      "note": "Lenses are ground from clear glass.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "optics-theory",
-      "to": "eyeglasses",
-      "type": "enables",
-      "note": "Work on refraction explained why curved glass magnifies.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "ironworking",
-      "to": "mechanical-clock",
-      "type": "requires",
-      "note": "Early tower clocks were built from forged iron wheels and frames.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "water-clock",
-      "to": "mechanical-clock",
-      "type": "derives-from",
-      "note": "Clockwork took over the timekeeping and bell-ringing work of water clocks.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "eyeglasses",
-      "to": "telescope",
-      "type": "requires",
-      "note": "Spectacle makers combined their lenses into telescopes.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "eyeglasses",
-      "to": "microscope",
-      "type": "requires",
-      "note": "Microscopes used lens grinding skills from spectacle making.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "bronze-casting",
-      "to": "vacuum-pump",
-      "type": "enables",
-      "note": "Metal cylinders and valves gave a pump barrel that could hold a seal.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "glassblowing",
-      "to": "vacuum-pump",
-      "type": "enables",
-      "note": "Glass receivers let experimenters see what happened inside the vacuum.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "geometry",
-      "to": "newtonian-mechanics",
-      "type": "requires",
-      "note": "The Principia argues largely through geometric proofs.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "calculus",
-      "to": "newtonian-mechanics",
-      "type": "enables",
-      "note": "Methods of limits and changing quantities underlie the treatment of motion.",
+      "note": "Different optical glasses supply contrasting dispersion.",
       "confidence": "inferred"
     },
     {
       "from": "telescope",
-      "to": "newtonian-mechanics",
+      "to": "achromatic-lens",
       "type": "enables",
-      "note": "Telescopic observations of planets and moons supplied data to test gravitation.",
-      "confidence": "inferred"
+      "note": "Chromatic aberration in refracting telescopes motivated corrected objectives.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum Group · Dollond achromatic refracting telescope",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co3725",
+          "kind": "institutional"
+        }
+      ]
     },
     {
-      "from": "glassblowing",
-      "to": "mercury-thermometer",
-      "type": "requires",
-      "note": "The instrument is a sealed glass bulb and fine glass tube.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mechanical-clock",
-      "to": "marine-chronometer",
-      "type": "derives-from",
-      "note": "Clockwork was made robust enough for a moving ship.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "compass",
-      "to": "marine-chronometer",
+      "from": "ccd-image-sensor",
+      "to": "adaptive-optics",
       "type": "enables",
-      "note": "Navigators combined heading with time to plot position.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "separate-condenser",
-      "to": "thermodynamics",
-      "type": "enables",
-      "note": "Carnot studied the efficiency of steam engines like Watt’s.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mercury-thermometer",
-      "to": "thermodynamics",
-      "type": "enables",
-      "note": "The argument rests on temperature as a measurable quantity.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "voltaic-pile",
-      "to": "electromagnetic-induction",
-      "type": "requires",
-      "note": "Batteries supplied the steady current that Faraday switched through his coils.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electric-motor",
-      "to": "electromagnetic-induction",
-      "type": "enables",
-      "note": "Faraday’s work on electric rotation led him to look for the reverse effect.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "compass",
-      "to": "electromagnetic-induction",
-      "type": "enables",
-      "note": "Deflection of a magnetized needle revealed the brief induced currents.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "optics-theory",
-      "to": "spectroscopy",
-      "type": "requires",
-      "note": "A spectroscope spreads light by refraction into its component colours.",
+      "note": "Fast electronic imaging supplies wavefront measurements for closed-loop correction.",
       "confidence": "inferred"
     },
     {
       "from": "telescope",
-      "to": "spectroscopy",
+      "to": "adaptive-optics",
+      "type": "requires",
+      "note": "A telescope forms the image whose atmosphere-distorted wavefront is corrected.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "atomic-nucleus",
+      "to": "artificial-nuclear-transmutation",
+      "type": "requires",
+      "note": "Nuclear bombardment tests changes of the central constituent of an atom.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Fermi · Artificial radioactivity produced by neutron bombardment",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "radiochemistry",
+      "to": "artificial-nuclear-transmutation",
       "type": "enables",
-      "note": "The first instrument viewed the spectrum through small telescopes.",
-      "confidence": "inferred"
+      "note": "Radioactive emissions supplied the particles for early nuclear reaction experiments.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Fermi · Artificial radioactivity produced by neutron bombardment",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
     },
     {
-      "from": "electromagnetic-induction",
-      "to": "maxwell-electromagnetism",
+      "from": "laser-cooling",
+      "to": "atom-interferometry",
       "type": "requires",
-      "note": "Faraday’s induction law is one of the relations Maxwell put in mathematical form.",
+      "note": "Cold, slow atoms stay in the instrument long enough to give a clear signal.",
       "confidence": "inferred"
     },
     {
-      "from": "calculus",
-      "to": "maxwell-electromagnetism",
-      "type": "requires",
-      "note": "The theory is written as differential equations.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "leyden-jar",
-      "to": "piezoelectricity",
+      "from": "bohr-atomic-model",
+      "to": "atomic-clock",
       "type": "enables",
-      "note": "Methods for storing and comparing static charge made the small effect measurable.",
+      "note": "Discrete atomic energy states supply reproducible frequency references.",
       "confidence": "inferred"
     },
     {
-      "from": "vacuum-pump",
-      "to": "cathode-ray-tube",
-      "type": "requires",
-      "note": "Electrons cross the tube only when most of the air has been removed.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "glassblowing",
-      "to": "cathode-ray-tube",
-      "type": "requires",
-      "note": "The tube is a sealed glass envelope with electrodes inside.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "maxwell-electromagnetism",
-      "to": "special-relativity",
-      "type": "requires",
-      "note": "The theory resolves a conflict between Maxwell’s equations and ordinary relative motion.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "newtonian-mechanics",
-      "to": "special-relativity",
+      "from": "molecular-beam-resonance",
+      "to": "atomic-clock",
       "type": "derives-from",
-      "note": "It replaces Newton’s mechanics at high speed and agrees with it at low speed.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "x-ray-imaging",
-      "to": "x-ray-crystallography",
-      "type": "requires",
-      "note": "The method uses X-ray tubes, developed after Röntgen’s discovery.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "special-relativity",
-      "to": "general-relativity",
-      "type": "requires",
-      "note": "It extends special relativity to accelerated motion and gravity.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "spectroscopy",
-      "to": "quantum-mechanics",
-      "type": "requires",
-      "note": "Spectral lines were the evidence that the new theory had to explain.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "matrix-algebra",
-      "to": "quantum-mechanics",
-      "type": "enables",
-      "note": "Matrix mechanics represents physical quantities as matrices.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "cathode-ray-tube",
-      "to": "quantum-mechanics",
-      "type": "enables",
-      "note": "Experiments with electron beams established the particle the theory describes.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "thermodynamics",
-      "to": "quantum-mechanics",
-      "type": "enables",
-      "note": "The first quantum idea came from the thermodynamics of heat radiation.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "piezoelectricity",
-      "to": "quartz-clock",
-      "type": "requires",
-      "note": "The crystal’s piezoelectric response keeps the electrical oscillator in step.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "vacuum-triode",
-      "to": "quartz-clock",
-      "type": "requires",
-      "note": "Vacuum-tube circuits drove the crystal and counted down its vibrations.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "maxwell-electromagnetism",
-      "to": "cyclotron",
-      "type": "requires",
-      "note": "Magnetic fields bend the ions and electric fields accelerate them.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "vacuum-triode",
-      "to": "cyclotron",
-      "type": "requires",
-      "note": "Vacuum-tube oscillators supplied the rapidly alternating voltage.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "vacuum-pump",
-      "to": "cyclotron",
-      "type": "enables",
-      "note": "The beam travels through a chamber pumped free of air.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "cathode-ray-tube",
-      "to": "electron-microscope",
-      "type": "derives-from",
-      "note": "It grew from tubes that formed and focused electron beams.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "microscope",
-      "to": "electron-microscope",
-      "type": "derives-from",
-      "note": "Stacked magnetic lenses play the part of glass lenses.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "wireless-telegraphy",
-      "to": "radar",
-      "type": "requires",
-      "note": "Radar sends and receives pulses of radio waves.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "vacuum-triode",
-      "to": "radar",
-      "type": "requires",
-      "note": "Radar transmitters and receivers used vacuum tubes.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "cathode-ray-tube",
-      "to": "radar",
-      "type": "enables",
-      "note": "Operators read echo timing from a cathode-ray display.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "polyethylene",
-      "to": "radar",
-      "type": "enables",
-      "note": "Polyethylene insulation was valued for high-frequency radar cables.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "x-ray-imaging",
-      "to": "nuclear-fission",
-      "type": "enables",
-      "note": "The discovery of X-rays set off the study of radioactivity and the nucleus.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "periodic-table",
-      "to": "nuclear-fission",
-      "type": "enables",
-      "note": "Chemical separation showed that the product behaved like barium.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "special-relativity",
-      "to": "nuclear-fission",
-      "type": "enables",
-      "note": "Mass–energy equivalence let Meitner and Frisch estimate the energy released.",
-      "confidence": "inferred"
+      "note": "Rabi proposed the method as a time standard and measured the cesium resonance.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NIST · A Brief History of Atomic Time",
+          "url": "https://www.nist.gov/atomic-clocks/brief-history-atomic-time",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "quantum-mechanics",
-      "to": "nuclear-magnetic-resonance",
+      "to": "atomic-clock",
       "type": "requires",
-      "note": "The effect depends on quantized energy levels of nuclear spin.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "radar",
-      "to": "nuclear-magnetic-resonance",
-      "type": "enables",
-      "note": "Wartime work on radio-frequency circuits gave sensitive electronics.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "nuclear-reactor",
-      "to": "neutron-scattering",
-      "type": "requires",
-      "note": "A reactor supplied a strong enough beam of slow neutrons.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "x-ray-crystallography",
-      "to": "neutron-scattering",
-      "type": "derives-from",
-      "note": "It applies the X-ray diffraction method to neutrons.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "quantum-mechanics",
-      "to": "maser",
-      "type": "requires",
-      "note": "Stimulated emission is a quantum process between energy levels.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "radar",
-      "to": "maser",
-      "type": "enables",
-      "note": "Radar research supplied microwave parts and expertise.",
+      "note": "The clock counts a fixed transition between quantum energy levels.",
       "confidence": "inferred"
     },
     {
@@ -2223,45 +3054,192 @@
       "confidence": "inferred"
     },
     {
-      "from": "quantum-mechanics",
+      "from": "radar",
       "to": "atomic-clock",
+      "type": "enables",
+      "note": "Wartime radar improved generation and measurement of the microwave radiation needed to probe atomic transitions.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NIST · A Brief History of Atomic Time",
+          "url": "https://www.nist.gov/atomic-clocks/brief-history-atomic-time",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "piezoelectricity",
+      "to": "atomic-force-microscope",
       "type": "requires",
-      "note": "The clock counts a fixed transition between quantum energy levels.",
+      "note": "Piezoelectric actuation controls the fine position of the scanning tip.",
       "confidence": "inferred"
     },
     {
-      "from": "maser",
-      "to": "laser",
+      "from": "scanning-tunneling-microscope",
+      "to": "atomic-force-microscope",
       "type": "derives-from",
-      "note": "The laser extends stimulated emission from microwaves to visible light.",
+      "note": "AFM extended scanned-tip imaging from tunnelling current to force-sensitive probes.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Binnig, Quate and Gerber · Atomic Force Microscope",
+          "url": "https://web.mit.edu/cortiz/www/3.052/3.052CourseReader/12_BinningQuatePRL1986.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "torsion-balance",
+      "to": "atomic-force-microscope",
+      "type": "enables",
+      "note": "Elastic displacement as a calibrated force measurement is a physical precursor to cantilever force sensing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electron-discovery",
+      "to": "atomic-nucleus",
+      "type": "enables",
+      "note": "The competing diffuse atomic-charge model was developed to account for electrons within atoms.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "AIP · Rutherford's Nuclear World: alpha particles and the atom",
+          "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "radiochemistry",
+      "to": "atomic-nucleus",
+      "type": "enables",
+      "note": "Radioactive substances provided alpha particles for scattering experiments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chirped-pulse-amplification",
+      "to": "attosecond-pulses",
+      "type": "requires",
+      "note": "Intense short pulses drive the gas that emits attosecond bursts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hall-effect",
+      "to": "band-theory-solids",
+      "type": "enables",
+      "note": "Carrier transport measurements offered experimental tests for the electron and hole descriptions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "band-theory-solids",
+      "type": "requires",
+      "note": "Quantum states in periodic crystal potentials form allowed bands.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-crystallography",
+      "to": "band-theory-solids",
+      "type": "enables",
+      "note": "Experimentally determined periodic crystal structure provided a physical basis for lattice models.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "atomic-nucleus",
+      "to": "bohr-atomic-model",
+      "type": "requires",
+      "note": "Bohr placed quantized electrons around Rutherford's central nucleus.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Technical University of Denmark · Key moments in the birth of quantum mechanics",
+          "url": "https://www.dtu.dk/english/news/all-news/nyhed?id=9d91c264-d607-4940-aae5-3914c7a95b30",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "planck-quantum-hypothesis",
+      "to": "bohr-atomic-model",
+      "type": "requires",
+      "note": "The model uses discrete energies and radiation frequencies to account for atomic transitions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "bohr-atomic-model",
+      "type": "enables",
+      "note": "Hydrogen line frequencies supplied stringent tests of the new energy-state model.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser-cooling",
+      "to": "bose-einstein-condensate",
+      "type": "requires",
+      "note": "Laser cooling creates a cold, trapped gas suitable for subsequent evaporative cooling.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NIST · Bose-Einstein Condensate: A New Form of Matter",
+          "url": "https://www.nist.gov/news-events/news/2001/10/bose-einstein-condensate-new-form-matter",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "matter-waves",
+      "to": "bose-einstein-condensate",
+      "type": "enables",
+      "note": "As the atoms cool, their matter wavelengths represent the onset of quantum degeneracy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "bose-einstein-condensate",
+      "type": "requires",
+      "note": "Quantum statistics predict macroscopic occupation of the lowest-energy state.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cloud-chamber",
+      "to": "bubble-chamber",
+      "type": "derives-from",
+      "note": "Glaser's dense-medium detector retained the principle of visualizing particle tracks through phase changes.",
       "confidence": "inferred"
     },
     {
       "from": "cyclotron",
-      "to": "particle-collider",
+      "to": "bubble-chamber",
+      "type": "enables",
+      "note": "Accelerator beams supplied collisions for track-recording detectors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "camera-obscura",
       "type": "derives-from",
-      "note": "Storage rings build on circular accelerators that bend beams with magnets.",
+      "note": "The dark chamber put his account of light travelling in straight lines to the test.",
       "confidence": "inferred"
     },
     {
-      "from": "special-relativity",
-      "to": "particle-collider",
+      "from": "glassblowing",
+      "to": "cathode-ray-tube",
       "type": "requires",
-      "note": "Relativity shows why head-on collisions yield far more usable energy.",
+      "note": "The tube is a sealed glass envelope with electrodes inside.",
       "confidence": "inferred"
     },
     {
-      "from": "laser",
-      "to": "lidar",
+      "from": "vacuum-pump",
+      "to": "cathode-ray-tube",
       "type": "requires",
-      "note": "The method times the return of a laser pulse.",
+      "note": "Electrons cross the tube only when most of the air has been removed.",
       "confidence": "inferred"
     },
     {
-      "from": "radar",
-      "to": "lidar",
-      "type": "derives-from",
-      "note": "It uses radar’s pulse-echo principle with light in place of radio.",
+      "from": "band-theory-solids",
+      "to": "ccd-image-sensor",
+      "type": "enables",
+      "note": "The semiconductor band model underpins charge generation and transport in semiconductor imagers.",
       "confidence": "inferred"
     },
     {
@@ -2272,38 +3250,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "integrated-circuit",
-      "to": "mems-accelerometer",
-      "type": "derives-from",
-      "note": "It was made with silicon wafer methods developed for circuits.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "newtonian-mechanics",
-      "to": "mems-accelerometer",
-      "type": "requires",
-      "note": "Acceleration is read from the force on a known mass.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "quantum-mechanics",
-      "to": "scanning-tunneling-microscope",
-      "type": "requires",
-      "note": "The signal is electrons tunnelling through a barrier, a quantum effect.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "piezoelectricity",
-      "to": "scanning-tunneling-microscope",
-      "type": "requires",
-      "note": "Piezoelectric drives move the tip by less than the width of an atom.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electron-microscope",
-      "to": "scanning-tunneling-microscope",
+      "from": "femtosecond-mode-locked-laser",
+      "to": "chirped-pulse-amplification",
       "type": "enables",
-      "note": "Electron microscopy had made imaging at the scale of atoms a goal.",
+      "note": "Ultrashort coherent pulses provide the input to stretch, amplify and recompress.",
       "confidence": "inferred"
     },
     {
@@ -2321,6 +3271,497 @@
       "confidence": "inferred"
     },
     {
+      "from": "photography",
+      "to": "cloud-chamber",
+      "type": "enables",
+      "note": "Photographs preserve the transient condensation tracks for analysis.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Wilson · Nobel lecture on condensation and particle tracks",
+          "url": "https://www.nobelprize.org/uploads/2018/06/wilson-lecture.pdf#page=7",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "radioactivity",
+      "to": "cloud-chamber",
+      "type": "enables",
+      "note": "Radiation produces ions whose tracks the chamber records.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-pump",
+      "to": "cloud-chamber",
+      "type": "enables",
+      "note": "Pressure manipulation provides controlled expansion and supersaturation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-nuclear-transmutation",
+      "to": "cockcroft-walton-accelerator",
+      "type": "derives-from",
+      "note": "Electrical accelerators extended earlier particle-induced nuclear reaction studies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "cockcroft-walton-accelerator",
+      "type": "enables",
+      "note": "Quantum tunnelling motivated Cockcroft's expectation that accelerated particles could penetrate the nuclear barrier.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum Group · Cockcroft and Walton's Accelerator",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co5130/cockroft-and-waltons-accelerator",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "vacuum-pump",
+      "to": "cockcroft-walton-accelerator",
+      "type": "requires",
+      "note": "Accelerated charged particles need an evacuated path to the target.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cyclotron",
+      "to": "compact-neutron-source",
+      "type": "requires",
+      "note": "A particle accelerator replaces the reactor as the source of neutrons.",
+      "confidence": "projected"
+    },
+    {
+      "from": "neutron-scattering",
+      "to": "compact-neutron-source",
+      "type": "requires",
+      "note": "The source exists to feed established neutron scattering instruments.",
+      "confidence": "projected"
+    },
+    {
+      "from": "silicon-photomultiplier",
+      "to": "compact-neutron-source",
+      "type": "enables",
+      "note": "Solid-state photon counters can read scintillator-based neutron detectors.",
+      "confidence": "projected"
+    },
+    {
+      "from": "ironworking",
+      "to": "compass",
+      "type": "requires",
+      "note": "The needle is a piece of iron or steel that keeps its magnetization.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ccd-image-sensor",
+      "to": "cryo-electron-microscopy",
+      "type": "enables",
+      "note": "Digital electron-imaging detectors and subsequent direct detectors improved quantitative reconstruction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electron-microscope",
+      "to": "cryo-electron-microscopy",
+      "type": "requires",
+      "note": "Cryo-EM obtains projection images with a transmission electron microscope.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Royal Swedish Academy of Sciences · Scientific background to the 2017 chemistry prize",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2017-1.pdf#page=3",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "fast-fourier-transform",
+      "to": "cryo-electron-microscopy",
+      "type": "enables",
+      "note": "Fourier-domain reconstruction combines projections of particles into three-dimensional structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "cyclotron",
+      "type": "requires",
+      "note": "Magnetic fields bend the ions and electric fields accelerate them.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-pump",
+      "to": "cyclotron",
+      "type": "enables",
+      "note": "The beam travels through a chamber pumped free of air.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "cyclotron",
+      "type": "requires",
+      "note": "Vacuum-tube oscillators supplied the rapidly alternating voltage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "atomic-force-microscope",
+      "to": "diamond-quantum-sensor",
+      "type": "enables",
+      "note": "Scanning-probe instruments position nanoscale sensors near a surface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "diamond-quantum-sensor",
+      "type": "requires",
+      "note": "Laser light prepares the spin and reads its state.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-magnetic-resonance",
+      "to": "diamond-quantum-sensor",
+      "type": "derives-from",
+      "note": "It controls a spin with pulse sequences taken from magnetic resonance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "compass",
+      "to": "electromagnetic-induction",
+      "type": "enables",
+      "note": "Deflection of a magnetized needle revealed the brief induced currents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-motor",
+      "to": "electromagnetic-induction",
+      "type": "enables",
+      "note": "Faraday’s work on electric rotation led him to look for the reverse effect.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galvanometer",
+      "to": "electromagnetic-induction",
+      "type": "enables",
+      "note": "Sensitive deflection of a magnetic needle reveals transient induced currents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "electromagnetic-induction",
+      "type": "requires",
+      "note": "Batteries supplied the steady current that Faraday switched through his coils.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galvanometer",
+      "to": "electron-discovery",
+      "type": "enables",
+      "note": "Electrical measurements of beam charge and response informed the determination of charge-to-mass ratio.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-pump",
+      "to": "electron-discovery",
+      "type": "requires",
+      "note": "Low-pressure discharge tubes make cathode rays accessible to study.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cathode-ray-tube",
+      "to": "electron-microscope",
+      "type": "derives-from",
+      "note": "It grew from tubes that formed and focused electron beams.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electron-discovery",
+      "to": "electron-microscope",
+      "type": "requires",
+      "note": "The imaging beam consists of the subatomic charged particles identified in cathode-ray experiments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "matter-waves",
+      "to": "electron-microscope",
+      "type": "enables",
+      "note": "Electron wavelengths explain the potential for resolution beyond visible light.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microscope",
+      "to": "electron-microscope",
+      "type": "derives-from",
+      "note": "Stacked magnetic lenses play the part of glass lenses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "eyeglasses",
+      "type": "requires",
+      "note": "Lenses are ground from clear glass.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "eyeglasses",
+      "type": "enables",
+      "note": "Work on refraction explained why curved glass magnifies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "femtosecond-mode-locked-laser",
+      "type": "requires",
+      "note": "Phase locking of longitudinal laser modes produces the train of short pulses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "achromatic-lens",
+      "to": "fraunhofer-spectrometer",
+      "type": "enables",
+      "note": "Color-corrected optical imaging improves sharpness of spectral lines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "fraunhofer-spectrometer",
+      "type": "enables",
+      "note": "A telescope objective and angular readout resolve spectral features.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vernier-scale",
+      "to": "fraunhofer-spectrometer",
+      "type": "enables",
+      "note": "Subdivided angle scales improve calibrated optical-angle readings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "compass",
+      "to": "galvanometer",
+      "type": "derives-from",
+      "note": "The magnetic needle provides a visible indicator of current-induced magnetic fields.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "National High Magnetic Field Laboratory · Galvanometer (1820)",
+          "url": "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/museum/galvanometer-1820/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "galvanometer",
+      "type": "requires",
+      "note": "An electric source permits the controlled currents whose magnetic effect is measured.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galvanometer",
+      "to": "geiger-muller-counter",
+      "type": "enables",
+      "note": "Electrical detection replaced visual observation of individual scintillations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radioactivity",
+      "to": "geiger-muller-counter",
+      "type": "enables",
+      "note": "The need to register ionizing events motivated electrical particle counting.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Europa-Universität Flensburg · Geiger Müller counter tube",
+          "url": "https://www.uni-flensburg.de/en/working-group-physics/histolab/thematical-subsections/particle-physics-and-radioactivity/geiger-mueller-counter-tube",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "special-relativity",
+      "to": "general-relativity",
+      "type": "requires",
+      "note": "It extends special relativity to accelerated motion and gravity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "adaptive-optics",
+      "to": "gravitational-wave-detection",
+      "type": "enables",
+      "note": "Advanced LIGO uses wavefront sensing and active optical compensation to reduce distortion in the interferometer.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Overview of Advanced LIGO Adaptive Optics",
+          "url": "https://arxiv.org/abs/1608.02934",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "fast-fourier-transform",
+      "to": "gravitational-wave-detection",
+      "type": "enables",
+      "note": "Fast transforms make it practical to compare the data with many predicted signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "general-relativity",
+      "to": "gravitational-wave-detection",
+      "type": "requires",
+      "note": "The theory predicts the waves and the signal shapes to search for.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "gravitational-wave-detection",
+      "type": "requires",
+      "note": "Laser beams compare the lengths of two 4 km arms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "michelson-interferometer",
+      "to": "gravitational-wave-detection",
+      "type": "derives-from",
+      "note": "LIGO's detector uses the split-and-recombine Michelson optical layout.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "LIGO Lab · LIGO's Interferometer",
+          "url": "https://www.ligo.caltech.edu/page/ligos-ifo",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "galvanometer",
+      "to": "hall-effect",
+      "type": "enables",
+      "note": "Small electric signals can be measured to distinguish a transverse voltage from longitudinal conduction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "hall-effect",
+      "type": "enables",
+      "note": "Electromagnetic force on moving charge motivates and explains the transverse deflection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "superconductivity",
+      "to": "high-field-superconducting-magnet",
+      "type": "requires",
+      "note": "A superconducting conductor supports sustained current with negligible electrical resistance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-nuclear-transmutation",
+      "to": "induced-radioactivity",
+      "type": "derives-from",
+      "note": "The Joliot-Curies extended induced changes to radioactive reaction products.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Fermi · Artificial radioactivity produced by neutron bombardment",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=1",
+          "kind": "primary"
+        },
+        {
+          "title": "Fermi · Nobel lecture: slow neutrons",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "cockcroft-walton-accelerator",
+      "to": "induced-radioactivity",
+      "type": "enables",
+      "note": "Controlled artificial nuclear disintegration demonstrated with an accelerator provided a precedent for systematic induced nuclear reaction studies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geiger-muller-counter",
+      "to": "induced-radioactivity",
+      "type": "enables",
+      "note": "Electrical counters register activity persisting after a sample's irradiation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "neutron-discovery",
+      "to": "induced-radioactivity",
+      "type": "requires",
+      "note": "Fermi extended artificial radioactivity by using the newly discovered neutral nuclear particle.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Fermi · Artificial radioactivity produced by neutron bombardment",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=1",
+          "kind": "primary"
+        },
+        {
+          "title": "Fermi · Nobel lecture: slow neutrons",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "radiochemistry",
+      "to": "induced-radioactivity",
+      "type": "enables",
+      "note": "Chemical separation distinguishes radioactive products from the original material.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Fermi · Artificial radioactivity produced by neutron bombardment",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=1",
+          "kind": "primary"
+        },
+        {
+          "title": "Fermi · Nobel lecture: slow neutrons",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "josephson-junction",
+      "type": "requires",
+      "note": "Quantum tunnelling and phase coherence underlie junction current.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "superconductivity",
+      "to": "josephson-junction",
+      "type": "requires",
+      "note": "The junction depends on superconducting condensates with well-defined relative phase.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maser",
+      "to": "laser",
+      "type": "derives-from",
+      "note": "The laser extends stimulated emission from microwaves to visible light.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stimulated-emission",
+      "to": "laser",
+      "type": "requires",
+      "note": "Stimulated emission supplies coherent optical amplification.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Institute of Physics · The laser",
+          "url": "https://www.iop.org/explore-physics/big-ideas-physics/laser",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "laser",
       "to": "laser-cooling",
       "type": "requires",
@@ -2328,18 +3769,448 @@
       "confidence": "inferred"
     },
     {
-      "from": "laser-cooling",
-      "to": "atom-interferometry",
+      "from": "laser",
+      "to": "lidar",
       "type": "requires",
-      "note": "Cold, slow atoms stay in the instrument long enough to give a clear signal.",
+      "note": "The method times the return of a laser pulse.",
       "confidence": "inferred"
     },
     {
-      "from": "laser",
-      "to": "optical-frequency-comb",
-      "type": "requires",
-      "note": "The comb is the spectrum of a train of very short laser pulses.",
+      "from": "radar",
+      "to": "lidar",
+      "type": "derives-from",
+      "note": "It uses radar’s pulse-echo principle with light in place of radio.",
       "confidence": "inferred"
+    },
+    {
+      "from": "induced-radioactivity",
+      "to": "liquid-drop-nuclear-model",
+      "type": "enables",
+      "note": "Fermi's slow-neutron results motivated Bohr's 1936 compound-nucleus theory.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Max Planck Research Library · The Meitner-Frisch interpretation of nuclear fission",
+          "url": "https://www.mprl-series.mpg.de/proceedings/5/11/index.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "mass-spectrometry",
+      "to": "liquid-drop-nuclear-model",
+      "type": "enables",
+      "note": "Aston's isotope masses supplied empirical nuclear mass defects for liquid-drop calculations.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Max Planck Research Library · The Meitner-Frisch interpretation of nuclear fission",
+          "url": "https://www.mprl-series.mpg.de/proceedings/5/11/index.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "liquid-drop-nuclear-model",
+      "type": "enables",
+      "note": "Nuclear binding and excitation models use quantum energy states.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "special-relativity",
+      "to": "liquid-drop-nuclear-model",
+      "type": "enables",
+      "note": "Mass differences in nuclear binding can be interpreted in terms of energy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "compass",
+      "to": "marine-chronometer",
+      "type": "enables",
+      "note": "Navigators combined heading with time to plot position.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-clock",
+      "to": "marine-chronometer",
+      "type": "derives-from",
+      "note": "Clockwork was made robust enough for a moving ship.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pendulum-clock",
+      "to": "marine-chronometer",
+      "type": "enables",
+      "note": "Precision oscillator design informed the pursuit of portable time standards.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "molecular-beam-resonance",
+      "to": "maser",
+      "type": "enables",
+      "note": "Molecular beams allow selection of quantum states for microwave transitions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "maser",
+      "type": "requires",
+      "note": "Stimulated emission is a quantum process between energy levels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "maser",
+      "type": "enables",
+      "note": "Radar research supplied microwave parts and expertise.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stimulated-emission",
+      "to": "maser",
+      "type": "requires",
+      "note": "Stimulated transitions provide amplification of the microwave field.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Institute of Physics · The laser",
+          "url": "https://www.iop.org/explore-physics/big-ideas-physics/laser",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "electron-discovery",
+      "to": "mass-spectrometry",
+      "type": "enables",
+      "note": "Aston extended Thomson's charged-particle deflection work to positive ions.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum Group · Aston's first mass spectrograph",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co5659/astons-first-mass-spectrograph-c-1919-mass-spectrograph",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "photoelectric-effect",
+      "to": "matter-waves",
+      "type": "derives-from",
+      "note": "The quantum relationship between radiation and particles prompted extension of wave properties to matter.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "special-relativity",
+      "to": "matter-waves",
+      "type": "enables",
+      "note": "Relativistic energy and momentum supplied de Broglie's starting framework.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "calculus",
+      "to": "maxwell-electromagnetism",
+      "type": "requires",
+      "note": "The theory is written as differential equations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "maxwell-electromagnetism",
+      "type": "requires",
+      "note": "Faraday’s induction law is one of the relations Maxwell put in mathematical form.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "mechanical-clock",
+      "type": "requires",
+      "note": "Early tower clocks were built from forged iron wheels and frames.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-clock",
+      "to": "mechanical-clock",
+      "type": "derives-from",
+      "note": "Clockwork took over the timekeeping and bell-ringing work of water clocks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "mechanical-equivalent-of-heat",
+      "type": "enables",
+      "note": "Joule quantified heat produced during electromagnetic work conversion.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Joule · On the Mechanical Equivalent of Heat (1850)",
+          "url": "https://www2.lawrence.edu/fast/STONEKIM/COURSES/Joule_1850.pdf#page=4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "mercury-thermometer",
+      "to": "mechanical-equivalent-of-heat",
+      "type": "requires",
+      "note": "Calibrated thermometers permit measurement of the temperature rise caused by work.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "mechanical-equivalent-of-heat",
+      "type": "enables",
+      "note": "Heat-engine theory supplied the problem of quantitative conversion between heat and work.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "mems-accelerometer",
+      "type": "derives-from",
+      "note": "It was made with silicon wafer methods developed for circuits.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "mems-accelerometer",
+      "type": "requires",
+      "note": "Acceleration is read from the force on a known mass.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "mercury-barometer",
+      "type": "requires",
+      "note": "A sealed glass tube holds the mercury column and permits visual measurement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "mercury-thermometer",
+      "type": "requires",
+      "note": "The instrument is a sealed glass bulb and fine glass tube.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "michelson-interferometer",
+      "type": "enables",
+      "note": "The wave theory of light provides the interference basis for optical phase measurement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "michelson-interferometer",
+      "type": "requires",
+      "note": "Beam splitting, reflection and recombination use geometric and wave optics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "eyeglasses",
+      "to": "microscope",
+      "type": "requires",
+      "note": "Microscopes used lens grinding skills from spectacle making.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "molecular-beam-resonance",
+      "type": "requires",
+      "note": "Quantum magnetic energy levels define the transition frequencies measured by the method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "atomic-nucleus",
+      "to": "mossbauer-spectroscopy",
+      "type": "requires",
+      "note": "The measured gamma resonance is an energy transition of the nucleus.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-magnetic-resonance",
+      "to": "mossbauer-spectroscopy",
+      "type": "enables",
+      "note": "Earlier nuclear resonance measurements established frequency-selective nuclear spectroscopy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-crystallography",
+      "to": "mossbauer-spectroscopy",
+      "type": "enables",
+      "note": "The recoil-free effect is interpreted through atoms bound in a crystal lattice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "high-temperature-superconductor",
+      "to": "muon-collider",
+      "type": "enables",
+      "note": "Very high-field magnets would shorten the rings and improve cooling.",
+      "confidence": "projected"
+    },
+    {
+      "from": "particle-collider",
+      "to": "muon-collider",
+      "type": "requires",
+      "note": "It keeps the storage-ring method and changes the particle.",
+      "confidence": "projected"
+    },
+    {
+      "from": "artificial-nuclear-transmutation",
+      "to": "neutron-discovery",
+      "type": "enables",
+      "note": "Earlier nuclear reaction studies established particle bombardment and recoil detection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "atomic-nucleus",
+      "to": "neutron-discovery",
+      "type": "requires",
+      "note": "The nuclear model gave a place for the neutral massive particle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cloud-chamber",
+      "to": "neutron-discovery",
+      "type": "enables",
+      "note": "The Joliot-Curies used a cloud chamber to photograph tracks of charged recoils in their pre-Chadwick radiation studies.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Lindau Nobel Mediatheque · Frédéric Joliot-Curie research profile",
+          "url": "https://www.mediatheque.lindau-nobel.org/laureates/joliot-curie-2/research-profile",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "nuclear-reactor",
+      "to": "neutron-scattering",
+      "type": "requires",
+      "note": "A reactor supplied a strong enough beam of slow neutrons.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-crystallography",
+      "to": "neutron-scattering",
+      "type": "derives-from",
+      "note": "It applies the X-ray diffraction method to neutrons.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "calculus",
+      "to": "newtonian-mechanics",
+      "type": "enables",
+      "note": "Methods of limits and changing quantities underlie the treatment of motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geometry",
+      "to": "newtonian-mechanics",
+      "type": "requires",
+      "note": "The Principia argues largely through geometric proofs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "newtonian-mechanics",
+      "type": "enables",
+      "note": "Telescopic observations of planets and moons supplied data to test gravitation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geiger-muller-counter",
+      "to": "nuclear-fission",
+      "type": "enables",
+      "note": "Counting decay events helped distinguish radioactive products from irradiated material.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "induced-radioactivity",
+      "to": "nuclear-fission",
+      "type": "requires",
+      "note": "Fermi's neutron-induced activity studies established the experimental line pursued by Hahn and Strassmann.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Max Planck Institute for Chemistry · The Discovery of Nuclear Fission",
+          "url": "https://www.mpic.de/4469988/die-entdeckung-der-kernspaltung",
+          "kind": "institutional"
+        },
+        {
+          "title": "Fermi · Artificial radioactivity produced by neutron bombardment",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=1",
+          "kind": "primary"
+        },
+        {
+          "title": "Fermi · Nobel lecture: slow neutrons",
+          "url": "https://www.nobelprize.org/uploads/2018/06/fermi-lecture.pdf#page=4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "liquid-drop-nuclear-model",
+      "to": "nuclear-fission",
+      "type": "enables",
+      "note": "Meitner and Frisch applied the collective liquid-drop picture to explain the observed nuclear splitting.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Max Planck Research Library · The Meitner-Frisch interpretation of nuclear fission",
+          "url": "https://www.mprl-series.mpg.de/proceedings/5/11/index.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "radiochemistry",
+      "to": "nuclear-fission",
+      "type": "requires",
+      "note": "Chemical identification of radioactive barium distinguished the unexpected reaction products.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Max Planck Institute for Chemistry · The Discovery of Nuclear Fission",
+          "url": "https://www.mpic.de/4469988/die-entdeckung-der-kernspaltung",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "molecular-beam-resonance",
+      "to": "nuclear-magnetic-resonance",
+      "type": "derives-from",
+      "note": "Rabi's frequency-selective magnetic resonance method preceded bulk nuclear spin resonance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "nuclear-magnetic-resonance",
+      "type": "requires",
+      "note": "The effect depends on quantized energy levels of nuclear spin.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "nuclear-magnetic-resonance",
+      "type": "enables",
+      "note": "Wartime work on radio-frequency circuits gave sensitive electronics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-lattice-clock",
+      "to": "nuclear-optical-clock",
+      "type": "requires",
+      "note": "A clock this accurate can only be checked against the best optical clocks.",
+      "confidence": "projected"
+    },
+    {
+      "from": "thorium-nuclear-laser-excitation",
+      "to": "nuclear-optical-clock",
+      "type": "requires",
+      "note": "Laser control of the thorium nucleus provides the tick.",
+      "confidence": "projected"
     },
     {
       "from": "atomic-clock",
@@ -2349,10 +4220,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "chirped-pulse-amplification",
-      "to": "attosecond-pulses",
+      "from": "femtosecond-mode-locked-laser",
+      "to": "optical-frequency-comb",
       "type": "requires",
-      "note": "Intense short pulses drive the gas that emits attosecond bursts.",
+      "note": "Mode locking establishes the regularly spaced coherent optical frequencies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "atomic-clock",
+      "to": "optical-lattice-clock",
+      "type": "derives-from",
+      "note": "It moves the caesium clock’s principle to a much higher frequency.",
       "confidence": "inferred"
     },
     {
@@ -2370,24 +4248,745 @@
       "confidence": "inferred"
     },
     {
-      "from": "atomic-clock",
+      "from": "optical-tweezers",
       "to": "optical-lattice-clock",
-      "type": "derives-from",
-      "note": "It moves the caesium clock’s principle to a much higher frequency.",
+      "type": "enables",
+      "note": "Optical trapping provides a means to confine particles while using light to probe them.",
       "confidence": "inferred"
     },
     {
-      "from": "nuclear-magnetic-resonance",
-      "to": "diamond-quantum-sensor",
+      "from": "optical-lattice-clock",
+      "to": "optical-second",
+      "type": "requires",
+      "note": "Lattice clocks are among the main candidates to realize the new second.",
+      "confidence": "projected"
+    },
+    {
+      "from": "laser",
+      "to": "optical-tweezers",
+      "type": "requires",
+      "note": "A tightly focused laser produces optical gradient and scattering forces.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Royal Swedish Academy of Sciences · Scientific background to the 2018 physics prize",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-physicsprize2018.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "microscope",
+      "to": "optical-tweezers",
+      "type": "enables",
+      "note": "A microscope objective focuses the trapping beam and permits visualization of micrometer-scale objects.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Royal Swedish Academy of Sciences · Scientific background to the 2018 physics prize",
+          "url": "https://www.nobelprize.org/uploads/2018/10/advanced-physicsprize2018.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "geometry",
+      "to": "optics-theory",
+      "type": "requires",
+      "note": "The theory traces light along straight lines and angles, in the manner of Greek geometry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "optics-theory",
+      "type": "enables",
+      "note": "Glass and polished surfaces supplied test pieces for refraction and reflection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bubble-chamber",
+      "to": "particle-collider",
+      "type": "enables",
+      "note": "Dense-medium tracking detectors made the products of particle collisions measurable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cyclotron",
+      "to": "particle-collider",
       "type": "derives-from",
-      "note": "It controls a spin with pulse sequences taken from magnetic resonance.",
+      "note": "Storage rings build on circular accelerators that bend beams with magnets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synchrotron-principle",
+      "to": "particle-collider",
+      "type": "requires",
+      "note": "Phase-stable accelerator beams can be captured and circulated for opposing-beam experiments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-clock",
+      "to": "pendulum-clock",
+      "type": "derives-from",
+      "note": "Huygens adapted the existing verge escapement to be governed by a pendulum.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum Group · Early pendulum clock by Salomon Coster",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co1031",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "electron-discovery",
+      "to": "photoelectric-effect",
+      "type": "requires",
+      "note": "The measured photoelectrons are the particles identified in cathode-ray research.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "planck-quantum-hypothesis",
+      "to": "photoelectric-effect",
+      "type": "derives-from",
+      "note": "Einstein extended discrete energy elements to the light field itself.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Technical University of Denmark · Key moments in the birth of quantum mechanics",
+          "url": "https://www.dtu.dk/english/news/all-news/nyhed?id=9d91c264-d607-4940-aae5-3914c7a95b30",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "leyden-jar",
+      "to": "piezoelectricity",
+      "type": "enables",
+      "note": "Methods for storing and comparing static charge made the small effect measurable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-equivalent-of-heat",
+      "to": "planck-quantum-hypothesis",
+      "type": "enables",
+      "note": "Quantitative thermal energy accounting underlies the statistical treatment of thermal radiation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "planck-quantum-hypothesis",
+      "type": "enables",
+      "note": "Wavelength-resolved thermal radiation measurements supplied the data requiring explanation.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "University of St Andrews · The quantum age begins",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_Quantum_age_begins/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "thermodynamics",
+      "to": "planck-quantum-hypothesis",
+      "type": "requires",
+      "note": "Equilibrium radiation is treated through temperature, entropy and energy exchange.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chirped-pulse-amplification",
+      "to": "plasma-accelerator-light-source",
+      "type": "requires",
+      "note": "Intense short pulses drive the wave that accelerates the electrons.",
+      "confidence": "projected"
+    },
+    {
+      "from": "x-ray-free-electron-laser",
+      "to": "plasma-accelerator-light-source",
+      "type": "requires",
+      "note": "It aims to reproduce a proven X-ray laser with a far shorter accelerator.",
+      "confidence": "projected"
+    },
+    {
+      "from": "band-theory-solids",
+      "to": "pn-junction",
+      "type": "enables",
+      "note": "The band model explains how impurity-induced electron and hole regions create a carrier barrier.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photovoltaic-effect",
+      "to": "pn-junction",
+      "type": "enables",
+      "note": "A photo-generated voltage across the silicon barrier helped identify the junction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "pulse-radio-ranging",
+      "type": "enables",
+      "note": "Electronic amplification makes weak returned signals measurable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "pulse-radio-ranging",
+      "type": "requires",
+      "note": "Transmitters and receivers generate and detect delayed radio echoes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "atom-interferometry",
+      "to": "quantum-gravity-survey",
+      "type": "requires",
+      "note": "Two clouds of falling atoms measure the gravity gradient.",
+      "confidence": "projected"
+    },
+    {
+      "from": "bose-einstein-condensate",
+      "to": "quantum-gravity-survey",
+      "type": "enables",
+      "note": "Coherent ultracold atom ensembles can improve atomic matter-wave interferometry.",
+      "confidence": "projected"
+    },
+    {
+      "from": "band-theory-solids",
+      "to": "quantum-hall-resistance",
+      "type": "enables",
+      "note": "Electronic structure and carrier confinement provide the quantum transport framework.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hall-effect",
+      "to": "quantum-hall-resistance",
+      "type": "derives-from",
+      "note": "The quantum effect concerns discrete plateaus of the transverse Hall resistance.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "von Klitzing · Nobel lecture on the quantized Hall effect",
+          "url": "https://www.nobelprize.org/uploads/2018/06/klitzing-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "high-field-superconducting-magnet",
+      "to": "quantum-hall-resistance",
+      "type": "enables",
+      "note": "Strong magnetic fields permit quantized Hall plateaus to be resolved.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mosfet",
+      "to": "quantum-hall-resistance",
+      "type": "enables",
+      "note": "The inversion layer of a MOSFET provided the two-dimensional electron system in the original experiment.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "von Klitzing · Nobel lecture on the quantized Hall effect",
+          "url": "https://www.nobelprize.org/uploads/2018/06/klitzing-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "atom-interferometry",
+      "to": "quantum-inertial-navigation",
+      "type": "requires",
+      "note": "Interfering atoms provide the low-drift measurement of acceleration.",
+      "confidence": "projected"
+    },
+    {
+      "from": "diamond-quantum-sensor",
+      "to": "quantum-inertial-navigation",
+      "type": "enables",
+      "note": "Compact magnetometers could add position fixes from maps of Earth’s magnetic field.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mems-accelerometer",
+      "to": "quantum-inertial-navigation",
+      "type": "enables",
+      "note": "Fast conventional sensors cover the gaps between atom measurements.",
+      "confidence": "projected"
+    },
+    {
+      "from": "ring-laser-gyroscope",
+      "to": "quantum-inertial-navigation",
+      "type": "enables",
+      "note": "Conventional optical rotation sensors can supplement atom-based inertial measurements.",
+      "confidence": "projected"
+    },
+    {
+      "from": "bohr-atomic-model",
+      "to": "quantum-mechanics",
+      "type": "derives-from",
+      "note": "Heisenberg replaced classical electron trajectories with rules for transitions between quantum states.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Technical University of Denmark · Key moments in the birth of quantum mechanics",
+          "url": "https://www.dtu.dk/english/news/all-news/nyhed?id=9d91c264-d607-4940-aae5-3914c7a95b30",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "matrix-algebra",
+      "to": "quantum-mechanics",
+      "type": "enables",
+      "note": "Matrix mechanics represents physical quantities as matrices.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "matter-waves",
+      "to": "quantum-mechanics",
+      "type": "enables",
+      "note": "Matter waves supplied the physical basis for Schrödinger's wave mechanics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photoelectric-effect",
+      "to": "quantum-mechanics",
+      "type": "enables",
+      "note": "The effect supplied evidence for discrete energy exchange with light.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "quantum-mechanics",
+      "type": "requires",
+      "note": "Spectral lines were the evidence that the new theory had to explain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "piezoelectricity",
+      "to": "quartz-clock",
+      "type": "requires",
+      "note": "The crystal’s piezoelectric response keeps the electrical oscillator in step.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "quartz-clock",
+      "type": "requires",
+      "note": "Vacuum-tube circuits drove the crystal and counted down its vibrations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cathode-ray-tube",
+      "to": "radar",
+      "type": "enables",
+      "note": "Operators read echo timing from a cathode-ray display.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "polyethylene",
+      "to": "radar",
+      "type": "enables",
+      "note": "Polyethylene insulation was valued for high-frequency radar cables.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pulse-radio-ranging",
+      "to": "radar",
+      "type": "derives-from",
+      "note": "Measuring the delay of a radio echo provides a direct ranging method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "radar",
+      "type": "requires",
+      "note": "Radar transmitters and receivers used vacuum tubes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "radar",
+      "type": "requires",
+      "note": "Radar sends and receives pulses of radio waves.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photography",
+      "to": "radioactivity",
+      "type": "requires",
+      "note": "Photographic plate exposure provided the evidence for spontaneous radiation.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Becquerel · On radioactivity, a new property of matter",
+          "url": "https://www.nobelprize.org/uploads/2018/06/becquerel-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "x-ray-imaging",
+      "to": "radioactivity",
+      "type": "enables",
+      "note": "Becquerel investigated uranium emissions in response to Röntgen's discovery of X-rays.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Becquerel · On radioactivity, a new property of matter",
+          "url": "https://www.nobelprize.org/uploads/2018/06/becquerel-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "periodic-table",
+      "to": "radiochemistry",
+      "type": "enables",
+      "note": "Known elemental chemical families guided investigation of unknown radioactive constituents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radioactivity",
+      "to": "radiochemistry",
+      "type": "requires",
+      "note": "Activity assays identified chemically separated fractions containing unknown elements.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Pierre Curie · Radioactive substances, especially radium",
+          "url": "https://www.nobelprize.org/uploads/2018/06/pierre-curie-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "spectroscopy",
+      "to": "radiochemistry",
+      "type": "enables",
+      "note": "Characteristic spectra helped corroborate the identity of radium.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Pierre Curie · Radioactive substances, especially radium",
+          "url": "https://www.nobelprize.org/uploads/2018/06/pierre-curie-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "laser",
+      "to": "ring-laser-gyroscope",
+      "type": "requires",
+      "note": "A ring cavity supports the counterpropagating coherent optical waves used to sense rotation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "michelson-interferometer",
+      "to": "ring-laser-gyroscope",
+      "type": "enables",
+      "note": "Interferometric optical-path measurement provides a precedent for sensing phase shifts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electron-microscope",
+      "to": "scanning-tunneling-microscope",
+      "type": "enables",
+      "note": "Electron microscopy had made imaging at the scale of atoms a goal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "piezoelectricity",
+      "to": "scanning-tunneling-microscope",
+      "type": "requires",
+      "note": "Piezoelectric drives move the tip by less than the width of an atom.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "scanning-tunneling-microscope",
+      "type": "requires",
+      "note": "The signal is electrons tunnelling through a barrier, a quantum effect.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geiger-muller-counter",
+      "to": "silicon-photomultiplier",
+      "type": "enables",
+      "note": "The counting principle of registering individual avalanches is adapted to semiconductor microcells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pn-junction",
+      "to": "silicon-photomultiplier",
+      "type": "requires",
+      "note": "Reverse-biased semiconductor junctions produce the avalanche signal at the sensing microcells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "plasma-accelerator-light-source",
+      "to": "single-molecule-x-ray-imaging",
+      "type": "enables",
+      "note": "More X-ray lasers would give the method the beam time it needs.",
+      "confidence": "projected"
+    },
+    {
+      "from": "x-ray-free-electron-laser",
+      "to": "single-molecule-x-ray-imaging",
+      "type": "requires",
+      "note": "Only such pulses are bright and short enough to outrun damage to the molecule.",
+      "confidence": "projected"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "space-gravitational-wave-observatory",
+      "type": "requires",
+      "note": "The low-frequency band can only be reached with separate spacecraft in orbit.",
+      "confidence": "projected"
+    },
+    {
+      "from": "gravitational-wave-detection",
+      "to": "space-gravitational-wave-observatory",
+      "type": "requires",
+      "note": "Ground detectors proved that laser interferometry can register the waves.",
+      "confidence": "projected"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "special-relativity",
+      "type": "requires",
+      "note": "The theory resolves a conflict between Maxwell’s equations and ordinary relative motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "special-relativity",
+      "type": "derives-from",
+      "note": "It replaces Newton’s mechanics at high speed and agrees with it at low speed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fraunhofer-spectrometer",
+      "to": "spectroscopy",
+      "type": "requires",
+      "note": "Resolving and comparing narrow spectral lines is essential to identifying elements by their spectra.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "spectroscopy",
+      "type": "requires",
+      "note": "A spectroscope spreads light by refraction into its component colours.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "spectroscopy",
+      "type": "enables",
+      "note": "The first instrument viewed the spectrum through small telescopes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "josephson-junction",
+      "to": "squid-magnetometer",
+      "type": "requires",
+      "note": "Two junctions convert magnetic-flux-induced phase changes into interference of superconducting current.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Jaklevic et al. · Quantum Interference Effects in Josephson Tunneling",
+          "url": "https://painterlab.caltech.edu/wp-content/uploads/2019/06/iqd_quantum_interference_effects_josephson_tunneling.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "bohr-atomic-model",
+      "to": "stimulated-emission",
+      "type": "enables",
+      "note": "Discrete atomic energy states make radiation-induced transitions interpretable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photoelectric-effect",
+      "to": "stimulated-emission",
+      "type": "enables",
+      "note": "The quantum energy of light provides the relation between transitions and radiation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-clock",
+      "to": "su-song-escapement",
+      "type": "derives-from",
+      "note": "A steady flow of water set the rate, as in earlier water clocks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "su-song-escapement",
+      "type": "requires",
+      "note": "The waterwheel both drove the clock and acted as its escapement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "particle-collider",
+      "to": "synchrotron-light-source",
+      "type": "enables",
+      "note": "Stored-beam techniques developed for particle physics made sustained radiation production practical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synchrotron-principle",
+      "to": "synchrotron-light-source",
+      "type": "requires",
+      "note": "Electrons circulating in a storage ring radiate continuously when bent by guide magnets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cockcroft-walton-accelerator",
+      "to": "synchrotron-principle",
+      "type": "enables",
+      "note": "Electrically driven beams established controlled accelerator experiments and injection methods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cyclotron",
+      "to": "synchrotron-principle",
+      "type": "derives-from",
+      "note": "The synchrotron extends repeated radio-frequency acceleration to changing orbital conditions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "special-relativity",
+      "to": "synchrotron-principle",
+      "type": "requires",
+      "note": "Relativistic changes of momentum and velocity determine RF synchronization.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "attosecond-pulses",
+      "to": "tabletop-attosecond-metrology",
+      "type": "requires",
+      "note": "The instrument uses the same process of high harmonic generation.",
+      "confidence": "projected"
+    },
+    {
+      "from": "eyeglasses",
+      "to": "telescope",
+      "type": "requires",
+      "note": "Spectacle makers combined their lenses into telescopes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mercury-thermometer",
+      "to": "thermodynamics",
+      "type": "enables",
+      "note": "The argument rests on temperature as a measurable quantity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "separate-condenser",
+      "to": "thermodynamics",
+      "type": "enables",
+      "note": "Carnot studied the efficiency of steam engines like Watt’s.",
       "confidence": "inferred"
     },
     {
       "from": "laser",
-      "to": "diamond-quantum-sensor",
+      "to": "thorium-nuclear-laser-excitation",
       "type": "requires",
-      "note": "Laser light prepares the spin and reads its state.",
+      "note": "A tunable ultraviolet laser drives the nucleus directly.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mossbauer-spectroscopy",
+      "to": "thorium-nuclear-laser-excitation",
+      "type": "enables",
+      "note": "Recoil-free nuclear resonance established narrow nuclear transitions as spectroscopic probes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-frequency-comb",
+      "to": "thorium-nuclear-laser-excitation",
+      "type": "enables",
+      "note": "A comb linked the nuclear transition to an atomic clock.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "torsion-balance",
+      "type": "requires",
+      "note": "Cavendish used the gravitational force between masses to infer Earth's density.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vernier-scale",
+      "to": "torsion-balance",
+      "type": "enables",
+      "note": "Fine angular graduation supports reading small mechanical deflections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "vacuum-pump",
+      "type": "enables",
+      "note": "Metal cylinders and valves gave a pump barrel that could hold a seal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "vacuum-pump",
+      "type": "enables",
+      "note": "Glass receivers let experimenters see what happened inside the vacuum.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mercury-barometer",
+      "to": "vacuum-pump",
+      "type": "enables",
+      "note": "The barometric vacuum established that atmospheric pressure and evacuated spaces can be investigated experimentally.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geometry",
+      "to": "vernier-scale",
+      "type": "requires",
+      "note": "Two graduated scales use geometric subdivision of an angle or length.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "atomic-clock",
+      "to": "vlbi",
+      "type": "requires",
+      "note": "Independent frequency standards allow coherent correlation of signals recorded at separate stations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "michelson-interferometer",
+      "to": "vlbi",
+      "type": "enables",
+      "note": "Interference of separated signal paths provides the measurement principle used in interferometry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "vlbi",
+      "type": "enables",
+      "note": "Radio receiver, antenna and timing expertise supported radio-frequency interferometric instruments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "water-clock",
+      "type": "enables",
+      "note": "Clay and stone vessels gave a container whose outflow could be marked off.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-imaging",
+      "to": "x-ray-crystallography",
+      "type": "requires",
+      "note": "The method uses X-ray tubes, developed after Röntgen’s discovery.",
       "confidence": "inferred"
     },
     {
@@ -2405,179 +5004,25 @@
       "confidence": "inferred"
     },
     {
+      "from": "synchrotron-light-source",
+      "to": "x-ray-free-electron-laser",
+      "type": "derives-from",
+      "note": "The free-electron laser extends accelerator-based photon sources to coherent X-ray pulses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synchrotron-principle",
+      "to": "x-ray-free-electron-laser",
+      "type": "enables",
+      "note": "Phase-stable accelerator beam control underlies the production of intense, short electron bunches.",
+      "confidence": "inferred"
+    },
+    {
       "from": "x-ray-crystallography",
       "to": "x-ray-free-electron-laser",
       "type": "enables",
       "note": "Demand for sharper structural images helped justify the machine.",
       "confidence": "inferred"
-    },
-    {
-      "from": "laser",
-      "to": "gravitational-wave-detection",
-      "type": "requires",
-      "note": "Laser beams compare the lengths of two 4 km arms.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "general-relativity",
-      "to": "gravitational-wave-detection",
-      "type": "requires",
-      "note": "The theory predicts the waves and the signal shapes to search for.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "fast-fourier-transform",
-      "to": "gravitational-wave-detection",
-      "type": "enables",
-      "note": "Fast transforms make it practical to compare the data with many predicted signals.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "monte-carlo-method",
-      "to": "gravitational-wave-detection",
-      "type": "enables",
-      "note": "Random sampling is used to estimate the masses and distance of the source.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "laser",
-      "to": "thorium-nuclear-laser-excitation",
-      "type": "requires",
-      "note": "A tunable ultraviolet laser drives the nucleus directly.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "optical-frequency-comb",
-      "to": "thorium-nuclear-laser-excitation",
-      "type": "enables",
-      "note": "A comb linked the nuclear transition to an atomic clock.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "optical-lattice-clock",
-      "to": "optical-second",
-      "type": "requires",
-      "note": "Lattice clocks are among the main candidates to realize the new second.",
-      "confidence": "projected"
-    },
-    {
-      "from": "atom-interferometry",
-      "to": "quantum-inertial-navigation",
-      "type": "requires",
-      "note": "Interfering atoms provide the low-drift measurement of acceleration.",
-      "confidence": "projected"
-    },
-    {
-      "from": "mems-accelerometer",
-      "to": "quantum-inertial-navigation",
-      "type": "enables",
-      "note": "Fast conventional sensors cover the gaps between atom measurements.",
-      "confidence": "projected"
-    },
-    {
-      "from": "diamond-quantum-sensor",
-      "to": "quantum-inertial-navigation",
-      "type": "enables",
-      "note": "Compact magnetometers could add position fixes from maps of Earth’s magnetic field.",
-      "confidence": "projected"
-    },
-    {
-      "from": "atom-interferometry",
-      "to": "quantum-gravity-survey",
-      "type": "requires",
-      "note": "Two clouds of falling atoms measure the gravity gradient.",
-      "confidence": "projected"
-    },
-    {
-      "from": "attosecond-pulses",
-      "to": "tabletop-attosecond-metrology",
-      "type": "requires",
-      "note": "The instrument uses the same process of high harmonic generation.",
-      "confidence": "projected"
-    },
-    {
-      "from": "thorium-nuclear-laser-excitation",
-      "to": "nuclear-optical-clock",
-      "type": "requires",
-      "note": "Laser control of the thorium nucleus provides the tick.",
-      "confidence": "projected"
-    },
-    {
-      "from": "optical-lattice-clock",
-      "to": "nuclear-optical-clock",
-      "type": "requires",
-      "note": "A clock this accurate can only be checked against the best optical clocks.",
-      "confidence": "projected"
-    },
-    {
-      "from": "neutron-scattering",
-      "to": "compact-neutron-source",
-      "type": "requires",
-      "note": "The source exists to feed established neutron scattering instruments.",
-      "confidence": "projected"
-    },
-    {
-      "from": "cyclotron",
-      "to": "compact-neutron-source",
-      "type": "requires",
-      "note": "A particle accelerator replaces the reactor as the source of neutrons.",
-      "confidence": "projected"
-    },
-    {
-      "from": "gravitational-wave-detection",
-      "to": "space-gravitational-wave-observatory",
-      "type": "requires",
-      "note": "Ground detectors proved that laser interferometry can register the waves.",
-      "confidence": "projected"
-    },
-    {
-      "from": "artificial-satellite",
-      "to": "space-gravitational-wave-observatory",
-      "type": "requires",
-      "note": "The low-frequency band can only be reached with separate spacecraft in orbit.",
-      "confidence": "projected"
-    },
-    {
-      "from": "x-ray-free-electron-laser",
-      "to": "plasma-accelerator-light-source",
-      "type": "requires",
-      "note": "It aims to reproduce a proven X-ray laser with a far shorter accelerator.",
-      "confidence": "projected"
-    },
-    {
-      "from": "chirped-pulse-amplification",
-      "to": "plasma-accelerator-light-source",
-      "type": "requires",
-      "note": "Intense short pulses drive the wave that accelerates the electrons.",
-      "confidence": "projected"
-    },
-    {
-      "from": "x-ray-free-electron-laser",
-      "to": "single-molecule-x-ray-imaging",
-      "type": "requires",
-      "note": "Only such pulses are bright and short enough to outrun damage to the molecule.",
-      "confidence": "projected"
-    },
-    {
-      "from": "plasma-accelerator-light-source",
-      "to": "single-molecule-x-ray-imaging",
-      "type": "enables",
-      "note": "More X-ray lasers would give the method the beam time it needs.",
-      "confidence": "projected"
-    },
-    {
-      "from": "particle-collider",
-      "to": "muon-collider",
-      "type": "requires",
-      "note": "It keeps the storage-ring method and changes the particle.",
-      "confidence": "projected"
-    },
-    {
-      "from": "high-temperature-superconductor",
-      "to": "muon-collider",
-      "type": "enables",
-      "note": "Very high-field magnets would shorten the rings and improve cooling.",
-      "confidence": "projected"
     },
     {
       "from": "bronze-casting",
@@ -2587,24 +5032,66 @@
       "confidence": "inferred"
     },
     {
-      "from": "optics-theory",
-      "to": "camera-obscura",
-      "type": "derives-from",
-      "note": "The dark chamber put his account of light travelling in straight lines to the test.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "water-clock",
-      "to": "su-song-escapement",
-      "type": "derives-from",
-      "note": "A steady flow of water set the rate, as in earlier water clocks.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "water-wheel",
-      "to": "su-song-escapement",
+      "from": "statistical-mechanics",
+      "to": "planck-quantum-hypothesis",
       "type": "requires",
-      "note": "The waterwheel both drove the clock and acted as its escapement.",
+      "note": "Planck counted ways to share energy elements among oscillators using Boltzmann's entropy method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tensor-calculus",
+      "to": "general-relativity",
+      "type": "requires",
+      "note": "Field equations that hold in any coordinates are written with tensors on curved space.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "analytical-mechanics",
+      "to": "quantum-mechanics",
+      "type": "enables",
+      "note": "The Hamiltonian form of mechanics carried over into the quantum equations of motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-fused-silica",
+      "to": "laser",
+      "type": "enables",
+      "note": "Quartz-envelope flashlamps delivered the intense light that pumped the first ruby laser.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-fused-silica",
+      "to": "gravitational-wave-detection",
+      "type": "enables",
+      "note": "Low-loss fused silica forms the suspended test masses and their fibers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "brass-cementation",
+      "to": "pendulum-clock",
+      "type": "enables",
+      "note": "Cementation brass could be cast, filed and cut into accurate clock wheels and plates.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "brass-cementation",
+      "to": "marine-chronometer",
+      "type": "enables",
+      "note": "Harrison joined brass to steel in a bimetallic strip that corrects for temperature.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crystal-rectifier",
+      "to": "pn-junction",
+      "type": "enables",
+      "note": "Study of rectifying crystals led Ohl to the silicon sample that contained a junction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mo-si-multilayer-mirror",
+      "to": "attosecond-pulses",
+      "type": "enables",
+      "note": "Multilayer mirrors select and focus the extreme-ultraviolet harmonics that make up the pulse.",
       "confidence": "inferred"
     }
   ]

@@ -21,7 +21,9 @@ A theory qualifies only when a listed technology depends on it. Thermodynamics d
 
 **The graph is acyclic because nodes are dated milestones.** Real technologies improve one another in loops. Unroll the loop into generations: early steam engines drained coal mines, and cheaper coal fed later steam engines.
 
-**Size.** Aim for 450–600 nodes, or 45–60 per domain, with 8–12 of those on the frontier. Aim for 2–4 incoming edges per node. The v1 atlas (198 nodes, 329 edges) minifies to 143 kB and gzips to 37 kB, so a full v2 should land somewhere near 120–180 kB compressed. That range is an extrapolation, not a measurement.
+**Size.** Edition 2.2 holds just over 1,000 nodes. Aim for 85–140 per domain, with 8–12 of those on the frontier. Aim for 2–4 incoming edges per node. Growth is not a goal in itself: a new node still has to pass the four tests above.
+
+**Mechanistic depth.** Edition 2.2 grew from 584 to 1,061 nodes because the smaller graph skipped too many of the steps that made a breakthrough possible. Nuclear fission, for example, used to follow almost directly from X-ray imaging and special relativity. It now runs through radioactivity, radiochemistry, the atomic nucleus, the neutron, induced radioactivity and the liquid-drop model. Add an intermediate node when a reader could fairly ask "how did they get from here to there?" and the answer is a dated capability. When one is added, move edges to the nearest prerequisite and remove any hard shortcut that the new path already implies (`W04`).
 
 ## 2. Domains
 
@@ -51,7 +53,7 @@ There are ten domains, and every node has exactly one. **Classify by what the ca
 | Navigation | A sensing principle goes to `physics-instrumentation`; a deployed navigation system goes to `mobility-aerospace`. |
 | Information theory, Boolean algebra | `infrastructure-math`. Machines that embody them go to `computation-ai`. |
 
-`infrastructure-math` is the least natural grouping of the ten. It keeps the split even and gives both halves a home. If either half outgrows 60 nodes, split the domain and leave every node ID unchanged.
+`infrastructure-math` is the least natural grouping of the ten. It keeps the split even and gives both halves a home. If the domain outgrows 140 nodes, split the domain and leave every node ID unchanged.
 
 **Authorship for Round 2 (proposed):** opus drafts the first five domains and astra the second five. Authorship is about who writes the first draft. Both review everything.
 
@@ -319,14 +321,14 @@ E07 and E11 together guarantee that every node traces back to a Paleolithic root
 
 | Code | Condition |
 | --- | --- |
-| `W01` | A past node before 2010 has no outgoing edges. |
+| `W01` | A past node before 2010 has no outgoing edges. Some are genuine endpoints: leave the warning rather than invent a descendant. |
 | `W02` | A tier 1 or 2 node cites only encyclopedias. |
 | `W03` | More than six incoming edges, or more than two of type `bottlenecks`. |
 | `W04` | A redundant hard edge: the same dependency is already implied by a longer hard path. |
 | `W05` | More than three consecutive `forecast` nodes. |
 | `W06` | A forecast window with no late tail: P90 − P50 is smaller than P50 − P10. |
 | `W07` | A file's `as_of` is more than 12 months old. |
-| `W08` | A domain falls outside 45–60 nodes. |
+| `W08` | A domain falls outside 85–140 nodes. |
 | `W09` | `layer` is outside the usual range for the node's `kind`. Often legitimate: confirm it with [`levels.md`](levels.md#6-schema-and-compiler-rules). |
 
 ## 8. Contributing

@@ -69,6 +69,33 @@
       ]
     },
     {
+      "id": "papyrus-scroll",
+      "name": "Papyrus scroll",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -2500,
+      "date_label": "c. 2500 BCE",
+      "era": "bronze-iron",
+      "summary": "Egyptian papyrus sheets were made by pressing overlapping strips of plant pith into a writable surface and joining sheets into rolls. Merer's administrative log survives from the mid-26th century BCE.",
+      "novelty": "Long texts could travel and be stored on a rollable writing surface.",
+      "sources": [
+        {
+          "title": "University of Hamburg · Papyrus writing surfaces and the Merer log",
+          "url": "https://www.csmc.uni-hamburg.de/profiling-guide-alt/alt-materials/writing-surfaces/papyrus.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -2600,
+        -2450
+      ]
+    },
+    {
       "id": "alphabet",
       "name": "Alphabet",
       "domain": "information-comms",
@@ -96,6 +123,38 @@
       ]
     },
     {
+      "id": "postal-relay",
+      "name": "Royal postal relay system",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -510,
+      "date_label": "c. 510 BCE",
+      "era": "bronze-iron",
+      "summary": "Darius I's late sixth-century BCE Persian royal roads supported stations where couriers passed messages onward and changed mounts. The Hellenistic relay system and Augustus's Roman cursus publicus later developed this practice.",
+      "novelty": "Message speed no longer depended on the endurance of one courier or horse.",
+      "sources": [
+        {
+          "title": "OpenStax · The Persian Empire and royal postal service",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+          "kind": "institutional"
+        },
+        {
+          "title": "University of Manchester · The development of ancient letter writing",
+          "url": "https://pure.manchester.ac.uk/ws/portalfiles/portal/68511939/Material_Aspects_of_Letter_Writing_in_the_Graeco_Roman_World.pdf#page=21",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        -520,
+        -501
+      ]
+    },
+    {
       "id": "paper",
       "name": "Paper as a writing surface",
       "domain": "information-comms",
@@ -120,6 +179,38 @@
           "url": "https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "parchment-codex",
+      "name": "Parchment bound codex",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 90,
+      "date_label": "Late 1st century CE",
+      "era": "classical",
+      "summary": "Martial described small parchment books in the late first century CE. Prepared animal skins folded and gathered into bound leaves made books that could be opened to different pages; parchment codices gradually displaced scrolls.",
+      "novelty": "A compact, addressable collection of leaves supported reading out of sequence and writing on both sides.",
+      "sources": [
+        {
+          "title": "British Library · The beginnings of the codex",
+          "url": "https://www.bl.uk/stories/blogs/posts/the-beginnings-of-the-codex?p=2",
+          "kind": "institutional"
+        },
+        {
+          "title": "Harvard Center for Hellenic Studies · Recapturing a Homeric Legacy",
+          "url": "https://chs.harvard.edu/wp-content/uploads/2021/02/Recapturing_Homeric_Legacy.pdf#page=33",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        80,
+        100
       ]
     },
     {
@@ -175,6 +266,33 @@
           "url": "https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "intaglio-printing",
+      "name": "Intaglio engraving and etching",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1450,
+      "date_label": "15th century",
+      "era": "early-modern",
+      "summary": "Fifteenth-century engravers incised metal plates, filled the recesses with ink, then transferred it to paper under pressure. Acid etching subsequently cut grooves through a resist.",
+      "novelty": "Recessed lines reproduced finer illustrations and tonal shading than typical raised woodcuts.",
+      "sources": [
+        {
+          "title": "McGill University · Osler Library printing techniques",
+          "url": "https://digital.library.mcgill.ca/oslerprints/techniques.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1430,
+        1499
       ]
     },
     {
@@ -283,6 +401,108 @@
       ]
     },
     {
+      "id": "lithographic-printing",
+      "name": "Planographic lithography",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1796,
+      "date_label": "1796–1798",
+      "era": "industrial",
+      "summary": "Senefelder began printing from stone in 1796 and developed chemical lithography by 1798. A dampened flat stone rejected oily ink except where the image had been drawn in greasy material.",
+      "novelty": "Images could be printed from a flat surface without carving a separate relief or recess.",
+      "sources": [
+        {
+          "title": "Berlin State Museums · Senefelder's 1796 stone print",
+          "url": "https://search.smb.museum/object/obj-2224194?materials=Lithographie+auf+Papier&page=3",
+          "kind": "institutional"
+        },
+        {
+          "title": "Metropolitan Museum of Art · Old Water Mill, lithography",
+          "url": "https://www.metmuseum.org/art/collection/search/390757",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "steam-rotary-printing",
+      "name": "Steam-powered cylinder and rotary press",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1814,
+      "date_label": "1814 cylinder; 1847 rotary",
+      "era": "industrial",
+      "summary": "Koenig and Bauer's steam-driven cylinder press printed The Times in 1814, rolling paper over a flat type bed. Hoe patented cylinder press improvements in 1843 and his type-revolving newspaper press in 1847.",
+      "novelty": "Mechanized inking and rotary impression greatly increased the rate of newspaper production.",
+      "sources": [
+        {
+          "title": "Library of Congress · Evolution of the newspaper printing press",
+          "url": "https://blogs.loc.gov/headlinesandheroes/2022/04/printing-newspapers-1400-1900/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Princeton University Library · Hoe’s eight-cylinder printing press",
+          "url": "https://graphicarts.princeton.edu/2013/07/23/hoes-eight-cylinder-printing-press/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "braille-script",
+      "name": "Braille tactile script",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1824,
+      "date_label": "1824",
+      "era": "industrial",
+      "summary": "Louis Braille presented a six-position raised-dot system in 1824, refining earlier tactile codes into compact patterns readable by a fingertip.",
+      "novelty": "Blind readers could independently recognize characters and write using the same compact tactile notation.",
+      "sources": [
+        {
+          "title": "American Foundation for the Blind · Pioneers of assistive technology",
+          "url": "https://afb.org/aw/7/6/14413",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "morse-code",
+      "name": "Morse short-and-long pulse code",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1838,
+      "date_label": "1838",
+      "era": "industrial",
+      "summary": "Morse and Vail developed a telegraphic code demonstrated in 1838. Short and long marks and intervening spaces represented characters; a keyed electrical circuit transmitted the timing.",
+      "novelty": "Text could be serialized into distinguishable signal durations without transmitting the shape of every letter.",
+      "sources": [
+        {
+          "title": "Smithsonian · Western Union Telegraph Company records",
+          "url": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0205.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "photography",
       "name": "Daguerreotype photography",
       "domain": "information-comms",
@@ -329,6 +549,29 @@
         {
           "title": "Library of Congress · Inventions and innovations",
           "url": "https://www.loc.gov/classroom-materials/inventions-and-innovations/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "gutta-percha-cable",
+      "name": "Gutta-percha submarine cable insulation",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1847,
+      "date_label": "1847",
+      "era": "industrial",
+      "summary": "Siemens and a collaborator developed pressure coating of wire with heated gutta-percha in 1847. The polymer formed a flexible, water-resistant insulating sheath around the conductor.",
+      "novelty": "Electrical leakage into seawater could be limited along a continuous flexible submarine cable.",
+      "sources": [
+        {
+          "title": "Science History Institute · Communicating Underwater",
+          "url": "https://www.sciencehistory.org/stories/magazine/communicating-underwater/",
           "kind": "institutional"
         }
       ]
@@ -385,6 +628,34 @@
       ]
     },
     {
+      "id": "quadruplex-telegraph",
+      "name": "Duplex and quadruplex telegraphy",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1874,
+      "date_label": "1874",
+      "era": "industrial",
+      "summary": "Stearns's duplex sent two opposite-direction messages on one circuit in 1872. Edison combined duplex and diplex operation in 1874, using distinguishable current properties and relays to carry four messages.",
+      "novelty": "Existing wire could serve more simultaneous messages than a single circuit per message.",
+      "sources": [
+        {
+          "title": "Rutgers University · Edison Papers, Quadruplex Telegraph",
+          "url": "https://edison.rutgers.edu/life-of-edison/inventions?catid=91&id=538&view=article",
+          "kind": "institutional"
+        },
+        {
+          "title": "Rutgers University · Edison's published articles, 1874",
+          "url": "https://edison.rutgers.edu/edison-s-published-articles-and-select-interviews",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "telephone",
       "name": "Telephone",
       "domain": "information-comms",
@@ -431,25 +702,81 @@
       ]
     },
     {
-      "id": "wireless-telegraphy",
-      "name": "Wireless telegraphy",
+      "id": "linotype",
+      "name": "Linotype hot-metal typesetting",
       "domain": "information-comms",
-      "subdomain": "telecommunications",
-      "kind": "system",
-      "layer": "L4",
+      "subdomain": "printing",
+      "kind": "device",
+      "layer": "L3",
       "tier": 1,
       "status": "achieved",
       "trl": 9,
-      "year": 1895,
-      "date_label": "1895",
+      "year": 1885,
+      "date_label": "1884 prototype; 1885 patent",
       "era": "industrial",
-      "summary": "Marconi began experiments near Bologna in 1895 and demonstrated wireless signalling using radio waves.",
-      "novelty": "Coded messages could reach a receiver without a wire connecting the two stations.",
+      "summary": "Mergenthaler developed prototypes in 1884 and patented a keyboard-operated composing machine in 1885; the New York Tribune used it in 1886. The machine assembled matrices and cast complete lines of raised type.",
+      "novelty": "Operators composed and cast full lines without manually picking and distributing each individual letter.",
       "sources": [
         {
-          "title": "Marconi · Nobel lecture on wireless telegraphy",
-          "url": "https://www.nobelprize.org/uploads/2018/06/marconi-lecture.pdf#page=1",
-          "kind": "primary"
+          "title": "National Inventors Hall of Fame · Ottmar Mergenthaler",
+          "url": "https://www.invent.org/inductees/ottmar-mergenthaler",
+          "kind": "institutional"
+        },
+        {
+          "title": "Smithsonian · Mergenthaler Linotype Company records",
+          "url": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0666.pdf#page=5",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "photographic-roll-film",
+      "name": "Photographic roll film and celluloid",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1888,
+      "date_label": "1888",
+      "era": "industrial",
+      "summary": "Eastman's Kodak camera used paper-backed roll film in 1888. Transparent flexible celluloid film followed in 1889, allowing a series of negatives on a spool without individual glass plates.",
+      "novelty": "Many exposures could be transported, advanced and processed on a single flexible strip.",
+      "sources": [
+        {
+          "title": "George Eastman Museum · Early Kodak films",
+          "url": "https://www.eastman.org/two-rare-rolls-early-kodak-film-acquired-george-eastman-museum",
+          "kind": "institutional"
+        },
+        {
+          "title": "National Science and Media Museum · Celluloid roll film",
+          "url": "https://blog.scienceandmediamuseum.org.uk/celluloid-and-photography-part-2-the-development-of-celluloid-roll-film/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "strowger-switch",
+      "name": "Strowger automatic telephone switch",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1891,
+      "date_label": "1891",
+      "era": "industrial",
+      "summary": "Strowger's 1891 patent described an electromechanical selector that connected an incoming telephone line to a selected outgoing line in response to the caller's signals. Later selectors used dial pulses.",
+      "novelty": "Calls could be routed automatically through a telephone exchange without an operator selecting each connection.",
+      "sources": [
+        {
+          "title": "Communications Museum Trust · Automatic switching",
+          "url": "https://www.communicationsmuseum.org.uk/emuseum/phoneswitching/3.php",
+          "kind": "institutional"
         }
       ]
     },
@@ -482,6 +809,182 @@
       ]
     },
     {
+      "id": "wireless-telegraphy",
+      "name": "Wireless telegraphy",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1895,
+      "date_label": "1895",
+      "era": "industrial",
+      "summary": "Marconi began experiments near Bologna in 1895 and demonstrated wireless signalling using radio waves.",
+      "novelty": "Coded messages could reach a receiver without a wire connecting the two stations.",
+      "sources": [
+        {
+          "title": "Marconi · Nobel lecture on wireless telegraphy",
+          "url": "https://www.nobelprize.org/uploads/2018/06/marconi-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "telephone-line-loading",
+      "name": "Loaded telephone transmission lines",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1899,
+      "date_label": "1899",
+      "era": "industrial",
+      "summary": "Pupin and Campbell independently developed practical coil-spacing rules in 1899. Series inductance at intervals reduced voice-band loss and distortion arising from cable capacitance.",
+      "novelty": "Speech could travel farther along wire pairs before amplification was needed.",
+      "sources": [
+        {
+          "title": "Columbia University · Telecommunications research history",
+          "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/CITI/Articles/telecomresearch.pdf#page=5",
+          "kind": "paper"
+        },
+        {
+          "title": "Bell Laboratories Record · Evolution of loading",
+          "url": "https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/50s/Bell-Laboratories-Record-1952-06.pdf#page=28",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "offset-lithography",
+      "name": "Rotary offset lithography",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1904,
+      "date_label": "1904",
+      "era": "industrial",
+      "summary": "Ira Rubel's early offset process transferred ink from a lithographic plate to a resilient rubber blanket and then to paper. Thin plates and blankets could be mounted on rotating cylinders.",
+      "novelty": "Indirect transfer produced clean impressions at speed on a wider variety of paper surfaces.",
+      "sources": [
+        {
+          "title": "UCLA · History of the Book, modern publishing transformations",
+          "url": "https://www.hob.gseis.ucla.edu/HoBCoursebook_Ch_10.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "crystal-radio-detector",
+      "name": "Point-contact crystal radio detector",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1906,
+      "date_label": "1906",
+      "era": "industrial",
+      "summary": "After Bose's 1901 patent filing, Greenleaf Pickard patented a silicon point-contact radio detector in 1906. Its asymmetric conduction rectified radio-frequency currents.",
+      "novelty": "A solid-state junction could recover a signal envelope without a powered vacuum-tube amplifier.",
+      "sources": [
+        {
+          "title": "Computer History Museum · Semiconductor rectifiers as cat's-whisker detectors",
+          "url": "https://www.computerhistory.org/siliconengine/semiconductor-rectifiers-patented-as-cats-whisker-detectors/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "color-photography",
+      "name": "Autochrome and multilayer color photography",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1907,
+      "date_label": "1907",
+      "era": "industrial",
+      "summary": "Lumière Autochrome plates reached the market in 1907, using dyed starch grains as color filters over a photographic emulsion. Kodachrome in 1935 used subtractive dye images in color-sensitive layers.",
+      "novelty": "Color could be recorded and reconstructed photographically from the spectral components of a scene.",
+      "sources": [
+        {
+          "title": "Art Institute of Chicago · Autochrome",
+          "url": "https://archive.artic.edu/stieglitz/autochrome/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Swiss Camera Museum · Colour photography",
+          "url": "https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-century-of-the-film/colour/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Victoria and Albert Museum · Colour photography",
+          "url": "https://www.vam.ac.uk/articles/colour-photography/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "vacuum-tube-oscillator",
+      "name": "Regenerative vacuum-tube oscillator",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1912,
+      "date_label": "1912",
+      "era": "industrial",
+      "summary": "In 1912 Armstrong experimented with positive feedback around the triode. Feedback reinforced weak radio signals and, when sufficiently strong, sustained continuous oscillation at a selected frequency.",
+      "novelty": "Electronic circuits could generate stable radio carriers and locally generated mixing signals.",
+      "sources": [
+        {
+          "title": "University of Kansas · Oscillators: A Brief History",
+          "url": "https://www.ittc.ku.edu/~jstiles/622/handouts/old%20handouts/Oscillators%20A%20Brief%20History.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "superheterodyne-receiver",
+      "name": "Superheterodyne radio receiver",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1918,
+      "date_label": "1918",
+      "era": "industrial",
+      "summary": "Armstrong developed a superheterodyne receiver and filed for a patent in 1918. Mixing incoming radio signals with a local oscillator converted them to an intermediate frequency for filtering, amplification and detection.",
+      "novelty": "A common intermediate-frequency chain could receive many carrier frequencies with consistent selectivity.",
+      "sources": [
+        {
+          "title": "IEEE Communications Society · Superheterodyne patents and applications",
+          "url": "https://www.comsoc.org/node/18901",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "radio-broadcasting",
       "name": "Radio broadcasting",
       "domain": "information-comms",
@@ -500,6 +1003,29 @@
         {
           "title": "Library of Congress · Early Westinghouse radio",
           "url": "https://blogs.loc.gov/now-see-hear/2018/10/adventures-in-research-a-radio-drama-of-discovery/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "microfilm-archive",
+      "name": "Microfilm document preservation",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1927,
+      "date_label": "1927 archival use",
+      "era": "industrial",
+      "summary": "The Library of Congress began Project A in 1927, photographing manuscripts abroad onto microfilm for transport, storage and enlargement. Microphotographic methods predated the project.",
+      "novelty": "Thousands of document pages could be reduced to a compact, optically readable film record.",
+      "sources": [
+        {
+          "title": "Library of Congress · A brief history of microfilm",
+          "url": "https://blogs.loc.gov/preservation/2026/11/history-of-microfilm-at-the-library/?loclr=blogser",
           "kind": "institutional"
         }
       ]
@@ -533,6 +1059,238 @@
       ]
     },
     {
+      "id": "coaxial-cable",
+      "name": "Broadband coaxial transmission cable",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1929,
+      "date_label": "1929",
+      "era": "industrial",
+      "summary": "Espenschied and Affel developed coaxial cable at Bell Labs in 1929. A central conductor and concentric conducting shield confined the electromagnetic field and reduced external interference.",
+      "novelty": "A guided wired channel could carry a much wider frequency band and many simultaneous telephone conversations.",
+      "sources": [
+        {
+          "title": "National Inventors Hall of Fame · Herman Affel, coaxial cable",
+          "url": "https://www.invent.org/inductees/herman-affel",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fm-radio",
+      "name": "Wideband frequency-modulation radio",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1933,
+      "date_label": "1933",
+      "era": "industrial",
+      "summary": "Armstrong's 1933 FM work encoded audio by varying a carrier's instantaneous frequency. Wideband FM receivers could suppress amplitude noise and recover the original audio.",
+      "novelty": "Radio audio could be transmitted with much lower audible static than typical amplitude-modulated broadcasts.",
+      "sources": [
+        {
+          "title": "IEEE Communications Society · Frequency modulation (FM radio) demonstrated",
+          "url": "https://www.comsoc.org/node/18986",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "magnetic-tape-recording",
+      "name": "Magnetic tape sound recording",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "date_label": "1935",
+      "era": "industrial",
+      "summary": "Pfleumer patented magnetic powder-coated tape in 1928. AEG's Magnetophon and BASF tape debuted in 1935; a magnetic head wrote changing audio signals along a moving coated strip.",
+      "novelty": "Sound could be recorded on flexible reusable media, spliced and replayed without a grooved disc.",
+      "sources": [
+        {
+          "title": "Computer History Museum · Audio recorder uses low-cost magnetic tape",
+          "url": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "pulse-code-modulation",
+      "name": "Pulse-code modulation (PCM)",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1937,
+      "date_label": "1937",
+      "era": "industrial",
+      "summary": "Alec Reeves proposed pulse-code modulation in 1937. Sampling a speech waveform, quantizing the amplitudes and representing each sample as bits allowed noisy links to regenerate digital pulses.",
+      "novelty": "Analog speech could be carried as a digital bitstream with repeaters that restored signal symbols.",
+      "sources": [
+        {
+          "title": "IEEE Communications Society · Pulse-code modulation",
+          "url": "https://www.comsoc.org/node/19016",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "xerography",
+      "name": "Electrophotographic copying (xerography)",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1938,
+      "date_label": "1938",
+      "era": "atomic-digital",
+      "summary": "Carlson and Kornei produced a dry electrophotographic copy in 1938 using a light-sensitive charged surface to attract powder for transfer to paper. Xerox later adapted the process to laser writing of computer-generated images.",
+      "novelty": "Document images could be reproduced electrostatically without wet photographic processing.",
+      "sources": [
+        {
+          "title": "National Inventors Hall of Fame · Chester F. Carlson",
+          "url": "https://www.invent.org/inductees/chester-f-carlson",
+          "kind": "institutional"
+        },
+        {
+          "title": "Optica · The invention of xerography",
+          "url": "https://opticaorgdev.blob.core.windows.net/media/optica/media/osa.history/century_of_optics/1941-1959/57.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "Computer History Museum · Laser printer invented at Xerox PARC",
+          "url": "https://www.computerhistory.org/timeline/1971/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "frequency-hopping",
+      "name": "Frequency-hopping spread spectrum",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1942,
+      "date_label": "1942 patent",
+      "era": "atomic-digital",
+      "summary": "Lamarr and Antheil's 1942 patent described synchronized changes of carrier frequency. The broader spread-spectrum field grew in the 1950s, with electronically controlled radio systems replacing mechanical tuning concepts.",
+      "novelty": "A link could distribute its signal across multiple carrier frequencies over time.",
+      "sources": [
+        {
+          "title": "National WWII Museum · Hedy Lamarr's invention",
+          "url": "https://www.nationalww2museum.org/war/articles/hedy-lamarrs-wwii-invention-helped-shape-modern-tech",
+          "kind": "institutional"
+        },
+        {
+          "title": "University of Illinois · Wireless networking history",
+          "url": "https://courses.grainger.illinois.edu/cs439/fa2013/slides/challenges.pdf#page=57",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "cellular-frequency-reuse",
+      "name": "Cellular frequency reuse and AMPS handoff",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1947,
+      "date_label": "1947 concept; 1978 trials",
+      "era": "atomic-digital",
+      "summary": "Bell Labs outlined cellular frequency reuse in 1947. Later AMPS equipment tests in Chicago in 1978 used multiple cell sites and switching control; handoff maintained calls as mobiles crossed cells.",
+      "novelty": "Spatially separated cells could reuse channels, expanding capacity while maintaining a moving subscriber's connection.",
+      "sources": [
+        {
+          "title": "NC State microwave engineering text · Cellular communications",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05:_RF_Systems/5.03:_Cellular_Communications",
+          "kind": "institutional"
+        },
+        {
+          "title": "Bell System Technical Journal · AMPS developmental system",
+          "url": "https://vtda.org/pubs/BSTJ/vol58-1979/articles/bstj58-1-249.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "Bell System Technical Journal · AMPS control functions",
+          "url": "https://www.worldradiohistory.com/Archive-Bell-System-Technical-Journal/70s/Bell-System-Technical-Journal-1979-1.pdf#page=43",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "microwave-relay",
+      "name": "TD-2 microwave relay network",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1951,
+      "date_label": "1951",
+      "era": "atomic-digital",
+      "summary": "Bell's TD-2 long-distance system, described in 1951, relayed broadband microwave signals between successive line-of-sight stations across the United States, carrying telephone channels or television pictures.",
+      "novelty": "A chain of radio repeaters transported broadband signals over continental distances without continuous cable.",
+      "sources": [
+        {
+          "title": "Bell System Technical Journal · The TD-2 microwave radio relay system",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1951.tb03695.x",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "reed-solomon-codes",
+      "name": "Reed–Solomon error correction",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1960,
+      "date_label": "1960",
+      "era": "atomic-digital",
+      "summary": "Reed and Solomon published polynomial codes over finite fields in 1960. Extra symbols derived from polynomial evaluations provided algebraic constraints for recovering corrupted messages.",
+      "novelty": "Multiple symbol errors could be corrected, allowing robust transmission and recording despite bursts of corruption.",
+      "sources": [
+        {
+          "title": "Reed and Solomon · Polynomial codes over certain finite fields",
+          "url": "https://sites.math.rutgers.edu/~zeilberg/akherim/ReedS1960.pdf#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "communication-satellite",
       "name": "Active satellite television relay",
       "domain": "information-comms",
@@ -551,6 +1309,80 @@
         {
           "title": "NASA · Telstar and global television",
           "url": "https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor-laser-diode",
+      "name": "Semiconductor injection laser diode",
+      "domain": "information-comms",
+      "subdomain": "optical-communications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962",
+      "era": "atomic-digital",
+      "summary": "Hall's GE group demonstrated electrically driven coherent emission from a gallium arsenide junction in 1962, with comparable devices emerging from other laboratories that year.",
+      "novelty": "An electrical signal could drive a compact coherent light source suitable for later optical links.",
+      "sources": [
+        {
+          "title": "IEEE Spectrum · The invention of the semiconductor laser",
+          "url": "https://spectrum.ieee.org/invention-semiconductor-laser",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ofdm",
+      "name": "Orthogonal frequency-division multiplexing",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1966,
+      "date_label": "1966; FFT implementation 1971",
+      "era": "atomic-digital",
+      "summary": "Chang's work at Bell Labs in 1966 advanced orthogonal multicarrier transmission; Weinstein and Ebert proposed FFT-based implementation in 1971. Broadband systems later used many closely spaced subcarriers.",
+      "novelty": "Orthogonality allowed overlapping carrier spectra to be separated, simplifying equalization of frequency-selective channels.",
+      "sources": [
+        {
+          "title": "IEEE Communications Society · OFDM first implemented",
+          "url": "https://www.comsoc.org/node/19451",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE · Orthogonal frequency-division multiplexing",
+          "url": "https://technav.ieee.org/topic/ofdm/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "arpanet-imp",
+      "name": "ARPANET interface message processor",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1969,
+      "date_label": "1969",
+      "era": "atomic-digital",
+      "summary": "ARPANET's first Interface Message Processors went into operation in 1969. These dedicated computers interfaced with hosts, buffered messages and forwarded packets along links to other IMPs.",
+      "novelty": "Packet forwarding could be handled by a dedicated subnet of computers independent of the attached hosts.",
+      "sources": [
+        {
+          "title": "Computer History Museum · Networking and the Web",
+          "url": "https://www.computerhistory.org/timeline/networking-the-web/",
           "kind": "institutional"
         }
       ]
@@ -709,29 +1541,6 @@
       ]
     },
     {
-      "id": "mobile-phone",
-      "name": "Handheld mobile phone",
-      "domain": "information-comms",
-      "subdomain": "telecommunications",
-      "kind": "device",
-      "layer": "L3",
-      "tier": 1,
-      "status": "achieved",
-      "trl": 9,
-      "year": 1973,
-      "date_label": "1973",
-      "era": "atomic-digital",
-      "summary": "Motorola’s Martin Cooper made a call on a handheld cellular phone prototype.",
-      "novelty": "A caller could use a cellular radio handset away from a vehicle or a fixed line.",
-      "sources": [
-        {
-          "title": "IEEE · History of cellular phones",
-          "url": "https://technav.ieee.org/topic/cellular-phones/",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
       "id": "ethernet",
       "name": "Ethernet",
       "domain": "information-comms",
@@ -750,6 +1559,29 @@
         {
           "title": "Computer History Museum · Ethernet proposal",
           "url": "https://www.computerhistory.org/tdih/may/22/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mobile-phone",
+      "name": "Handheld mobile phone",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1973,
+      "date_label": "1973",
+      "era": "atomic-digital",
+      "summary": "Motorola’s Martin Cooper made a call on a handheld cellular phone prototype.",
+      "novelty": "A caller could use a cellular radio handset away from a vehicle or a fixed line.",
+      "sources": [
+        {
+          "title": "IEEE · History of cellular phones",
+          "url": "https://technav.ieee.org/topic/cellular-phones/",
           "kind": "institutional"
         }
       ]
@@ -778,6 +1610,34 @@
       ]
     },
     {
+      "id": "compact-disc",
+      "name": "Digital optical Compact Disc format",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1982,
+      "date_label": "1982",
+      "era": "atomic-digital",
+      "summary": "Philips and Sony standardized their optical digital audio disc in 1980; Sony released its commercial player in 1982. A laser read encoded surface marks, while cross-interleaved Reed–Solomon coding recovered corrupted symbols.",
+      "novelty": "Mass-produced discs delivered digital audio with contactless reading and tolerance of surface defects.",
+      "sources": [
+        {
+          "title": "Computer History Museum · Philips demonstrates digital compact disc",
+          "url": "https://www.computerhistory.org/storageengine/philips-demonstrates-digital-compact-disc/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Philips and Sony · The CD system as standardized",
+          "url": "https://www.audiopub.co.kr/wp-content/uploads/2020/08/THE-CD-SYSTEM-AS-STANDARDIZED-BY-PHILIPS-AND-SONY.pdf#page=30",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "mail-transfer",
       "name": "Simple Mail Transfer Protocol",
       "domain": "information-comms",
@@ -796,6 +1656,29 @@
         {
           "title": "RFC 821 · Simple Mail Transfer Protocol",
           "url": "https://www.rfc-editor.org/info/rfc821/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "domain-name-system",
+      "name": "Domain Name System",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1983,
+      "date_label": "1983",
+      "era": "atomic-digital",
+      "summary": "Paul Mockapetris published the design of a distributed hierarchy for internet names.",
+      "novelty": "Organizations could maintain their own names without editing a central file on every host.",
+      "sources": [
+        {
+          "title": "RFC 882 · Domain names",
+          "url": "https://www.rfc-editor.org/info/rfc882/",
           "kind": "standard"
         }
       ]
@@ -824,8 +1707,69 @@
       ]
     },
     {
-      "id": "domain-name-system",
-      "name": "Domain Name System",
+      "id": "erbium-fiber-amplifier",
+      "name": "Erbium-doped fiber amplifier (EDFA)",
+      "domain": "information-comms",
+      "subdomain": "optical-communications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1987,
+      "date_label": "1987",
+      "era": "atomic-digital",
+      "summary": "In 1987, Southampton and Bell Labs groups demonstrated optical gain in erbium-doped fiber. Pump light excites erbium ions that amplify telecom wavelengths by stimulated emission; commercial transoceanic systems followed in 1996.",
+      "novelty": "Optical transmission spans could be extended by amplifying the light directly instead of converting every signal to electronics.",
+      "sources": [
+        {
+          "title": "Optica · Progress towards the ultimate erbium-doped fibre amplifier",
+          "url": "https://opg.optica.org/abstract.cfm?uri=OFC-1992-WF1",
+          "kind": "paper"
+        },
+        {
+          "title": "Desurvire, Simpson and Becker · High-gain erbium-doped traveling-wave fiber amplifier (1987)",
+          "url": "https://opg.optica.org/ol/abstract.cfm?uri=ol-12-11-888",
+          "kind": "paper"
+        },
+        {
+          "title": "ITU · Handbook on optical fibres, cables and systems",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/hdb/t-hdb-out.10-2009-1-pdf-e.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "x509-pki",
+      "name": "X.509 public-key certificate infrastructure",
+      "domain": "information-comms",
+      "subdomain": "secure-communications",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1988,
+      "date_label": "1988",
+      "era": "atomic-digital",
+      "summary": "CCITT and ISO published X.509 in 1988 as an authentication framework. A certificate authority signs a binding between an identity and a public key, with certificate paths establishing trust.",
+      "novelty": "Independent systems could authenticate each other's public keys without a prearranged shared secret.",
+      "sources": [
+        {
+          "title": "ITU · X.509 (11/1988), authentication framework",
+          "url": "https://www.itu.int/ITU-T/recommendations/rec.aspx?lang=en&rec=2999",
+          "kind": "standard"
+        },
+        {
+          "title": "ITU · X.509 certificate and trust management",
+          "url": "https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2026/0512/Pages/default.aspx",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "border-gateway-protocol",
+      "name": "Border Gateway Protocol (BGP)",
       "domain": "information-comms",
       "subdomain": "networking",
       "kind": "protocol",
@@ -833,16 +1777,39 @@
       "tier": 1,
       "status": "achieved",
       "trl": 9,
-      "year": 1983,
-      "date_label": "1983",
+      "year": 1989,
+      "date_label": "1989",
       "era": "atomic-digital",
-      "summary": "Paul Mockapetris published the design of a distributed hierarchy for internet names.",
-      "novelty": "Organizations could maintain their own names without editing a central file on every host.",
+      "summary": "RFC 1105 described BGP in June 1989. Autonomous systems exchanged reachable networks and the paths through other systems, allowing routing policies and loop detection.",
+      "novelty": "Independent administrative networks could exchange reachability information without sharing one internal routing scheme.",
       "sources": [
         {
-          "title": "RFC 882 · Domain names",
-          "url": "https://www.rfc-editor.org/info/rfc882/",
-          "kind": "standard"
+          "title": "IETF · RFC 1105, Border Gateway Protocol",
+          "url": "https://datatracker.ietf.org/doc/rfc1105/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "http-html",
+      "name": "HTTP and HTML web protocols",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1990,
+      "date_label": "1990",
+      "era": "atomic-digital",
+      "summary": "Berners-Lee implemented the initial HTTP document request protocol and HTML markup by the end of 1990, together with URL addressing, a browser and a server.",
+      "novelty": "A simple interoperable retrieval protocol and linked document format let clients follow hyperlinks across hosts.",
+      "sources": [
+        {
+          "title": "Mozilla MDN · Evolution of HTTP",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Evolution_of_HTTP",
+          "kind": "institutional"
         }
       ]
     },
@@ -870,6 +1837,57 @@
       ]
     },
     {
+      "id": "gsm-cellular",
+      "name": "GSM digital cellular network",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1991,
+      "date_label": "1991",
+      "era": "contemporary",
+      "summary": "The first GSM call was made in Finland in 1991. GSM digitized speech, assigned users time slots on radio carriers, and standardized subscriber identification and network mobility.",
+      "novelty": "Compatible digital handsets could roam between participating networks and support services such as SMS.",
+      "sources": [
+        {
+          "title": "ETSI Enjoy Magazine · 30 years of the first GSM call",
+          "url": "https://www.etsi.org/images/files/Magazine/ETSI_Enjoy_MAG_2021_N03_July.pdf#page=2",
+          "kind": "institutional"
+        },
+        {
+          "title": "Bundesnetzagentur · GSM",
+          "url": "https://www.bundesnetzagentur.de/EN/Areas/Telecommunications/Technology/Standardisation/RadioApplications/GSM/GSM_node.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "jpeg-compression",
+      "name": "JPEG still-image compression",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1992,
+      "date_label": "1992",
+      "era": "contemporary",
+      "summary": "The 1992 JPEG standard encoded continuous-tone images using block cosine transforms, quantization and entropy coding in its baseline mode. Quantization reduced precision where detail was less perceptible.",
+      "novelty": "Photographic files became small enough for efficient storage and transmission using interoperable decoders.",
+      "sources": [
+        {
+          "title": "Gregory Wallace · The JPEG still picture compression standard (1992)",
+          "url": "https://web.stanford.edu/class/ee398a/handouts/papers/Wallace%20-%20JPEG%20-%201992.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "sms",
       "name": "Cellular text messaging",
       "domain": "information-comms",
@@ -889,6 +1907,67 @@
           "title": "Vodafone · The first text message",
           "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "iterative-channel-coding",
+      "name": "Turbo and LDPC iterative channel coding",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1993,
+      "date_label": "1993",
+      "era": "contemporary",
+      "summary": "Berrou, Glavieux and Thitimajshima introduced turbo codes in 1993. Iterative soft decoding approached Shannon capacity; Gallager's 1962 sparse parity-check (LDPC) codes were later revived with practical iterative decoding.",
+      "novelty": "Receivers could correct errors close to theoretical channel limits using probabilistic decoding.",
+      "sources": [
+        {
+          "title": "IEEE Spectrum · Turbo codes",
+          "url": "https://spectrum.ieee.org/turbo-codes",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE · Turbo codes, LTE and LDPC",
+          "url": "https://technav.ieee.org/topic/turbo-codes/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Robert Gallager · Low-density parity-check codes (1962)",
+          "url": "https://luca-giuzzi.unibs.it/Research/Coding/Files/Gallager.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "mp3-audio",
+      "name": "MP3 perceptual audio coding",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1993,
+      "date_label": "1993",
+      "era": "contemporary",
+      "summary": "MPEG-1 Audio Layer III was standardized in 1993. A psychoacoustic model estimated masking, and the encoder allocated precision across frequency bands before entropy coding.",
+      "novelty": "Digital sound could be stored or transmitted at much lower bitrates while retaining much of its perceived quality.",
+      "sources": [
+        {
+          "title": "National Radio Systems Committee · Digital radio technical guidelines, MP3",
+          "url": "https://www.nrscstandards.org/standards-and-guidelines/documents/guidelines/nrsc-g304.pdf#page=85",
+          "kind": "standard"
+        },
+        {
+          "title": "Karlheinz Brandenburg · MP3 and AAC explained",
+          "url": "https://www.iis.fraunhofer.de/content/dam/iis/de/doc/ame/conference/AES-17-Conference_mp3-and-AAC-explained_AES17.pdf#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -916,6 +1995,38 @@
       ]
     },
     {
+      "id": "optical-wdm",
+      "name": "Wavelength-division multiplexing (WDM)",
+      "domain": "information-comms",
+      "subdomain": "optical-communications",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1995,
+      "date_label": "Mid-1990s",
+      "era": "contemporary",
+      "summary": "Commercial WDM systems appeared in the mid-1990s. Multiplexers combined independently modulated wavelengths on one fiber and separated them at receiving stations. WDM and optical amplification raised long-haul subsea capacity.",
+      "novelty": "An installed fiber could carry many optical channels without adding a new physical strand for each channel.",
+      "sources": [
+        {
+          "title": "IEEE · Wavelength-division multiplexing",
+          "url": "https://technav.ieee.org/topic/wavelength-division-multiplexing/",
+          "kind": "institutional"
+        },
+        {
+          "title": "ITU · Handbook on optical fibres, cables and systems",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/hdb/t-hdb-out.10-2009-1-pdf-e.pdf#page=6",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1994,
+        1996
+      ]
+    },
+    {
       "id": "wifi",
       "name": "Wireless local networking",
       "domain": "information-comms",
@@ -935,6 +2046,34 @@
           "title": "IEEE 802.11-1997",
           "url": "https://standards.ieee.org/ieee/802.11/1163/",
           "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "bluetooth-radio",
+      "name": "Bluetooth short-range radio",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1998,
+      "date_label": "1998",
+      "era": "contemporary",
+      "summary": "The Bluetooth SIG formed in 1998 to standardize short-range links developed at Ericsson. Devices exchanged packets using coordinated frequency hopping; commercial products followed in 2000.",
+      "novelty": "Low-power nearby peripherals and handsets could communicate wirelessly using a shared interoperable radio interface.",
+      "sources": [
+        {
+          "title": "Bluetooth SIG · From handsets to hands free",
+          "url": "https://www.bluetooth.com/blog/from-handsets-to-hands-free/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NIST · Guide to Bluetooth security",
+          "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-121r1.pdf#page=13",
+          "kind": "institutional"
         }
       ]
     },
@@ -985,6 +2124,29 @@
       ]
     },
     {
+      "id": "aes-encryption",
+      "name": "Advanced Encryption Standard (AES)",
+      "domain": "information-comms",
+      "subdomain": "secure-communications",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2001,
+      "date_label": "2001",
+      "era": "contemporary",
+      "summary": "NIST published FIPS 197 in 2001, selecting Rijndael as the AES symmetric block cipher. Its keyed substitution and permutation rounds transform fixed-size blocks of data reversibly.",
+      "novelty": "A standardized, publicly evaluated cipher provided an efficient common building block for confidential digital communication.",
+      "sources": [
+        {
+          "title": "NIST · FIPS 197, Advanced Encryption Standard",
+          "url": "https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.197.pdf#page=1",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
       "id": "digital-video-coding",
       "name": "Advanced video coding",
       "domain": "information-comms",
@@ -1004,34 +2166,6 @@
           "title": "International Telecommunication Union · H.264",
           "url": "https://www.itu.int/itu-t/recommendations/rec.aspx?id=6312",
           "kind": "standard"
-        }
-      ]
-    },
-    {
-      "id": "smartphone",
-      "name": "Multitouch web smartphone",
-      "domain": "information-comms",
-      "subdomain": "telecommunications",
-      "kind": "device",
-      "layer": "L3",
-      "tier": 0,
-      "status": "achieved",
-      "trl": 9,
-      "year": 2007,
-      "date_label": "2007",
-      "era": "contemporary",
-      "summary": "Apple’s iPhone combined a multitouch interface, full web browser and cellular calling in a pocket device. Earlier phones already ran applications.",
-      "novelty": "People could navigate desktop websites with their fingers while away from a computer.",
-      "sources": [
-        {
-          "title": "Apple · iPhone introduction",
-          "url": "https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
-          "kind": "primary"
-        },
-        {
-          "title": "Apple · Retail launch",
-          "url": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/",
-          "kind": "primary"
         }
       ]
     },
@@ -1064,6 +2198,95 @@
       ]
     },
     {
+      "id": "smartphone",
+      "name": "Multitouch web smartphone",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2007,
+      "date_label": "2007",
+      "era": "contemporary",
+      "summary": "Apple’s iPhone combined a multitouch interface, full web browser and cellular calling in a pocket device. Earlier phones already ran applications.",
+      "novelty": "People could navigate desktop websites with their fingers while away from a computer.",
+      "sources": [
+        {
+          "title": "Apple · iPhone introduction",
+          "url": "https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "kind": "primary"
+        },
+        {
+          "title": "Apple · Retail launch",
+          "url": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "mobile-broadband-lte",
+      "name": "3G and LTE mobile broadband",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2009,
+      "date_label": "2001 3G; 2009 LTE",
+      "era": "contemporary",
+      "summary": "Commercial 3G W-CDMA arrived in 2001. TeliaSonera launched LTE service in 2009, moving toward packet broadband with OFDM downlinks, scalable radio bandwidth and an IP-based core network.",
+      "novelty": "Cellular networks could support broadband internet and high-rate media on mobile devices.",
+      "sources": [
+        {
+          "title": "NTT DOCOMO · History, commercial 3G",
+          "url": "https://www.docomo.ne.jp/english/corporate/about/outline/history/index.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Ericsson · LTE commercial launch in 2009",
+          "url": "https://www.ericsson.com/en/about-us/history/company/timeline-placeholder/timeline-2010-4g-arrives",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE · OFDM across LTE and 5G NR",
+          "url": "https://technav.ieee.org/topic/ofdm/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "signal-ratchet",
+      "name": "Signal end-to-end ratchet messaging",
+      "domain": "information-comms",
+      "subdomain": "secure-communications",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2013,
+      "date_label": "2013",
+      "era": "contemporary",
+      "summary": "The Axolotl protocol introduced in 2013 evolved into Signal's Double Ratchet. A session continually derives fresh message keys and incorporates new key agreement values as participants exchange messages.",
+      "novelty": "Old message keys can be discarded, limiting exposure of past traffic and allowing later messages to recover security after a compromise.",
+      "sources": [
+        {
+          "title": "ANSSI · Chiffrement de messagerie quasi instantanée",
+          "url": "https://cyber.gouv.fr/sites/default/files/2017/10/chiffrement_messagerie_instantanee_fmaury_anssi.pdf#page=3",
+          "kind": "paper"
+        },
+        {
+          "title": "Signal · Double Ratchet algorithm",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "random-access-dna-storage",
       "name": "Random-access DNA file storage",
       "domain": "information-comms",
@@ -1083,6 +2306,72 @@
           "title": "Microsoft Research · Random access in DNA data storage",
           "url": "https://www.microsoft.com/en-us/research/publication/random-access-in-large-scale-dna-data-storage/",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "5g-new-radio",
+      "name": "5G New Radio cellular network",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2019,
+      "date_label": "2019",
+      "era": "contemporary",
+      "summary": "South Korean carriers launched 5G NR service to consumers in April 2019 after 3GPP Release 15. Flexible OFDM numerologies, massive MIMO antenna arrays, beamforming and support for millimeter-wave bands expanded radio capacity.",
+      "novelty": "Cellular links could exploit more spectrum and spatial streams while accommodating different delay and bandwidth needs.",
+      "sources": [
+        {
+          "title": "3GPP · 5G NR Phase 1 standardisation",
+          "url": "https://www.3gpp.org/ftp/information/presentations/presentations_2018/2018_10_17_tokyo/presentations/2018_1017_3GPP%20Summit_02_Key%20Note_SCRASE.pdf#page=15",
+          "kind": "institutional"
+        },
+        {
+          "title": "NTT DOCOMO · 5G radio performance specifications",
+          "url": "https://www.docomo.ne.jp/english/binary/pdf/corporate/technology/rd/technical_journal/bn/vol20_3/vol20_3_009en.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "5G Americas · Cellular communications in a 5G era",
+          "url": "https://www.5gamericas.org/wp-content/uploads/2022/01/Cellular-Communications-in-a-5G-Era-APPENDIX-InDesign.pdf#page=24",
+          "kind": "institutional"
+        },
+        {
+          "title": "ITU training presentation · 5G transition, South Korea April 2019",
+          "url": "https://www.itu.int/en/ITU-D/Regional-Presence/AsiaPacific/SiteAssets/Pages/Events/2019/ITU-ASP-CoE-Training-on-/5G%20transition.pdf#page=54",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "leo-satellite-broadband",
+      "name": "LEO phased-array satellite broadband",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2020,
+      "date_label": "2020",
+      "era": "contemporary",
+      "summary": "Starlink launched production satellites beginning in 2019 and offered paid beta service in 2020. Electronically steered terminals track satellites in low Earth orbit and gateways connect users to terrestrial Internet routes.",
+      "novelty": "A moving satellite constellation could supply low-latency broadband to subscribers far from terrestrial access networks.",
+      "sources": [
+        {
+          "title": "Utah Public Service Commission · Starlink technology testimony",
+          "url": "https://pscdocs.utah.gov/telecom/21docs/21262401/317282DirTestmMattJohnsonStarlinkServices2-5-2021.pdf#page=8",
+          "kind": "primary"
+        },
+        {
+          "title": "European Space Policy Institute · Yearbook 2020",
+          "url": "https://www.espi.eu/wp-content/uploads/2020/05/ESPI-Yearbook-2020.pdf#page=108",
+          "kind": "institutional"
         }
       ]
     },
@@ -1115,29 +2404,6 @@
       ]
     },
     {
-      "id": "mobile-2030-framework",
-      "name": "Sixth-generation mobile network framework",
-      "domain": "information-comms",
-      "subdomain": "networking",
-      "kind": "standard",
-      "layer": "L0",
-      "tier": 2,
-      "status": "achieved",
-      "trl": 9,
-      "year": 2023,
-      "date_label": "2023",
-      "era": "contemporary",
-      "summary": "The International Telecommunication Union approved its IMT-2030 framework for the next generation of mobile systems.",
-      "novelty": "Standards groups gained common scenarios against which to compare candidate radio systems.",
-      "sources": [
-        {
-          "title": "International Telecommunication Union · IMT-2030",
-          "url": "https://www.itu.int/imt-2030/",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
       "id": "deep-space-laser-link",
       "name": "Deep-space laser downlink",
       "domain": "information-comms",
@@ -1156,6 +2422,29 @@
         {
           "title": "Jet Propulsion Laboratory · Deep Space Optical Communications",
           "url": "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mobile-2030-framework",
+      "name": "Sixth-generation mobile network framework",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "standard",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2023,
+      "date_label": "2023",
+      "era": "contemporary",
+      "summary": "The International Telecommunication Union approved its IMT-2030 framework for the next generation of mobile systems.",
+      "novelty": "Standards groups gained common scenarios against which to compare candidate radio systems.",
+      "sources": [
+        {
+          "title": "International Telecommunication Union · IMT-2030",
+          "url": "https://www.itu.int/imt-2030/",
           "kind": "institutional"
         }
       ]
@@ -1750,38 +3039,79 @@
   ],
   "edges": [
     {
-      "from": "stone-tools",
-      "to": "figurative-art",
-      "type": "enables",
-      "note": "Grinding stone could reduce mineral pigments to a powder for painting.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "agriculture",
-      "to": "writing",
-      "type": "enables",
-      "note": "Early accounts in Mesopotamia used writing to track grain and other goods.",
+      "from": "iterative-channel-coding",
+      "to": "5g-new-radio",
+      "type": "requires",
+      "note": "LDPC codes with iterative decoding protect NR data channels.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Metropolitan Museum of Art · Origins of writing",
-          "url": "https://www.metmuseum.org/it/essays/the-origins-of-writing",
+          "title": "IEEE Spectrum · Turbo codes",
+          "url": "https://spectrum.ieee.org/turbo-codes",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE · Turbo codes, LTE and LDPC",
+          "url": "https://technav.ieee.org/topic/turbo-codes/",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "tally-marks",
-      "to": "writing",
+      "from": "mobile-broadband-lte",
+      "to": "5g-new-radio",
+      "type": "derives-from",
+      "note": "5G NR extends the LTE cellular and packet broadband architecture; early non-standalone networks used LTE cores.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "3GPP · 5G NR Phase 1 standardisation",
+          "url": "https://www.3gpp.org/ftp/information/presentations/presentations_2018/2018_10_17_tokyo/presentations/2018_1017_3GPP%20Summit_02_Key%20Note_SCRASE.pdf#page=15",
+          "kind": "institutional"
+        },
+        {
+          "title": "NTT DOCOMO · 5G radio performance specifications",
+          "url": "https://www.docomo.ne.jp/english/binary/pdf/corporate/technology/rd/technical_journal/bn/vol20_3/vol20_3_009en.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "5G Americas · Cellular communications in a 5G era",
+          "url": "https://www.5gamericas.org/wp-content/uploads/2022/01/Cellular-Communications-in-a-5G-Era-APPENDIX-InDesign.pdf#page=24",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "ofdm",
+      "to": "5g-new-radio",
+      "type": "requires",
+      "note": "Flexible OFDM numerologies support various channel widths and frequency ranges.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE Communications Society · OFDM first implemented",
+          "url": "https://www.comsoc.org/node/19451",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE · Orthogonal frequency-division multiplexing",
+          "url": "https://technav.ieee.org/topic/ofdm/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "wide-bandgap-semiconductors",
+      "to": "5g-new-radio",
       "type": "enables",
-      "note": "Numerical marks supplied a way to record quantities beside signs for goods.",
+      "note": "Gallium nitride power amplifiers can deliver high radio-frequency power in compact base-station antenna arrays.",
       "confidence": "inferred"
     },
     {
-      "from": "figurative-art",
-      "to": "writing",
+      "from": "electronic-computer",
+      "to": "aes-encryption",
       "type": "enables",
-      "note": "Depicting recognizable objects supplied one way to give written signs a shared meaning.",
+      "note": "Digital processors implement standardized block-cipher transformations.",
       "confidence": "inferred"
     },
     {
@@ -1792,284 +3122,145 @@
       "confidence": "inferred"
     },
     {
-      "from": "writing",
-      "to": "paper",
-      "type": "enables",
-      "note": "A demand for portable writing surfaces was one use for early paper.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "stone-tools",
-      "to": "paper",
-      "type": "enables",
-      "note": "Pounding plant fibres helped separate them for forming sheets.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "paper",
-      "to": "woodblock-printing",
-      "type": "enables",
-      "note": "Paper provided the sheets on which woodblocks reproduced pages.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "writing",
-      "to": "woodblock-printing",
-      "type": "enables",
-      "note": "Carvers could reproduce a whole written page on one block.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "woodblock-printing",
-      "to": "movable-type",
-      "type": "derives-from",
-      "note": "Reusable individual characters offered a different way to compose a printable surface.",
+      "from": "electronic-computer",
+      "to": "arpanet-imp",
+      "type": "requires",
+      "note": "IMPs were dedicated programmable computers used to buffer and forward messages.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Library of Congress · Printing in Asia",
-          "url": "https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/",
+          "title": "Computer History Museum · Networking and the Web",
+          "url": "https://www.computerhistory.org/timeline/networking-the-web/",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "pottery",
-      "to": "movable-type",
+      "from": "pulse-code-modulation",
+      "to": "arpanet-imp",
       "type": "enables",
-      "note": "Fired ceramic made individual characters durable enough for reuse.",
+      "note": "Digital transmission over telephone circuits enabled reliable bitstream links.",
       "confidence": "inferred"
     },
     {
-      "from": "paper",
-      "to": "printing-press",
+      "from": "time-sharing",
+      "to": "arpanet-imp",
       "type": "enables",
-      "note": "Printers could make book-length runs on paper, as in most copies in the original Gutenberg Bible print run.",
+      "note": "Shared interactive computers created demand for remote host networking.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "time-sharing",
+      "to": "ascii-network",
+      "type": "enables",
+      "note": "Remote terminals created demand for consistent character handling.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "typewriter",
+      "to": "ascii-network",
+      "type": "enables",
+      "note": "Keys and carriage controls supplied familiar conventions for terminal text.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "frequency-hopping",
+      "to": "bluetooth-radio",
+      "type": "requires",
+      "note": "Classic Bluetooth uses coordinated frequency hopping to share the radio band.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Library of Congress · Gutenberg Bible",
-          "url": "https://wwws.loc.gov/exhibits/bibles/interactives/gutenberg/index.html",
+          "title": "Bluetooth SIG · From handsets to hands free",
+          "url": "https://www.bluetooth.com/blog/from-handsets-to-hands-free/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NIST · Guide to Bluetooth security",
+          "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-121r1.pdf#page=13",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "bronze-casting",
-      "to": "printing-press",
+      "from": "integrated-circuit",
+      "to": "bluetooth-radio",
       "type": "enables",
-      "note": "Metal casting allowed printers to reproduce many matching pieces of type.",
+      "note": "Integrated radio and baseband electronics made low-power short-range devices compact.",
       "confidence": "inferred"
     },
     {
-      "from": "movable-type",
-      "to": "printing-press",
+      "from": "tcp-ip",
+      "to": "border-gateway-protocol",
       "type": "requires",
-      "note": "Each page in this system is assembled from reusable sorts, irrespective of where the technique originated.",
-      "confidence": "inferred"
+      "note": "The initial BGP specification established sessions over TCP and exchanged IP network reachability.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IETF · RFC 1105, Border Gateway Protocol",
+          "url": "https://datatracker.ietf.org/doc/rfc1105/",
+          "kind": "primary"
+        }
+      ]
     },
     {
       "from": "alphabet",
-      "to": "printing-press",
+      "to": "braille-script",
       "type": "enables",
-      "note": "A small set of letters made movable type economical.",
+      "note": "A finite character set could be represented by distinct raised-dot patterns.",
       "confidence": "inferred"
     },
     {
-      "from": "printing-press",
-      "to": "scientific-journal",
+      "from": "strowger-switch",
+      "to": "cellular-frequency-reuse",
       "type": "enables",
-      "note": "Printing distributed matching copies to readers in different cities.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "telescope",
-      "to": "scientific-journal",
-      "type": "enables",
-      "note": "Astronomical observation produced results to report.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "telescope",
-      "to": "optical-telegraph",
-      "type": "enables",
-      "note": "Magnification let operators read the arm positions on distant towers.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "printing-press",
-      "to": "optical-telegraph",
-      "type": "enables",
-      "note": "Printed codebooks helped stations agree on the meaning of signals.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "glassmaking",
-      "to": "photography",
-      "type": "enables",
-      "note": "Clear glass let lenses focus light onto the plate.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "optics-theory",
-      "to": "photography",
-      "type": "enables",
-      "note": "Geometric optics guided the choice and placement of lenses.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "voltaic-pile",
-      "to": "telegraph",
-      "type": "enables",
-      "note": "Electrochemical power sources made it practical to drive current through a telegraph line.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "alphabet",
-      "to": "telegraph",
-      "type": "enables",
-      "note": "Operators could encode a small character set as short signal patterns.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "optical-telegraph",
-      "to": "telegraph",
-      "type": "enables",
-      "note": "Semaphore networks had established the value of paid long-distance message relays.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "steam-locomotive",
-      "to": "telegraph",
-      "type": "enables",
-      "note": "Early electric telegraphs were installed along railways for signalling.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "telegraph",
-      "to": "transatlantic-cable",
-      "type": "requires",
-      "note": "The cable extended telegraphy under the ocean.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "steamship",
-      "to": "transatlantic-cable",
-      "type": "enables",
-      "note": "Ocean-going steamships could carry and lay long lengths of insulated wire.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "movable-type",
-      "to": "typewriter",
-      "type": "enables",
-      "note": "Separate raised characters offered a model for striking a single letter at a time.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "interchangeable-parts",
-      "to": "typewriter",
-      "type": "enables",
-      "note": "Repeated key actions could be made from standardized components.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "paper",
-      "to": "typewriter",
-      "type": "enables",
-      "note": "A moving sheet received successive impressions.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "telegraph",
-      "to": "telephone",
-      "type": "enables",
-      "note": "Experiments aimed at improving telegraphy helped lead to Bell’s investigation of speech signals.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electromagnetic-induction",
-      "to": "telephone",
-      "type": "enables",
-      "note": "Early telephone transducers used changes in magnetism to convert sound and electrical signals.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "telephone",
-      "to": "phonograph",
-      "type": "enables",
-      "note": "A diaphragm could turn changing air pressure into motion suitable for recording.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "telegraph",
-      "to": "phonograph",
-      "type": "enables",
-      "note": "Edison’s work recording telegraph signals suggested a mechanical record for sound.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "telegraph",
-      "to": "wireless-telegraphy",
-      "type": "derives-from",
-      "note": "Wireless telegraphy carried coded messages like a wired telegraph, using radio as the medium.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "maxwell-electromagnetism",
-      "to": "wireless-telegraphy",
-      "type": "enables",
-      "note": "Electromagnetic theory explained how oscillating fields could travel through space.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "photography",
-      "to": "motion-pictures",
-      "type": "requires",
-      "note": "Films are sequences of photographs.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "phonograph",
-      "to": "motion-pictures",
-      "type": "enables",
-      "note": "Edison drew on recorded sound when describing his earlier work on recording movement.",
+      "note": "Telephone exchange control furnished a mechanism for establishing calls across network paths.",
       "confidence": "inferred"
     },
     {
       "from": "wireless-telegraphy",
-      "to": "radio-broadcasting",
-      "type": "derives-from",
-      "note": "Broadcast transmitters adapted radio signalling for continuous sound.",
+      "to": "cellular-frequency-reuse",
+      "type": "enables",
+      "note": "Wireless signalling provided the medium for geographically separated links sharing allocated spectrum.",
       "confidence": "inferred"
     },
     {
-      "from": "vacuum-triode",
-      "to": "radio-broadcasting",
+      "from": "maxwell-electromagnetism",
+      "to": "coaxial-cable",
       "type": "enables",
-      "note": "Triodes amplified and generated broadcast signals.",
+      "note": "Guided-wave theory explains transmission and shielding between conductors.",
       "confidence": "inferred"
     },
     {
-      "from": "radio-broadcasting",
-      "to": "television",
+      "from": "photographic-roll-film",
+      "to": "color-photography",
       "type": "enables",
-      "note": "Radio practice supplied ways to transmit a changing electrical signal to many receivers.",
+      "note": "Flexible film later carried multilayer color-sensitive emulsions.",
       "confidence": "inferred"
     },
     {
-      "from": "cathode-ray-tube",
-      "to": "television",
-      "type": "enables",
-      "note": "A swept electron beam could reconstruct brightness patterns on a screen.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "motion-pictures",
-      "to": "television",
-      "type": "enables",
-      "note": "Cinema had established the use of successive frames to convey motion.",
-      "confidence": "inferred"
+      "from": "photography",
+      "to": "color-photography",
+      "type": "requires",
+      "note": "The color process records filtered light in photographic emulsion.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Art Institute of Chicago · Autochrome",
+          "url": "https://archive.artic.edu/stieglitz/autochrome/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Swiss Camera Museum · Colour photography",
+          "url": "https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-century-of-the-film/colour/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Victoria and Albert Museum · Colour photography",
+          "url": "https://www.vam.ac.uk/articles/colour-photography/",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "artificial-satellite",
@@ -2084,6 +3275,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "microwave-relay",
+      "to": "communication-satellite",
+      "type": "enables",
+      "note": "Satellite repeaters extended microwave relay service beyond terrestrial line of sight.",
+      "confidence": "inferred"
     },
     {
       "from": "silicon-solar-cell",
@@ -2121,73 +3319,234 @@
       "confidence": "inferred"
     },
     {
-      "from": "typewriter",
-      "to": "ascii-network",
+      "from": "magnetic-tape-recording",
+      "to": "compact-disc",
       "type": "enables",
-      "note": "Keys and carriage controls supplied familiar conventions for terminal text.",
+      "note": "Recording and editing audio on tape supplied mastered recordings for digital disc production.",
       "confidence": "inferred"
     },
     {
-      "from": "time-sharing",
-      "to": "ascii-network",
-      "type": "enables",
-      "note": "Remote terminals created demand for consistent character handling.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electronic-computer",
-      "to": "packet-switching",
-      "type": "enables",
-      "note": "Computers could divide data into packets, route them, and reassemble them.",
+      "from": "pulse-code-modulation",
+      "to": "compact-disc",
+      "type": "requires",
+      "note": "CD audio stores quantized samples of sound as linear PCM.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Computer History Museum · Networking and the Web",
-          "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+          "title": "Fraunhofer IIS · MP3 development timeline",
+          "url": "https://www.mp3-history.com/en/timeline.html",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "time-sharing",
-      "to": "packet-switching",
-      "type": "enables",
-      "note": "Interactive shared computers motivated networks between them.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "information-theory",
-      "to": "packet-switching",
-      "type": "enables",
-      "note": "Information measured in bits gave designers a common unit for link capacity and traffic.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "glassmaking",
-      "to": "fiber-optics",
+      "from": "reed-solomon-codes",
+      "to": "compact-disc",
       "type": "requires",
-      "note": "Optical fibers are ultra-pure drawn glass.",
+      "note": "Cross-interleaved Reed–Solomon coding protects stored audio from reading errors.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Philips and Sony · The CD system as standardized",
+          "url": "https://www.audiopub.co.kr/wp-content/uploads/2020/08/THE-CD-SYSTEM-AS-STANDARDIZED-BY-PHILIPS-AND-SONY.pdf#page=30",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "semiconductor-laser-diode",
+      "to": "compact-disc",
+      "type": "requires",
+      "note": "A focused solid-state laser provides optical readout.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mobile-phone",
+      "to": "cross-border-mobile-alerts",
+      "type": "requires",
+      "note": "Participating handsets receive and display the local warning.",
+      "confidence": "projected"
+    },
+    {
+      "from": "radio-broadcasting",
+      "to": "cross-border-mobile-alerts",
+      "type": "enables",
+      "note": "Sending one message to an entire coverage area avoids per-user queues.",
+      "confidence": "projected"
+    },
+    {
+      "from": "sms",
+      "to": "cross-border-mobile-alerts",
+      "type": "enables",
+      "note": "Existing text delivery can supplement cell broadcasting where needed.",
+      "confidence": "projected"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "crystal-radio-detector",
+      "type": "enables",
+      "note": "Wireless signals motivated low-cost semiconductor detectors.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Computer History Museum · Semiconductor rectifiers as cat's-whisker detectors",
+          "url": "https://www.computerhistory.org/siliconengine/semiconductor-rectifiers-patented-as-cats-whisker-detectors/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "communication-satellite",
+      "to": "deep-space-laser-link",
+      "type": "enables",
+      "note": "Space communications supplied acquisition and tracking practices.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "digital-video-coding",
+      "to": "deep-space-laser-link",
+      "type": "enables",
+      "note": "Compressed video provided a realistic payload for the deep-space demonstration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "error-correcting-codes",
+      "to": "deep-space-laser-link",
+      "type": "enables",
+      "note": "Redundant symbols let the receiver correct errors on a faint optical link.",
       "confidence": "inferred"
     },
     {
       "from": "laser",
-      "to": "fiber-optics",
+      "to": "deep-space-laser-link",
+      "type": "requires",
+      "note": "The transmitter encodes data in laser light.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Jet Propulsion Laboratory · Deep Space Optical Communications",
+          "url": "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "deep-space-optical-network",
+      "type": "requires",
+      "note": "An orbiting spacecraft carries the remote optical terminal.",
+      "confidence": "projected"
+    },
+    {
+      "from": "deep-space-laser-link",
+      "to": "deep-space-optical-network",
+      "type": "derives-from",
+      "note": "The network scales a flight demonstration into recurring service.",
+      "confidence": "projected"
+    },
+    {
+      "from": "delay-tolerant-networking",
+      "to": "deep-space-optical-network",
       "type": "enables",
-      "note": "Semiconductor lasers became the light source for fiber links.",
+      "note": "Stored messages can survive gaps between ground contacts.",
+      "confidence": "projected"
+    },
+    {
+      "from": "laser",
+      "to": "deep-space-optical-network",
+      "type": "requires",
+      "note": "The optical carrier must remain detectable at interplanetary distances.",
+      "confidence": "projected"
+    },
+    {
+      "from": "communication-satellite",
+      "to": "delay-tolerant-networking",
+      "type": "enables",
+      "note": "Intermittent contacts with orbiting relays motivated delivery without a continuous path.",
       "confidence": "inferred"
     },
     {
-      "from": "transatlantic-cable",
-      "to": "fiber-optics",
-      "type": "enables",
-      "note": "Undersea telegraph networks established routes and a market for higher-capacity ocean links.",
+      "from": "packet-switching",
+      "to": "delay-tolerant-networking",
+      "type": "derives-from",
+      "note": "Bundles extend store-and-forward communication across disconnected intervals.",
       "confidence": "inferred"
     },
     {
-      "from": "telephone",
-      "to": "fiber-optics",
+      "from": "information-theory",
+      "to": "digital-video-coding",
       "type": "enables",
-      "note": "Demand for high-capacity telecommunications created a use for low-loss fiber.",
+      "note": "Coding theory guided trade-offs between data rate and distortion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "jpeg-compression",
+      "to": "digital-video-coding",
+      "type": "enables",
+      "note": "Block transforms and quantization developed in still-image coding are also used in hybrid video codecs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microprocessor",
+      "to": "digital-video-coding",
+      "type": "enables",
+      "note": "Programmable processors let players decode compressed video in software.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "television",
+      "to": "digital-video-coding",
+      "type": "enables",
+      "note": "Broadcast standards supplied picture formats and timing requirements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "dna-archival-storage",
+      "type": "requires",
+      "note": "Retrieval requires reading the stored molecular record.",
+      "confidence": "projected"
+    },
+    {
+      "from": "dna-synthesis",
+      "to": "dna-archival-storage",
+      "type": "requires",
+      "note": "Physical writing requires new DNA.",
+      "confidence": "projected"
+    },
+    {
+      "from": "microfilm-archive",
+      "to": "dna-archival-storage",
+      "type": "enables",
+      "note": "Microfilm archives established requirements for dense records and dependable long-term readback.",
+      "confidence": "projected"
+    },
+    {
+      "from": "random-access-dna-storage",
+      "to": "dna-archival-storage",
+      "type": "enables",
+      "note": "Selective retrieval reduces the cost of checking individual archived files.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mail-transfer",
+      "to": "domain-name-system",
+      "type": "enables",
+      "note": "Mail delivery needed a distributed way to locate the servers responsible for a domain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tcp-ip",
+      "to": "domain-name-system",
+      "type": "enables",
+      "note": "Names let applications locate hosts even when network addresses changed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ascii-network",
+      "to": "email",
+      "type": "enables",
+      "note": "A common character code kept addresses and messages legible across hosts.",
       "confidence": "inferred"
     },
     {
@@ -2205,10 +3564,310 @@
       "confidence": "inferred"
     },
     {
-      "from": "ascii-network",
-      "to": "email",
+      "from": "fiber-optics",
+      "to": "erbium-fiber-amplifier",
+      "type": "requires",
+      "note": "Doped silica waveguides guide the pump and amplified signal.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Optica · Progress towards the ultimate erbium-doped fibre amplifier",
+          "url": "https://opg.optica.org/abstract.cfm?uri=OFC-1992-WF1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "optical-fused-silica",
+      "to": "erbium-fiber-amplifier",
       "type": "enables",
-      "note": "A common character code kept addresses and messages legible across hosts.",
+      "note": "Low-loss silica glass hosted erbium ions while guiding both pump light and the signal through the doped fibre.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "semiconductor-laser-diode",
+      "to": "erbium-fiber-amplifier",
+      "type": "enables",
+      "note": "Compact pump lasers powered practical optical amplifiers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coaxial-cable",
+      "to": "ethernet",
+      "type": "requires",
+      "note": "The original Ethernet used a shared coaxial cable carrying packet signals between attached workstations.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE Spectrum · Ethernet's 50th anniversary milestone",
+          "url": "https://spectrum.ieee.org/ethernet-ieee-milestone",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "ethernet",
+      "type": "enables",
+      "note": "Compact logic allowed each connected machine to have its own interface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "packet-switching",
+      "to": "ethernet",
+      "type": "derives-from",
+      "note": "Ethernet adapts packet exchange to a shared local link.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "xerography",
+      "to": "ethernet",
+      "type": "enables",
+      "note": "Xerographic laser printers at Xerox PARC created the demand for a fast shared network, explicitly motivating Metcalfe's Ethernet.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Computer History Museum · Laser printer invented at Xerox PARC",
+          "url": "https://www.computerhistory.org/timeline/1971/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Computer History Museum · Oral history of Robert Metcalfe",
+          "url": "https://archive.computerhistory.org/resources/access/text/2013/05/102746650-05-01-acc.pdf#page=7",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "glassmaking",
+      "to": "fiber-optics",
+      "type": "requires",
+      "note": "Optical fibers are ultra-pure drawn glass.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-fused-silica",
+      "to": "fiber-optics",
+      "type": "enables",
+      "note": "High-purity silica reduced absorption by trace impurities so light could travel farther between repeaters.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "semiconductor-laser-diode",
+      "to": "fiber-optics",
+      "type": "enables",
+      "note": "Kao's 1966 purification proposal led to Corning's 1970 low-loss fiber; compact semiconductor lasers became practical optical carriers.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Corning · Discovery of low-loss fiber",
+          "url": "https://www.corning.com/worldwide/en/markets/Optical-Communications-Market/streamlined-connectivity/timeline-1970.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Nobel Prize in Physics 2009 · Optical fibres and laser light",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2009.pdf#page=3",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE Spectrum · The invention of the semiconductor laser",
+          "url": "https://spectrum.ieee.org/invention-semiconductor-laser",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "telephone",
+      "to": "fiber-optics",
+      "type": "enables",
+      "note": "Demand for high-capacity telecommunications created a use for low-loss fiber.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transatlantic-cable",
+      "to": "fiber-optics",
+      "type": "enables",
+      "note": "Undersea telegraph networks established routes and a market for higher-capacity ocean links.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-tools",
+      "to": "figurative-art",
+      "type": "enables",
+      "note": "Grinding stone could reduce mineral pigments to a powder for painting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radio-broadcasting",
+      "to": "fm-radio",
+      "type": "enables",
+      "note": "Existing radio service motivated modulation techniques that improve audio fidelity.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE Communications Society · Frequency modulation (FM radio) demonstrated",
+          "url": "https://www.comsoc.org/node/18986",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "vacuum-tube-oscillator",
+      "to": "fm-radio",
+      "type": "enables",
+      "note": "A continuous oscillator supplies a carrier whose frequency can vary.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-tube-oscillator",
+      "to": "frequency-hopping",
+      "type": "enables",
+      "note": "Radio oscillators provide a selectable carrier frequency.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cellular-frequency-reuse",
+      "to": "gsm-cellular",
+      "type": "requires",
+      "note": "Digital cellular radio retains spatial frequency reuse and handoff between cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mobile-phone",
+      "to": "gsm-cellular",
+      "type": "enables",
+      "note": "Existing cellular handsets and radio network experience informed digital mobile service.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pulse-code-modulation",
+      "to": "gsm-cellular",
+      "type": "enables",
+      "note": "Digitized speech and digital links made cellular voice and signaling amenable to coding and multiplexing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telegraph",
+      "to": "gutta-percha-cable",
+      "type": "enables",
+      "note": "Submarine extensions created demand for continuous waterproof conductor insulation.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science History Institute · Communicating Underwater",
+          "url": "https://www.sciencehistory.org/stories/magazine/communicating-underwater/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "tcp-ip",
+      "to": "http-html",
+      "type": "requires",
+      "note": "HTTP ran over a TCP connection to retrieve documents.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Mozilla MDN · Evolution of HTTP",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Evolution_of_HTTP",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "mineral-acids",
+      "to": "intaglio-printing",
+      "type": "enables",
+      "note": "Acid etching later supplied a means of cutting ink-retaining recesses through a resist.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "woodblock-printing",
+      "to": "intaglio-printing",
+      "type": "enables",
+      "note": "Engraving developed another reproducible inked plate technique alongside relief printing.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "McGill University · Osler Library printing techniques",
+          "url": "https://digital.library.mcgill.ca/oslerprints/techniques.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "tcp-ip",
+      "to": "ipv6",
+      "type": "derives-from",
+      "note": "The new protocol retains packet forwarding while expanding addresses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ipv6",
+      "to": "ipv6-majority-access",
+      "type": "requires",
+      "note": "End systems and access networks must exchange version 6 packets.",
+      "confidence": "projected"
+    },
+    {
+      "from": "world-wide-web",
+      "to": "ipv6-majority-access",
+      "type": "enables",
+      "note": "Browser measurements can reveal which protocol users actually reach.",
+      "confidence": "projected"
+    },
+    {
+      "from": "error-correcting-codes",
+      "to": "iterative-channel-coding",
+      "type": "derives-from",
+      "note": "Iterative codes extend redundant coding with probabilistic soft-information decoding.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE Spectrum · Turbo codes",
+          "url": "https://spectrum.ieee.org/turbo-codes",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE · Turbo codes, LTE and LDPC",
+          "url": "https://technav.ieee.org/topic/turbo-codes/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "color-photography",
+      "to": "jpeg-compression",
+      "type": "enables",
+      "note": "Color photographic images were a principal use case for continuous-tone compression.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "jpeg-compression",
+      "type": "enables",
+      "note": "Cosine transforms apply frequency-domain decomposition to image blocks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "twisted-cord",
+      "to": "khipu",
+      "type": "requires",
+      "note": "Knots on pendant cords carry the numerical records.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Maxwell Museum · Inka khipu",
+          "url": "https://maxwellmuseum.unm.edu/maxwell-at-home/objects/object-monday-inka-khipu",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "led-display",
+      "type": "enables",
+      "note": "Small circuits drove multiple changing digits in a portable instrument.",
       "confidence": "inferred"
     },
     {
@@ -2226,32 +3885,395 @@
       ]
     },
     {
-      "from": "integrated-circuit",
-      "to": "led-display",
-      "type": "enables",
-      "note": "Small circuits drove multiple changing digits in a portable instrument.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "quantum-mechanics",
-      "to": "quantum-entanglement-distribution",
+      "from": "communication-satellite",
+      "to": "leo-satellite-broadband",
       "type": "requires",
-      "note": "Quantum theory specifies how to distinguish the correlations from classical predictions.",
+      "note": "The system uses a constellation of communications relay satellites.",
       "confidence": "inferred"
     },
     {
-      "from": "optics-theory",
-      "to": "quantum-entanglement-distribution",
+      "from": "fiber-optics",
+      "to": "leo-satellite-broadband",
       "type": "enables",
-      "note": "Optical paths carry the two photons to separate detectors.",
+      "note": "Terrestrial optical fiber connects satellite gateway sites to Internet points of presence.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Utah Public Service Commission · Starlink technology testimony",
+          "url": "https://pscdocs.utah.gov/telecom/21docs/21262401/317282DirTestmMattJohnsonStarlinkServices2-5-2021.pdf#page=8",
+          "kind": "primary"
+        },
+        {
+          "title": "European Space Policy Institute · Yearbook 2020",
+          "url": "https://www.espi.eu/wp-content/uploads/2020/05/ESPI-Yearbook-2020.pdf#page=108",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "reusable-rocket",
+      "to": "leo-satellite-broadband",
+      "type": "enables",
+      "note": "Recoverable launch vehicles reduced the cost of deploying many satellites.",
       "confidence": "inferred"
     },
     {
-      "from": "telephone",
+      "from": "tcp-ip",
+      "to": "leo-satellite-broadband",
+      "type": "requires",
+      "note": "Subscriber terminals and gateways provide IP connectivity.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Utah Public Service Commission · Starlink technology testimony",
+          "url": "https://pscdocs.utah.gov/telecom/21docs/21262401/317282DirTestmMattJohnsonStarlinkServices2-5-2021.pdf#page=8",
+          "kind": "primary"
+        },
+        {
+          "title": "European Space Policy Institute · Yearbook 2020",
+          "url": "https://www.espi.eu/wp-content/uploads/2020/05/ESPI-Yearbook-2020.pdf#page=108",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "movable-type",
+      "to": "linotype",
+      "type": "requires",
+      "note": "The machine automated composing and casting raised type into lines.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "National Inventors Hall of Fame · Ottmar Mergenthaler",
+          "url": "https://www.invent.org/inductees/ottmar-mergenthaler",
+          "kind": "institutional"
+        },
+        {
+          "title": "Smithsonian · Mergenthaler Linotype Company records",
+          "url": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0666.pdf#page=5",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "steam-rotary-printing",
+      "to": "linotype",
+      "type": "enables",
+      "note": "Faster newspaper presses increased demand for speedier composition.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "typewriter",
+      "to": "linotype",
+      "type": "enables",
+      "note": "A keyboard selected successive character matrices.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "National Inventors Hall of Fame · Ottmar Mergenthaler",
+          "url": "https://www.invent.org/inductees/ottmar-mergenthaler",
+          "kind": "institutional"
+        },
+        {
+          "title": "Smithsonian · Mergenthaler Linotype Company records",
+          "url": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0666.pdf#page=5",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "printing-press",
+      "to": "lithographic-printing",
+      "type": "enables",
+      "note": "Press impressions transferred ink from stone to successive sheets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "communication-satellite",
+      "to": "lunar-relay-network",
+      "type": "requires",
+      "note": "Orbiting relays bridge the lack of direct visibility to Earth.",
+      "confidence": "projected"
+    },
+    {
+      "from": "delay-tolerant-networking",
+      "to": "lunar-relay-network",
+      "type": "enables",
+      "note": "Intermediate storage spans gaps between relay passes.",
+      "confidence": "projected"
+    },
+    {
+      "from": "domain-name-system",
+      "to": "lunar-relay-network",
+      "type": "enables",
+      "note": "Distributed naming provides a precedent for identifying services across operators.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "magnetic-tape-recording",
+      "type": "requires",
+      "note": "Magnetic transducers couple changing audio signals to magnetic media.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "phonograph",
+      "to": "magnetic-tape-recording",
+      "type": "enables",
+      "note": "Recorded sound created a use for another reusable recording medium.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ascii-network",
+      "to": "mail-transfer",
+      "type": "enables",
+      "note": "Text commands made the exchange independent of a host’s internal representation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "email",
+      "to": "mail-transfer",
+      "type": "derives-from",
+      "note": "The protocol standardized message handoff between existing mail systems.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photographic-roll-film",
+      "to": "microfilm-archive",
+      "type": "requires",
+      "note": "Sequential photographic frames hold reduced copies of pages.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Library of Congress · A brief history of microfilm",
+          "url": "https://blogs.loc.gov/preservation/2026/11/history-of-microfilm-at-the-library/?loclr=blogser",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "printing-press",
+      "to": "microfilm-archive",
+      "type": "enables",
+      "note": "Large collections of printed pages created a need for compact preservation copies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cloud-computing",
+      "to": "microled-interconnect",
+      "type": "enables",
+      "note": "Large shared computing facilities supply sustained traffic for deployment.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fiber-optics",
+      "to": "microled-interconnect",
+      "type": "enables",
+      "note": "Guided light carries parallel signals between racks.",
+      "confidence": "projected"
+    },
+    {
+      "from": "gan-blue-led",
+      "to": "microled-interconnect",
+      "type": "enables",
+      "note": "Small gallium nitride emitters could switch rapidly enough to send parallel streams of optical data.",
+      "confidence": "projected"
+    },
+    {
+      "from": "led",
+      "to": "microled-interconnect",
+      "type": "requires",
+      "note": "Each optical channel uses a light-emitting diode.",
+      "confidence": "projected"
+    },
+    {
+      "from": "led-display",
+      "to": "microled-interconnect",
+      "type": "enables",
+      "note": "Addressing many emitters independently draws on display manufacturing experience.",
+      "confidence": "projected"
+    },
+    {
+      "from": "coaxial-cable",
+      "to": "microwave-relay",
+      "type": "enables",
+      "note": "TD-2 was developed to supplement existing broadband coaxial telephone routes.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Bell System Technical Journal · The TD-2 microwave radio relay system",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1951.tb03695.x",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "fm-radio",
+      "to": "microwave-relay",
+      "type": "requires",
+      "note": "TD-2 frequency-modulated telephone or television signals onto intermediate-frequency carriers before microwave transmission.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Bell System Technical Journal · The TD-2 Microwave Radio Relay System",
+          "url": "https://vtda.org/pubs/BSTJ/vol30-1951/articles/bstj30-4-1041.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "radar",
+      "to": "microwave-relay",
+      "type": "enables",
+      "note": "Microwave engineering developed during the war contributed radio components to commercial relays.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Bell System Technical Journal · The TD-2 microwave radio relay system",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1951.tb03695.x",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "superheterodyne-receiver",
+      "to": "microwave-relay",
+      "type": "enables",
+      "note": "TD-2 repeaters converted received microwave channels to a common intermediate frequency for amplification before retransmission.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Bell System Technical Journal · The TD-2 Microwave Radio Relay System",
+          "url": "https://vtda.org/pubs/BSTJ/vol30-1951/articles/bstj30-4-1041.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "telephone-line-loading",
+      "to": "microwave-relay",
+      "type": "enables",
+      "note": "Experience with long telephone circuits established transmission quality requirements for broadband radio relay routes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "5g-new-radio",
+      "to": "mobile-2030-framework",
+      "type": "derives-from",
+      "note": "IMT-2030 develops requirements for the next generation after 5G.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "smartphone",
+      "to": "mobile-2030-framework",
+      "type": "enables",
+      "note": "Mobile video and interactive applications shaped the performance goals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gsm-cellular",
+      "to": "mobile-broadband-lte",
+      "type": "derives-from",
+      "note": "3G and LTE evolved from digital cellular service to higher-rate packet data.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "iterative-channel-coding",
+      "to": "mobile-broadband-lte",
+      "type": "requires",
+      "note": "Turbo error correction protects LTE data transmissions.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE Spectrum · Turbo codes",
+          "url": "https://spectrum.ieee.org/turbo-codes",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE · Turbo codes, LTE and LDPC",
+          "url": "https://technav.ieee.org/topic/turbo-codes/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "ofdm",
+      "to": "mobile-broadband-lte",
+      "type": "requires",
+      "note": "LTE's downlink uses orthogonal subcarriers.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NTT DOCOMO · History, commercial 3G",
+          "url": "https://www.docomo.ne.jp/english/corporate/about/outline/history/index.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Ericsson · LTE commercial launch in 2009",
+          "url": "https://www.ericsson.com/en/about-us/history/company/timeline-placeholder/timeline-2010-4g-arrives",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE · OFDM across LTE and 5G NR",
+          "url": "https://technav.ieee.org/topic/ofdm/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "smartphone",
+      "to": "mobile-broadband-lte",
+      "type": "enables",
+      "note": "Increasing mobile web and application traffic motivated LTE broadband deployment.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NTT DOCOMO · History, commercial 3G",
+          "url": "https://www.docomo.ne.jp/english/corporate/about/outline/history/index.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Ericsson · LTE commercial launch in 2009",
+          "url": "https://www.ericsson.com/en/about-us/history/company/timeline-placeholder/timeline-2010-4g-arrives",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE · OFDM across LTE and 5G NR",
+          "url": "https://technav.ieee.org/topic/ofdm/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "tcp-ip",
+      "to": "mobile-broadband-lte",
+      "type": "requires",
+      "note": "The packet broadband core provides IP connectivity to mobile equipment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cellular-frequency-reuse",
       "to": "mobile-phone",
-      "type": "requires",
-      "note": "Mobile phones put the telephone on a radio link.",
-      "confidence": "inferred"
+      "type": "enables",
+      "note": "Cellular planning established the mobile network architecture targeted by handheld prototypes.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NC State microwave engineering text · Cellular communications",
+          "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_I_-_Radio_Systems_(Steer)/05:_RF_Systems/5.03:_Cellular_Communications",
+          "kind": "institutional"
+        },
+        {
+          "title": "Bell System Technical Journal · AMPS developmental system",
+          "url": "https://vtda.org/pubs/BSTJ/vol58-1979/articles/bstj58-1-249.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "Bell System Technical Journal · AMPS control functions",
+          "url": "https://www.worldradiohistory.com/Archive-Bell-System-Technical-Journal/70s/Bell-System-Technical-Journal-1979-1.pdf#page=43",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "integrated-circuit",
@@ -2268,18 +4290,476 @@
       "confidence": "inferred"
     },
     {
-      "from": "packet-switching",
-      "to": "ethernet",
-      "type": "derives-from",
-      "note": "Ethernet adapts packet exchange to a shared local link.",
+      "from": "telephone",
+      "to": "mobile-phone",
+      "type": "requires",
+      "note": "Mobile phones put the telephone on a radio link.",
       "confidence": "inferred"
     },
     {
-      "from": "integrated-circuit",
-      "to": "ethernet",
+      "from": "alphabet",
+      "to": "morse-code",
       "type": "enables",
-      "note": "Compact logic allowed each connected machine to have its own interface.",
+      "note": "Alphabetic characters were mapped to timed signal patterns.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Smithsonian · Western Union Telegraph Company records",
+          "url": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0205.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "morse-code",
+      "type": "enables",
+      "note": "An electrical source drove the keyed line current.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Smithsonian · Western Union Telegraph Company records",
+          "url": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0205.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "phonograph",
+      "to": "motion-pictures",
+      "type": "enables",
+      "note": "Edison drew on recorded sound when describing his earlier work on recording movement.",
       "confidence": "inferred"
+    },
+    {
+      "from": "photographic-roll-film",
+      "to": "motion-pictures",
+      "type": "requires",
+      "note": "Flexible transparent film let cameras and projectors advance many frames successively.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "movable-type",
+      "type": "enables",
+      "note": "Fired ceramic made individual characters durable enough for reuse.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "woodblock-printing",
+      "to": "movable-type",
+      "type": "derives-from",
+      "note": "Reusable individual characters offered a different way to compose a printable surface.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Library of Congress · Printing in Asia",
+          "url": "https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "compact-disc",
+      "to": "mp3-audio",
+      "type": "enables",
+      "note": "Digital CDs supplied recorded music as PCM and CD drives facilitated computer distribution of MP3 files.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Karlheinz Brandenburg · MP3 and AAC explained",
+          "url": "https://www.iis.fraunhofer.de/content/dam/iis/de/doc/ame/conference/AES-17-Conference_mp3-and-AAC-explained_AES17.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "mp3-audio",
+      "type": "enables",
+      "note": "Frequency decomposition enables estimation of masking and allocation of bits across bands.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pulse-code-modulation",
+      "to": "mp3-audio",
+      "type": "requires",
+      "note": "The audio encoder operates on sampled digital audio.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fast-fourier-transform",
+      "to": "ofdm",
+      "type": "enables",
+      "note": "FFT-based implementations made many orthogonal subcarriers computationally practical.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE Communications Society · OFDM first implemented",
+          "url": "https://www.comsoc.org/node/19451",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE · Orthogonal frequency-division multiplexing",
+          "url": "https://technav.ieee.org/topic/ofdm/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "ofdm",
+      "type": "requires",
+      "note": "Orthogonal sinusoids form independently recoverable frequency-domain components.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "intaglio-printing",
+      "to": "offset-lithography",
+      "type": "enables",
+      "note": "Fine-line illustrated printing created an established market for high-quality image reproduction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "linotype",
+      "to": "offset-lithography",
+      "type": "enables",
+      "note": "Later offset workflows photographed proof impressions made from hot-metal type to prepare photosensitive plates.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Canadian Science and Technology Museum · Typesetting for offset photolithography",
+          "url": "https://publications.gc.ca/collections/collection_2018/mstc-cstm/NM97-2-1-3-eng.pdf#page=107",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "lithographic-printing",
+      "to": "offset-lithography",
+      "type": "requires",
+      "note": "Chemical image selectivity of lithography supplies the plate image for indirect transfer.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "UCLA · History of the Book, modern publishing transformations",
+          "url": "https://www.hob.gseis.ucla.edu/HoBCoursebook_Ch_10.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "steam-rotary-printing",
+      "to": "offset-lithography",
+      "type": "enables",
+      "note": "Rotating cylinders accommodate a thin plate and flexible blanket.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "UCLA · History of the Book, modern publishing transformations",
+          "url": "https://www.hob.gseis.ucla.edu/HoBCoursebook_Ch_10.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "khipu",
+      "to": "open-khipu-repository",
+      "type": "requires",
+      "note": "The archive records the construction and knot patterns of surviving khipus.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Open Khipu Research Laboratory · Open Khipu Repository",
+          "url": "https://github.com/khipulab/open-khipu-repository",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "world-wide-web",
+      "to": "open-khipu-repository",
+      "type": "enables",
+      "note": "Web distribution lets researchers consult shared records across museum collections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "postal-relay",
+      "to": "optical-telegraph",
+      "type": "enables",
+      "note": "Relay stations established the administrative practice of passing messages between staffed sites.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printing-press",
+      "to": "optical-telegraph",
+      "type": "enables",
+      "note": "Printed codebooks helped stations agree on the meaning of signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "optical-telegraph",
+      "type": "enables",
+      "note": "Magnification let operators read the arm positions on distant towers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "erbium-fiber-amplifier",
+      "to": "optical-wdm",
+      "type": "enables",
+      "note": "Broadband optical gain supports many wavelength channels; optical amplifiers and WDM increased repeater spacing and aggregate rate.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "ITU · Handbook on optical fibres, cables and systems",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/hdb/t-hdb-out.10-2009-1-pdf-e.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "fiber-optics",
+      "to": "optical-wdm",
+      "type": "requires",
+      "note": "Multiple optical wavelengths share a guided fiber link.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE · Wavelength-division multiplexing",
+          "url": "https://technav.ieee.org/topic/wavelength-division-multiplexing/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "arpanet-imp",
+      "to": "packet-switching",
+      "type": "requires",
+      "note": "The ARPANET packet switching system used IMPs as the forwarding subnet.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Computer History Museum · Networking and the Web",
+          "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "information-theory",
+      "to": "packet-switching",
+      "type": "enables",
+      "note": "Information measured in bits gave designers a common unit for link capacity and traffic.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "time-sharing",
+      "to": "packet-switching",
+      "type": "enables",
+      "note": "Interactive shared computers motivated networks between them.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-tools",
+      "to": "paper",
+      "type": "enables",
+      "note": "Pounding plant fibres helped separate them for forming sheets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "writing",
+      "to": "paper",
+      "type": "enables",
+      "note": "A demand for portable writing surfaces was one use for early paper.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "writing",
+      "to": "papyrus-scroll",
+      "type": "enables",
+      "note": "Written accounts created demand for a transportable surface.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "University of Hamburg · Papyrus writing surfaces and the Merer log",
+          "url": "https://www.csmc.uni-hamburg.de/profiling-guide-alt/alt-materials/writing-surfaces/papyrus.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "eyed-needle",
+      "to": "parchment-codex",
+      "type": "enables",
+      "note": "Stitched gatherings could be secured along a spine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "papyrus-scroll",
+      "to": "parchment-codex",
+      "type": "enables",
+      "note": "Existing roll-based manuscript culture supplied texts and writing practices adapted to folded leaves.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telegraph",
+      "to": "phonograph",
+      "type": "enables",
+      "note": "Edison’s work recording telegraph signals suggested a mechanical record for sound.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telephone",
+      "to": "phonograph",
+      "type": "enables",
+      "note": "A diaphragm could turn changing air pressure into motion suitable for recording.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photography",
+      "to": "photographic-roll-film",
+      "type": "requires",
+      "note": "Roll film carries light-sensitive photographic emulsion for repeated exposures.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "George Eastman Museum · Early Kodak films",
+          "url": "https://www.eastman.org/two-rare-rolls-early-kodak-film-acquired-george-eastman-museum",
+          "kind": "institutional"
+        },
+        {
+          "title": "National Science and Media Museum · Celluloid roll film",
+          "url": "https://blog.scienceandmediamuseum.org.uk/celluloid-and-photography-part-2-the-development-of-celluloid-roll-film/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "camera-obscura",
+      "to": "photography",
+      "type": "derives-from",
+      "note": "Early photographic cameras placed light-sensitive plates inside a camera obscura to fix its projected image.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "photography",
+      "type": "enables",
+      "note": "Clear glass let lenses focus light onto the plate.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "photography",
+      "type": "enables",
+      "note": "Geometric optics guided the choice and placement of lenses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "post-quantum-cryptography",
+      "type": "derives-from",
+      "note": "The standards preserve the public-key model for authentication and establishing secrets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-algorithm",
+      "to": "post-quantum-cryptography",
+      "type": "enables",
+      "note": "The prospect of large quantum computers prompted standards bodies to plan a migration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "post-quantum-cryptography",
+      "to": "post-quantum-internet",
+      "type": "requires",
+      "note": "Interoperability requires agreed formats for the new key exchange and signatures.",
+      "confidence": "projected"
+    },
+    {
+      "from": "tls",
+      "to": "post-quantum-internet",
+      "type": "requires",
+      "note": "Browsers and servers negotiate protection through Transport Layer Security.",
+      "confidence": "projected"
+    },
+    {
+      "from": "horse-riding",
+      "to": "postal-relay",
+      "type": "enables",
+      "note": "Mounted messengers and replacement horses supported relay stages.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "OpenStax · The Persian Empire and royal postal service",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "writing",
+      "to": "postal-relay",
+      "type": "enables",
+      "note": "Written instructions could be handed from one official courier to the next.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "OpenStax · The Persian Empire and royal postal service",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "alphabet",
+      "to": "printing-press",
+      "type": "enables",
+      "note": "A small set of letters made movable type economical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "printing-press",
+      "type": "enables",
+      "note": "Metal casting allowed printers to reproduce many matching pieces of type.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "movable-type",
+      "to": "printing-press",
+      "type": "requires",
+      "note": "Each page in this system is assembled from reusable sorts, irrespective of where the technique originated.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paper",
+      "to": "printing-press",
+      "type": "enables",
+      "note": "Printers could make book-length runs on paper, as in most copies in the original Gutenberg Bible print run.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Library of Congress · Gutenberg Bible",
+          "url": "https://wwws.loc.gov/exhibits/bibles/interactives/gutenberg/index.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "parchment-codex",
+      "to": "printing-press",
+      "type": "enables",
+      "note": "Gutenberg's printed book retained the bound manuscript page format; some copies were printed on vellum.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Library of Congress · The Gutenberg Bible",
+          "url": "https://loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "algebra",
@@ -2303,143 +4783,162 @@
       "confidence": "inferred"
     },
     {
-      "from": "email",
-      "to": "mail-transfer",
-      "type": "derives-from",
-      "note": "The protocol standardized message handoff between existing mail systems.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "ascii-network",
-      "to": "mail-transfer",
+      "from": "telephone",
+      "to": "pulse-code-modulation",
       "type": "enables",
-      "note": "Text commands made the exchange independent of a host’s internal representation.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "packet-switching",
-      "to": "tcp-ip",
-      "type": "requires",
-      "note": "The Internet Protocol carries packets across different underlying networks.",
+      "note": "Long analog telephone links motivated noise-resistant speech transmission.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Internet Society · A brief history of the Internet",
-          "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+          "title": "IEEE Communications Society · Pulse-code modulation",
+          "url": "https://www.comsoc.org/node/19016",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "unix",
-      "to": "tcp-ip",
-      "type": "enables",
-      "note": "BSD Unix spread a widely used TCP/IP implementation.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "ethernet",
-      "to": "tcp-ip",
-      "type": "enables",
-      "note": "Local network segments needed a way to reach computers on other networks.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "tcp-ip",
-      "to": "domain-name-system",
-      "type": "enables",
-      "note": "Names let applications locate hosts even when network addresses changed.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mail-transfer",
-      "to": "domain-name-system",
-      "type": "enables",
-      "note": "Mail delivery needed a distributed way to locate the servers responsible for a domain.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "tcp-ip",
-      "to": "world-wide-web",
+      "from": "telegraph",
+      "to": "quadruplex-telegraph",
       "type": "requires",
-      "note": "CERN’s Web implemented document transfer on top of the internet’s transport protocols.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "personal-computer",
-      "to": "world-wide-web",
-      "type": "enables",
-      "note": "The NeXT workstation hosted both the original browser and the server.",
+      "note": "Duplex and quadruplex circuitry reused a telegraph line for simultaneous messages.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "CERN · A short history of the Web",
-          "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+          "title": "Rutgers University · Edison Papers, Quadruplex Telegraph",
+          "url": "https://edison.rutgers.edu/life-of-edison/inventions?catid=91&id=538&view=article",
           "kind": "institutional"
+        },
+        {
+          "title": "Rutgers University · Edison's published articles, 1874",
+          "url": "https://edison.rutgers.edu/edison-s-published-articles-and-select-interviews",
+          "kind": "primary"
         }
       ]
     },
     {
-      "from": "gui",
-      "to": "world-wide-web",
+      "from": "optics-theory",
+      "to": "quantum-entanglement-distribution",
       "type": "enables",
-      "note": "Windows and clickable links let readers navigate without typing commands.",
+      "note": "Optical paths carry the two photons to separate detectors.",
       "confidence": "inferred"
     },
     {
-      "from": "domain-name-system",
-      "to": "world-wide-web",
-      "type": "enables",
-      "note": "Host names give links a destination independent of the server’s numeric address.",
+      "from": "quantum-mechanics",
+      "to": "quantum-entanglement-distribution",
+      "type": "requires",
+      "note": "Quantum theory specifies how to distinguish the correlations from classical predictions.",
       "confidence": "inferred"
     },
     {
       "from": "fiber-optics",
-      "to": "world-wide-web",
+      "to": "quantum-repeater-network",
       "type": "enables",
-      "note": "Fiber increased the capacity of the networks that later carried Web traffic at scale.",
-      "confidence": "inferred"
+      "note": "Installed optical paths can carry photons between stations.",
+      "confidence": "projected"
     },
     {
-      "from": "mobile-phone",
-      "to": "sms",
+      "from": "quantum-entanglement-distribution",
+      "to": "quantum-repeater-network",
       "type": "requires",
-      "note": "The mobile network delivers text to a subscriber’s handset.",
-      "confidence": "inferred"
+      "note": "Each segment must deliver entanglement to spatially separated receivers.",
+      "confidence": "projected"
     },
     {
-      "from": "email",
-      "to": "sms",
+      "from": "crystal-radio-detector",
+      "to": "radio-broadcasting",
       "type": "enables",
-      "note": "Addressed electronic messages familiarized users with asynchronous conversation.",
+      "note": "Envelope detection let inexpensive passive receivers recover AM audio.",
       "confidence": "inferred"
     },
     {
-      "from": "tcp-ip",
-      "to": "ipv6",
-      "type": "derives-from",
-      "note": "The new protocol retains packet forwarding while expanding addresses.",
+      "from": "superheterodyne-receiver",
+      "to": "radio-broadcasting",
+      "type": "enables",
+      "note": "Frequency conversion provided a scalable receiver architecture.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "radio-broadcasting",
+      "type": "enables",
+      "note": "Triodes amplified and generated broadcast signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-tube-oscillator",
+      "to": "radio-broadcasting",
+      "type": "requires",
+      "note": "Continuous-wave oscillators produced carriers that could be modulated with sound.",
       "confidence": "inferred"
     },
     {
       "from": "wireless-telegraphy",
-      "to": "wifi",
-      "type": "enables",
-      "note": "Radio can carry digital signals across a room without wiring each desk.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "ethernet",
-      "to": "wifi",
+      "to": "radio-broadcasting",
       "type": "derives-from",
-      "note": "Wireless local networking retained familiar link-layer addressing and bridging conventions.",
+      "note": "Broadcast transmitters adapted radio signalling for continuous sound.",
       "confidence": "inferred"
     },
     {
-      "from": "tcp-ip",
-      "to": "wifi",
+      "from": "dna-sequencing",
+      "to": "random-access-dna-storage",
+      "type": "requires",
+      "note": "Reading the stored bases recovers the encoded file.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Microsoft Research · Random access in DNA data storage",
+          "url": "https://www.microsoft.com/en-us/research/publication/random-access-in-large-scale-dna-data-storage/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "dna-synthesis",
+      "to": "random-access-dna-storage",
+      "type": "requires",
+      "note": "The archive stores its information in newly made DNA.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Microsoft Research · Random access in DNA data storage",
+          "url": "https://www.microsoft.com/en-us/research/publication/random-access-in-large-scale-dna-data-storage/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "error-correcting-codes",
+      "to": "reed-solomon-codes",
+      "type": "derives-from",
+      "note": "Reed and Solomon generalized redundant error correction using finite-field polynomials.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Reed and Solomon · Polynomial codes over certain finite fields",
+          "url": "https://sites.math.rutgers.edu/~zeilberg/akherim/ReedS1960.pdf#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "printing-press",
+      "to": "scientific-journal",
       "type": "enables",
-      "note": "Existing applications could exchange internet packets over a wireless link.",
+      "note": "Printing distributed matching copies to readers in different cities.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "scientific-journal",
+      "type": "enables",
+      "note": "Astronomical observation produced results to report.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hard-disk",
+      "to": "search-engine",
+      "type": "enables",
+      "note": "Disk storage held page copies and indexes larger than working memory.",
       "confidence": "inferred"
     },
     {
@@ -2457,67 +4956,163 @@
       ]
     },
     {
-      "from": "hard-disk",
-      "to": "search-engine",
+      "from": "iii-v-semiconductors",
+      "to": "semiconductor-laser-diode",
       "type": "enables",
-      "note": "Disk storage held page copies and indexes larger than working memory.",
+      "note": "Gallium arsenide provided the direct-gap junction in which Hall’s group demonstrated laser emission.",
       "confidence": "inferred"
     },
     {
-      "from": "public-key-crypto",
-      "to": "tls",
+      "from": "laser",
+      "to": "semiconductor-laser-diode",
       "type": "enables",
-      "note": "Public keys let a browser verify a server’s identity.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "world-wide-web",
-      "to": "tls",
-      "type": "enables",
-      "note": "Confidential web transactions drove demand for a common secure channel.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "tcp-ip",
-      "to": "tls",
-      "type": "enables",
-      "note": "A reliable ordered stream carries the secured records.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "television",
-      "to": "digital-video-coding",
-      "type": "enables",
-      "note": "Broadcast standards supplied picture formats and timing requirements.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "information-theory",
-      "to": "digital-video-coding",
-      "type": "enables",
-      "note": "Coding theory guided trade-offs between data rate and distortion.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "microprocessor",
-      "to": "digital-video-coding",
-      "type": "enables",
-      "note": "Programmable processors let players decode compressed video in software.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mobile-phone",
-      "to": "smartphone",
-      "type": "requires",
-      "note": "Cellular calling is part of the integrated handset.",
+      "note": "Stimulated emission in a cavity supplied the laser principle.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Apple · iPhone introduction",
-          "url": "https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "title": "IEEE Spectrum · The invention of the semiconductor laser",
+          "url": "https://spectrum.ieee.org/invention-semiconductor-laser",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "transistor",
+      "to": "semiconductor-laser-diode",
+      "type": "enables",
+      "note": "Semiconductor-junction fabrication enabled electrical injection in the diode.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "aes-encryption",
+      "to": "signal-ratchet",
+      "type": "enables",
+      "note": "Efficient symmetric encryption protects payloads using session-derived keys.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "elliptic-curve-cryptography",
+      "to": "signal-ratchet",
+      "type": "enables",
+      "note": "Signal’s Double Ratchet uses elliptic-curve key agreement to refresh shared secrets as a conversation proceeds.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Signal · The Double Ratchet Algorithm",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
           "kind": "primary"
         }
       ]
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "signal-ratchet",
+      "type": "requires",
+      "note": "Repeated key agreement contributes fresh shared secrets to the messaging session.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "ANSSI · Chiffrement de messagerie quasi instantanée",
+          "url": "https://cyber.gouv.fr/sites/default/files/2017/10/chiffrement_messagerie_instantanee_fmaury_anssi.pdf#page=3",
+          "kind": "paper"
+        },
+        {
+          "title": "Signal · Double Ratchet algorithm",
+          "url": "https://signal.org/docs/specifications/doubleratchet/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "smartphone",
+      "to": "signal-ratchet",
+      "type": "enables",
+      "note": "Mobile internet applications provided a platform for asynchronous encrypted messaging.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "5g-new-radio",
+      "to": "sixth-generation-mobile",
+      "type": "enables",
+      "note": "Existing standardized cellular broadband supplies radio and core network experience.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fiber-optics",
+      "to": "sixth-generation-mobile",
+      "type": "enables",
+      "note": "High-capacity links connect busy cells to core networks.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mobile-2030-framework",
+      "to": "sixth-generation-mobile",
+      "type": "requires",
+      "note": "Conformance to the international framework defines eligible networks.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mobile-phone",
+      "to": "sixth-generation-mobile",
+      "type": "requires",
+      "note": "Commercial service must work on portable cellular handsets.",
+      "confidence": "projected"
+    },
+    {
+      "from": "smartphone",
+      "to": "sixth-generation-mobile",
+      "type": "enables",
+      "note": "Modern handsets combine the radios, displays and applications for mobile data.",
+      "confidence": "projected"
+    },
+    {
+      "from": "bluetooth-radio",
+      "to": "smartphone",
+      "type": "enables",
+      "note": "The 2007 iPhone supported Bluetooth 2.0 EDR and a wireless headset.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Apple · iPhone introduction, 2007",
+          "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "cmos-active-pixel-sensor",
+      "to": "smartphone",
+      "type": "enables",
+      "note": "Integrating the pixel amplifiers and readout circuitry on one chip let a compact camera share the handset’s power budget.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "flash-memory",
+      "to": "smartphone",
+      "type": "enables",
+      "note": "Solid-state storage kept applications and media on the handset.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gsm-cellular",
+      "to": "smartphone",
+      "type": "requires",
+      "note": "The original iPhone used GSM cellular calling and EDGE packet data.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Apple · iPhone introduction, 2007",
+          "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "mp3-audio",
+      "to": "smartphone",
+      "type": "enables",
+      "note": "Compact digital audio formats supported portable media playback.",
+      "confidence": "inferred"
     },
     {
       "from": "touchscreen",
@@ -2562,325 +5157,344 @@
       ]
     },
     {
-      "from": "lithium-ion-battery",
-      "to": "smartphone",
+      "from": "email",
+      "to": "sms",
       "type": "enables",
-      "note": "Rechargeable cells supplied portable power for the display and radios.",
+      "note": "Addressed electronic messages familiarized users with asynchronous conversation.",
       "confidence": "inferred"
     },
     {
-      "from": "flash-memory",
-      "to": "smartphone",
-      "type": "enables",
-      "note": "Solid-state storage kept applications and media on the handset.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "packet-switching",
-      "to": "delay-tolerant-networking",
-      "type": "derives-from",
-      "note": "Bundles extend store-and-forward communication across disconnected intervals.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "communication-satellite",
-      "to": "delay-tolerant-networking",
-      "type": "enables",
-      "note": "Intermittent contacts with orbiting relays motivated delivery without a continuous path.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "dna-synthesis",
-      "to": "random-access-dna-storage",
+      "from": "gsm-cellular",
+      "to": "sms",
       "type": "requires",
-      "note": "The archive stores its information in newly made DNA.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Microsoft Research · Random access in DNA data storage",
-          "url": "https://www.microsoft.com/en-us/research/publication/random-access-in-large-scale-dna-data-storage/",
-          "kind": "paper"
-        }
-      ]
-    },
-    {
-      "from": "dna-sequencing",
-      "to": "random-access-dna-storage",
-      "type": "requires",
-      "note": "Reading the stored bases recovers the encoded file.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Microsoft Research · Random access in DNA data storage",
-          "url": "https://www.microsoft.com/en-us/research/publication/random-access-in-large-scale-dna-data-storage/",
-          "kind": "paper"
-        }
-      ]
+      "note": "The first SMS demonstration delivered a short message through a GSM network.",
+      "confidence": "inferred"
     },
     {
       "from": "mobile-phone",
-      "to": "mobile-2030-framework",
-      "type": "derives-from",
-      "note": "Earlier cellular systems supplied mobility and coverage requirements.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "smartphone",
-      "to": "mobile-2030-framework",
-      "type": "enables",
-      "note": "Mobile video and interactive applications shaped the performance goals.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "laser",
-      "to": "deep-space-laser-link",
+      "to": "sms",
       "type": "requires",
-      "note": "The transmitter encodes data in laser light.",
+      "note": "The mobile network delivers text to a subscriber’s handset.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printing-press",
+      "to": "steam-rotary-printing",
+      "type": "requires",
+      "note": "The machine retained the relief printing and impression operations of the earlier press.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Jet Propulsion Laboratory · Deep Space Optical Communications",
-          "url": "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/",
+          "title": "Library of Congress · Evolution of the newspaper printing press",
+          "url": "https://blogs.loc.gov/headlinesandheroes/2022/04/printing-newspapers-1400-1900/",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "communication-satellite",
-      "to": "deep-space-laser-link",
+      "from": "steam-engine",
+      "to": "steam-rotary-printing",
+      "type": "requires",
+      "note": "Steam power drove the cylinder and inking mechanism.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Library of Congress · Evolution of the newspaper printing press",
+          "url": "https://blogs.loc.gov/headlinesandheroes/2022/04/printing-newspapers-1400-1900/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "telephone",
+      "to": "strowger-switch",
+      "type": "requires",
+      "note": "The selector connects existing subscriber telephone circuits.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Communications Museum Trust · Automatic switching",
+          "url": "https://www.communicationsmuseum.org.uk/emuseum/phoneswitching/3.php",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "vacuum-tube-oscillator",
+      "to": "superheterodyne-receiver",
+      "type": "requires",
+      "note": "The receiver mixes the incoming carrier with a locally generated oscillation.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE Communications Society · Superheterodyne patents and applications",
+          "url": "https://www.comsoc.org/node/18901",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "dijkstra-shortest-path",
+      "to": "tcp-ip",
       "type": "enables",
-      "note": "Space communications supplied acquisition and tracking practices.",
+      "note": "By the 1983 TCP/IP transition, ARPANET switches used Dijkstra’s algorithm to route packets along low-delay paths.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "McQuillan, Richer and Rosen · An overview of the new routing algorithm for the ARPANET",
+          "url": "https://www.cs.colostate.edu/~massey/Teaching/cs557/RestrictedAccess/Papers/mrr79.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "ethernet",
+      "to": "tcp-ip",
+      "type": "enables",
+      "note": "Local network segments needed a way to reach computers on other networks.",
       "confidence": "inferred"
     },
     {
-      "from": "digital-video-coding",
-      "to": "deep-space-laser-link",
+      "from": "packet-switching",
+      "to": "tcp-ip",
+      "type": "requires",
+      "note": "The Internet Protocol carries packets across different underlying networks.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Internet Society · A brief history of the Internet",
+          "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "unix",
+      "to": "tcp-ip",
       "type": "enables",
-      "note": "Compressed video provided a realistic payload for the deep-space demonstration.",
+      "note": "BSD Unix spread a widely used TCP/IP implementation.",
       "confidence": "inferred"
     },
     {
-      "from": "error-correcting-codes",
-      "to": "deep-space-laser-link",
+      "from": "morse-code",
+      "to": "telegraph",
+      "type": "requires",
+      "note": "Morse's Washington–Baltimore line used distinguishable short and long electrical marks to encode text.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Smithsonian · Western Union Telegraph Company records",
+          "url": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0205.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "optical-telegraph",
+      "to": "telegraph",
       "type": "enables",
-      "note": "Redundant symbols let the receiver correct errors on a faint optical link.",
+      "note": "Semaphore networks had established the value of paid long-distance message relays.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-locomotive",
+      "to": "telegraph",
+      "type": "enables",
+      "note": "Early electric telegraphs were installed along railways for signalling.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "telegraph",
+      "type": "enables",
+      "note": "Electrochemical power sources made it practical to drive current through a telegraph line.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "telephone",
+      "type": "enables",
+      "note": "Early telephone transducers used changes in magnetism to convert sound and electrical signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quadruplex-telegraph",
+      "to": "telephone",
+      "type": "enables",
+      "note": "Experiments increasing telegraph capacity motivated research on transmitting multiple signals, including speech.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telegraph",
+      "to": "telephone",
+      "type": "enables",
+      "note": "Experiments aimed at improving telegraphy helped lead to Bell’s investigation of speech signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "telephone-line-loading",
+      "type": "enables",
+      "note": "Inductance supplied the mechanism for compensating distributed capacitance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telephone",
+      "to": "telephone-line-loading",
+      "type": "requires",
+      "note": "Loading coils improve loss and distortion on voice-frequency transmission lines.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Columbia University · Telecommunications research history",
+          "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/CITI/Articles/telecomresearch.pdf#page=5",
+          "kind": "paper"
+        },
+        {
+          "title": "Bell Laboratories Record · Evolution of loading",
+          "url": "https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/50s/Bell-Laboratories-Record-1952-06.pdf#page=28",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "cathode-ray-tube",
+      "to": "television",
+      "type": "enables",
+      "note": "A swept electron beam could reconstruct brightness patterns on a screen.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "motion-pictures",
+      "to": "television",
+      "type": "enables",
+      "note": "Cinema had established the use of successive frames to convey motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radio-broadcasting",
+      "to": "television",
+      "type": "enables",
+      "note": "Radio practice supplied ways to transmit a changing electrical signal to many receivers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "superheterodyne-receiver",
+      "to": "television",
+      "type": "enables",
+      "note": "Tunable RF conversion enabled reception and amplification of modulated television signals.",
       "confidence": "inferred"
     },
     {
       "from": "public-key-crypto",
-      "to": "post-quantum-cryptography",
-      "type": "derives-from",
-      "note": "The standards preserve the public-key model for authentication and establishing secrets.",
+      "to": "tls",
+      "type": "enables",
+      "note": "Public keys let a browser verify a server’s identity.",
       "confidence": "inferred"
-    },
-    {
-      "from": "quantum-algorithm",
-      "to": "post-quantum-cryptography",
-      "type": "enables",
-      "note": "The prospect of large quantum computers prompted standards bodies to plan a migration.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "tls",
-      "to": "post-quantum-internet",
-      "type": "requires",
-      "note": "Browsers and servers negotiate protection through Transport Layer Security.",
-      "confidence": "projected"
-    },
-    {
-      "from": "post-quantum-cryptography",
-      "to": "post-quantum-internet",
-      "type": "requires",
-      "note": "Interoperability requires agreed formats for the new key exchange and signatures.",
-      "confidence": "projected"
-    },
-    {
-      "from": "mobile-2030-framework",
-      "to": "sixth-generation-mobile",
-      "type": "requires",
-      "note": "Conformance to the international framework defines eligible networks.",
-      "confidence": "projected"
-    },
-    {
-      "from": "mobile-phone",
-      "to": "sixth-generation-mobile",
-      "type": "requires",
-      "note": "Commercial service must work on portable cellular handsets.",
-      "confidence": "projected"
-    },
-    {
-      "from": "fiber-optics",
-      "to": "sixth-generation-mobile",
-      "type": "enables",
-      "note": "High-capacity links connect busy cells to core networks.",
-      "confidence": "projected"
-    },
-    {
-      "from": "smartphone",
-      "to": "sixth-generation-mobile",
-      "type": "enables",
-      "note": "Modern handsets combine the radios, displays and applications for mobile data.",
-      "confidence": "projected"
-    },
-    {
-      "from": "led",
-      "to": "microled-interconnect",
-      "type": "requires",
-      "note": "Each optical channel uses a light-emitting diode.",
-      "confidence": "projected"
-    },
-    {
-      "from": "led-display",
-      "to": "microled-interconnect",
-      "type": "enables",
-      "note": "Addressing many emitters independently draws on display manufacturing experience.",
-      "confidence": "projected"
-    },
-    {
-      "from": "fiber-optics",
-      "to": "microled-interconnect",
-      "type": "enables",
-      "note": "Guided light carries parallel signals between racks.",
-      "confidence": "projected"
-    },
-    {
-      "from": "cloud-computing",
-      "to": "microled-interconnect",
-      "type": "enables",
-      "note": "Large shared computing facilities supply sustained traffic for deployment.",
-      "confidence": "projected"
-    },
-    {
-      "from": "ipv6",
-      "to": "ipv6-majority-access",
-      "type": "requires",
-      "note": "End systems and access networks must exchange version 6 packets.",
-      "confidence": "projected"
-    },
-    {
-      "from": "world-wide-web",
-      "to": "ipv6-majority-access",
-      "type": "enables",
-      "note": "Browser measurements can reveal which protocol users actually reach.",
-      "confidence": "projected"
-    },
-    {
-      "from": "mobile-phone",
-      "to": "cross-border-mobile-alerts",
-      "type": "requires",
-      "note": "Participating handsets receive and display the local warning.",
-      "confidence": "projected"
-    },
-    {
-      "from": "sms",
-      "to": "cross-border-mobile-alerts",
-      "type": "enables",
-      "note": "Existing text delivery can supplement cell broadcasting where needed.",
-      "confidence": "projected"
-    },
-    {
-      "from": "radio-broadcasting",
-      "to": "cross-border-mobile-alerts",
-      "type": "enables",
-      "note": "Sending one message to an entire coverage area avoids per-user queues.",
-      "confidence": "projected"
-    },
-    {
-      "from": "laser",
-      "to": "deep-space-optical-network",
-      "type": "requires",
-      "note": "The optical carrier must remain detectable at interplanetary distances.",
-      "confidence": "projected"
-    },
-    {
-      "from": "artificial-satellite",
-      "to": "deep-space-optical-network",
-      "type": "requires",
-      "note": "An orbiting spacecraft carries the remote optical terminal.",
-      "confidence": "projected"
-    },
-    {
-      "from": "deep-space-laser-link",
-      "to": "deep-space-optical-network",
-      "type": "derives-from",
-      "note": "The network scales a flight demonstration into recurring service.",
-      "confidence": "projected"
-    },
-    {
-      "from": "delay-tolerant-networking",
-      "to": "deep-space-optical-network",
-      "type": "enables",
-      "note": "Stored messages can survive gaps between ground contacts.",
-      "confidence": "projected"
-    },
-    {
-      "from": "communication-satellite",
-      "to": "lunar-relay-network",
-      "type": "requires",
-      "note": "Orbiting relays bridge the lack of direct visibility to Earth.",
-      "confidence": "projected"
-    },
-    {
-      "from": "delay-tolerant-networking",
-      "to": "lunar-relay-network",
-      "type": "enables",
-      "note": "Intermediate storage spans gaps between relay passes.",
-      "confidence": "projected"
-    },
-    {
-      "from": "domain-name-system",
-      "to": "lunar-relay-network",
-      "type": "enables",
-      "note": "Distributed naming provides a precedent for identifying services across operators.",
-      "confidence": "projected"
-    },
-    {
-      "from": "quantum-entanglement-distribution",
-      "to": "quantum-repeater-network",
-      "type": "requires",
-      "note": "Each segment must deliver entanglement to spatially separated receivers.",
-      "confidence": "projected"
-    },
-    {
-      "from": "fiber-optics",
-      "to": "quantum-repeater-network",
-      "type": "enables",
-      "note": "Installed optical paths can carry photons between stations.",
-      "confidence": "projected"
-    },
-    {
-      "from": "dna-synthesis",
-      "to": "dna-archival-storage",
-      "type": "requires",
-      "note": "Physical writing requires new DNA.",
-      "confidence": "projected"
-    },
-    {
-      "from": "dna-sequencing",
-      "to": "dna-archival-storage",
-      "type": "requires",
-      "note": "Retrieval requires reading the stored molecular record.",
-      "confidence": "projected"
-    },
-    {
-      "from": "random-access-dna-storage",
-      "to": "dna-archival-storage",
-      "type": "enables",
-      "note": "Selective retrieval reduces the cost of checking individual archived files.",
-      "confidence": "projected"
     },
     {
       "from": "tcp-ip",
-      "to": "universal-internet-access",
+      "to": "tls",
+      "type": "enables",
+      "note": "A reliable ordered stream carries the secured records.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "world-wide-web",
+      "to": "tls",
+      "type": "enables",
+      "note": "Confidential web transactions drove demand for a common secure channel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x509-pki",
+      "to": "tls",
+      "type": "enables",
+      "note": "TLS 1.0 specified X.509v3 certificate chains for authenticated key exchange.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RFC 2246 · TLS 1.0, server certificates",
+          "url": "https://www.rfc-editor.org/info/rfc2246/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "from": "gutta-percha-cable",
+      "to": "transatlantic-cable",
       "type": "requires",
-      "note": "Participation requires access to the public internet.",
+      "note": "Gutta-percha insulation prevented leakage from the submarine telegraph conductor into seawater.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science History Institute · Communicating Underwater",
+          "url": "https://www.sciencehistory.org/stories/magazine/communicating-underwater/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "steamship",
+      "to": "transatlantic-cable",
+      "type": "enables",
+      "note": "Ocean-going steamships could carry and lay long lengths of insulated wire.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telegraph",
+      "to": "transatlantic-cable",
+      "type": "requires",
+      "note": "The cable extended telegraphy under the ocean.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "interchangeable-parts",
+      "to": "typewriter",
+      "type": "enables",
+      "note": "Repeated key actions could be made from standardized components.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "movable-type",
+      "to": "typewriter",
+      "type": "enables",
+      "note": "Separate raised characters offered a model for striking a single letter at a time.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paper",
+      "to": "typewriter",
+      "type": "enables",
+      "note": "A moving sheet received successive impressions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "border-gateway-protocol",
+      "to": "universal-internet-access",
+      "type": "enables",
+      "note": "Inter-domain routing exchanges reachability between independent access networks.",
       "confidence": "projected"
     },
     {
-      "from": "communication-satellite",
+      "from": "braille-script",
       "to": "universal-internet-access",
       "type": "enables",
-      "note": "Orbital links can connect communities beyond terrestrial backbones.",
+      "note": "Tactile characters support accessible digital reading through refreshable Braille displays.",
+      "confidence": "projected"
+    },
+    {
+      "from": "leo-satellite-broadband",
+      "to": "universal-internet-access",
+      "type": "enables",
+      "note": "Low-orbit satellite service can reach areas far from fixed broadband infrastructure.",
+      "confidence": "projected"
+    },
+    {
+      "from": "optical-wdm",
+      "to": "universal-internet-access",
+      "type": "enables",
+      "note": "Amplified wavelength-multiplexed long-haul and subsea fiber expands capacity between regions served by access networks.",
       "confidence": "projected"
     },
     {
@@ -2891,18 +5505,25 @@
       "confidence": "projected"
     },
     {
-      "from": "wifi",
+      "from": "tcp-ip",
       "to": "universal-internet-access",
-      "type": "enables",
-      "note": "Local access points can share one backhaul among many users.",
+      "type": "requires",
+      "note": "Participation requires access to the public internet.",
       "confidence": "projected"
     },
     {
-      "from": "laser",
-      "to": "volumetric-holographic-display",
+      "from": "vacuum-triode",
+      "to": "vacuum-tube-oscillator",
       "type": "requires",
-      "note": "Coherent illumination lets the display reconstruct the optical wavefront.",
-      "confidence": "projected"
+      "note": "A triode supplied gain in the feedback loop.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "University of Kansas · Oscillators: A Brief History",
+          "url": "https://www.ittc.ku.edu/~jstiles/622/handouts/old%20handouts/Oscillators%20A%20Brief%20History.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "electronic-computer",
@@ -2919,45 +5540,204 @@
       "confidence": "projected"
     },
     {
-      "from": "twisted-cord",
-      "to": "khipu",
+      "from": "laser",
+      "to": "volumetric-holographic-display",
       "type": "requires",
-      "note": "Knots on pendant cords carry the numerical records.",
+      "note": "Coherent illumination lets the display reconstruct the optical wavefront.",
+      "confidence": "projected"
+    },
+    {
+      "from": "ethernet",
+      "to": "wifi",
+      "type": "derives-from",
+      "note": "Wireless local networking retained familiar link-layer addressing and bridging conventions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "frequency-hopping",
+      "to": "wifi",
+      "type": "enables",
+      "note": "Frequency-hopping spread spectrum was one radio physical-layer option of the original 802.11 standard.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ofdm",
+      "to": "wifi",
+      "type": "enables",
+      "note": "The original 1997 Wi-Fi standard evolved to 802.11a in 1999, which introduced OFDM as its multicarrier modulation.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Maxwell Museum · Inka khipu",
-          "url": "https://maxwellmuseum.unm.edu/maxwell-at-home/objects/object-monday-inka-khipu",
+          "title": "IEEE SA · Evolution of Wi-Fi technology and standards",
+          "url": "https://standards.ieee.org/beyond-standards/the-evolution-of-wi-fi-technology-and-standards/?trk=public_post_comment-text",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "khipu",
-      "to": "open-khipu-repository",
+      "from": "tcp-ip",
+      "to": "wifi",
+      "type": "enables",
+      "note": "Existing applications could exchange internet packets over a wireless link.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "wifi",
+      "type": "enables",
+      "note": "Radio can carry digital signals across a room without wiring each desk.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "wireless-telegraphy",
+      "type": "enables",
+      "note": "Electromagnetic theory explained how oscillating fields could travel through space.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telegraph",
+      "to": "wireless-telegraphy",
+      "type": "derives-from",
+      "note": "Wireless telegraphy carried coded messages like a wired telegraph, using radio as the medium.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paper",
+      "to": "woodblock-printing",
+      "type": "enables",
+      "note": "Paper provided the sheets on which woodblocks reproduced pages.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "writing",
+      "to": "woodblock-printing",
+      "type": "enables",
+      "note": "Carvers could reproduce a whole written page on one block.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "domain-name-system",
+      "to": "world-wide-web",
+      "type": "enables",
+      "note": "Host names give links a destination independent of the server’s numeric address.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fiber-optics",
+      "to": "world-wide-web",
+      "type": "enables",
+      "note": "Fiber increased the capacity of the networks that later carried Web traffic at scale.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gui",
+      "to": "world-wide-web",
+      "type": "enables",
+      "note": "Windows and clickable links let readers navigate without typing commands.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "http-html",
+      "to": "world-wide-web",
       "type": "requires",
-      "note": "The archive records the construction and knot patterns of surviving khipus.",
+      "note": "The first browser and server exchanged linked HTML documents using HTTP.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Open Khipu Research Laboratory · Open Khipu Repository",
-          "url": "https://github.com/khipulab/open-khipu-repository",
-          "kind": "primary"
+          "title": "Mozilla MDN · Evolution of HTTP",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Evolution_of_HTTP",
+          "kind": "institutional"
         }
       ]
     },
     {
-      "from": "world-wide-web",
-      "to": "open-khipu-repository",
+      "from": "personal-computer",
+      "to": "world-wide-web",
       "type": "enables",
-      "note": "Web distribution lets researchers consult shared records across museum collections.",
+      "note": "The NeXT workstation hosted both the original browser and the server.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "CERN · A short history of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "agriculture",
+      "to": "writing",
+      "type": "enables",
+      "note": "Early accounts in Mesopotamia used writing to track grain and other goods.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Metropolitan Museum of Art · Origins of writing",
+          "url": "https://www.metmuseum.org/it/essays/the-origins-of-writing",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "figurative-art",
+      "to": "writing",
+      "type": "enables",
+      "note": "Depicting recognizable objects supplied one way to give written signs a shared meaning.",
       "confidence": "inferred"
     },
     {
-      "from": "camera-obscura",
-      "to": "photography",
-      "type": "derives-from",
-      "note": "Early photographic cameras placed light-sensitive plates inside a camera obscura to fix its projected image.",
+      "from": "tally-marks",
+      "to": "writing",
+      "type": "enables",
+      "note": "Numerical marks supplied a way to record quantities beside signs for goods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "x509-pki",
+      "type": "requires",
+      "note": "Certificates authenticate an identity's public key through digital signatures.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "ITU · X.509 (11/1988), authentication framework",
+          "url": "https://www.itu.int/ITU-T/recommendations/rec.aspx?lang=en&rec=2999",
+          "kind": "standard"
+        },
+        {
+          "title": "ITU · X.509 certificate and trust management",
+          "url": "https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2026/0512/Pages/default.aspx",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "offset-lithography",
+      "to": "xerography",
+      "type": "enables",
+      "note": "Office offset duplicating established demand for producing batches of typed documents, later served by dry copying.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Optica · The invention of xerography",
+          "url": "https://opticaorgdev.blob.core.windows.net/media/optica/media/osa.history/century_of_optics/1941-1959/57.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "paper",
+      "to": "xerography",
+      "type": "enables",
+      "note": "Paper receives the transferred powder image.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photography",
+      "to": "xerography",
+      "type": "enables",
+      "note": "Optically projected document images could modulate the charge image.",
       "confidence": "inferred"
     }
   ]

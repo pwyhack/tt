@@ -101,6 +101,33 @@
       ]
     },
     {
+      "id": "sickle-harvesting",
+      "name": "Hafted sickle harvesting",
+      "domain": "agriculture-ecology",
+      "subdomain": "foraging",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -21000,
+      "year_range": [
+        -22000,
+        -20000
+      ],
+      "date_label": "c. 21000 BCE",
+      "era": "paleolithic",
+      "summary": "At Ohalo II in Israel, microscopic wear on flint inserts indicates that foragers cut near-ripe wild cereals with composite harvesting tools.",
+      "novelty": "Cutting several stalks at once reduced shattering losses and made grain gathering more efficient.",
+      "sources": [
+        {
+          "title": "Ohalo II composite sickles and cereal harvesting",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27880839/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "bread-baking",
       "name": "Bread baking",
       "domain": "agriculture-ecology",
@@ -236,6 +263,38 @@
       ]
     },
     {
+      "id": "food-curing",
+      "name": "Food preservation by drying and curing",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -6350,
+      "year_range": [
+        -6440,
+        -6250
+      ],
+      "date_label": "c. 6350 BCE",
+      "era": "neolithic",
+      "summary": "Salt deposits on fish bones from storage pits at Al Khiday in Sudan attest early deliberate fish preservation. Drying and smoking likewise became enduring curing techniques.",
+      "novelty": "Lowering available water through drying and salt, with additional antimicrobial effects from smoke, extends food storage beyond the fresh harvest.",
+      "sources": [
+        {
+          "title": "Fish and salt: the successful recipe of White Nile Mesolithic hunter-gatherer-fishers",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0305440318300426",
+          "kind": "paper"
+        },
+        {
+          "title": "FAO · Fish and fish products",
+          "url": "https://www.fao.org/4/x5434e/x5434e0f.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "cheesemaking",
       "name": "Cheesemaking",
       "domain": "agriculture-ecology",
@@ -327,6 +386,318 @@
       ]
     },
     {
+      "id": "mulberry-sericulture",
+      "name": "Mulberry silkworm husbandry",
+      "domain": "agriculture-ecology",
+      "subdomain": "livestock",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -2700,
+      "year_range": [
+        -3000,
+        -2500
+      ],
+      "date_label": "c. 2700 BCE",
+      "era": "bronze-iron",
+      "summary": "Chinese sericulture developed through domestication of silkworms fed on mulberry leaves, followed by cocoon harvesting and filament reeling.",
+      "novelty": "Cultivating a preferred host plant and managing the insect life cycle gave growers a renewable supply of continuous silk fiber.",
+      "sources": [
+        {
+          "title": "Smithsonian · Art and Archaeology of Ancient China",
+          "url": "https://asia-archive.si.edu/wp-content/uploads/2020/05/Art-and-Archaeology-of-Ancient-China.pdf#page=31",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "shaduf-irrigation",
+      "name": "Counterweighted shaduf irrigation lift",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1450,
+      "year_range": [
+        -1500,
+        -1300
+      ],
+      "date_label": "c. 1450 BCE",
+      "era": "bronze-iron",
+      "summary": "Egyptian farmers used a pivoted pole with a counterweight to raise water from rivers or canals by the second millennium BCE.",
+      "novelty": "A counterbalanced lever repeatedly raised buckets above the water surface, supplying land that gravity alone could not reach.",
+      "sources": [
+        {
+          "title": "Egyptian and Greek water cultures and hydro-technologies",
+          "url": "https://www.mdpi.com/2071-1050/12/22/9760?type=check_update&version=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "nixtamalization",
+      "name": "Maize nixtamalization",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1350,
+      "year_range": [
+        -1500,
+        -1200
+      ],
+      "date_label": "c. 1350 BCE (indirect evidence)",
+      "era": "bronze-iron",
+      "summary": "Equipment on Guatemala's south coast is attributed to early nixtamalization around 1500–1200 BCE; direct residues from Classic-period San Bartolo confirm the process much later.",
+      "novelty": "Alkaline cooking loosens the hull, makes dough malleable and increases the biological availability of niacin.",
+      "sources": [
+        {
+          "title": "Breve Historia de la Nixtamalización",
+          "url": "https://rdicuap.buap.mx/index.php/rdicuap/article/download/504/473/861#page=3",
+          "kind": "paper"
+        },
+        {
+          "title": "First archaeological identification of nixtamalized maize",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0305440322000395",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "hillside-terracing",
+      "name": "Terraced hillside agriculture",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1000,
+      "year_range": [
+        -1000,
+        -500
+      ],
+      "date_label": "c. 1000 BCE",
+      "era": "bronze-iron",
+      "summary": "Prehispanic terrace complexes in the Peruvian Andes date back to around 1000 BCE. In Asia, terraced hillside cultivation likewise supported irrigated rice, including the Hani fields of southern China.",
+      "novelty": "Level planting benches retained soil and water on slopes, expanding cultivable land and reducing runoff.",
+      "sources": [
+        {
+          "title": "Mapping ancient terrace agricultural systems in the Peruvian Andes",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/gea.70002",
+          "kind": "paper"
+        },
+        {
+          "title": "FAO · Rice terraces in China's southern mountainous and hilly areas",
+          "url": "https://www.fao.org/giahs/giahs-around-the-world/china-rice-terraces-mountainous/en",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "rotary-quern",
+      "name": "Rotary grain quern",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -500,
+      "year_range": [
+        -525,
+        -475
+      ],
+      "date_label": "c. 500 BCE",
+      "era": "classical",
+      "summary": "Early rotary mills in northeastern Iberia date to the middle of the first millennium BCE.",
+      "novelty": "Turning an upper grinding stone against a stationary lower stone continually crushed grain, avoiding repeated reversal of a reciprocating handstone.",
+      "sources": [
+        {
+          "title": "Early Iron Age querns in the northeast of the Iberian Peninsula",
+          "url": "https://una-editions.fr/early-iron-age-querns-in-northeast-of-iberian-peninsula/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "noria-water-lift",
+      "name": "Rotating bucket-wheel water lift",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -250,
+      "year_range": [
+        -300,
+        -201
+      ],
+      "date_label": "c. 250 BCE",
+      "era": "classical",
+      "summary": "Evidence for early water-lifting wheels in Hellenistic Egypt dates to the third century BCE. Compartmented wheels and later norias repeatedly delivered water at a higher elevation.",
+      "novelty": "Successive buckets fill at the bottom and discharge near the top, replacing intermittent lever lifts with continuous rotary delivery.",
+      "sources": [
+        {
+          "title": "Egyptian and Greek water cultures and hydro-technologies",
+          "url": "https://www.mdpi.com/2071-1050/12/22/9760?type=check_update&version=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "mouldboard-plough",
+      "name": "Mouldboard soil-turning plough",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -100,
+      "year_range": [
+        -206,
+        220
+      ],
+      "date_label": "Han dynasty, c. 100 BCE",
+      "era": "classical",
+      "summary": "Han-period ploughshares and mouldboards excavated in China preserve curved surfaces for breaking and turning soil; heavy mouldboard ploughs later served European agriculture.",
+      "novelty": "The mouldboard lifts and inverts a furrow slice, burying weeds and exposing new soil rather than only scratching a seed furrow.",
+      "sources": [
+        {
+          "title": "The shape and application of moldboards during the Han dynasty",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2352409X24002840",
+          "kind": "paper"
+        },
+        {
+          "title": "Hamerow · Early Medieval Settlements",
+          "url": "https://ndl.ethernet.edu.et/bitstream/123456789/51955/1/7.HELENA%20HAMEROW.pdf#page=157",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "olive-wine-screw-press",
+      "name": "Screw press for oil and wine",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -25,
+      "year_range": [
+        -50,
+        -1
+      ],
+      "date_label": "late 1st century BCE",
+      "era": "classical",
+      "summary": "Roman oil and wine presses began incorporating screw mechanisms in the late first century BCE; several variants existed by the mid-first century CE.",
+      "novelty": "Threaded rotation produced axial force so presses could squeeze liquid from crushed olives or grapes under sustained pressure.",
+      "sources": [
+        {
+          "title": "Olive presses in Roman Africa: technical evolution or stagnation?",
+          "url": "https://iris.uniss.it/retrieve/ce5902a4-00b7-4df7-b731-98856d97f1ea/Khanoussi_M__Africa_romana_1996_2.pdf#page=13",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "paddy-rice-transplanting",
+      "name": "Transplanted wet-paddy rice",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 100,
+      "year_range": [
+        25,
+        220
+      ],
+      "date_label": "Eastern Han, c. 100 CE",
+      "era": "classical",
+      "summary": "Eastern Han models of irrigated rice plots in China depict regularly spaced seedlings, including one inscribed with a reference to transplanting holes.",
+      "novelty": "Raising seedlings separately and transplanting them into managed flooded fields improved establishment and gave growers control over plant spacing and weeds.",
+      "sources": [
+        {
+          "title": "Science and Civilisation in China, Vol. 6 Part 2: Agriculture",
+          "url": "https://s3.amazonaws.com/arena-attachments/353575/7db9fd3e216c733a6a432cf242676ba1.pdf#page=155",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "horse-collar",
+      "name": "Shoulder-bearing horse collar",
+      "domain": "agriculture-ecology",
+      "subdomain": "farm-machinery",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 450,
+      "year_range": [
+        400,
+        499
+      ],
+      "date_label": "c. 450 CE",
+      "era": "classical",
+      "summary": "The full horse collar is traditionally dated to fifth-century China; later medieval harnesses adapted collars and traces for hauling and field traction.",
+      "novelty": "A shaped collar transfers draft force through the shoulders; attachment points allow effective pulling of agricultural implements.",
+      "sources": [
+        {
+          "title": "Science and Technology Daily · Historical development of horse harnesses",
+          "url": "https://pt.china-embassy.gov.cn/chn/kjjl/202511/P020251121852583940426.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "three-field-rotation",
+      "name": "Three-course crop rotation",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1250,
+      "year_range": [
+        1150,
+        1350
+      ],
+      "date_label": "c. 1250",
+      "era": "medieval",
+      "summary": "Medieval English agricultural manuals and manorial records document rotation among winter grain, spring crops and fallow.",
+      "novelty": "Alternating winter grain, spring crops and fallow distributed work and reduced the proportion of land left unsown in a given year.",
+      "sources": [
+        {
+          "title": "Maintaining the earth: soil management and sustainability in medieval agricultural manuals",
+          "url": "https://pure.qub.ac.uk/files/371694208/Maintaining_the_earth_soil_management_and_sustainability_in_medieval_agricultural_manuals.pdf#page=15",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "chinampas",
       "name": "Chinampa field systems",
       "domain": "agriculture-ecology",
@@ -365,6 +736,60 @@
       ]
     },
     {
+      "id": "columbian-staple-diffusion",
+      "name": "Transoceanic diffusion of maize and potatoes",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1600,
+      "year_range": [
+        1492,
+        1700
+      ],
+      "date_label": "16th century",
+      "era": "early-modern",
+      "summary": "Following voyages beginning in 1492, New World crops including maize and potatoes were introduced to Old World farms, where adoption expanded over succeeding centuries.",
+      "novelty": "Growers gained staple crops suited to different growing seasons, soils and climates, diversifying calorie production.",
+      "sources": [
+        {
+          "title": "Nunn and Qian · The Columbian Exchange",
+          "url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.24.2.163#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "glass-forcing-house",
+      "name": "Glazed plant forcing house",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1670,
+      "year_range": [
+        1610,
+        1690
+      ],
+      "date_label": "1670",
+      "era": "early-modern",
+      "summary": "A Dutch illustration published in 1670 depicts vegetables under a glazed forcing frame. Seventeenth-century European growers also used manure-heated frames.",
+      "novelty": "Transparent glazing admitted sunlight while reducing heat loss and wind exposure, enabling cultivation beyond a crop's normal season.",
+      "sources": [
+        {
+          "title": "USDA · Controlled Environment Agriculture: A Global Review of Greenhouse Food Production",
+          "url": "https://ageconsearch.umn.edu/record/145622/files/faer89.pdf#page=23",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "seed-drill",
       "name": "Horse-drawn row drill",
       "domain": "agriculture-ecology",
@@ -387,6 +812,60 @@
         {
           "title": "Science Museum Group · Model of Tull’s drill",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co39077/14-scale-model-of-jethro-tulls-seed-drill",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "selective-livestock-breeding",
+      "name": "Systematic selective livestock breeding",
+      "domain": "agriculture-ecology",
+      "subdomain": "livestock",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1760,
+      "year_range": [
+        1760,
+        1769
+      ],
+      "date_label": "1760s",
+      "era": "industrial",
+      "summary": "Robert Bakewell began developing systematic breeding at Dishley Grange after taking over the farm in 1760, selecting sheep and other stock for valuable traits.",
+      "novelty": "Controlled matings and pedigrees made growth and conformation progressively more predictable across generations.",
+      "sources": [
+        {
+          "title": "Harper Adams University · History of agricultural education and research",
+          "url": "https://cdn.harper-adams.ac.uk/document/profile/150716-A-Short-History-of-Agricultural-Education-and-Rese718650.pdf#page=25",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "beet-sugar-extraction",
+      "name": "Industrial beet sugar extraction",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1801,
+      "year_range": [
+        1800,
+        1802
+      ],
+      "date_label": "c. 1801",
+      "era": "industrial",
+      "summary": "Following Marggraf's identification of sucrose in beet, Franz Karl Achard established an early beet sugar factory in Silesia around 1801.",
+      "novelty": "Selecting high-sugar roots and extracting and crystallizing their sucrose provided a temperate-climate alternative to cane sugar.",
+      "sources": [
+        {
+          "title": "Südzucker · History of sugar",
+          "url": "https://www.suedzuckergroup.com/en/company/history/history-of-sugar",
           "kind": "institutional"
         }
       ]
@@ -438,6 +917,52 @@
       ]
     },
     {
+      "id": "mineral-plant-nutrition",
+      "name": "Mineral plant nutrition and limiting nutrients",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1840,
+      "date_label": "1840",
+      "era": "industrial",
+      "summary": "Carl Sprengel formulated mineral nutrition and limiting-nutrient principles in the 1820s–30s; Liebig popularized them in his 1840 agricultural chemistry book.",
+      "novelty": "Crop growth depends on essential mineral elements, and a deficient nutrient can limit yield even when others are abundant.",
+      "sources": [
+        {
+          "title": "On the Origin of the Theory of Mineral Nutrition of Plants and the Law of the Minimum",
+          "url": "https://acsess.onlinelibrary.wiley.com/doi/10.2136/sssaj1999.6351055x",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "superphosphate-fertilizer",
+      "name": "Superphosphate fertilizer",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1842,
+      "date_label": "1842",
+      "era": "industrial",
+      "summary": "John Bennet Lawes patented treatment of mineral phosphates or bones with sulfuric acid to manufacture superphosphate in 1842.",
+      "novelty": "Conversion of poorly soluble phosphate into more plant-available forms supplied phosphorus at predictable agricultural scale.",
+      "sources": [
+        {
+          "title": "Rothamsted Research · Visual history",
+          "url": "https://www.rothamsted.ac.uk/sites/default/files/pages/history-heritage/visual-history-of-rothamsted.pdf#page=11",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "crop-rotation",
       "name": "Four-course rotation trials",
       "domain": "agriculture-ecology",
@@ -456,29 +981,6 @@
         {
           "title": "Rothamsted Research · Agdell experiment",
           "url": "https://www.era.rothamsted.ac.uk/experiment/rag6",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "id": "pasteurization",
-      "name": "Pasteurization",
-      "domain": "agriculture-ecology",
-      "subdomain": "food-processing",
-      "kind": "process",
-      "layer": "L2",
-      "tier": 1,
-      "status": "achieved",
-      "trl": 9,
-      "year": 1865,
-      "date_label": "1865",
-      "era": "industrial",
-      "summary": "Louis Pasteur patented a method of heating wine to reduce microbial spoilage.",
-      "novelty": "Controlled heating could improve stability while retaining more of a product’s original qualities.",
-      "sources": [
-        {
-          "title": "Institut Pasteur · Wine preservation patent",
-          "url": "https://www.pasteur.fr/en/whats-new/latest-news/features/louis-pasteur-universal-legacy",
           "kind": "institutional"
         }
       ]
@@ -507,6 +1009,149 @@
       ]
     },
     {
+      "id": "pasteurization",
+      "name": "Pasteurization",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1865,
+      "date_label": "1865",
+      "era": "industrial",
+      "summary": "Louis Pasteur patented a method of heating wine to reduce microbial spoilage.",
+      "novelty": "Controlled heating could improve stability while retaining more of a product’s original qualities.",
+      "sources": [
+        {
+          "title": "Institut Pasteur · Wine preservation patent",
+          "url": "https://www.pasteur.fr/en/whats-new/latest-news/features/louis-pasteur-universal-legacy",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "refrigerated-railcar",
+      "name": "Insulated refrigerator railway car",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1867,
+      "date_label": "1867",
+      "era": "industrial",
+      "summary": "J. B. Sutherland patented a railway refrigerator car in 1867; ice-cooled insulated vehicles subsequently carried meat and other perishables over long distances.",
+      "novelty": "Insulation and ice held produce at reduced temperatures along the railway, extending the distribution radius of fresh food.",
+      "sources": [
+        {
+          "title": "Library of Congress · Atlantic Ice and Coal Company",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1200/al1292/data/al1292data.pdf#page=8",
+          "kind": "institutional"
+        },
+        {
+          "title": "Detroit Historical Society · William Davis",
+          "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/davis-william",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "barbed-wire-fencing",
+      "name": "Barbed-wire livestock fencing",
+      "domain": "agriculture-ecology",
+      "subdomain": "livestock",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1874,
+      "date_label": "1874",
+      "era": "industrial",
+      "summary": "Joseph Glidden's 1874 patent attached barbs to a twisted double wire that became a widely used design for livestock fencing.",
+      "novelty": "A light continuous barrier deterred animals without requiring masonry or a large timber supply, allowing extensive pastures to be enclosed.",
+      "sources": [
+        {
+          "title": "US National Archives · Glidden's patent application for barbed wire",
+          "url": "https://www.archives.gov/education/lessons/barbed-wire",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "silage-ensiling",
+      "name": "Anaerobic fodder ensiling",
+      "domain": "agriculture-ecology",
+      "subdomain": "livestock",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1877,
+      "date_label": "1877",
+      "era": "industrial",
+      "summary": "Auguste Goffart published a detailed account of preserving green fodder as silage in 1877, helping spread the practice internationally.",
+      "novelty": "Packing forage under oxygen exclusion favors acid-producing fermentation, preserving moist feed for periods when grazing is unavailable.",
+      "sources": [
+        {
+          "title": "The Role of Microbes in Ensiling",
+          "url": "https://www.mdpi.com/2076-2607/13/10/2237",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "centrifugal-cream-separator",
+      "name": "Centrifugal cream separator",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1878,
+      "date_label": "1878",
+      "era": "industrial",
+      "summary": "Gustaf de Laval patented an industrial centrifugal milk-cream separator in 1878 and in 1883 founded a separator company with Oskar Lamm.",
+      "novelty": "Rapid rotation separates denser skim milk from lighter fat-rich cream continuously, avoiding long gravity settling times.",
+      "sources": [
+        {
+          "title": "Agricultural Museums · The industrialisation of butter production",
+          "url": "https://www.agriculturalmuseums.org/2024/01/07/the-industrialisation-of-butter-production-in-the-second-half-of-the-19th-century/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "roller-flour-milling",
+      "name": "Gradual-reduction roller flour mill",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1879,
+      "date_label": "1879",
+      "era": "industrial",
+      "summary": "William Dixon Gray completed a design for an automatic all-roller gradual-reduction mill in Minneapolis in 1879.",
+      "novelty": "Successive steel rollers and separation stages produced fine flour while removing bran with greater control than traditional millstones.",
+      "sources": [
+        {
+          "title": "Library of Congress · Crown Roller Mill",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/mn/mn0000/mn0096/data/mn0096data.pdf#page=11",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "refrigerated-shipping",
       "name": "Intercontinental frozen meat shipping",
       "domain": "agriculture-ecology",
@@ -530,6 +1175,57 @@
       ]
     },
     {
+      "id": "bordeaux-mixture",
+      "name": "Bordeaux mixture crop protection",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1885,
+      "date_label": "1885",
+      "era": "industrial",
+      "summary": "Millardet's trials in Bordeaux established the use of copper-based mixtures to protect grapevines against downy mildew in the 1880s.",
+      "novelty": "A persistent copper-containing protective deposit inhibits pathogen spore germination on plant surfaces.",
+      "sources": [
+        {
+          "title": "Fungal Diseases of Green Organs",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-031-68663-4_4",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "legume-rhizobium-inoculation",
+      "name": "Legume root-nodule bacterial inoculation",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1888,
+      "date_label": "1888",
+      "era": "industrial",
+      "summary": "Hellriegel and Wilfarth linked nitrogen fixation to legume nodules in the 1880s. Beijerinck's 1888 isolation of nodule bacteria opened the path to practical seed inoculation.",
+      "novelty": "Providing compatible bacteria induces nodules where biological fixation converts atmospheric nitrogen into forms the legume can use.",
+      "sources": [
+        {
+          "title": "National Academy of Sciences · Biographical Memoirs: Perry Wilson",
+          "url": "https://www.nationalacademies.org/read/2037/chapter/19",
+          "kind": "institutional"
+        },
+        {
+          "title": "Microbial inoculants: reviewing the past and discussing the present",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1120612/1/2019AMBExprMicrobialInoculantsSanchesetalv9n205.pdf#page=3",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "tractor",
       "name": "Gasoline tractor",
       "domain": "agriculture-ecology",
@@ -548,6 +1244,52 @@
         {
           "title": "American Society of Mechanical Engineers · Early tractors",
           "url": "https://www.asme.org/wwwasmeorg/media/resourcefiles/aboutasme/who%20we%20are/engineering%20history/landmarks/190-hart-parr-tractor.pdf#page=3",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "rhizobial-biofertilizer",
+      "name": "Commercial nitrogen-fixing biofertilizers",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1896,
+      "date_label": "1896",
+      "era": "industrial",
+      "summary": "The first marketed bacterial inoculant, Nitragin, appeared in 1896. Carrier formulations subsequently improved viable microbial delivery to seeds.",
+      "novelty": "Manufactured living inoculants introduced selected nitrogen-fixing bacteria to fields lacking effective native strains.",
+      "sources": [
+        {
+          "title": "Microbial inoculants: reviewing the past, discussing the present and previewing the future",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1120612/1/2019AMBExprMicrobialInoculantsSanchesetalv9n205.pdf#page=3",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "double-cross-maize",
+      "name": "Double-cross hybrid maize breeding",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-genetics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1918,
+      "date_label": "1918",
+      "era": "industrial",
+      "summary": "Following Shull's work on inbreeding and hybrid vigor, Donald Jones proposed a four-inbred-parent double cross in 1918; commercial hybrids followed.",
+      "novelty": "Crossing vigorous single-cross parents made it affordable to produce large quantities of hybrid seed while preserving useful heterosis.",
+      "sources": [
+        {
+          "title": "USDA Agricultural Research Service · Corn history",
+          "url": "https://www.ars.usda.gov/oc/timeline/corn/",
           "kind": "institutional"
         }
       ]
@@ -622,6 +1364,34 @@
       ]
     },
     {
+      "id": "selective-herbicide-24d",
+      "name": "Selective synthetic herbicide 2,4-D",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1945,
+      "date_label": "1941–1945",
+      "era": "atomic-digital",
+      "summary": "Plant growth regulator research in the early 1940s established 2,4-D as a selective weed killer; wartime studies led to agricultural commercialization.",
+      "novelty": "A synthetic auxin disrupts growth in susceptible broadleaf weeds, enabling chemical control in many grass cereal crops.",
+      "sources": [
+        {
+          "title": "A Brief History of Herbicides",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110605570-003/pdf#page=2",
+          "kind": "paper"
+        },
+        {
+          "title": "US EPA · Herbicide 2,4-D",
+          "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101O7JE.TXT",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "microwave-oven",
       "name": "Commercial microwave oven",
       "domain": "agriculture-ecology",
@@ -645,6 +1415,80 @@
       ]
     },
     {
+      "id": "center-pivot-irrigation",
+      "name": "Self-propelled center-pivot irrigation",
+      "domain": "agriculture-ecology",
+      "subdomain": "farm-machinery",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1948,
+      "date_label": "1948",
+      "era": "atomic-digital",
+      "summary": "Frank Zybach field-tested a small water-powered two-tower pivot in 1948 and installed a five-tower farm system in 1952. The design spread in commercial agriculture.",
+      "novelty": "A pipe on moving towers rotates around a fixed water inlet, distributing sprinkler water across the field with limited labor.",
+      "sources": [
+        {
+          "title": "University of Nebraska · Frank Zybach",
+          "url": "https://nhaa.unl.edu/1982-frank-zybach/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "commercial-broiler-breeding",
+      "name": "Specialized commercial broiler breeding",
+      "domain": "agriculture-ecology",
+      "subdomain": "livestock",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1948,
+      "date_label": "1948",
+      "era": "atomic-digital",
+      "summary": "The US Chicken-of-Tomorrow breeding contest went national in 1948, evaluating strains for growth and meat yield under common conditions. By 1957 specialized meat-type strains were commercially available.",
+      "novelty": "Selecting parental lines for rapid growth, carcass yield and feed efficiency enabled specialized meat flocks with predictable production.",
+      "sources": [
+        {
+          "title": "USDA Economic Research Service · The U.S. broiler industry",
+          "url": "https://ageconsearch.umn.edu/record/130060/files/supplypush.pdf#page=4",
+          "kind": "institutional"
+        },
+        {
+          "title": "Growth, efficiency, and yield of commercial broilers from 1957, 1978, and 2005",
+          "url": "https://academic.oup.com/ps/article/93/12/2970/2730506",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "frozen-semen-insemination",
+      "name": "Frozen semen for livestock insemination",
+      "domain": "agriculture-ecology",
+      "subdomain": "livestock",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1952,
+      "date_label": "1949–1952",
+      "era": "atomic-digital",
+      "summary": "Polge, Smith and Parkes reported cryoprotection of sperm by glycerol in 1949; by 1952 researchers reported fertilizing capacity of thawed bull sperm.",
+      "novelty": "Viable semen could be preserved, transported and used for artificial insemination independently of the sire's location or breeding season.",
+      "sources": [
+        {
+          "title": "Fertilizing Capacity of Bull Spermatozoa after Freezing",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14929257/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "seed-bank",
       "name": "Long-term crop seed bank",
       "domain": "agriculture-ecology",
@@ -664,6 +1508,85 @@
           "title": "Agricultural Research Service · Fort Collins seed storage",
           "url": "https://www.ars.usda.gov/news-events/news/research-news/2000/ars-launches-animal-genetic-resource-program/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "integrated-pest-management",
+      "name": "Integrated pest management",
+      "domain": "agriculture-ecology",
+      "subdomain": "ecosystem-management",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1959,
+      "date_label": "1959",
+      "era": "atomic-digital",
+      "summary": "Stern and colleagues formalized integrated control in 1959, linking field monitoring and economic thresholds to biological and chemical controls.",
+      "novelty": "Growers could time interventions according to pest density while conserving beneficial organisms, reducing avoidable pesticide applications.",
+      "sources": [
+        {
+          "title": "Stern et al. · Integrated control concept and subsequent development",
+          "url": "https://garfield.library.upenn.edu/classics1985/A1985ASA4600002.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "conservation-no-till",
+      "name": "No-till crop establishment",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962",
+      "era": "atomic-digital",
+      "summary": "After contour farming and strip cropping were promoted in the 1930s Coon Creek watershed project, Harry Young planted a commercial no-till grain crop in Kentucky in 1962.",
+      "novelty": "Direct seeding into retained residue with chemical weed management reduced soil disturbance, erosion and moisture loss.",
+      "sources": [
+        {
+          "title": "University of Kentucky · No-tillage agriculture: A legacy born in Kentucky",
+          "url": "https://news.mgcafe.uky.edu/article/no-tillage-agriculture-legacy-born-kentucky",
+          "kind": "institutional"
+        },
+        {
+          "title": "USDA NRCS · The First Demonstration Project: Coon Creek Watershed",
+          "url": "https://www.nrcs.usda.gov/our-agency/news/the-first-demonstration-project-coon-creek-watershed",
+          "kind": "institutional"
+        },
+        {
+          "title": "USDA ARS · The history and evolution of no-till technology",
+          "url": "https://www.ars.usda.gov/ARSUserFiles/50600000/Products-Reprints/2007/1403.pdf#page=7",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "semi-dwarf-wheat",
+      "name": "Norin-10-derived semi-dwarf wheat",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-genetics",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962",
+      "era": "atomic-digital",
+      "summary": "Borlaug used Japanese Norin 10-derived wheat from Orville Vogel in Mexican crosses in the 1950s; Pitic 62 and Penjamo 62 were released in 1962.",
+      "novelty": "Short, sturdy stems resist lodging under higher fertilizer inputs, allowing more grain yield and better harvestability.",
+      "sources": [
+        {
+          "title": "How a Gene from Japan Revolutionized the World of Wheat",
+          "url": "https://link.springer.com/chapter/10.1007/978-4-431-55675-6_2",
+          "kind": "paper"
         }
       ]
     },
@@ -714,6 +1637,29 @@
       ]
     },
     {
+      "id": "salmon-net-pen",
+      "name": "Marine salmon net-pen farming",
+      "domain": "agriculture-ecology",
+      "subdomain": "livestock",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1970,
+      "date_label": "1970",
+      "era": "atomic-digital",
+      "summary": "Ove and Sivert Grøntvedt deployed a successful salmon enclosure off Hitra, Norway in 1970, enabling the growth of a commercial sea-cage industry.",
+      "novelty": "Floating nets retain fish while seawater circulation supplies oxygen and removes wastes, enabling controlled marine grow-out.",
+      "sources": [
+        {
+          "title": "Innovation in the Norwegian aquaculture industry",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/raq.12755",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "land-imaging",
       "name": "Satellite monitoring of farmland",
       "domain": "agriculture-ecology",
@@ -738,6 +1684,141 @@
           "title": "NASA · Landsat and agriculture",
           "url": "https://science.nasa.gov/svs/landsat-and-agriculture/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ndvi-crop-monitoring",
+      "name": "Satellite vegetation-index monitoring",
+      "domain": "agriculture-ecology",
+      "subdomain": "ecosystem-management",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1973,
+      "date_label": "1973",
+      "era": "atomic-digital",
+      "summary": "Rouse's Landsat-era research assessed seasonal vegetation using ratios of spectral bands in 1973; normalized red and near-infrared indices became widely used for vegetation monitoring.",
+      "novelty": "Combining contrasting red and near-infrared reflectances yields a repeatable measure of green vegetation cover and seasonal crop vigor.",
+      "sources": [
+        {
+          "title": "NASA · Monitoring the vernal advancement and retrogradation of natural vegetation",
+          "url": "https://ntrs.nasa.gov/citations/19730020508",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · Measuring vegetation (NDVI and EVI)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · VIIRS vegetation indices algorithm and user guide",
+          "url": "https://landweb.modaps.eosdis.nasa.gov/data/userguide/VIIRS_VegIndices_UserGuide_C2.pdf#page=18",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "nutrient-film-hydroponics",
+      "name": "Nutrient-film hydroponic cultivation",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1973,
+      "date_label": "1973",
+      "era": "atomic-digital",
+      "summary": "Allen Cooper's 1973 publications on research at the Glasshouse Crops Research Institute promoted the commercial potential of nutrient-film cultivation.",
+      "novelty": "A shallow recirculating nutrient solution passes exposed roots, providing water, mineral nutrients and access to oxygen without soil.",
+      "sources": [
+        {
+          "title": "Agriculture and Agri-Food Canada · Growing greenhouse seedless cucumbers",
+          "url": "https://publications.gc.ca/collections/collection_2014/aac-aafc/agrhist/A53-1902-1994-eng.pdf#page=114",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "recirculating-aquaculture",
+      "name": "Recirculating aquaculture with biofiltration",
+      "domain": "agriculture-ecology",
+      "subdomain": "livestock",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1977,
+      "date_label": "1970s",
+      "era": "atomic-digital",
+      "summary": "Early biofilter trials began in Japan in the 1950s. By 1977–78, recirculating fish-culture systems with water treatment and hydroponic integration had been reported in North America.",
+      "novelty": "Mechanical waste removal and biological filtration control ammonia and other wastes, allowing treated water to return to stocked tanks.",
+      "sources": [
+        {
+          "title": "Recirculating Aquaculture Technologies",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-030-15943-6_3",
+          "kind": "paper"
+        },
+        {
+          "title": "FAO · Building an ecosystem approach to aquaculture",
+          "url": "https://www.fao.org/4/i0339e/i0339e.pdf#page=228",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "agrobacterium-plant-transfer",
+      "name": "Agrobacterium Ti-plasmid plant gene transfer",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-genetics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1983,
+      "date_label": "1983",
+      "era": "atomic-digital",
+      "summary": "In 1983 researchers described plant gene transfer using modified Agrobacterium Ti plasmids, removing tumor-inducing functions. The method subsequently became routine in crop engineering.",
+      "novelty": "A natural DNA-transfer mechanism became a tool for generating engineered plant cells and regenerated plants carrying selected traits.",
+      "sources": [
+        {
+          "title": "Introduction of genetic material into plant cells",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17738341/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "mycoprotein-fermentation",
+      "name": "Commercial mycoprotein fermentation",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1985,
+      "date_label": "1985",
+      "era": "atomic-digital",
+      "summary": "Quorn foods made from fermented Fusarium venenatum biomass were launched in 1985.",
+      "novelty": "Controlled fungal growth converts feedstock into harvestable protein-rich filamentous biomass with a food texture suitable for meat alternatives.",
+      "sources": [
+        {
+          "title": "Mycoprotein as a meat substitute: production, functional properties, and current challenges",
+          "url": "https://academic.oup.com/ijfst/article/59/1/522/7808279",
+          "kind": "paper"
+        },
+        {
+          "title": "Industrial Microbiology · Food-grade glucose as mycoprotein fermentation substrate",
+          "url": "https://eclass.upatras.gr/modules/document/file.php/CHEM2049/Industrial_Microbiology_An_Introduction.pdf#page=240",
+          "kind": "paper"
         }
       ]
     },
@@ -783,6 +1864,52 @@
         {
           "title": "NASA · Biomass Production Chamber development",
           "url": "https://ntrs.nasa.gov/api/citations/19900016140/downloads/19900016140.pdf?attachment=true#page=5",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "recombinant-chymosin",
+      "name": "Precision-fermented chymosin",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1990,
+      "date_label": "1990",
+      "era": "atomic-digital",
+      "summary": "The FDA affirmed as generally recognized as safe a chymosin preparation produced by fermentation of genetically modified E. coli K-12 in 1990.",
+      "novelty": "Microbial expression supplies the milk-clotting enzyme for cheese production without extracting rennet from calves.",
+      "sources": [
+        {
+          "title": "FDA · Federal Register, March 23, 1990",
+          "url": "https://archives.federalregister.gov/issue_slice/1990/3/23/10905-10935.pdf#page=28",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "gps-precision-agriculture",
+      "name": "GPS yield mapping and variable-rate application",
+      "domain": "agriculture-ecology",
+      "subdomain": "farm-machinery",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1992,
+      "date_label": "1992–1990s",
+      "era": "contemporary",
+      "summary": "Grain yield mapping with GPS and mass-flow and moisture sensors began in 1992, complementing developing variable-rate input technologies.",
+      "novelty": "Georeferenced yield and field maps inform location-specific seeding, fertilizer and other input rates through controllable machinery.",
+      "sources": [
+        {
+          "title": "National Academies · Precision Agriculture in the 21st Century",
+          "url": "https://www.nationalacademies.org/read/5491/chapter/3",
           "kind": "institutional"
         }
       ]
@@ -875,6 +2002,29 @@
         {
           "title": "National Park Service · Yellowstone wolf management",
           "url": "https://www.nps.gov/yell/learn/historyculture/wolf-management.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "bt-insect-resistant-crops",
+      "name": "Bt insect-resistant crop varieties",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-genetics",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1996,
+      "date_label": "1996",
+      "era": "contemporary",
+      "summary": "Commercial Bt cotton was released in 1996; crop varieties expressing Bacillus thuringiensis proteins protected plants from susceptible insect pests.",
+      "novelty": "A heritable insect-resistance trait produces a protective protein within plant tissues, reducing dependence on some externally applied insecticides.",
+      "sources": [
+        {
+          "title": "USDA ARS · Bt cotton resistance monitoring",
+          "url": "https://agresearchmag.ars.usda.gov/2001/feb/farm/",
           "kind": "institutional"
         }
       ]
@@ -1131,6 +2281,34 @@
       ]
     },
     {
+      "id": "crispr-edited-crops",
+      "name": "Commercial CRISPR-edited food crops",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-genetics",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2021,
+      "date_label": "2021",
+      "era": "contemporary",
+      "summary": "Japan cleared a CRISPR-edited tomato with elevated gamma-aminobutyric acid for commercialization in 2020; seedlings were distributed and the food reached consumers in 2021.",
+      "novelty": "Targeted edits to the plant genome can alter endogenous traits and be propagated through ordinary crop seed production.",
+      "sources": [
+        {
+          "title": "ISAAA · Japan launches world's first genome-edited tomato",
+          "url": "https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=18668",
+          "kind": "institutional"
+        },
+        {
+          "title": "USDA FAS · Japan determines genome-edited tomato will not be regulated as GE",
+          "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Japan+Determines+Genome+Edited+Tomato+Will+Not+be+Regulated+as+GE_Tokyo_Japan_12-10-2020#page=2",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "autonomous-tillage",
       "name": "Driverless tractor tillage",
       "domain": "agriculture-ecology",
@@ -1150,6 +2328,29 @@
           "title": "Deere · Autonomous tractor introduction",
           "url": "https://www.deere.com/assets/pdfs/common/our-company/sustainability/business-impact-report-2024.pdf#page=33",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "chinampa-refuges",
+      "name": "Chinampa canal refuges",
+      "domain": "agriculture-ecology",
+      "subdomain": "ecosystem-management",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2022,
+      "date_label": "2022",
+      "era": "contemporary",
+      "summary": "In 2022 researchers reported improved local water quality and habitat on working chinampas in Xochimilco, Mexico City. Farmers used canal filters to keep invasive fish out of refuge areas.",
+      "novelty": "Farm canals can shelter native aquatic species while growers continue to cultivate the adjoining beds.",
+      "sources": [
+        {
+          "title": "Sustainability · Agroecological food production and ecological restoration in Xochimilco",
+          "url": "https://www.mdpi.com/2071-1050/14/15/9641",
+          "kind": "paper"
         }
       ]
     },
@@ -1177,24 +2378,29 @@
       ]
     },
     {
-      "id": "chinampa-refuges",
-      "name": "Chinampa canal refuges",
+      "id": "methane-inhibiting-feed",
+      "name": "3-NOP methane-inhibiting livestock feed additive",
       "domain": "agriculture-ecology",
-      "subdomain": "ecosystem-management",
-      "kind": "system",
-      "layer": "L4",
-      "tier": 2,
-      "status": "demonstrated",
-      "trl": 7,
+      "subdomain": "livestock",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
       "year": 2022,
       "date_label": "2022",
       "era": "contemporary",
-      "summary": "In 2022 researchers reported improved local water quality and habitat on working chinampas in Xochimilco, Mexico City. Farmers used canal filters to keep invasive fish out of refuge areas.",
-      "novelty": "Farm canals can shelter native aquatic species while growers continue to cultivate the adjoining beds.",
+      "summary": "Following an EFSA evaluation in 2021, the European Union authorized 3-nitrooxypropanol for dairy and breeding cows in 2022.",
+      "novelty": "The additive inhibits a key enzyme in rumen microbial methanogenesis, reducing enteric methane production during feeding.",
       "sources": [
         {
-          "title": "Sustainability · Agroecological food production and ecological restoration in Xochimilco",
-          "url": "https://www.mdpi.com/2071-1050/14/15/9641",
+          "title": "Commission Implementing Regulation (EU) 2022/565",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02022R0565-20260205#page=1",
+          "kind": "primary"
+        },
+        {
+          "title": "EFSA · Safety and efficacy of 3-nitrooxypropanol",
+          "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2021.6905",
           "kind": "paper"
         }
       ]
@@ -1690,24 +2896,101 @@
   ],
   "edges": [
     {
-      "from": "controlled-fire",
-      "to": "hearth-cooking",
+      "from": "bread-baking",
+      "to": "agriculture",
+      "type": "enables",
+      "note": "Demand for baking grain may have encouraged cultivation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "grain-grinding",
+      "to": "agriculture",
+      "type": "enables",
+      "note": "Processing wild cereals made stands of edible grain worth tending.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "agrobacterium-plant-transfer",
       "type": "requires",
-      "note": "Cooking at a hearth relies on a managed heat source.",
+      "note": "Modified Ti vectors are created using recombinant DNA techniques.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Zohar et al. · Evidence for cooking fish",
-          "url": "https://doi.org/10.1038/s41559-022-01910-z",
+          "title": "Introduction of genetic material into plant cells",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17738341/",
           "kind": "paper"
         }
       ]
     },
     {
-      "from": "hafted-tools",
-      "to": "bow-and-arrow",
+      "from": "autonomous-tillage",
+      "to": "autonomous-grain-harvest",
+      "type": "enables",
+      "note": "Driverless tillage tests vehicle supervision under field conditions.",
+      "confidence": "projected"
+    },
+    {
+      "from": "combine-harvester",
+      "to": "autonomous-grain-harvest",
+      "type": "requires",
+      "note": "Cutting and threshing must work throughout the harvest.",
+      "confidence": "projected"
+    },
+    {
+      "from": "satellite-steering",
+      "to": "autonomous-grain-harvest",
+      "type": "enables",
+      "note": "Shared positions help the grain cart align with a moving combine.",
+      "confidence": "projected"
+    },
+    {
+      "from": "deep-learning",
+      "to": "autonomous-tillage",
+      "type": "enables",
+      "note": "Learned image recognition helps flag unexpected objects.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "plough",
+      "to": "autonomous-tillage",
+      "type": "enables",
+      "note": "Tillage implements provide a task with repeatable field passes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "satellite-steering",
+      "to": "autonomous-tillage",
       "type": "derives-from",
-      "note": "Stone-tipped arrows adapt the practice of attaching points to shafts.",
+      "note": "The driverless tractor follows mapped paths using automatic steering.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "domestication",
+      "to": "barbed-wire-fencing",
+      "type": "enables",
+      "note": "Large herds generated a need for inexpensive boundaries around grazed and planted land.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "barbed-wire-fencing",
+      "type": "enables",
+      "note": "Drawn metal wire allows barbs to be secured to continuous strands.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agriculture",
+      "to": "beet-sugar-extraction",
+      "type": "requires",
+      "note": "A crop of selected beet roots provides the sucrose-bearing material.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agriculture",
+      "to": "bordeaux-mixture",
+      "type": "enables",
+      "note": "Cultivated grapevines provided the crop on which chemical disease control was tested.",
       "confidence": "inferred"
     },
     {
@@ -1718,10 +3001,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "stone-tools",
-      "to": "grain-grinding",
-      "type": "enables",
-      "note": "Stone working supplied hard surfaces for crushing seeds.",
+      "from": "hafted-tools",
+      "to": "bow-and-arrow",
+      "type": "derives-from",
+      "note": "Stone-tipped arrows adapt the practice of attaching points to shafts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "grain-grinding",
+      "to": "bread-baking",
+      "type": "requires",
+      "note": "The flatbread fragments contain finely reduced plant material.",
       "confidence": "inferred"
     },
     {
@@ -1739,73 +3029,59 @@
       ]
     },
     {
-      "from": "grain-grinding",
-      "to": "bread-baking",
+      "from": "gm-crops",
+      "to": "bt-insect-resistant-crops",
+      "type": "derives-from",
+      "note": "Genome engineering permits inherited expression of an insecticidal bacterial protein in plants.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-pest-management",
+      "to": "bt-insect-resistant-crops",
+      "type": "enables",
+      "note": "Pest-management programmes provide field monitoring and resistance-management methods for insect-resistant plants.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "food-curing",
+      "to": "canning",
+      "type": "enables",
+      "note": "The existing demand for preserved foods motivated sealed heat-based preservation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "canning",
+      "type": "enables",
+      "note": "Glass vessels held food during early trials of heat preservation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hearth-cooking",
+      "to": "canning",
+      "type": "enables",
+      "note": "Heating food became part of a process designed for preservation in sealed containers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "canning",
+      "type": "enables",
+      "note": "Sheet metal supplied a tough alternative to fragile bottles.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "irrigation",
+      "to": "center-pivot-irrigation",
       "type": "requires",
-      "note": "The flatbread fragments contain finely reduced plant material.",
+      "note": "The pivot distributes an irrigation supply from a stationary source over cultivated land.",
       "confidence": "inferred"
     },
     {
-      "from": "grain-grinding",
-      "to": "agriculture",
-      "type": "enables",
-      "note": "Processing wild cereals made stands of edible grain worth tending.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "bread-baking",
-      "to": "agriculture",
-      "type": "enables",
-      "note": "Demand for baking grain may have encouraged cultivation.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "stone-tools",
-      "to": "granary",
-      "type": "enables",
-      "note": "Builders shaped structural supports for raised floors.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "grain-grinding",
-      "to": "granary",
-      "type": "enables",
-      "note": "A regular use for dry grain rewarded keeping stocks beyond harvest.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "agriculture",
-      "to": "domestication",
-      "type": "enables",
-      "note": "Longer stays near cultivated plots made it easier to tend animals year-round.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "granary",
-      "to": "domestication",
-      "type": "enables",
-      "note": "Stored feed could buffer seasonal shortages.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "pottery",
-      "to": "fermentation",
-      "type": "enables",
-      "note": "The Jiahu jars held beverages and preserved the residues that identify them.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "McGovern et al. · Fermented beverages at Jiahu",
-          "url": "https://doi.org/10.1073/pnas.0407921102",
-          "kind": "paper"
-        }
-      ]
-    },
-    {
-      "from": "agriculture",
-      "to": "fermentation",
-      "type": "enables",
-      "note": "Cultivated rice provided an ingredient for the beverages at Jiahu.",
+      "from": "domestication",
+      "to": "centrifugal-cream-separator",
+      "type": "requires",
+      "note": "Managed dairy herds provide the raw milk separated into cream and skim milk.",
       "confidence": "inferred"
     },
     {
@@ -1830,17 +3106,689 @@
       ]
     },
     {
-      "from": "domestication",
-      "to": "plough",
+      "from": "chinampas",
+      "to": "chinampa-refuges",
       "type": "requires",
-      "note": "Oxen pulled early ploughs.",
+      "note": "Farmers fit filters to the canals between active chinampas to create refuges for native aquatic species.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Sustainability · Agroecological food production and ecological restoration in Xochimilco",
+          "url": "https://www.mdpi.com/2071-1050/14/15/9641",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "agriculture",
+      "to": "chinampas",
+      "type": "requires",
+      "note": "Raised beds furnish plots for cultivating crops on lake margins.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-environment-agriculture",
+      "to": "closed-ecological-life-support",
+      "type": "requires",
+      "note": "Managed growing conditions sustain the food supply.",
+      "confidence": "projected"
+    },
+    {
+      "from": "enhanced-photosynthesis-crop",
+      "to": "closed-ecological-life-support",
+      "type": "requires",
+      "note": "The station farm budgets a fixed growing area and lamp power, so its staple crop must yield more edible grain per unit of light to supply half the crew’s calories.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "NASA · Contributions to vertical farming",
+          "url": "https://ntrs.nasa.gov/citations/20205008832",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "orbital-salad",
+      "to": "closed-ecological-life-support",
+      "type": "enables",
+      "note": "Crew-grown vegetables provide experience with food safety and harvesting in orbit.",
+      "confidence": "projected"
+    },
+    {
+      "from": "potable-water-reuse",
+      "to": "closed-ecological-life-support",
+      "type": "enables",
+      "note": "Purifying recovered water reduces the quantity of fresh water required from Earth.",
+      "confidence": "projected"
+    },
+    {
+      "from": "recirculating-aquaculture",
+      "to": "closed-ecological-life-support",
+      "type": "enables",
+      "note": "Water reuse and biological waste treatment illustrate resource recovery for enclosed food production.",
+      "confidence": "projected"
+    },
+    {
+      "from": "space-station",
+      "to": "closed-ecological-life-support",
+      "type": "requires",
+      "note": "An occupied orbital habitat hosts the full-year test.",
+      "confidence": "projected"
+    },
+    {
+      "from": "agriculture",
+      "to": "columbian-staple-diffusion",
+      "type": "requires",
+      "note": "Transport and establishment of American staples depend on cultivated seed and tubers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nixtamalization",
+      "to": "columbian-staple-diffusion",
+      "type": "enables",
+      "note": "Alkaline processing supported maize's establishment as a Mesoamerican staple before transoceanic diffusion of the crop.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sailing",
+      "to": "columbian-staple-diffusion",
+      "type": "requires",
+      "note": "Atlantic voyages carried living planting material between continents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-reaper",
+      "to": "combine-harvester",
+      "type": "derives-from",
+      "note": "A cutting header feeds the crop directly into a threshing mechanism.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tractor",
+      "to": "combine-harvester",
+      "type": "enables",
+      "note": "A tractor could pull heavy harvesting equipment across large fields.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "selective-livestock-breeding",
+      "to": "commercial-broiler-breeding",
+      "type": "derives-from",
+      "note": "Specialized poultry lines apply repeated selection and controlled mating to meat-production traits.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hillside-terracing",
+      "to": "conservation-no-till",
+      "type": "enables",
+      "note": "Terracing and contouring control erosion on sloping land and complement later conservation tillage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "seed-drill",
+      "to": "conservation-no-till",
+      "type": "enables",
+      "note": "Seed-metering implements were adapted to place seed directly into crop residue or minimally disturbed soil.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "selective-herbicide-24d",
+      "to": "conservation-no-till",
+      "type": "enables",
+      "note": "Chemical weed control enables crop establishment without mechanically inverting the soil.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "USDA ARS · The history and evolution of no-till technology",
+          "url": "https://www.ars.usda.gov/ARSUserFiles/50600000/Products-Reprints/2007/1403.pdf#page=7",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "agriculture",
+      "to": "controlled-environment-agriculture",
+      "type": "requires",
+      "note": "The chamber maintains a crop through its growing cycle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "controlled-environment-agriculture",
+      "type": "enables",
+      "note": "Controllers coordinated environmental settings and logged crop performance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glass-forcing-house",
+      "to": "controlled-environment-agriculture",
+      "type": "derives-from",
+      "note": "Closely regulated crop chambers extend the earlier practice of protected cultivation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-air-conditioning",
+      "to": "controlled-environment-agriculture",
+      "type": "enables",
+      "note": "Cooling and drying recirculated air removed heat from lamps and moisture released by plants.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nutrient-film-hydroponics",
+      "to": "controlled-environment-agriculture",
+      "type": "enables",
+      "note": "Recirculating mineral nutrient delivery supports controlled cultivation without reliance on field soil.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "controlled-environment-agriculture",
+      "type": "enables",
+      "note": "Cooling removed excess heat and condensed water from the air.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crispr",
+      "to": "crispr-edited-crops",
+      "type": "requires",
+      "note": "The marketed tomato was produced by CRISPR-mediated genome editing.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "ISAAA · Japan launches world's first genome-edited tomato",
+          "url": "https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=18668",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "gm-crops",
+      "to": "crispr-edited-crops",
+      "type": "enables",
+      "note": "Established plant biotechnology supports regeneration and evaluation of selected genetic changes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "domestication",
+      "to": "crop-rotation",
+      "type": "enables",
+      "note": "Livestock supplied manure and consumed fodder from the rotation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mineral-plant-nutrition",
+      "to": "crop-rotation",
+      "type": "enables",
+      "note": "Nutrient theory made long-term soil fertility trials interpretable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "three-field-rotation",
+      "to": "crop-rotation",
+      "type": "derives-from",
+      "note": "Long-term four-course trials quantify the soil and yield effects of an established rotational principle.",
       "confidence": "inferred"
     },
     {
       "from": "agriculture",
-      "to": "plough",
+      "to": "domestication",
+      "type": "enables",
+      "note": "Longer stays near cultivated plots made it easier to tend animals year-round.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "granary",
+      "to": "domestication",
+      "type": "enables",
+      "note": "Stored feed could buffer seasonal shortages.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mendelian-inheritance",
+      "to": "double-cross-maize",
+      "type": "enables",
+      "note": "Predictable inheritance helped manage reproducible inbred parental lines and crosses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "irrigation",
+      "to": "drip-irrigation",
       "type": "requires",
-      "note": "Ploughing prepares fields for sown crops.",
+      "note": "A network of outlets distributes irrigation water within each row.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "noria-water-lift",
+      "to": "drip-irrigation",
+      "type": "enables",
+      "note": "Continuous mechanical lifts can fill elevated reservoirs that supply gravity-fed drip systems.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "polyethylene",
+      "to": "drip-irrigation",
+      "type": "enables",
+      "note": "Flexible tubing made long runs of lightweight pipe practical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ziegler-natta-polymerization",
+      "to": "drip-irrigation",
+      "type": "enables",
+      "note": "Low-pressure polymerization supplied durable polyethylene for distribution pipes feeding drip lines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crispr-edited-crops",
+      "to": "enhanced-photosynthesis-crop",
+      "type": "enables",
+      "note": "Targeted crop edits offer a route to heritable improvements of photosynthetic traits.",
+      "confidence": "projected"
+    },
+    {
+      "from": "gm-crops",
+      "to": "enhanced-photosynthesis-crop",
+      "type": "requires",
+      "note": "The comparison tests a heritable engineered improvement in a food crop.",
+      "confidence": "projected"
+    },
+    {
+      "from": "high-yield-crops",
+      "to": "enhanced-photosynthesis-crop",
+      "type": "enables",
+      "note": "Short, productive varieties offer a baseline for measuring gains.",
+      "confidence": "projected"
+    },
+    {
+      "from": "semi-dwarf-wheat",
+      "to": "enhanced-photosynthesis-crop",
+      "type": "enables",
+      "note": "Semi-dwarf wheat provides established techniques for assessing how biomass production and grain allocation affect cereal yield.",
+      "confidence": "projected"
+    },
+    {
+      "from": "statistical-experiment-design",
+      "to": "enhanced-photosynthesis-crop",
+      "type": "enables",
+      "note": "Replicated plots help distinguish a genetic effect from differences in local growing conditions.",
+      "confidence": "projected"
+    },
+    {
+      "from": "agriculture",
+      "to": "fermentation",
+      "type": "enables",
+      "note": "Cultivated rice provided an ingredient for the beverages at Jiahu.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "fermentation",
+      "type": "enables",
+      "note": "The Jiahu jars held beverages and preserved the residues that identify them.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "McGovern et al. · Fermented beverages at Jiahu",
+          "url": "https://doi.org/10.1073/pnas.0407921102",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "flood-tolerant-rice",
+      "type": "enables",
+      "note": "Sequence differences help researchers follow inheritance of a useful trait.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "high-yield-crops",
+      "to": "flood-tolerant-rice",
+      "type": "derives-from",
+      "note": "Breeders retained familiar high-yield backgrounds while adding flood tolerance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "seed-bank",
+      "to": "flood-tolerant-rice",
+      "type": "enables",
+      "note": "Stored diversity helps breeders recover traits missing from commercial lines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hearth-cooking",
+      "to": "food-curing",
+      "type": "enables",
+      "note": "Managed hearths permit smoke-drying and dehydration of surplus food.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "land-imaging",
+      "to": "forest-payments",
+      "type": "enables",
+      "note": "Repeated imagery can verify that contracted areas remain wooded.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ndvi-crop-monitoring",
+      "to": "forest-payments",
+      "type": "enables",
+      "note": "Vegetation-index time series can track persistent canopy changes across contracted land.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "writing",
+      "to": "forest-payments",
+      "type": "enables",
+      "note": "Land records identify who can commit a parcel to conservation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "forest-payments",
+      "to": "forest-recovery-contracts",
+      "type": "requires",
+      "note": "Contracts tie recurring payments to measured recovery.",
+      "confidence": "projected"
+    },
+    {
+      "from": "land-imaging",
+      "to": "forest-recovery-contracts",
+      "type": "enables",
+      "note": "Repeated coverage verifies canopy change across large areas.",
+      "confidence": "projected"
+    },
+    {
+      "from": "managed-deer-harvest",
+      "to": "forest-recovery-contracts",
+      "type": "enables",
+      "note": "Managing excess browsing can allow young trees to survive.",
+      "confidence": "projected"
+    },
+    {
+      "from": "wolf-restoration",
+      "to": "forest-recovery-contracts",
+      "type": "enables",
+      "note": "Predator restoration offers experience monitoring changes across a food web.",
+      "confidence": "projected"
+    },
+    {
+      "from": "canning",
+      "to": "frozen-food",
+      "type": "enables",
+      "note": "Packaged preserved food had already built a market.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigerated-railcar",
+      "to": "frozen-food",
+      "type": "enables",
+      "note": "Cold-chain rail transport helped expand the distribution network for temperature-sensitive food.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigerated-shipping",
+      "to": "frozen-food",
+      "type": "enables",
+      "note": "Refrigerated shipping extended the potential market for packaged frozen foods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "frozen-food",
+      "type": "requires",
+      "note": "Quick freezing needed mechanical cold.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "barbed-wire-fencing",
+      "to": "frozen-semen-insemination",
+      "type": "enables",
+      "note": "Enclosures help segregate breeding stock and control mating when applying planned insemination.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "frozen-semen-insemination",
+      "type": "enables",
+      "note": "Cold storage technologies permit semen to be retained and distributed at low temperatures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "selective-livestock-breeding",
+      "to": "frozen-semen-insemination",
+      "type": "enables",
+      "note": "Selection of superior sires creates demand to reproduce their genetic contribution across many herds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bt-insect-resistant-crops",
+      "to": "gene-drive-vector-control",
+      "type": "enables",
+      "note": "Long-term monitoring of resistance and ecological effects in insect-resistant crops informs evaluation of later biological control programmes.",
+      "confidence": "projected"
+    },
+    {
+      "from": "crispr",
+      "to": "gene-drive-vector-control",
+      "type": "requires",
+      "note": "The proposed public health approach depends on gene editing.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mosquito-nets",
+      "to": "gene-drive-vector-control",
+      "type": "enables",
+      "note": "Existing prevention programmes provide community partnerships and baseline surveillance.",
+      "confidence": "projected"
+    },
+    {
+      "from": "agriculture",
+      "to": "glass-forcing-house",
+      "type": "requires",
+      "note": "The structure protects growing plants through their cultivation cycle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "glass-forcing-house",
+      "type": "requires",
+      "note": "Glazing provides the transparent enclosure for the protected crop.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agrobacterium-plant-transfer",
+      "to": "gm-crops",
+      "type": "requires",
+      "note": "The commercial engineered tomato depended on transfer and expression of engineered DNA in plant cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "high-yield-crops",
+      "to": "gm-crops",
+      "type": "enables",
+      "note": "Modern breeding programmes supplied lines with established field performance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "center-pivot-irrigation",
+      "to": "gps-precision-agriculture",
+      "type": "enables",
+      "note": "Controlled irrigation equipment offers an actuator for varying water and input delivery by field location.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "combine-harvester",
+      "to": "gps-precision-agriculture",
+      "type": "enables",
+      "note": "Combine-mounted sensors measure grain mass as the machine harvests successive field areas.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ndvi-crop-monitoring",
+      "to": "gps-precision-agriculture",
+      "type": "enables",
+      "note": "Vegetation indices furnish spatial crop-condition data for site-specific field management.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "satellite-navigation",
+      "to": "gps-precision-agriculture",
+      "type": "requires",
+      "note": "GPS position associates yield measurements and application commands with specific locations.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "National Academies · Precision Agriculture in the 21st Century",
+          "url": "https://www.nationalacademies.org/read/5491/chapter/3",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "sickle-harvesting",
+      "to": "grain-grinding",
+      "type": "enables",
+      "note": "Harvesting wild cereals provided grain to be processed at Ohalo II.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-tools",
+      "to": "grain-grinding",
+      "type": "enables",
+      "note": "Stone working supplied hard surfaces for crushing seeds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "grain-grinding",
+      "to": "granary",
+      "type": "enables",
+      "note": "A regular use for dry grain rewarded keeping stocks beyond harvest.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-tools",
+      "to": "granary",
+      "type": "enables",
+      "note": "Builders shaped structural supports for raised floors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "hearth-cooking",
+      "type": "requires",
+      "note": "Cooking at a hearth relies on a managed heat source.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Zohar et al. · Evidence for cooking fish",
+          "url": "https://doi.org/10.1038/s41559-022-01910-z",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "crop-rotation",
+      "to": "high-yield-crops",
+      "type": "enables",
+      "note": "Long-running fertilizer experiments helped separate soil effects from differences between varieties.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hybrid-maize",
+      "to": "high-yield-crops",
+      "type": "enables",
+      "note": "Commercial maize programmes offered a model for distributing new cereal seed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "irrigation",
+      "to": "high-yield-crops",
+      "type": "enables",
+      "note": "High-yield varieties needed reliable water.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mendelian-inheritance",
+      "to": "high-yield-crops",
+      "type": "enables",
+      "note": "Breeders followed inherited differences in plant height.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paddy-rice-transplanting",
+      "to": "high-yield-crops",
+      "type": "enables",
+      "note": "Established paddy cultivation furnishes the agronomic setting for semi-dwarf irrigated rice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-ammonia",
+      "to": "high-yield-crops",
+      "type": "enables",
+      "note": "Manufactured nitrogen fertilizer supported the yield gains of new cereal varieties.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "irrigation",
+      "to": "hillside-terracing",
+      "type": "enables",
+      "note": "Managed water channels complement bench terraces by conveying water between planting surfaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chariot",
+      "to": "horse-collar",
+      "type": "enables",
+      "note": "Horse-drawn transport established the practice of harnessing draft animals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "double-cross-maize",
+      "to": "hybrid-maize",
+      "type": "requires",
+      "note": "Commercial early double-cross maize seed uses the four-parent breeding and seed multiplication scheme.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "USDA Agricultural Research Service · Corn history",
+          "url": "https://www.ars.usda.gov/oc/timeline/corn/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "mechanical-reaper",
+      "to": "hybrid-maize",
+      "type": "enables",
+      "note": "Mechanized harvesting increased the value of crops that matured uniformly.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bordeaux-mixture",
+      "to": "integrated-pest-management",
+      "type": "enables",
+      "note": "Chemical protection became one of the interventions integrated with monitoring and nonchemical control.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mulberry-sericulture",
+      "to": "integrated-pest-management",
+      "type": "enables",
+      "note": "Silkworm disease studies led Bassi and Pasteur to propose microbial insect control, a biological component of later pest management.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Insect Pathology · Historical development of microbial control",
+          "url": "https://api.pageplace.de/preview/DT0400.9780080926254_A23542237/preview-9780080926254_A23542237.pdf#page=16",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "selective-herbicide-24d",
+      "to": "integrated-pest-management",
+      "type": "enables",
+      "note": "Selective chemical control expanded the crop-protection interventions available to managers.",
       "confidence": "inferred"
     },
     {
@@ -1858,38 +3806,171 @@
       "confidence": "inferred"
     },
     {
-      "from": "plough",
-      "to": "seed-drill",
-      "type": "enables",
-      "note": "Drills sowed into ploughed ground.",
+      "from": "artificial-satellite",
+      "to": "land-imaging",
+      "type": "requires",
+      "note": "Orbit provides repeat passes over the same terrain.",
       "confidence": "inferred"
     },
     {
-      "from": "wheel",
-      "to": "seed-drill",
+      "from": "electronic-computer",
+      "to": "land-imaging",
       "type": "enables",
-      "note": "Wheel rotation let a moving drill meter seeds according to distance travelled.",
+      "note": "Numerical processing turned sensor data into comparable maps.",
       "confidence": "inferred"
     },
     {
-      "from": "hearth-cooking",
-      "to": "canning",
+      "from": "spectroscopy",
+      "to": "land-imaging",
       "type": "enables",
-      "note": "Heating food became part of a process designed for preservation in sealed containers.",
+      "note": "Separating reflected sunlight into wavelength bands helped distinguish vegetation from bare soil.",
       "confidence": "inferred"
     },
     {
-      "from": "glassblowing",
-      "to": "canning",
+      "from": "deep-learning",
+      "to": "laser-weeding",
       "type": "enables",
-      "note": "Glass vessels held food during early trials of heat preservation.",
+      "note": "Image classification distinguishes weeds from crops.",
       "confidence": "inferred"
     },
     {
-      "from": "ironworking",
-      "to": "canning",
+      "from": "integrated-pest-management",
+      "to": "laser-weeding",
       "type": "enables",
-      "note": "Sheet metal supplied a tough alternative to fragile bottles.",
+      "note": "Monitoring and targeted intervention provide a crop-protection strategy for selective weed treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "laser-weeding",
+      "type": "requires",
+      "note": "Directed light supplies heat at the selected weed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tractor",
+      "to": "laser-weeding",
+      "type": "enables",
+      "note": "A tractor carries the implement along the bed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "germ-theory",
+      "to": "legume-rhizobium-inoculation",
+      "type": "enables",
+      "note": "Microbial culture and identification let researchers establish the role of nodule bacteria.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mineral-plant-nutrition",
+      "to": "legume-rhizobium-inoculation",
+      "type": "enables",
+      "note": "Knowledge of nitrogen's nutritional role made nitrogen accumulation by legumes a testable phenomenon.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "domestication",
+      "to": "low-methane-dairy",
+      "type": "requires",
+      "note": "Herd management permits repeated measurement across lactations.",
+      "confidence": "projected"
+    },
+    {
+      "from": "frozen-semen-insemination",
+      "to": "low-methane-dairy",
+      "type": "enables",
+      "note": "Semen banking supports dissemination of selected herd genetics across farms.",
+      "confidence": "projected"
+    },
+    {
+      "from": "methane-inhibiting-feed",
+      "to": "low-methane-dairy",
+      "type": "enables",
+      "note": "3-NOP offers a proven means of suppressing enteric methanogenesis in dairy cows.",
+      "confidence": "projected"
+    },
+    {
+      "from": "robotic-milking",
+      "to": "low-methane-dairy",
+      "type": "enables",
+      "note": "Individual yield records help distinguish lower emissions from lower output.",
+      "confidence": "projected"
+    },
+    {
+      "from": "silage-ensiling",
+      "to": "low-methane-dairy",
+      "type": "enables",
+      "note": "Stored forage allows reproducible year-round rations for assessing feed-based emission reductions.",
+      "confidence": "projected"
+    },
+    {
+      "from": "centrifugal-cream-separator",
+      "to": "low-waste-dairy-chain",
+      "type": "enables",
+      "note": "Cream separation gives a local dairy processing network options for partitioning milk into useful products.",
+      "confidence": "projected"
+    },
+    {
+      "from": "cheesemaking",
+      "to": "low-waste-dairy-chain",
+      "type": "requires",
+      "note": "Curds preserve surplus milk in a form easier to transport.",
+      "confidence": "projected"
+    },
+    {
+      "from": "pasteurization",
+      "to": "low-waste-dairy-chain",
+      "type": "requires",
+      "note": "Heat treatment stabilizes the fluid milk stream.",
+      "confidence": "projected"
+    },
+    {
+      "from": "recombinant-chymosin",
+      "to": "low-waste-dairy-chain",
+      "type": "enables",
+      "note": "Reliable enzyme supply supports turning surplus milk into shelf-stable cheese.",
+      "confidence": "projected"
+    },
+    {
+      "from": "refrigeration",
+      "to": "low-waste-dairy-chain",
+      "type": "enables",
+      "note": "Chilling limits losses before processing.",
+      "confidence": "projected"
+    },
+    {
+      "from": "silicon-solar-cell",
+      "to": "low-waste-dairy-chain",
+      "type": "requires",
+      "note": "Photovoltaic arrays supply local power.",
+      "confidence": "projected"
+    },
+    {
+      "from": "bow-and-arrow",
+      "to": "managed-deer-harvest",
+      "type": "requires",
+      "note": "The park programme relies on trained archers.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Fairfax County · Deer management programme",
+          "url": "https://www.fairfaxcounty.gov/wildlife/deer-management-frequently-asked-questions",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "domestication",
+      "to": "mechanical-reaper",
+      "type": "requires",
+      "note": "Horses supplied traction in McCormick’s demonstration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "horse-collar",
+      "to": "mechanical-reaper",
+      "type": "enables",
+      "note": "McCormick's horse-drawn machine relied on practical draft harnesses.",
       "confidence": "inferred"
     },
     {
@@ -1900,10 +3981,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "domestication",
+      "from": "sickle-harvesting",
       "to": "mechanical-reaper",
-      "type": "requires",
-      "note": "Horses supplied traction in McCormick’s demonstration.",
+      "type": "enables",
+      "note": "Cutting standing cereal stalks was the operation generalized to mechanized cutting.",
       "confidence": "inferred"
     },
     {
@@ -1915,16 +3996,331 @@
     },
     {
       "from": "agriculture",
-      "to": "crop-rotation",
+      "to": "mendelian-inheritance",
       "type": "enables",
-      "note": "Sown fields could carry a planned succession of crops.",
+      "note": "Cultivation provided distinct varieties and control over successive plantings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tally-marks",
+      "to": "mendelian-inheritance",
+      "type": "enables",
+      "note": "Counts of offspring with each trait revealed recurring ratios.",
       "confidence": "inferred"
     },
     {
       "from": "domestication",
-      "to": "crop-rotation",
+      "to": "methane-inhibiting-feed",
+      "type": "requires",
+      "note": "A managed ruminant herd enables regular administration of the feed additive.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "commercial-broiler-breeding",
+      "to": "microwave-meal",
       "type": "enables",
-      "note": "Livestock supplied manure and consumed fodder from the rotation.",
+      "note": "Mass production of uniform meat birds enabled the poultry ingredients used in convenience foods and prepared dinners.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "frozen-food",
+      "to": "microwave-meal",
+      "type": "requires",
+      "note": "Quick freezing preserves a prepared meal until reheating.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microwave-oven",
+      "to": "microwave-meal",
+      "type": "requires",
+      "note": "The tray allows microwave heating without transferring the food.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Smithsonian · History of the television dinner",
+          "url": "https://www.smithsonianmag.com/arts-culture/brief-history-tv-dinner-180976039/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "roller-flour-milling",
+      "to": "microwave-meal",
+      "type": "enables",
+      "note": "Industrial flour processing supplies consistent ingredients for prepared grain-based meals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-grid",
+      "to": "microwave-oven",
+      "type": "enables",
+      "note": "Commercial kitchens could power the oven from mains electricity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "microwave-oven",
+      "type": "derives-from",
+      "note": "Radar work supplied the microwave source that Raytheon adapted for cooking.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE Spectrum · The history of microwave cooking",
+          "url": "https://spectrum.ieee.org/microwave-oven",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "canning",
+      "to": "microwave-preservation",
+      "type": "derives-from",
+      "note": "Heating food in a sealed package extends the preservation principle used in canning.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microwave-meal",
+      "to": "microwave-preservation",
+      "type": "derives-from",
+      "note": "Microwave-compatible meal packaging lets energy reach food inside the sealed tray.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pasteurization",
+      "to": "microwave-preservation",
+      "type": "enables",
+      "note": "Prior preservation studies informed how manufacturers evaluated the thermal treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agriculture",
+      "to": "mineral-plant-nutrition",
+      "type": "enables",
+      "note": "Cultivated crops allow comparison of growth under differing soil nutrient conditions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "germ-theory",
+      "to": "mosquito-nets",
+      "type": "enables",
+      "note": "Understanding infectious transmission gave health workers a basis for measuring prevention.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "loom",
+      "to": "mosquito-nets",
+      "type": "enables",
+      "note": "Woven mesh makes a breathable barrier around sleeping spaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cast-iron",
+      "to": "mouldboard-plough",
+      "type": "enables",
+      "note": "Cast metal provides rigid, durable soil-contacting shares and mouldboards.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "plough",
+      "to": "mouldboard-plough",
+      "type": "derives-from",
+      "note": "The mouldboard adds soil lifting and inversion to the animal-drawn furrow opener.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "The shape and application of moldboards during the Han dynasty",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2352409X24002840",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "agriculture",
+      "to": "mulberry-sericulture",
+      "type": "requires",
+      "note": "Cultivated mulberries provided the leaves used to maintain silkworm populations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "columbian-staple-diffusion",
+      "to": "mycoprotein-fermentation",
+      "type": "enables",
+      "note": "The global cultivation of maize and potatoes supplies starch feedstocks for glucose-based food fermentation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fermentation",
+      "to": "mycoprotein-fermentation",
+      "type": "derives-from",
+      "note": "Controlled microbial growth transforms carbohydrate feedstock into food biomass.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "land-imaging",
+      "to": "ndvi-crop-monitoring",
+      "type": "requires",
+      "note": "Repeated satellite multispectral observations supply the visible and near-infrared reflectance measurements.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · Monitoring the vernal advancement and retrogradation of natural vegetation",
+          "url": "https://ntrs.nasa.gov/citations/19730020508",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "gm-crops",
+      "to": "nitrogen-fixing-cereal",
+      "type": "requires",
+      "note": "The proposed cereal carries an engineered trait supporting fixation.",
+      "confidence": "projected"
+    },
+    {
+      "from": "hybrid-maize",
+      "to": "nitrogen-fixing-cereal",
+      "type": "enables",
+      "note": "Established seed production can distribute the trait across locally adapted varieties.",
+      "confidence": "projected"
+    },
+    {
+      "from": "rhizobial-biofertilizer",
+      "to": "nitrogen-fixing-cereal",
+      "type": "enables",
+      "note": "Experience with microbial inoculants informs delivery and assessment of cereal-associated nitrogen fixation.",
+      "confidence": "projected"
+    },
+    {
+      "from": "agriculture",
+      "to": "nixtamalization",
+      "type": "enables",
+      "note": "Cultivated maize supplied the starchy grain processed by lime-based cooking.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hearth-cooking",
+      "to": "nixtamalization",
+      "type": "requires",
+      "note": "The food process uses deliberate heating in an alkaline solution.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "nixtamalization",
+      "type": "enables",
+      "note": "Heat-resistant vessels allow grain to soak and cook in alkaline water.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "shaduf-irrigation",
+      "to": "noria-water-lift",
+      "type": "enables",
+      "note": "Water-lifting techniques established demand for devices that could deliver water to higher channels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "noria-water-lift",
+      "type": "derives-from",
+      "note": "A rotating wheel carries compartments that scoop and discharge water repeatedly.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Egyptian and Greek water cultures and hydro-technologies",
+          "url": "https://www.mdpi.com/2071-1050/12/22/9760?type=check_update&version=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "glass-forcing-house",
+      "to": "nutrient-film-hydroponics",
+      "type": "enables",
+      "note": "Glasshouse crop trials provided the controlled growing environment in which nutrient-film culture was developed.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Agriculture and Agri-Food Canada · Growing greenhouse seedless cucumbers",
+          "url": "https://publications.gc.ca/collections/collection_2014/aac-aafc/agrhist/A53-1902-1994-eng.pdf#page=114",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "mineral-plant-nutrition",
+      "to": "nutrient-film-hydroponics",
+      "type": "requires",
+      "note": "A soil-free nutrient solution must supply the essential mineral elements of crop growth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ostwald-process",
+      "to": "nutrient-film-hydroponics",
+      "type": "enables",
+      "note": "Industrial nitric acid supplied soluble nitrate salts that growers could meter into recirculating nutrient solutions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fermentation",
+      "to": "olive-wine-screw-press",
+      "type": "enables",
+      "note": "Wine production creates a use for extracting juice from crushed grapes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gan-blue-led",
+      "to": "orbital-salad",
+      "type": "enables",
+      "note": "Blue emitters complemented red light in the station’s plant growth system.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "space-crop-lighting",
+      "to": "orbital-salad",
+      "type": "enables",
+      "note": "Earlier lighting trials established that plants could grow under diodes in orbit.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "space-station",
+      "to": "orbital-salad",
+      "type": "requires",
+      "note": "The growing area shared the station’s habitable environment.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · Veggie on the space station",
+          "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20160004060.pdf",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "irrigation",
+      "to": "paddy-rice-transplanting",
+      "type": "requires",
+      "note": "Transplanting wet rice depends on managed flooded plots for receiving seedlings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "beet-sugar-extraction",
+      "to": "pasteurization",
+      "type": "enables",
+      "note": "Problems in beetroot alcohol manufacture drew Pasteur into fermentation research that preceded his investigations of wine spoilage.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Institut Pasteur · The early years 1847–1862",
+          "url": "https://www.pasteur.fr/en/about-us/early-years-1847-1862",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "canning",
+      "to": "pasteurization",
+      "type": "enables",
+      "note": "Experience with heat preservation offered a point of comparison for treating delicate wines.",
       "confidence": "inferred"
     },
     {
@@ -1949,24 +4345,129 @@
       "confidence": "inferred"
     },
     {
-      "from": "canning",
+      "from": "olive-wine-screw-press",
       "to": "pasteurization",
       "type": "enables",
-      "note": "Experience with heat preservation offered a point of comparison for treating delicate wines.",
+      "note": "Pressed grape juice provides a starting ingredient for the wine whose spoilage Pasteur investigated.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "irrigation",
+      "to": "perennial-rice",
+      "type": "enables",
+      "note": "Water control helped support repeated regrowth on the same land.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mendelian-inheritance",
+      "to": "perennial-rice",
+      "type": "enables",
+      "note": "Breeders selected descendants that retained regrowth and useful grain traits.",
       "confidence": "inferred"
     },
     {
       "from": "agriculture",
-      "to": "mendelian-inheritance",
-      "type": "enables",
-      "note": "Cultivation provided distinct varieties and control over successive plantings.",
+      "to": "plough",
+      "type": "requires",
+      "note": "Ploughing prepares fields for sown crops.",
       "confidence": "inferred"
     },
     {
-      "from": "tally-marks",
-      "to": "mendelian-inheritance",
+      "from": "domestication",
+      "to": "plough",
+      "type": "requires",
+      "note": "Oxen pulled early ploughs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "domestication",
+      "to": "recirculating-aquaculture",
       "type": "enables",
-      "note": "Counts of offspring with each trait revealed recurring ratios.",
+      "note": "Animal husbandry practices extend to feeding, stocking and harvesting of cultured fish.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-motor",
+      "to": "recirculating-aquaculture",
+      "type": "enables",
+      "note": "Powered recirculation moves water through tanks, filters and oxygenation equipment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nutrient-film-hydroponics",
+      "to": "recirculating-aquaculture",
+      "type": "enables",
+      "note": "Integrated recirculating systems used hydroponic crop roots as a stage of nutrient removal before returning water to fish.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "FAO · Building an ecosystem approach to aquaculture",
+          "url": "https://www.fao.org/4/i0339e/i0339e.pdf#page=228",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "salmon-net-pen",
+      "to": "recirculating-aquaculture",
+      "type": "enables",
+      "note": "The expansion of sea-cage farming drove demand for controlled hatchery and smolt production, a major application of recirculating systems.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "EUMOFA · Recirculating aquaculture systems in the EU",
+          "url": "https://eumofa.eu/documents/20124/35719/RAS%2Bin%2Bthe%2BEU.pdf#page=31",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "cheesemaking",
+      "to": "recombinant-chymosin",
+      "type": "enables",
+      "note": "Cheesemaking provided the application for a reproducibly produced milk-coagulating enzyme.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mycoprotein-fermentation",
+      "to": "recombinant-chymosin",
+      "type": "enables",
+      "note": "Food-grade microbial fermentation established experience with scaling and assessing products of industrial cultures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "recombinant-chymosin",
+      "type": "requires",
+      "note": "The enzyme is produced by a microbial host carrying an introduced gene.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "FDA · Federal Register, March 23, 1990",
+          "url": "https://archives.federalregister.gov/issue_slice/1990/3/23/10905-10935.pdf#page=28",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "land-imaging",
+      "to": "reef-restoration",
+      "type": "enables",
+      "note": "Regional satellite imagery helps teams map shallow reef habitats.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "satellite-navigation",
+      "to": "reef-restoration",
+      "type": "enables",
+      "note": "Coordinates let divers return to the same monitoring sites.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-locomotive",
+      "to": "refrigerated-railcar",
+      "type": "requires",
+      "note": "A railway vehicle travels using the established rail and locomotive system.",
       "confidence": "inferred"
     },
     {
@@ -1991,207 +4492,39 @@
       "confidence": "inferred"
     },
     {
-      "from": "four-stroke-engine",
-      "to": "tractor",
-      "type": "enables",
-      "note": "Froelich’s tractor used a gasoline engine.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mechanical-reaper",
-      "to": "tractor",
-      "type": "enables",
-      "note": "Farmers already had implements designed to be pulled across fields.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "refrigeration",
-      "to": "frozen-food",
+      "from": "flood-tolerant-rice",
+      "to": "resilient-perennial-rice",
       "type": "requires",
-      "note": "Quick freezing needed mechanical cold.",
-      "confidence": "inferred"
+      "note": "Submerged plants must retain the capacity to recover.",
+      "confidence": "projected"
     },
     {
-      "from": "refrigerated-shipping",
-      "to": "frozen-food",
+      "from": "perennial-rice",
+      "to": "resilient-perennial-rice",
+      "type": "requires",
+      "note": "Established plants must regenerate across seasons.",
+      "confidence": "projected"
+    },
+    {
+      "from": "seed-vault",
+      "to": "resilient-perennial-rice",
       "type": "enables",
-      "note": "Refrigerated shipping extended the potential market for packaged frozen foods.",
-      "confidence": "inferred"
+      "note": "Duplicate stocks protect breeding material from regional losses.",
+      "confidence": "projected"
     },
     {
-      "from": "canning",
-      "to": "frozen-food",
-      "type": "enables",
-      "note": "Packaged preserved food had already built a market.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mendelian-inheritance",
-      "to": "hybrid-maize",
-      "type": "enables",
-      "note": "Inheritance rules helped breeders maintain predictable parent lines.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mechanical-reaper",
-      "to": "hybrid-maize",
-      "type": "enables",
-      "note": "Mechanized harvesting increased the value of crops that matured uniformly.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mechanical-reaper",
-      "to": "combine-harvester",
-      "type": "derives-from",
-      "note": "A cutting header feeds the crop directly into a threshing mechanism.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "tractor",
-      "to": "combine-harvester",
-      "type": "enables",
-      "note": "A tractor could pull heavy harvesting equipment across large fields.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "radar",
-      "to": "microwave-oven",
-      "type": "derives-from",
-      "note": "Radar work supplied the microwave source that Raytheon adapted for cooking.",
+      "from": "legume-rhizobium-inoculation",
+      "to": "rhizobial-biofertilizer",
+      "type": "requires",
+      "note": "Commercial inoculants need characterized compatible nitrogen-fixing microorganisms.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "IEEE Spectrum · The history of microwave cooking",
-          "url": "https://spectrum.ieee.org/microwave-oven",
-          "kind": "institutional"
+          "title": "Microbial inoculants: reviewing the past, discussing the present and previewing the future",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1120612/1/2019AMBExprMicrobialInoculantsSanchesetalv9n205.pdf#page=3",
+          "kind": "paper"
         }
       ]
-    },
-    {
-      "from": "electric-grid",
-      "to": "microwave-oven",
-      "type": "enables",
-      "note": "Commercial kitchens could power the oven from mains electricity.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "granary",
-      "to": "seed-bank",
-      "type": "derives-from",
-      "note": "Dedicated seed stores extend the practice of protecting seed between harvests.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "refrigeration",
-      "to": "seed-bank",
-      "type": "enables",
-      "note": "Cold storage slows the loss of seed viability.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "irrigation",
-      "to": "drip-irrigation",
-      "type": "requires",
-      "note": "A network of outlets distributes irrigation water within each row.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "polyethylene",
-      "to": "drip-irrigation",
-      "type": "enables",
-      "note": "Flexible tubing made long runs of lightweight pipe practical.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mendelian-inheritance",
-      "to": "high-yield-crops",
-      "type": "enables",
-      "note": "Breeders followed inherited differences in plant height.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "synthetic-ammonia",
-      "to": "high-yield-crops",
-      "type": "enables",
-      "note": "Manufactured nitrogen fertilizer supported the yield gains of new cereal varieties.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "hybrid-maize",
-      "to": "high-yield-crops",
-      "type": "enables",
-      "note": "Commercial maize programmes offered a model for distributing new cereal seed.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "irrigation",
-      "to": "high-yield-crops",
-      "type": "enables",
-      "note": "High-yield varieties needed reliable water.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "crop-rotation",
-      "to": "high-yield-crops",
-      "type": "enables",
-      "note": "Long-running fertilizer experiments helped separate soil effects from differences between varieties.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "artificial-satellite",
-      "to": "land-imaging",
-      "type": "requires",
-      "note": "Orbit provides repeat passes over the same terrain.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electronic-computer",
-      "to": "land-imaging",
-      "type": "enables",
-      "note": "Numerical processing turned sensor data into comparable maps.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "microwave-oven",
-      "to": "microwave-meal",
-      "type": "requires",
-      "note": "The tray allows microwave heating without transferring the food.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Smithsonian · History of the television dinner",
-          "url": "https://www.smithsonianmag.com/arts-culture/brief-history-tv-dinner-180976039/",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "from": "frozen-food",
-      "to": "microwave-meal",
-      "type": "requires",
-      "note": "Quick freezing preserves a prepared meal until reheating.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "agriculture",
-      "to": "controlled-environment-agriculture",
-      "type": "requires",
-      "note": "The chamber maintains a crop through its growing cycle.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electronic-computer",
-      "to": "controlled-environment-agriculture",
-      "type": "enables",
-      "note": "Controllers coordinated environmental settings and logged crop performance.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "refrigeration",
-      "to": "controlled-environment-agriculture",
-      "type": "enables",
-      "note": "Cooling removed excess heat and condensed water from the air.",
-      "confidence": "inferred"
     },
     {
       "from": "domestication",
@@ -2215,87 +4548,38 @@
       "confidence": "inferred"
     },
     {
-      "from": "recombinant-dna",
-      "to": "gm-crops",
-      "type": "requires",
-      "note": "Engineered DNA conferred the new trait in the tomato.",
+      "from": "rotary-quern",
+      "to": "roller-flour-milling",
+      "type": "derives-from",
+      "note": "Metal roller milling replaces the stone grinding surfaces with successive controlled reduction stages.",
       "confidence": "inferred"
     },
     {
-      "from": "high-yield-crops",
-      "to": "gm-crops",
-      "type": "enables",
-      "note": "Modern breeding programmes supplied lines with established field performance.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "led",
-      "to": "space-crop-lighting",
-      "type": "requires",
-      "note": "The experiment illuminated plants with light-emitting diodes.",
+      "from": "grain-grinding",
+      "to": "rotary-quern",
+      "type": "derives-from",
+      "note": "Rotary querns retain the principle of reducing grain between stone surfaces.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "NASA · Lighting the way to the stars",
-          "url": "https://ntrs.nasa.gov/api/citations/20150009398/downloads/20150009398.pdf#page=1",
-          "kind": "institutional"
+          "title": "Early Iron Age querns in the northeast of the Iberian Peninsula",
+          "url": "https://una-editions.fr/early-iron-age-querns-in-northeast-of-iberian-peninsula/",
+          "kind": "paper"
         }
       ]
     },
     {
-      "from": "controlled-environment-agriculture",
-      "to": "space-crop-lighting",
+      "from": "domestication",
+      "to": "salmon-net-pen",
       "type": "enables",
-      "note": "Chamber trials helped identify which conditions needed active control.",
+      "note": "Fish farming extends managed feeding and harvesting to aquatic animal populations.",
       "confidence": "inferred"
     },
     {
-      "from": "human-spaceflight",
-      "to": "space-crop-lighting",
-      "type": "requires",
-      "note": "The plant chamber operated aboard a crewed shuttle.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "wireless-telegraphy",
-      "to": "wolf-restoration",
-      "type": "enables",
-      "note": "Radio transmitters adapted for tracking helped observers relocate released wolves.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "powered-flight",
-      "to": "wolf-restoration",
-      "type": "enables",
-      "note": "Aircraft let managers move animals over long distances and monitor their movements.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "land-imaging",
-      "to": "forest-payments",
-      "type": "enables",
-      "note": "Repeated imagery can verify that contracted areas remain wooded.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "writing",
-      "to": "forest-payments",
-      "type": "enables",
-      "note": "Land records identify who can commit a parcel to conservation.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "tractor",
+      "from": "gps-precision-agriculture",
       "to": "satellite-steering",
-      "type": "requires",
-      "note": "The steering controller actuates the tractor’s wheels.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "satellite-navigation",
-      "to": "satellite-steering",
-      "type": "requires",
-      "note": "Satellite positions locate the machine relative to its planned track.",
+      "type": "enables",
+      "note": "Field machinery already coupled satellite position to agricultural tasks before automatic path following.",
       "confidence": "inferred"
     },
     {
@@ -2306,17 +4590,66 @@
       "confidence": "inferred"
     },
     {
-      "from": "loom",
-      "to": "mosquito-nets",
-      "type": "enables",
-      "note": "Woven mesh makes a breathable barrier around sleeping spaces.",
+      "from": "satellite-navigation",
+      "to": "satellite-steering",
+      "type": "requires",
+      "note": "Satellite positions locate the machine relative to its planned track.",
       "confidence": "inferred"
     },
     {
-      "from": "germ-theory",
-      "to": "mosquito-nets",
+      "from": "tractor",
+      "to": "satellite-steering",
+      "type": "requires",
+      "note": "The steering controller actuates the tractor’s wheels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "granary",
+      "to": "seed-bank",
+      "type": "derives-from",
+      "note": "Dedicated seed stores extend the practice of protecting seed between harvests.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "seed-bank",
       "type": "enables",
-      "note": "Understanding infectious transmission gave health workers a basis for measuring prevention.",
+      "note": "Cold storage slows the loss of seed viability.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "horse-collar",
+      "to": "seed-drill",
+      "type": "enables",
+      "note": "Shoulder-loaded harnesses allow horses to pull sowing implements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mouldboard-plough",
+      "to": "seed-drill",
+      "type": "enables",
+      "note": "Ploughing produces a prepared seedbed ahead of mechanical row sowing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "plough",
+      "to": "seed-drill",
+      "type": "enables",
+      "note": "Drills sowed into ploughed ground.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wheel",
+      "to": "seed-drill",
+      "type": "enables",
+      "note": "Wheel rotation let a moving drill meter seeds according to distance travelled.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "seed-vault",
+      "type": "enables",
+      "note": "Mechanical cooling supplements the surrounding permafrost.",
       "confidence": "inferred"
     },
     {
@@ -2334,206 +4667,136 @@
       ]
     },
     {
-      "from": "refrigeration",
-      "to": "seed-vault",
+      "from": "agriculture",
+      "to": "selective-herbicide-24d",
       "type": "enables",
-      "note": "Mechanical cooling supplements the surrounding permafrost.",
+      "note": "Selective control addresses weed competition in established crop production.",
       "confidence": "inferred"
     },
     {
-      "from": "high-yield-crops",
-      "to": "flood-tolerant-rice",
-      "type": "derives-from",
-      "note": "Breeders retained familiar high-yield backgrounds while adding flood tolerance.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "seed-bank",
-      "to": "flood-tolerant-rice",
-      "type": "enables",
-      "note": "Stored diversity helps breeders recover traits missing from commercial lines.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "dna-sequencing",
-      "to": "flood-tolerant-rice",
-      "type": "enables",
-      "note": "Sequence differences help researchers follow inheritance of a useful trait.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "bow-and-arrow",
-      "to": "managed-deer-harvest",
+      "from": "domestication",
+      "to": "selective-livestock-breeding",
       "type": "requires",
-      "note": "The park programme relies on trained archers.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Fairfax County · Deer management programme",
-          "url": "https://www.fairfaxcounty.gov/wildlife/deer-management-frequently-asked-questions",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "from": "space-station",
-      "to": "orbital-salad",
-      "type": "requires",
-      "note": "The growing area shared the station’s habitable environment.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "NASA · Veggie on the space station",
-          "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20160004060.pdf",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "from": "space-crop-lighting",
-      "to": "orbital-salad",
-      "type": "enables",
-      "note": "Earlier lighting trials established that plants could grow under diodes in orbit.",
+      "note": "Managed herds make deliberate parental selection and pedigree tracking possible.",
       "confidence": "inferred"
     },
     {
       "from": "mendelian-inheritance",
-      "to": "perennial-rice",
+      "to": "semi-dwarf-wheat",
       "type": "enables",
-      "note": "Breeders selected descendants that retained regrowth and useful grain traits.",
+      "note": "Plant inheritance principles support combining dwarfing and disease-resistance traits in breeding lines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "superphosphate-fertilizer",
+      "to": "semi-dwarf-wheat",
+      "type": "enables",
+      "note": "Available mineral fertilizer supports the high-yield management that short-straw wheat can tolerate.",
       "confidence": "inferred"
     },
     {
       "from": "irrigation",
-      "to": "perennial-rice",
+      "to": "shaduf-irrigation",
       "type": "enables",
-      "note": "Water control helped support repeated regrowth on the same land.",
+      "note": "Field irrigation motivated efficient lifting of water from lower rivers and canals.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "FAO · Water lifting devices",
+          "url": "https://www.fao.org/4/ah810e/AH810E01.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "hafted-tools",
+      "to": "sickle-harvesting",
+      "type": "requires",
+      "note": "Composite harvesting blades use shaped stone inserts attached to a handle.",
       "confidence": "inferred"
     },
     {
-      "from": "land-imaging",
-      "to": "reef-restoration",
+      "from": "domestication",
+      "to": "silage-ensiling",
       "type": "enables",
-      "note": "Regional satellite imagery helps teams map shallow reef habitats.",
+      "note": "Keeping livestock year-round created demand for nutritious forage outside the growing season.",
       "confidence": "inferred"
     },
     {
-      "from": "satellite-navigation",
-      "to": "reef-restoration",
-      "type": "enables",
-      "note": "Coordinates let divers return to the same monitoring sites.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "microwave-meal",
-      "to": "microwave-preservation",
+      "from": "fermentation",
+      "to": "silage-ensiling",
       "type": "derives-from",
-      "note": "Microwave-compatible meal packaging lets energy reach food inside the sealed tray.",
+      "note": "Ensiling applies controlled microbial fermentation to preservation of moist plant biomass.",
       "confidence": "inferred"
     },
     {
-      "from": "canning",
-      "to": "microwave-preservation",
-      "type": "derives-from",
-      "note": "Heating food in a sealed package extends the preservation principle used in canning.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "pasteurization",
-      "to": "microwave-preservation",
+      "from": "controlled-environment-agriculture",
+      "to": "space-crop-lighting",
       "type": "enables",
-      "note": "Prior preservation studies informed how manufacturers evaluated the thermal treatment.",
+      "note": "Chamber trials helped identify which conditions needed active control.",
       "confidence": "inferred"
     },
     {
-      "from": "satellite-steering",
-      "to": "autonomous-tillage",
-      "type": "derives-from",
-      "note": "The driverless tractor follows mapped paths using automatic steering.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "deep-learning",
-      "to": "autonomous-tillage",
-      "type": "enables",
-      "note": "Learned image recognition helps flag unexpected objects.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "plough",
-      "to": "autonomous-tillage",
-      "type": "enables",
-      "note": "Tillage implements provide a task with repeatable field passes.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "laser",
-      "to": "laser-weeding",
+      "from": "human-spaceflight",
+      "to": "space-crop-lighting",
       "type": "requires",
-      "note": "Directed light supplies heat at the selected weed.",
+      "note": "The plant chamber operated aboard a crewed shuttle.",
       "confidence": "inferred"
     },
     {
-      "from": "deep-learning",
-      "to": "laser-weeding",
+      "from": "led",
+      "to": "space-crop-lighting",
+      "type": "requires",
+      "note": "The experiment illuminated plants with light-emitting diodes.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · Lighting the way to the stars",
+          "url": "https://ntrs.nasa.gov/api/citations/20150009398/downloads/20150009398.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "mineral-plant-nutrition",
+      "to": "superphosphate-fertilizer",
       "type": "enables",
-      "note": "Image classification distinguishes weeds from crops.",
+      "note": "Recognition of mineral nutrient requirements provided a scientific rationale for phosphate supplementation.",
       "confidence": "inferred"
     },
     {
-      "from": "tractor",
-      "to": "laser-weeding",
-      "type": "enables",
-      "note": "A tractor carries the implement along the bed.",
+      "from": "agriculture",
+      "to": "three-field-rotation",
+      "type": "requires",
+      "note": "Allocating crops and fallow across years presupposes repeatedly sown fields.",
       "confidence": "inferred"
     },
     {
-      "from": "combine-harvester",
-      "to": "autonomous-grain-harvest",
-      "type": "requires",
-      "note": "Cutting and threshing must work throughout the harvest.",
-      "confidence": "projected"
-    },
-    {
-      "from": "autonomous-tillage",
-      "to": "autonomous-grain-harvest",
+      "from": "mouldboard-plough",
+      "to": "three-field-rotation",
       "type": "enables",
-      "note": "Driverless tillage tests vehicle supervision under field conditions.",
-      "confidence": "projected"
+      "note": "Furrow inversion prepares fallow ground for successive autumn and spring plantings.",
+      "confidence": "inferred"
     },
     {
-      "from": "satellite-steering",
-      "to": "autonomous-grain-harvest",
+      "from": "four-stroke-engine",
+      "to": "tractor",
       "type": "enables",
-      "note": "Shared positions help the grain cart align with a moving combine.",
-      "confidence": "projected"
+      "note": "Froelich’s tractor used a gasoline engine.",
+      "confidence": "inferred"
     },
     {
-      "from": "pasteurization",
-      "to": "low-waste-dairy-chain",
-      "type": "requires",
-      "note": "Heat treatment stabilizes the fluid milk stream.",
-      "confidence": "projected"
-    },
-    {
-      "from": "cheesemaking",
-      "to": "low-waste-dairy-chain",
-      "type": "requires",
-      "note": "Curds preserve surplus milk in a form easier to transport.",
-      "confidence": "projected"
-    },
-    {
-      "from": "silicon-solar-cell",
-      "to": "low-waste-dairy-chain",
-      "type": "requires",
-      "note": "Photovoltaic arrays supply local power.",
-      "confidence": "projected"
-    },
-    {
-      "from": "refrigeration",
-      "to": "low-waste-dairy-chain",
+      "from": "mechanical-reaper",
+      "to": "tractor",
       "type": "enables",
-      "note": "Chilling limits losses before processing.",
+      "note": "Farmers already had implements designed to be pulled across fields.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "conservation-no-till",
+      "to": "water-efficient-maize",
+      "type": "enables",
+      "note": "Residue retention reduces evaporation and runoff, complementing efficient irrigation.",
       "confidence": "projected"
     },
     {
@@ -2544,6 +4807,13 @@
       "confidence": "projected"
     },
     {
+      "from": "gps-precision-agriculture",
+      "to": "water-efficient-maize",
+      "type": "enables",
+      "note": "Georeferenced yield maps could show where growers can reduce irrigation without losing output.",
+      "confidence": "projected"
+    },
+    {
       "from": "land-imaging",
       "to": "water-efficient-maize",
       "type": "enables",
@@ -2551,179 +4821,25 @@
       "confidence": "projected"
     },
     {
-      "from": "domestication",
-      "to": "low-methane-dairy",
-      "type": "requires",
-      "note": "Herd management permits repeated measurement across lactations.",
-      "confidence": "projected"
-    },
-    {
-      "from": "robotic-milking",
-      "to": "low-methane-dairy",
+      "from": "ndvi-crop-monitoring",
+      "to": "water-efficient-maize",
       "type": "enables",
-      "note": "Individual yield records help distinguish lower emissions from lower output.",
+      "note": "Repeated vegetation maps could flag uneven crop growth during irrigation trials.",
       "confidence": "projected"
     },
     {
-      "from": "crispr",
-      "to": "gene-drive-vector-control",
-      "type": "requires",
-      "note": "The proposed public health approach depends on gene editing.",
-      "confidence": "projected"
-    },
-    {
-      "from": "mosquito-nets",
-      "to": "gene-drive-vector-control",
+      "from": "powered-flight",
+      "to": "wolf-restoration",
       "type": "enables",
-      "note": "Existing prevention programmes provide community partnerships and baseline surveillance.",
-      "confidence": "projected"
-    },
-    {
-      "from": "gm-crops",
-      "to": "enhanced-photosynthesis-crop",
-      "type": "requires",
-      "note": "The comparison tests a heritable engineered improvement in a food crop.",
-      "confidence": "projected"
-    },
-    {
-      "from": "high-yield-crops",
-      "to": "enhanced-photosynthesis-crop",
-      "type": "enables",
-      "note": "Short, productive varieties offer a baseline for measuring gains.",
-      "confidence": "projected"
-    },
-    {
-      "from": "statistical-experiment-design",
-      "to": "enhanced-photosynthesis-crop",
-      "type": "enables",
-      "note": "Replicated plots help distinguish a genetic effect from differences in local growing conditions.",
-      "confidence": "projected"
-    },
-    {
-      "from": "perennial-rice",
-      "to": "resilient-perennial-rice",
-      "type": "requires",
-      "note": "Established plants must regenerate across seasons.",
-      "confidence": "projected"
-    },
-    {
-      "from": "flood-tolerant-rice",
-      "to": "resilient-perennial-rice",
-      "type": "requires",
-      "note": "Submerged plants must retain the capacity to recover.",
-      "confidence": "projected"
-    },
-    {
-      "from": "seed-vault",
-      "to": "resilient-perennial-rice",
-      "type": "enables",
-      "note": "Duplicate stocks protect breeding material from regional losses.",
-      "confidence": "projected"
-    },
-    {
-      "from": "forest-payments",
-      "to": "forest-recovery-contracts",
-      "type": "requires",
-      "note": "Contracts tie recurring payments to measured recovery.",
-      "confidence": "projected"
-    },
-    {
-      "from": "wolf-restoration",
-      "to": "forest-recovery-contracts",
-      "type": "enables",
-      "note": "Predator restoration offers experience monitoring changes across a food web.",
-      "confidence": "projected"
-    },
-    {
-      "from": "managed-deer-harvest",
-      "to": "forest-recovery-contracts",
-      "type": "enables",
-      "note": "Managing excess browsing can allow young trees to survive.",
-      "confidence": "projected"
-    },
-    {
-      "from": "land-imaging",
-      "to": "forest-recovery-contracts",
-      "type": "enables",
-      "note": "Repeated coverage verifies canopy change across large areas.",
-      "confidence": "projected"
-    },
-    {
-      "from": "gm-crops",
-      "to": "nitrogen-fixing-cereal",
-      "type": "requires",
-      "note": "The proposed cereal carries an engineered trait supporting fixation.",
-      "confidence": "projected"
-    },
-    {
-      "from": "hybrid-maize",
-      "to": "nitrogen-fixing-cereal",
-      "type": "enables",
-      "note": "Established seed production can distribute the trait across locally adapted varieties.",
-      "confidence": "projected"
-    },
-    {
-      "from": "space-station",
-      "to": "closed-ecological-life-support",
-      "type": "requires",
-      "note": "An occupied orbital habitat hosts the full-year test.",
-      "confidence": "projected"
-    },
-    {
-      "from": "controlled-environment-agriculture",
-      "to": "closed-ecological-life-support",
-      "type": "requires",
-      "note": "Managed growing conditions sustain the food supply.",
-      "confidence": "projected"
-    },
-    {
-      "from": "potable-water-reuse",
-      "to": "closed-ecological-life-support",
-      "type": "enables",
-      "note": "Purifying recovered water reduces the quantity of fresh water required from Earth.",
-      "confidence": "projected"
-    },
-    {
-      "from": "orbital-salad",
-      "to": "closed-ecological-life-support",
-      "type": "enables",
-      "note": "Crew-grown vegetables provide experience with food safety and harvesting in orbit.",
-      "confidence": "projected"
-    },
-    {
-      "from": "enhanced-photosynthesis-crop",
-      "to": "closed-ecological-life-support",
-      "type": "requires",
-      "note": "The station farm budgets a fixed growing area and lamp power, so its staple crop must yield more edible grain per unit of light to supply half the crew’s calories.",
-      "confidence": "projected",
-      "sources": [
-        {
-          "title": "NASA · Contributions to vertical farming",
-          "url": "https://ntrs.nasa.gov/citations/20205008832",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "from": "agriculture",
-      "to": "chinampas",
-      "type": "requires",
-      "note": "Raised beds furnish plots for cultivating crops on lake margins.",
+      "note": "Aircraft let managers move animals over long distances and monitor their movements.",
       "confidence": "inferred"
     },
     {
-      "from": "chinampas",
-      "to": "chinampa-refuges",
-      "type": "requires",
-      "note": "Farmers fit filters to the canals between active chinampas to create refuges for native aquatic species.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Sustainability · Agroecological food production and ecological restoration in Xochimilco",
-          "url": "https://www.mdpi.com/2071-1050/14/15/9641",
-          "kind": "paper"
-        }
-      ]
+      "from": "wireless-telegraphy",
+      "to": "wolf-restoration",
+      "type": "enables",
+      "note": "Radio transmitters adapted for tracking helped observers relocate released wolves.",
+      "confidence": "inferred"
     }
   ]
 }

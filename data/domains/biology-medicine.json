@@ -129,6 +129,29 @@
       ]
     },
     {
+      "id": "cell-theory",
+      "name": "Cell theory",
+      "domain": "biology-medicine",
+      "subdomain": "bioengineering",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1839,
+      "date_label": "1838–39",
+      "era": "industrial",
+      "summary": "Schleiden and Schwann's 1838–39 publications generalized the cell as a unit of plant and animal structure.",
+      "novelty": "Organisms could be understood as arrangements of common microscopic biological units.",
+      "sources": [
+        {
+          "title": "Marine Biological Laboratory · Theory of cells as basic units of life",
+          "url": "https://www.mbl.edu/research/research-centers/eugene-bell-center/featured-projects/seeing-cells-exhibit/theory-cells-basic-units-life",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "anesthesia",
       "name": "Public demonstration of ether anaesthesia",
       "domain": "biology-medicine",
@@ -184,6 +207,29 @@
       ]
     },
     {
+      "id": "natural-selection",
+      "name": "Evolution by natural selection",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1859,
+      "date_label": "1859",
+      "era": "industrial",
+      "summary": "Darwin's On the Origin of Species explained adaptation and descent with modification through differential survival and reproduction, following the Darwin–Wallace presentation of 1858.",
+      "novelty": "The diversification of living forms acquired a testable natural mechanism.",
+      "sources": [
+        {
+          "title": "Darwin Correspondence Project · Natural selection",
+          "url": "https://www.darwinproject.ac.uk/commentary/evolution/natural-selection",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "antiseptic-surgery",
       "name": "Antiseptic surgery",
       "domain": "biology-medicine",
@@ -202,6 +248,80 @@
         {
           "title": "Institut Pasteur · Pasteur and Lister",
           "url": "https://www.pasteur.fr/en/whats-new/latest-news/features/louis-pasteur-universal-legacy",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "solid-agar-culture",
+      "name": "Solid-medium microbial isolation",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1882,
+      "date_label": "1881–87",
+      "era": "industrial",
+      "summary": "Koch's solid-medium work and Fanny Hesse's introduction of agar in the early 1880s enabled separation of microbial colonies. Petri's covered dish followed in 1887.",
+      "novelty": "Clinical bacteriology gained a means to examine isolated organisms.",
+      "sources": [
+        {
+          "title": "Science History Institute · Fanny Angelina Hesse",
+          "url": "https://www.sciencehistory.org/education/scientific-biographies/fanny-angelina-hesse/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Science History Institute · Julius Richard Petri",
+          "url": "https://www.sciencehistory.org/education/scientific-biographies/julius-richard-petri/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "gram-staining",
+      "name": "Gram differential staining",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1884,
+      "date_label": "1884",
+      "era": "industrial",
+      "summary": "Hans Christian Gram published a differential stain that distinguished bacteria by distinct staining behaviour, later understood in terms of cell-envelope structure.",
+      "novelty": "Microscopy could distinguish major bacterial groups in clinical specimens.",
+      "sources": [
+        {
+          "title": "American Society for Microbiology · Gram stain history",
+          "url": "https://asm.org/getcontentasset/4b39bb62-6b77-4db3-8bfd-af8faba12a98/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/gram-stain-protocols.pdf?language=en-US#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "rabies-vaccine",
+      "name": "Post-exposure rabies vaccination",
+      "domain": "biology-medicine",
+      "subdomain": "public-health",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1885,
+      "date_label": "1885",
+      "era": "industrial",
+      "summary": "Pasteur's team and clinician Joseph Grancher administered the first successful human rabies immunization after exposure, using an attenuated vaccine.",
+      "novelty": "Vaccination could prevent disease even after a dangerous exposure.",
+      "sources": [
+        {
+          "title": "Institut Pasteur · History of the first rabies vaccination",
+          "url": "https://www.pasteur.fr/en/whats-new/latest-news/news/history-first-rabies-vaccination-1885",
           "kind": "institutional"
         }
       ]
@@ -276,6 +396,34 @@
       ]
     },
     {
+      "id": "string-electrocardiograph",
+      "name": "String-galvanometer electrocardiograph",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1903,
+      "date_label": "1903",
+      "era": "industrial",
+      "summary": "Einthoven's 1903 description of cardiac recordings with the string galvanometer established a practical instrument for measuring the heart's electrical activity.",
+      "novelty": "Reproducible waveforms supported identification of abnormal rhythms.",
+      "sources": [
+        {
+          "title": "Einthoven's string galvanometer: the first electrocardiograph",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2435435/",
+          "kind": "paper"
+        },
+        {
+          "title": "The invention of electrocardiography machine",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6881865/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "matched-transfusion",
       "name": "Cross-matched blood transfusion",
       "domain": "biology-medicine",
@@ -295,6 +443,29 @@
           "title": "American Red Cross · History of blood transfusion",
           "url": "https://www.redcrossblood.org/donate-blood/blood-donation-process/what-happens-to-donated-blood/blood-transfusions/history-blood-transfusion.html",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "salvarsan",
+      "name": "Arsphenamine targeted chemotherapy",
+      "domain": "biology-medicine",
+      "subdomain": "pharmaceuticals",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1910,
+      "date_label": "1910",
+      "era": "industrial",
+      "summary": "Ehrlich and Hata reported and introduced arsphenamine (Salvarsan) as a treatment for syphilis in 1910.",
+      "novelty": "Systematic drug evaluation could identify chemicals that preferentially acted against an infectious organism.",
+      "sources": [
+        {
+          "title": "The introduction of chemotherapy using arsphenamine",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2726818/",
+          "kind": "paper"
         }
       ]
     },
@@ -368,6 +539,144 @@
       ]
     },
     {
+      "id": "cardiac-catheterization",
+      "name": "Cardiac catheterization",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1929,
+      "date_label": "1929",
+      "era": "industrial",
+      "summary": "Forssmann published evidence of catheter access to the human heart in 1929. Cournand and Richards later established its value for clinical haemodynamic measurements.",
+      "novelty": "Clinicians gained access to pressures and blood flow within the heart.",
+      "sources": [
+        {
+          "title": "German Cardiac Society · Milestones of cardiovascular medicine",
+          "url": "https://historischesarchiv.dgk.org/files/2018/10/Meilensteine-in-der-Herzmedizin.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "sulfonamide-antibacterials",
+      "name": "Sulfonamide antibacterial therapy",
+      "domain": "biology-medicine",
+      "subdomain": "pharmaceuticals",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "date_label": "1932–35",
+      "era": "industrial",
+      "summary": "Domagk reported the antibacterial effect of Prontosil in 1935. Later work identified sulfanilamide as the active antibacterial compound.",
+      "novelty": "Selective systemic treatment of bacterial infections became clinically practical.",
+      "sources": [
+        {
+          "title": "Science History Institute · Soldier Sulfa",
+          "url": "https://www.sciencehistory.org/stories/magazine/soldier-sulfa/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "systemic-penicillin-therapy",
+      "name": "Systemic penicillin therapy",
+      "domain": "biology-medicine",
+      "subdomain": "pharmaceuticals",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1941,
+      "date_label": "1941",
+      "era": "atomic-digital",
+      "summary": "Florey, Chain and their Oxford colleagues established therapeutic activity and reported early human treatment of bacterial infections in 1941.",
+      "novelty": "A laboratory antibacterial observation became a systemic clinical treatment.",
+      "sources": [
+        {
+          "title": "American Chemical Society · Discovery and development of penicillin",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "rotating-drum-dialyzer",
+      "name": "Rotating-drum artificial kidney",
+      "domain": "biology-medicine",
+      "subdomain": "medical-devices",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1943,
+      "date_label": "1943",
+      "era": "atomic-digital",
+      "summary": "Willem Kolff built and began testing a rotating-drum dialyzer in patients with kidney failure in 1943.",
+      "novelty": "Extracorporeal membrane exchange became a clinically testable artificial kidney.",
+      "sources": [
+        {
+          "title": "International Society of Nephrology · Breakthrough discoveries",
+          "url": "https://www.theisn.org/about-isn/history/breakthrough-discoveries/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "dna-hereditary-material",
+      "name": "DNA as hereditary material",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1944,
+      "date_label": "1944",
+      "era": "atomic-digital",
+      "summary": "Avery, MacLeod and McCarty published evidence that DNA carried the hereditary transforming activity of bacteria.",
+      "novelty": "Genes were connected to a specific chemical substance.",
+      "sources": [
+        {
+          "title": "NHGRI · 1944: DNA is transforming principle",
+          "url": "https://www.genome.gov/25520250/online-education-kit-1944-dna-is-transforming-principle",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "penicillin-deep-tank-fermentation",
+      "name": "Industrial submerged penicillin fermentation",
+      "domain": "biology-medicine",
+      "subdomain": "pharmaceuticals",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1944,
+      "date_label": "1944",
+      "era": "atomic-digital",
+      "summary": "British researchers, the US Northern Regional Research Laboratory and industry made penicillin production scalable; Pfizer opened its large deep-tank facility in March 1944.",
+      "novelty": "A scarce antibiotic could be supplied on an industrial scale.",
+      "sources": [
+        {
+          "title": "American Chemical Society · Penicillin production through deep-tank fermentation",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/penicillin.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "hemodialysis",
       "name": "Life-saving haemodialysis",
       "domain": "biology-medicine",
@@ -414,6 +723,75 @@
       ]
     },
     {
+      "id": "viral-tissue-culture",
+      "name": "Viral propagation in non-neural tissue culture",
+      "domain": "biology-medicine",
+      "subdomain": "bioengineering",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1949,
+      "date_label": "1949",
+      "era": "atomic-digital",
+      "summary": "Enders, Weller and Robbins published evidence that poliovirus could replicate in cultured human non-neural tissue in 1949.",
+      "novelty": "Vaccine research could study viral replication in cultured cells.",
+      "sources": [
+        {
+          "title": "Enders et al. · Cultivation of poliomyelitis virus in human embryonic tissues",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17794160/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "hela-cell-line",
+      "name": "Continuous human HeLa cell line",
+      "domain": "biology-medicine",
+      "subdomain": "bioengineering",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1951,
+      "date_label": "1951",
+      "era": "atomic-digital",
+      "summary": "George Gey's laboratory established HeLa from Henrietta Lacks's tumour tissue in 1951, obtained without her informed consent.",
+      "novelty": "A continuously maintained human cell line supported reproducible biomedical studies.",
+      "sources": [
+        {
+          "title": "Johns Hopkins Medicine · The importance of HeLa cells",
+          "url": "https://www.hopkinsmedicine.org/henrietta-lacks/importance-of-hela-cells",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "cardiopulmonary-bypass",
+      "name": "Heart-lung machine for cardiopulmonary bypass",
+      "domain": "biology-medicine",
+      "subdomain": "medical-devices",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1953,
+      "date_label": "1953",
+      "era": "atomic-digital",
+      "summary": "John Gibbon's machine sustained the circulation and oxygenation of Cecelia Bavolek during successful open-heart surgery in May 1953.",
+      "novelty": "Surgeons could operate inside a temporarily bypassed heart.",
+      "sources": [
+        {
+          "title": "National Library of Medicine · John H Gibbon papers",
+          "url": "https://findingaids.nlm.nih.gov/repositories/ammp/resources/gibbon",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "dna-structure",
       "name": "DNA double helix",
       "domain": "biology-medicine",
@@ -455,6 +833,29 @@
         {
           "title": "Brigham and Women’s Hospital · Transplant milestones",
           "url": "https://www.brighamandwomens.org/assets/bwh/about-bwh/newsroom/pdfs/carmen-fact-sheet.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "inactivated-polio-vaccine",
+      "name": "Inactivated injectable polio vaccine",
+      "domain": "biology-medicine",
+      "subdomain": "public-health",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1955,
+      "date_label": "1955",
+      "era": "atomic-digital",
+      "summary": "The Salk vaccine was licensed in 1955 following a large controlled field trial, enabling routine protection against paralytic polio.",
+      "novelty": "A vaccine based on inactivated virus could prevent paralytic disease at population scale.",
+      "sources": [
+        {
+          "title": "WHO · History of polio vaccination",
+          "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-polio-vaccination",
           "kind": "institutional"
         }
       ]
@@ -529,6 +930,98 @@
       ]
     },
     {
+      "id": "protein-xray-structure",
+      "name": "Three-dimensional protein structure by X-rays",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1958,
+      "date_label": "1958",
+      "era": "atomic-digital",
+      "summary": "Kendrew and colleagues published a three-dimensional myoglobin model from X-ray diffraction in 1958, followed by a higher-resolution structure in 1960.",
+      "novelty": "Protein folding became directly accessible to structural measurement.",
+      "sources": [
+        {
+          "title": "Kendrew et al. · A three-dimensional model of the myoglobin molecule",
+          "url": "https://www.nature.com/articles/181662a0?error=cookies_not_supported",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "messenger-rna",
+      "name": "Messenger RNA discovery",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1961,
+      "date_label": "1961",
+      "era": "atomic-digital",
+      "summary": "Brenner, Jacob and Meselson reported a transient RNA intermediary carrying genetic information to ribosomes in 1961.",
+      "novelty": "Protein production could be explained through temporary RNA copies of genetic information.",
+      "sources": [
+        {
+          "title": "Brenner, Jacob and Meselson · An unstable intermediate carrying information from genes to ribosomes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20446365/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "oral-polio-vaccine",
+      "name": "Oral attenuated polio vaccine",
+      "domain": "biology-medicine",
+      "subdomain": "public-health",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1961,
+      "date_label": "1961",
+      "era": "atomic-digital",
+      "summary": "Sabin's oral polio vaccine entered routine use in 1961, supplementing the earlier injectable vaccine.",
+      "novelty": "Oral immunization enabled accessible protection and reduced intestinal transmission.",
+      "sources": [
+        {
+          "title": "WHO · History of polio vaccination",
+          "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-polio-vaccination",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "genetic-code",
+      "name": "Deciphering the genetic code",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1966,
+      "date_label": "1961–66",
+      "era": "atomic-digital",
+      "summary": "Nirenberg, Khorana and colleagues completed the assignment of RNA codons to amino acids and termination signals after the first codon assignment in 1961.",
+      "novelty": "Nucleic-acid sequences could be interpreted as protein sequences.",
+      "sources": [
+        {
+          "title": "NHGRI · 1966: Genetic code cracked",
+          "url": "https://www.genome.gov/25520300/online-education-kit-1966-genetic-code-cracked",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "dna-synthesis",
       "name": "Chemical synthesis of a gene",
       "domain": "biology-medicine",
@@ -547,6 +1040,52 @@
         {
           "title": "Chemical & Engineering News · Har Gobind Khorana",
           "url": "https://cen.acs.org/articles/89/web/2011/11/Har-Gobind-Khorana-Dies-89.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "restriction-endonucleases",
+      "name": "Sequence-specific restriction endonucleases",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1970,
+      "date_label": "1970",
+      "era": "atomic-digital",
+      "summary": "Hamilton Smith and colleagues characterized a type II restriction enzyme in 1970, following Arber's studies of restriction and modification.",
+      "novelty": "DNA could be divided into reproducibly defined fragments for molecular analysis.",
+      "sources": [
+        {
+          "title": "Smith and Wilcox · A restriction enzyme from Hemophilus influenzae",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5312500/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "reverse-transcriptase",
+      "name": "Reverse transcriptase",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1970,
+      "date_label": "1970",
+      "era": "atomic-digital",
+      "summary": "Temin and Baltimore independently reported RNA-dependent DNA polymerase activity in 1970.",
+      "novelty": "RNA information could be represented as complementary DNA.",
+      "sources": [
+        {
+          "title": "Rockefeller University · David Baltimore Nobel Prize",
+          "url": "https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/",
           "kind": "institutional"
         }
       ]
@@ -576,6 +1115,52 @@
           "title": "Sir Godfrey Hounsfield",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC517662/",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "nmr-tissue-contrast",
+      "name": "NMR relaxation contrast in tissue",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1971,
+      "date_label": "1971",
+      "era": "atomic-digital",
+      "summary": "Damadian reported measurable differences in nuclear magnetic resonance relaxation between normal and tumour tissues in 1971.",
+      "novelty": "Magnetic resonance signals could distinguish biological tissues through relaxation behaviour.",
+      "sources": [
+        {
+          "title": "Physics Today · Lauterbur and Mansfield awarded Nobel medicine prize for MRI",
+          "url": "https://physicstoday.aip.org/news/lauterbur-and-mansfield-awarded-nobel-medicine-prize-for-magnetic-resonance-imaging",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "protein-data-bank",
+      "name": "Protein Data Bank",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1971,
+      "date_label": "1971",
+      "era": "atomic-digital",
+      "summary": "The Protein Data Bank archive began in 1971 as a shared repository of experimentally determined macromolecular structures.",
+      "novelty": "Structural coordinates became reusable across laboratories for comparison and computational research.",
+      "sources": [
+        {
+          "title": "RCSB Protein Data Bank · PDB history",
+          "url": "https://www.rcsb.org/pages/about-us/history",
+          "kind": "institutional"
         }
       ]
     },
@@ -654,6 +1239,29 @@
       ]
     },
     {
+      "id": "pet-imaging",
+      "name": "Positron emission tomography",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1975,
+      "date_label": "1975",
+      "era": "atomic-digital",
+      "summary": "A 1975 report described the positron-emission transaxial tomograph, reconstructing cross-sectional distributions of positron-emitting tracers.",
+      "novelty": "Imaging could map physiological tracer activity within the body.",
+      "sources": [
+        {
+          "title": "A positron-emission transaxial tomograph for nuclear imaging",
+          "url": "https://doi.org/10.1148/114.1.89",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "dna-sequencing",
       "name": "DNA sequencing by chain termination",
       "domain": "biology-medicine",
@@ -672,6 +1280,52 @@
         {
           "title": "National Human Genome Research Institute · DNA sequencing",
           "url": "https://www.genome.gov/25520304/online-education-kit-197577-dna-sequencing",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "eeg-brain-computer-interface",
+      "name": "Real-time EEG brain-computer interface",
+      "domain": "biology-medicine",
+      "subdomain": "neurotechnology",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1977,
+      "date_label": "1977",
+      "era": "atomic-digital",
+      "summary": "Vidal's work in the 1970s culminated in real-time computer interpretation of visually evoked EEG signals in 1977.",
+      "novelty": "Brain recordings could provide a channel for computer interaction.",
+      "sources": [
+        {
+          "title": "Brain-computer interfaces for communication and control",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3188401/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "recombinant-human-insulin",
+      "name": "Recombinant human insulin",
+      "domain": "biology-medicine",
+      "subdomain": "pharmaceuticals",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1982,
+      "date_label": "1982",
+      "era": "atomic-digital",
+      "summary": "The FDA approved Humulin in 1982, a pharmaceutical human insulin produced using recombinant DNA technology.",
+      "novelty": "Genetically engineered production could supply an established therapeutic protein.",
+      "sources": [
+        {
+          "title": "FDA · 100 years of insulin",
+          "url": "https://www.fda.gov/about-fda/fda-history-exhibits/100-years-insulin",
           "kind": "institutional"
         }
       ]
@@ -700,6 +1354,149 @@
       ]
     },
     {
+      "id": "in-vitro-mrna-transcription",
+      "name": "Functional in vitro mRNA transcription",
+      "domain": "biology-medicine",
+      "subdomain": "bioengineering",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1984,
+      "date_label": "1984",
+      "era": "atomic-digital",
+      "summary": "Krieg and Melton reported biologically functional messenger RNAs transcribed from cloned DNA in 1984.",
+      "novelty": "Defined genetic information could be made available as functional synthetic messenger RNA.",
+      "sources": [
+        {
+          "title": "Krieg and Melton · Functional messenger RNAs produced by SP6 in vitro transcription",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6207484/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "bcr-abl-fusion",
+      "name": "BCR–ABL fusion oncogene",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1985,
+      "date_label": "1985",
+      "era": "atomic-digital",
+      "summary": "Shtivelman and colleagues reported a fused BCR–ABL transcript in chronic myeloid leukaemia in 1985, identifying the molecular consequence of the Philadelphia chromosome.",
+      "novelty": "A specific recurring chromosome rearrangement could be connected to an abnormal molecular driver of cancer.",
+      "sources": [
+        {
+          "title": "Shtivelman et al. · Fused transcript of abl and bcr genes in chronic myelogenous leukaemia",
+          "url": "https://www.nature.com/articles/315550a0?error=cookies_not_supported",
+          "kind": "paper"
+        },
+        {
+          "title": "National Cancer Institute · How Gleevec transformed leukemia treatment",
+          "url": "https://www.cancer.gov/research/progress/discovery/gleevec",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fluorescent-dna-sequencing",
+      "name": "Automated fluorescent DNA sequencing",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1986,
+      "date_label": "1986",
+      "era": "atomic-digital",
+      "summary": "Smith, Hood and colleagues demonstrated fluorescence-based automation of chain-termination DNA sequence analysis in 1986.",
+      "novelty": "Computer-readable signals replaced manual interpretation of sequencing autoradiographs.",
+      "sources": [
+        {
+          "title": "Smith et al. · Fluorescence detection in automated DNA sequence analysis",
+          "url": "https://www.nature.com/articles/321674a0?error=cookies_not_supported",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "thermostable-pcr-polymerase",
+      "name": "Thermostable polymerase for automated PCR",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1988,
+      "date_label": "1988",
+      "era": "atomic-digital",
+      "summary": "Saiki and colleagues reported PCR using thermostable DNA polymerase in 1988.",
+      "novelty": "DNA amplification could proceed through repeated thermal cycles without enzyme replacement.",
+      "sources": [
+        {
+          "title": "DNA polymerases as useful reagents for biotechnology: history of developmental research",
+          "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2014.00465/full",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "capillary-dna-sequencing",
+      "name": "Capillary electrophoresis DNA sequencing",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1990,
+      "date_label": "1990",
+      "era": "atomic-digital",
+      "summary": "Reports in 1990 demonstrated rapid high-resolution separation of DNA sequencing products by capillary electrophoresis.",
+      "novelty": "Parallel automated sequence reading became practical at genome-project scale.",
+      "sources": [
+        {
+          "title": "High speed DNA sequencing by capillary electrophoresis",
+          "url": "https://academic.oup.com/nar/article/18/15/4417/1048868",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "combination-antiretroviral-therapy",
+      "name": "Combination antiretroviral therapy",
+      "domain": "biology-medicine",
+      "subdomain": "pharmaceuticals",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1996,
+      "date_label": "1996",
+      "era": "contemporary",
+      "summary": "By 1996 combination antiretroviral regimens using drugs acting at different stages of HIV replication produced sustained viral suppression and improved clinical outcomes.",
+      "novelty": "HIV infection could be managed as a chronic treatable disease.",
+      "sources": [
+        {
+          "title": "NIH Intramural Research Program · Hitting HIV hard with HAART therapy",
+          "url": "https://irp.nih.gov/accomplishments/hitting-hiv-hard-with-haart-therapy",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "implanted-brain-interface",
       "name": "Implanted brain–computer interface",
       "domain": "biology-medicine",
@@ -718,6 +1515,29 @@
         {
           "title": "Kennedy and Bakay · Restoration of neural output",
           "url": "https://pubmed.ncbi.nlm.nih.gov/9665587/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "rna-interference",
+      "name": "RNA interference",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1998,
+      "date_label": "1998",
+      "era": "contemporary",
+      "summary": "Fire, Mello and colleagues demonstrated potent sequence-specific suppression of gene expression by double-stranded RNA in 1998.",
+      "novelty": "Researchers gained a way to study gene function through targeted reduction of expression.",
+      "sources": [
+        {
+          "title": "Nature Reviews Genetics · Silencing by stealth",
+          "url": "https://www.nature.com/articles/miledna17",
           "kind": "paper"
         }
       ]
@@ -746,6 +1566,29 @@
       ]
     },
     {
+      "id": "imatinib",
+      "name": "Imatinib targeted kinase therapy",
+      "domain": "biology-medicine",
+      "subdomain": "pharmaceuticals",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2001,
+      "date_label": "2001",
+      "era": "contemporary",
+      "summary": "FDA approval of imatinib for chronic myeloid leukaemia in 2001 established treatment directed at the BCR–ABL kinase driving the malignancy.",
+      "novelty": "A molecularly defined cancer driver became the basis of effective treatment.",
+      "sources": [
+        {
+          "title": "National Cancer Institute · How Gleevec transformed leukemia treatment",
+          "url": "https://www.cancer.gov/research/progress/discovery/gleevec?cid=eb_govdel",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "human-genome",
       "name": "Human reference genome",
       "domain": "biology-medicine",
@@ -764,6 +1607,80 @@
         {
           "title": "National Human Genome Research Institute · Project results",
           "url": "https://www.genome.gov/human-genome-project/results",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "glp1-receptor-agonist",
+      "name": "GLP-1 receptor agonist therapy",
+      "domain": "biology-medicine",
+      "subdomain": "pharmaceuticals",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2005,
+      "date_label": "2005",
+      "era": "contemporary",
+      "summary": "Exenatide gained US approval in 2005 for type 2 diabetes, establishing GLP-1 receptor agonist metabolic therapy. Semaglutide gained US approval for chronic weight management in 2021.",
+      "novelty": "Pharmacological GLP-1 receptor activation became an established metabolic treatment.",
+      "sources": [
+        {
+          "title": "FDA · Byetta clinical review and summary basis for regulatory action",
+          "url": "https://www.fda.gov/media/167743/download#page=14",
+          "kind": "institutional"
+        },
+        {
+          "title": "FDA · Wegovy approval letter, 2021",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/215256Orig1s000ltr.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "massively-parallel-sequencing",
+      "name": "Massively parallel DNA sequencing",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2005,
+      "date_label": "2005",
+      "era": "contemporary",
+      "summary": "The 2005 454 sequencing system demonstrated simultaneous sequence measurement of many DNA fragments, preceding Solexa's sequencing-by-synthesis platform.",
+      "novelty": "Genome sequencing throughput expanded substantially beyond capillary methods.",
+      "sources": [
+        {
+          "title": "Nature · Massively parallel sequencing",
+          "url": "https://www.nature.com/articles/437326a",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "nucleoside-modified-mrna",
+      "name": "Nucleoside-modified messenger RNA",
+      "domain": "biology-medicine",
+      "subdomain": "bioengineering",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2005,
+      "date_label": "2005",
+      "era": "contemporary",
+      "summary": "Karikó and Weissman and colleagues reported that modified nucleosides including pseudouridine reduced innate immune recognition of synthetic RNA in 2005.",
+      "novelty": "Synthetic messenger RNA became a more promising platform for therapeutic protein expression.",
+      "sources": [
+        {
+          "title": "Nobel Assembly · Scientific background to the 2023 medicine prize",
+          "url": "https://www.nobelprizemedicine.org/wp-content/uploads/2023/10/Scientific_background_01.pdf#page=6",
           "kind": "institutional"
         }
       ]
@@ -792,6 +1709,29 @@
       ]
     },
     {
+      "id": "crispr-adaptive-immunity",
+      "name": "CRISPR adaptive immunity discovery",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2007,
+      "date_label": "2007",
+      "era": "contemporary",
+      "summary": "Barrangou and colleagues published evidence that CRISPR sequences participate in acquired microbial immunity in 2007.",
+      "novelty": "A genomic repeat system was understood as a sequence-specific biological recognition mechanism.",
+      "sources": [
+        {
+          "title": "Barrangou et al. · CRISPR provides acquired resistance against viruses in prokaryotes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17379808/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "single-cell-sequencing",
       "name": "Single-cell RNA sequencing",
       "domain": "biology-medicine",
@@ -810,6 +1750,52 @@
         {
           "title": "Tang et al. · Single-cell transcriptome analysis",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19349980/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "car-t-clinical-remission",
+      "name": "CAR-T clinical remission demonstration",
+      "domain": "biology-medicine",
+      "subdomain": "bioengineering",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2011,
+      "date_label": "2011",
+      "era": "contemporary",
+      "summary": "Porter, June and colleagues reported a durable remission in a patient with chronic lymphoid leukaemia after treatment with receptor-modified autologous T cells in 2011.",
+      "novelty": "Engineered patient immune cells showed therapeutic activity against previously refractory cancer.",
+      "sources": [
+        {
+          "title": "Porter et al. · Chimeric antigen receptor-modified T cells in chronic lymphoid leukemia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21830940/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "checkpoint-inhibitor-therapy",
+      "name": "Immune checkpoint inhibitor therapy",
+      "domain": "biology-medicine",
+      "subdomain": "pharmaceuticals",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2011,
+      "date_label": "2011",
+      "era": "contemporary",
+      "summary": "Ipilimumab received US approval in 2011 for advanced melanoma, translating Allison's CTLA-4 checkpoint work into therapy; Honjo's PD-1 work established another major target.",
+      "novelty": "Blocking inhibitory immune signalling could produce clinically effective antitumour immunity.",
+      "sources": [
+        {
+          "title": "Trial watch: Immune checkpoint blockers for cancer therapy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5674958/",
           "kind": "paper"
         }
       ]
@@ -834,6 +1820,29 @@
           "title": "Nobel Prize in Chemistry 2020 · Genetic scissors",
           "url": "https://www.nobelprize.org/uploads/2020/10/popular-chemistryprize2020.pdf#page=6",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "direct-detector-cryo-em",
+      "name": "Near-atomic cryo-EM with electron counting",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2013,
+      "date_label": "2013",
+      "era": "contemporary",
+      "summary": "Li and colleagues reported near-atomic-resolution single-particle cryo-EM of a protein complex using direct electron counting and correction of image motion in 2013.",
+      "novelty": "Macromolecular structural measurement gained an additional route at near-atomic resolution.",
+      "sources": [
+        {
+          "title": "Li et al. · Electron counting and beam-induced motion correction enable near-atomic-resolution cryo-EM",
+          "url": "https://www.nature.com/articles/nmeth.2472?error=cookies_not_supported",
+          "kind": "paper"
         }
       ]
     },
@@ -884,6 +1893,52 @@
       ]
     },
     {
+      "id": "crispr-base-editing",
+      "name": "CRISPR base editing",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2016,
+      "date_label": "2016",
+      "era": "contemporary",
+      "summary": "Komor, Liu and colleagues demonstrated targeted conversion of a DNA base without requiring a double-strand DNA break in 2016.",
+      "novelty": "Editing individual nucleotide substitutions became possible through a distinct molecular mechanism.",
+      "sources": [
+        {
+          "title": "Komor et al. · Programmable editing of a target base in genomic DNA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27096365/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "spatial-transcriptomics",
+      "name": "Spatial transcriptomics",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2016,
+      "date_label": "2016",
+      "era": "contemporary",
+      "summary": "Ståhl and colleagues reported a method for mapping RNA expression onto spatial positions in tissue sections in 2016.",
+      "novelty": "Gene expression measurements could retain their anatomical context.",
+      "sources": [
+        {
+          "title": "Ståhl et al. · Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27365449/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "car-t-therapy",
       "name": "Receptor-directed immune cell therapy",
       "domain": "biology-medicine",
@@ -903,6 +1958,85 @@
           "title": "US Food and Drug Administration · Kymriah approval",
           "url": "https://www.fda.gov/media/106989/download",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lipid-nanoparticle-rna-therapy",
+      "name": "Lipid-nanoparticle RNA therapeutic delivery",
+      "domain": "biology-medicine",
+      "subdomain": "bioengineering",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2018,
+      "date_label": "2018",
+      "era": "contemporary",
+      "summary": "The 2018 approval of patisiran established a clinical RNA therapeutic delivered with lipid nanoparticles.",
+      "novelty": "A lipid carrier could deliver an RNA medicine to target tissue with demonstrated clinical benefit.",
+      "sources": [
+        {
+          "title": "FDA · New class of drugs fulfils promise of RNA-based medicine",
+          "url": "https://www.fda.gov/drugs/spotlight-cder-science/new-class-drugs-fulfills-promise-rna-based-medicine",
+          "kind": "institutional"
+        },
+        {
+          "title": "Nobel Assembly · Scientific background to the 2023 medicine prize",
+          "url": "https://www.nobelprizemedicine.org/wp-content/uploads/2023/10/Scientific_background_01.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "crispr-prime-editing",
+      "name": "CRISPR prime editing",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2019,
+      "date_label": "2019",
+      "era": "contemporary",
+      "summary": "Anzalone, Liu and colleagues demonstrated a genome-editing approach using a reverse-transcription mechanism to make specified substitutions and small sequence changes in 2019.",
+      "novelty": "The range of precisely addressable genetic changes expanded beyond base editing.",
+      "sources": [
+        {
+          "title": "Anzalone et al. · Search-and-replace genome editing",
+          "url": "https://www.nature.com/articles/s41586-019-1711-4?error=cookies_not_supported",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "alphafold",
+      "name": "AlphaFold protein structure prediction",
+      "domain": "biology-medicine",
+      "subdomain": "genomics",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2020,
+      "date_label": "2020",
+      "era": "contemporary",
+      "summary": "At the 2020 blind protein prediction assessment, AlphaFold 2 predicted many structures close to experimental measurements.",
+      "novelty": "Researchers could investigate the likely shape of a protein before obtaining a measured structure.",
+      "sources": [
+        {
+          "title": "Nobel Prize in Chemistry 2024 · Protein structure prediction",
+          "url": "https://www.nobelprize.org/uploads/2024/10/advanced-chemistryprize2024.pdf#page=10",
+          "kind": "institutional"
+        },
+        {
+          "title": "Jumper et al. · AlphaFold",
+          "url": "https://www.nature.com/articles/s41586-021-03819-2.",
+          "kind": "paper"
         }
       ]
     },
@@ -941,34 +2075,6 @@
       ]
     },
     {
-      "id": "alphafold",
-      "name": "AlphaFold protein structure prediction",
-      "domain": "biology-medicine",
-      "subdomain": "genomics",
-      "kind": "system",
-      "layer": "L3",
-      "tier": 1,
-      "status": "achieved",
-      "trl": 9,
-      "year": 2020,
-      "date_label": "2020",
-      "era": "contemporary",
-      "summary": "At the 2020 blind protein prediction assessment, AlphaFold 2 predicted many structures close to experimental measurements.",
-      "novelty": "Researchers could investigate the likely shape of a protein before obtaining a measured structure.",
-      "sources": [
-        {
-          "title": "Nobel Prize in Chemistry 2024 · Protein structure prediction",
-          "url": "https://www.nobelprize.org/uploads/2024/10/advanced-chemistryprize2024.pdf#page=10",
-          "kind": "institutional"
-        },
-        {
-          "title": "Jumper et al. · AlphaFold",
-          "url": "https://www.nature.com/articles/s41586-021-03819-2.",
-          "kind": "paper"
-        }
-      ]
-    },
-    {
       "id": "malaria-vaccine",
       "name": "Routine childhood malaria vaccination",
       "domain": "biology-medicine",
@@ -987,6 +2093,52 @@
         {
           "title": "World Health Organization · Malaria vaccine recommendation",
           "url": "https://www.who.int/News/Item/06-10-2021-Who-Recommends-Groundbreaking-Malaria-Vaccine-for-Children-at-Risk",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ai-de-novo-protein-design",
+      "name": "De novo protein structure design by AI",
+      "domain": "biology-medicine",
+      "subdomain": "bioengineering",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2023,
+      "date_label": "2023",
+      "era": "contemporary",
+      "summary": "Watson, Baker and colleagues demonstrated RFdiffusion, a generative model designing protein structures, with experimental validation of selected designs in 2023.",
+      "novelty": "Computational structural design could propose new proteins with experimentally supported folds.",
+      "sources": [
+        {
+          "title": "Watson et al. · De novo design of protein structure and function with RFdiffusion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37433327/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "edited-blood-therapy",
+      "name": "Gene editing for sickle cell disease",
+      "domain": "biology-medicine",
+      "subdomain": "bioengineering",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2023,
+      "date_label": "2023",
+      "era": "contemporary",
+      "summary": "US regulators approved Casgevy, a treatment using a patient’s edited blood stem cells.",
+      "novelty": "A lasting change in blood production could reduce severe pain crises.",
+      "sources": [
+        {
+          "title": "US Food and Drug Administration · Sickle cell gene therapies",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
           "kind": "institutional"
         }
       ]
@@ -1015,29 +2167,6 @@
         {
           "title": "National Institutes of Health · Restoring communication",
           "url": "https://newsinhealth.nih.gov/2026/10/restoring-communication",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "id": "edited-blood-therapy",
-      "name": "Gene editing for sickle cell disease",
-      "domain": "biology-medicine",
-      "subdomain": "bioengineering",
-      "kind": "material",
-      "layer": "L1",
-      "tier": 1,
-      "status": "achieved",
-      "trl": 9,
-      "year": 2023,
-      "date_label": "2023",
-      "era": "contemporary",
-      "summary": "US regulators approved Casgevy, a treatment using a patient’s edited blood stem cells.",
-      "novelty": "A lasting change in blood production could reduce severe pain crises.",
-      "sources": [
-        {
-          "title": "US Food and Drug Administration · Sickle cell gene therapies",
-          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
           "kind": "institutional"
         }
       ]
@@ -1263,6 +2392,55 @@
       ]
     },
     {
+      "id": "durable-malaria-protection",
+      "name": "Five-year malaria protection in children",
+      "domain": "biology-medicine",
+      "subdomain": "public-health",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2041,
+      "year_range": [
+        2033,
+        2066
+      ],
+      "date_label": "c. 2041 (2033–2066)",
+      "era": "near-frontier",
+      "summary": "A childhood malaria vaccine would sustain protection through several transmission seasons without annual boosters.",
+      "novelty": "Health workers could protect children who miss seasonal campaigns.",
+      "bottlenecks": [
+        "Protection wanes between seasons",
+        "Variable transmission intensity",
+        "Multi-year paediatric follow-up"
+      ],
+      "targets": [
+        "Vaccine efficacy against clinical malaria ≥ 80% in each of 5 consecutive years after the initial series at ≥ 3 sites with 0 boosters"
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–5 years; 5 years of follow-up",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Protection can wane even after an excellent first season. Three sites retaining 80% efficacy through year three without boosters would bring the median forward. Years four and five must still elapse."
+      },
+      "sources": [
+        {
+          "title": "World Health Organization · Malaria vaccines",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/q-a-on-rts-s-malaria-vaccine",
+          "kind": "institutional"
+        },
+        {
+          "title": "World Health Organization · Childhood vaccine rollout",
+          "url": "https://www.who.int/News/Item/06-10-2021-Who-Recommends-Groundbreaking-Malaria-Vaccine-for-Children-at-Risk",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "predictive-virtual-cell",
       "name": "Predictive virtual human cell",
       "domain": "biology-medicine",
@@ -1314,55 +2492,6 @@
           "title": "Tomita et al. · E-CELL",
           "url": "https://www.jcvi.org/publications/e-cell-software-environment-whole-cell-simulation",
           "kind": "paper"
-        }
-      ]
-    },
-    {
-      "id": "durable-malaria-protection",
-      "name": "Five-year malaria protection in children",
-      "domain": "biology-medicine",
-      "subdomain": "public-health",
-      "kind": "material",
-      "layer": "L1",
-      "tier": 1,
-      "status": "active-rd",
-      "trl": 4,
-      "year": 2041,
-      "year_range": [
-        2033,
-        2066
-      ],
-      "date_label": "c. 2041 (2033–2066)",
-      "era": "near-frontier",
-      "summary": "A childhood malaria vaccine would sustain protection through several transmission seasons without annual boosters.",
-      "novelty": "Health workers could protect children who miss seasonal campaigns.",
-      "bottlenecks": [
-        "Protection wanes between seasons",
-        "Variable transmission intensity",
-        "Multi-year paediatric follow-up"
-      ],
-      "targets": [
-        "Vaccine efficacy against clinical malaria ≥ 80% in each of 5 consecutive years after the initial series at ≥ 3 sites with 0 boosters"
-      ],
-      "forecast": {
-        "prereq_readiness": "partial",
-        "feedback_loop": "megaproject-regulatory",
-        "cycle_time": "3–5 years; 5 years of follow-up",
-        "capital": "niche",
-        "ai_acceleration": "low",
-        "development_signal": "active-pilots",
-        "rationale": "Protection can wane even after an excellent first season. Three sites retaining 80% efficacy through year three without boosters would bring the median forward. Years four and five must still elapse."
-      },
-      "sources": [
-        {
-          "title": "World Health Organization · Malaria vaccines",
-          "url": "https://www.who.int/news-room/questions-and-answers/item/q-a-on-rts-s-malaria-vaccine",
-          "kind": "institutional"
-        },
-        {
-          "title": "World Health Organization · Childhood vaccine rollout",
-          "url": "https://www.who.int/News/Item/06-10-2021-Who-Recommends-Groundbreaking-Malaria-Vaccine-for-Children-at-Risk",
-          "kind": "institutional"
         }
       ]
     },
@@ -1700,10 +2829,94 @@
   ],
   "edges": [
     {
-      "from": "writing",
-      "to": "variolation",
+      "from": "alphafold",
+      "to": "ai-de-novo-protein-design",
       "type": "enables",
-      "note": "Written accounts preserved comparisons of outcomes across communities.",
+      "note": "Protein structure prediction helped assess computationally proposed structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "protein-data-bank",
+      "to": "ai-de-novo-protein-design",
+      "type": "enables",
+      "note": "Experimental structures furnished examples for model development and evaluation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cryo-electron-microscopy",
+      "to": "alphafold",
+      "type": "enables",
+      "note": "Cryo-EM maps gave CASP14 assessors independent experimental targets against which to test structure predictions.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Kryshtafovych · Cryo-EM targets and their evaluation in CASP14",
+          "url": "https://predictioncenter.org/casp14/doc/presentations/2020_12_03_cryoEM_Assessment0_Kryshtafovych.pdf#page=2",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "deep-learning",
+      "to": "alphafold",
+      "type": "requires",
+      "note": "Trained neural networks infer spatial relationships within a protein.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "direct-detector-cryo-em",
+      "to": "alphafold",
+      "type": "enables",
+      "note": "Near-atomic structures from electron microscopy expanded the available structural reference data for evaluation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "alphafold",
+      "type": "enables",
+      "note": "Genome projects supplied protein sequences for evolutionary comparisons.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "protein-data-bank",
+      "to": "alphafold",
+      "type": "requires",
+      "note": "The trained model drew on the archive of experimentally measured structural coordinates.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Jumper et al. · Highly accurate protein structure prediction with AlphaFold",
+          "url": "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "transformer",
+      "to": "alphafold",
+      "type": "derives-from",
+      "note": "Attention layers adapted ideas from sequence modelling.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "monoclonal-antibodies",
+      "to": "amyloid-blood-test",
+      "type": "enables",
+      "note": "Selective binding helps distinguish closely related proteins in a blood sample.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mri",
+      "to": "amyloid-blood-test",
+      "type": "enables",
+      "note": "Structural scans complement the blood result by revealing other explanations for symptoms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pet-imaging",
+      "to": "amyloid-blood-test",
+      "type": "enables",
+      "note": "Amyloid PET imaging supplied a means to compare blood biomarkers against brain pathology.",
       "confidence": "inferred"
     },
     {
@@ -1721,45 +2934,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "anatomical-atlas",
-      "to": "blood-circulation",
+      "from": "distillation",
+      "to": "anesthesia",
       "type": "enables",
-      "note": "Published maps of vessels helped investigators trace possible routes through the body.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "variolation",
-      "to": "vaccination",
-      "type": "derives-from",
-      "note": "Jenner adapted the existing practice of deliberate immunization.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "World Health Organization · History of vaccination",
-          "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "from": "domestication",
-      "to": "vaccination",
-      "type": "enables",
-      "note": "Dairy workers’ contact with cattle made the link between cowpox and immunity visible.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "blood-circulation",
-      "to": "stethoscope",
-      "type": "enables",
-      "note": "The pump model helped physicians relate chest sounds to successive phases of a heartbeat.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "anatomical-atlas",
-      "to": "stethoscope",
-      "type": "enables",
-      "note": "Maps of chest organs helped clinicians localize the source of a sound.",
+      "note": "Distillation supplied purified volatile anaesthetics.",
       "confidence": "inferred"
     },
     {
@@ -1770,11 +2948,606 @@
       "confidence": "inferred"
     },
     {
-      "from": "distillation",
-      "to": "anesthesia",
+      "from": "anesthesia",
+      "to": "antiseptic-surgery",
       "type": "enables",
-      "note": "Distillation supplied purified volatile anaesthetics.",
+      "note": "Longer operations increased the value of keeping wounds free of contamination.",
       "confidence": "inferred"
+    },
+    {
+      "from": "germ-theory",
+      "to": "antiseptic-surgery",
+      "type": "derives-from",
+      "note": "Lister applied Pasteur’s explanation of microbial decay to surgical wounds.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Institut Pasteur · Pasteur and Lister",
+          "url": "https://www.pasteur.fr/en/whats-new/latest-news/features/louis-pasteur-universal-legacy",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "continuous-glucose-monitor",
+      "to": "automated-insulin-delivery",
+      "type": "requires",
+      "note": "The controller needs recurring sensor measurements to adjust delivery.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "US Food and Drug Administration · MiniMed 670G approval",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160017B.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "insulin-therapy",
+      "to": "automated-insulin-delivery",
+      "type": "requires",
+      "note": "Insulin is the treatment the pump regulates.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "US Food and Drug Administration · MiniMed 670G approval",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160017B.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "recombinant-human-insulin",
+      "to": "automated-insulin-delivery",
+      "type": "enables",
+      "note": "Standardized recombinant insulin supplies provided the therapeutic substrate for pump treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "bcr-abl-fusion",
+      "type": "enables",
+      "note": "Molecular cloning techniques supported identification of the fused cancer-associated transcript.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reverse-transcriptase",
+      "to": "bcr-abl-fusion",
+      "type": "enables",
+      "note": "Representing messenger RNA as DNA enabled study of the abnormal fused transcript.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "clinical-ultrasound",
+      "to": "bioengineered-kidney",
+      "type": "enables",
+      "note": "Clinicians can check blood flow in the graft without another operation.",
+      "confidence": "projected"
+    },
+    {
+      "from": "induced-pluripotent-stem-cell",
+      "to": "bioengineered-kidney",
+      "type": "requires",
+      "note": "Reprogrammed cells supply the patient-specific tissue.",
+      "confidence": "projected"
+    },
+    {
+      "from": "kidney-organoid",
+      "to": "bioengineered-kidney",
+      "type": "enables",
+      "note": "Miniature tissues offer evidence about how kidney structures develop.",
+      "confidence": "projected"
+    },
+    {
+      "from": "organ-transplant",
+      "to": "bioengineered-kidney",
+      "type": "requires",
+      "note": "A functioning organ must connect to the recipient’s circulation and urinary tract.",
+      "confidence": "projected"
+    },
+    {
+      "from": "anatomical-atlas",
+      "to": "blood-circulation",
+      "type": "enables",
+      "note": "Published maps of vessels helped investigators trace possible routes through the body.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microscope",
+      "to": "blood-typing",
+      "type": "enables",
+      "note": "Magnification helped observers distinguish clusters of red cells from individual cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fluorescent-dna-sequencing",
+      "to": "capillary-dna-sequencing",
+      "type": "enables",
+      "note": "Fluorescent readout supported automation of capillary-based fragment separation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "monoclonal-antibodies",
+      "to": "car-t-clinical-remission",
+      "type": "enables",
+      "note": "Antibody-derived recognition furnished specificity for the engineered receptor.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Porter et al. · Chimeric antigen receptor-modified T cells in chronic lymphoid leukemia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21830940/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "car-t-clinical-remission",
+      "type": "requires",
+      "note": "Genetically modified immune cells expressed a receptor that recognized a cancer-associated antigen.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Porter et al. · Chimeric antigen receptor-modified T cells in chronic lymphoid leukemia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21830940/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "car-t-clinical-remission",
+      "to": "car-t-therapy",
+      "type": "enables",
+      "note": "Clinical remission provided human evidence for the therapeutic approach before regulatory approval.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "car-t-therapy",
+      "type": "requires",
+      "note": "The treatment depends on an engineered receptor expressed by the patient’s cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "blood-circulation",
+      "to": "cardiac-catheterization",
+      "type": "enables",
+      "note": "Understanding circulation established the physiological meaning of access to cardiac chambers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-imaging",
+      "to": "cardiac-catheterization",
+      "type": "enables",
+      "note": "Radiography documented the catheter within the heart.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "German Cardiac Society · Milestones of cardiovascular medicine",
+          "url": "https://historischesarchiv.dgk.org/files/2018/10/Meilensteine-in-der-Herzmedizin.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "blood-circulation",
+      "to": "cardiopulmonary-bypass",
+      "type": "requires",
+      "note": "Extracorporeal circulation substituted for the pumping and gas-exchange functions of the heart and lungs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cardiac-catheterization",
+      "to": "cardiopulmonary-bypass",
+      "type": "enables",
+      "note": "Intracardiac haemodynamic diagnosis helped identify defects amenable to open-heart surgery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "matched-transfusion",
+      "to": "cardiopulmonary-bypass",
+      "type": "enables",
+      "note": "Compatible blood supported extracorporeal circulation and major cardiac surgery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microscope",
+      "to": "cell-theory",
+      "type": "requires",
+      "note": "Microscopy made cells visible as a common structural unit.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Marine Biological Laboratory · Theory of cells as basic units of life",
+          "url": "https://www.mbl.edu/research/research-centers/eugene-bell-center/featured-projects/seeing-cells-exhibit/theory-cells-basic-units-life",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "monoclonal-antibodies",
+      "to": "checkpoint-inhibitor-therapy",
+      "type": "requires",
+      "note": "Ipilimumab is a monoclonal antibody acting against an immune checkpoint.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Trial watch: Immune checkpoint blockers for cancer therapy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5674958/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "implanted-brain-interface",
+      "to": "chronic-high-bandwidth-bci",
+      "type": "requires",
+      "note": "Persistent neural recording requires a functioning implant.",
+      "confidence": "projected"
+    },
+    {
+      "from": "speech-neuroprosthesis",
+      "to": "chronic-high-bandwidth-bci",
+      "type": "enables",
+      "note": "Communication trials reveal how signal drift affects everyday use.",
+      "confidence": "projected"
+    },
+    {
+      "from": "anatomical-atlas",
+      "to": "clinical-ultrasound",
+      "type": "enables",
+      "note": "Anatomical sections helped operators interpret cross-sections built from echoes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "piezoelectricity",
+      "to": "clinical-ultrasound",
+      "type": "enables",
+      "note": "Transducers turn electrical pulses into sound and returning echoes into voltages.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-imaging",
+      "to": "clinical-ultrasound",
+      "type": "enables",
+      "note": "Radiology departments provided a setting for comparing images with surgical findings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "antiseptic-surgery",
+      "to": "cochlear-implant",
+      "type": "enables",
+      "note": "Clean surgery reduced the risks of leaving electrodes in tissue.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telephone",
+      "to": "cochlear-implant",
+      "type": "enables",
+      "note": "Telephone transducers supplied a familiar way to convert sound into electrical signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reverse-transcriptase",
+      "to": "combination-antiretroviral-therapy",
+      "type": "enables",
+      "note": "Discovery of the enzyme supplied a molecular target for one major class of HIV drugs.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NIH Intramural Research Program · Hitting HIV hard with HAART therapy",
+          "url": "https://irp.nih.gov/accomplishments/hitting-hiv-hard-with-haart-therapy",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "insulin-therapy",
+      "to": "continuous-glucose-monitor",
+      "type": "enables",
+      "note": "Adjusting insulin created a clinical use for glucose trends between meals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microprocessor",
+      "to": "continuous-glucose-monitor",
+      "type": "enables",
+      "note": "Local processing converted changing sensor signals into time series.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crispr-adaptive-immunity",
+      "to": "crispr",
+      "type": "enables",
+      "note": "Identifying the biological recognition system established the basis for retargetable molecular editing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "crispr",
+      "type": "enables",
+      "note": "Sequence comparisons helped researchers interpret the biological function of CRISPR.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "crispr",
+      "type": "enables",
+      "note": "Earlier molecular genetics supplied tools for studying gene function.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "crispr-adaptive-immunity",
+      "type": "enables",
+      "note": "Genomic comparisons revealed associations between repeat-region sequences and adaptive defence.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "natural-selection",
+      "to": "crispr-adaptive-immunity",
+      "type": "enables",
+      "note": "Evolutionary selection supplied a framework for understanding heritable microbial defence.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crispr",
+      "to": "crispr-base-editing",
+      "type": "requires",
+      "note": "The editing method used CRISPR-derived sequence recognition.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Komor et al. · Programmable editing of a target base in genomic DNA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27096365/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "crispr",
+      "to": "crispr-prime-editing",
+      "type": "requires",
+      "note": "The prime editor rests on CRISPR-derived sequence recognition.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Anzalone et al. · Search-and-replace genome editing",
+          "url": "https://www.nature.com/articles/s41586-019-1711-4?error=cookies_not_supported",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "crispr-base-editing",
+      "to": "crispr-prime-editing",
+      "type": "enables",
+      "note": "Earlier editing without double-strand breaks established a precedent for precision editing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reverse-transcriptase",
+      "to": "crispr-prime-editing",
+      "type": "requires",
+      "note": "The editing approach employs reverse transcription.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Anzalone et al. · Search-and-replace genome editing",
+          "url": "https://www.nature.com/articles/s41586-019-1711-4?error=cookies_not_supported",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "electronic-computer",
+      "to": "ct-scanner",
+      "type": "requires",
+      "note": "The scanner reconstructs cross-sections numerically from many views.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-imaging",
+      "to": "ct-scanner",
+      "type": "requires",
+      "note": "Each view measures X-ray transmission through the patient.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "de-novo-synthetic-cell",
+      "type": "enables",
+      "note": "Sequence records can provide independent evidence of inheritance.",
+      "confidence": "projected"
+    },
+    {
+      "from": "dna-synthesis",
+      "to": "de-novo-synthetic-cell",
+      "type": "requires",
+      "note": "The definition calls for a lineage with a synthetic DNA genome.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electron-microscope",
+      "to": "direct-detector-cryo-em",
+      "type": "requires",
+      "note": "Electron microscopy provided the image measurements needed to estimate molecular structure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mendelian-inheritance",
+      "to": "dna-hereditary-material",
+      "type": "enables",
+      "note": "Genetic inheritance supplied a conceptual framework for identifying the molecular carrier.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "solid-agar-culture",
+      "to": "dna-hereditary-material",
+      "type": "enables",
+      "note": "Isolation of distinct bacterial populations made inherited phenotypic differences experimentally observable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-structure",
+      "to": "dna-sequencing",
+      "type": "enables",
+      "note": "Complementarity connected the sequence being read to its molecular copy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-hereditary-material",
+      "to": "dna-structure",
+      "type": "enables",
+      "note": "Identification of DNA as a genetic substance motivated investigation of its molecular structure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "scientific-journal",
+      "to": "dna-structure",
+      "type": "enables",
+      "note": "Adjacent papers presented the model and experimental evidence to the same readers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-crystallography",
+      "to": "dna-structure",
+      "type": "enables",
+      "note": "Diffraction patterns constrained the proposed dimensions and symmetry of the helix.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-structure",
+      "to": "dna-synthesis",
+      "type": "enables",
+      "note": "The double helix supplied a structural model for a synthetic gene.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "genetic-code",
+      "to": "dna-synthesis",
+      "type": "enables",
+      "note": "The code made the relationship between nucleic acid sequences and their biological function interpretable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "malaria-vaccine",
+      "to": "durable-malaria-protection",
+      "type": "requires",
+      "note": "The milestone extends protection conferred by malaria immunization.",
+      "confidence": "projected"
+    },
+    {
+      "from": "randomized-clinical-trial",
+      "to": "durable-malaria-protection",
+      "type": "requires",
+      "note": "Comparable groups are needed to measure year-by-year efficacy.",
+      "confidence": "projected"
+    },
+    {
+      "from": "crispr",
+      "to": "edited-blood-therapy",
+      "type": "requires",
+      "note": "Casgevy uses CRISPR editing for its therapeutic effect.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "US Food and Drug Administration · Sickle cell gene therapies",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "human-genome",
+      "to": "edited-blood-therapy",
+      "type": "enables",
+      "note": "Reference coordinates give clinicians a common way to report genetic changes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electroencephalography",
+      "to": "eeg-brain-computer-interface",
+      "type": "requires",
+      "note": "Scalp electrical measurements supplied input signals for the interface.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Brain-computer interfaces for communication and control",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3188401/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "electronic-computer",
+      "to": "eeg-brain-computer-interface",
+      "type": "requires",
+      "note": "Real-time interpretation required electronic digitization and processing.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Brain-computer interfaces for communication and control",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3188401/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "blood-circulation",
+      "to": "electrocardiography",
+      "type": "enables",
+      "note": "The cardiac cycle supplied a physical interpretation for repeating deflections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stethoscope",
+      "to": "electrocardiography",
+      "type": "enables",
+      "note": "Heart sounds gave experimenters a reference for timing the electrical trace.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "string-electrocardiograph",
+      "to": "electroencephalography",
+      "type": "enables",
+      "note": "Sensitive electrophysiological recording provided an instrument precedent for measuring brain signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "fluorescent-dna-sequencing",
+      "type": "derives-from",
+      "note": "The method adapted chain termination to fluorescent automated readout.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Smith et al. · Fluorescence detection in automated DNA sequence analysis",
+          "url": "https://www.nature.com/articles/321674a0?error=cookies_not_supported",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "laser",
+      "to": "fluorescent-dna-sequencing",
+      "type": "enables",
+      "note": "Fluorescence detection provided machine-readable optical signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "messenger-rna",
+      "to": "genetic-code",
+      "type": "requires",
+      "note": "Messenger RNA provided the nucleotide information whose relationship to amino acids was decoded.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NHGRI · 1966: Genetic code cracked",
+          "url": "https://www.genome.gov/25520300/online-education-kit-1966-genetic-code-cracked",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "fermentation",
@@ -1798,59 +3571,381 @@
       "confidence": "inferred"
     },
     {
-      "from": "germ-theory",
-      "to": "antiseptic-surgery",
-      "type": "derives-from",
-      "note": "Lister applied Pasteur’s explanation of microbial decay to surgical wounds.",
+      "from": "insulin-therapy",
+      "to": "glp1-receptor-agonist",
+      "type": "enables",
+      "note": "Established understanding of insulin-mediated glucose control supplied a rationale for incretin treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "solid-agar-culture",
+      "to": "gram-staining",
+      "type": "enables",
+      "note": "Isolated bacterial specimens made differential staining behaviour easier to compare.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-dye",
+      "to": "gram-staining",
+      "type": "enables",
+      "note": "Synthetic dyes provided selective contrast in otherwise transparent microscopic specimens.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cell-theory",
+      "to": "hela-cell-line",
+      "type": "enables",
+      "note": "Cellular biology established the framework for maintained human cell populations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "antiseptic-surgery",
+      "to": "hemodialysis",
+      "type": "enables",
+      "note": "Clean vascular access reduced infection during treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rotating-drum-dialyzer",
+      "to": "hemodialysis",
+      "type": "requires",
+      "note": "Kolff's artificial kidney provided the apparatus for the later life-saving treatment.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Institut Pasteur · Pasteur and Lister",
-          "url": "https://www.pasteur.fr/en/whats-new/latest-news/features/louis-pasteur-universal-legacy",
+          "title": "International Society of Nephrology · Breakthrough discoveries",
+          "url": "https://www.theisn.org/about-isn/history/breakthrough-discoveries/",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "anesthesia",
-      "to": "antiseptic-surgery",
+      "from": "cochlear-implant",
+      "to": "home-speech-implant",
       "type": "enables",
-      "note": "Longer operations increased the value of keeping wounds free of contamination.",
+      "note": "Hearing implants provide a precedent for home use with periodic clinical fitting.",
+      "confidence": "projected"
+    },
+    {
+      "from": "speech-neuroprosthesis",
+      "to": "home-speech-implant",
+      "type": "requires",
+      "note": "A home system must already decode attempted speech.",
+      "confidence": "projected"
+    },
+    {
+      "from": "capillary-dna-sequencing",
+      "to": "human-genome",
+      "type": "enables",
+      "note": "Automated capillary sequence reading expanded throughput for the reference genome project.",
       "confidence": "inferred"
     },
     {
-      "from": "stethoscope",
-      "to": "electrocardiography",
+      "from": "dna-sequencing",
+      "to": "human-genome",
+      "type": "requires",
+      "note": "The reference consists of ordered DNA sequence measurements.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "National Human Genome Research Institute · Project results",
+          "url": "https://www.genome.gov/human-genome-project/results",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "electronic-computer",
+      "to": "human-genome",
       "type": "enables",
-      "note": "Heart sounds gave experimenters a reference for timing the electrical trace.",
+      "note": "Computers assembled overlapping sequence records.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pcr",
+      "to": "human-genome",
+      "type": "enables",
+      "note": "Amplification made small samples easier to examine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermostable-pcr-polymerase",
+      "to": "human-genome",
+      "type": "enables",
+      "note": "Automated amplification facilitated sequencing and mapping workflows at scale.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bcr-abl-fusion",
+      "to": "imatinib",
+      "type": "requires",
+      "note": "The fusion protein's kinase activity provided the molecular target of the drug.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "National Cancer Institute · How Gleevec transformed leukemia treatment",
+          "url": "https://www.cancer.gov/research/progress/discovery/gleevec",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "antiseptic-surgery",
+      "to": "implantable-pacemaker",
+      "type": "enables",
+      "note": "An implanted device needs protection from infection during surgery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cardiopulmonary-bypass",
+      "to": "implantable-pacemaker",
+      "type": "enables",
+      "note": "Open-heart surgery expanded recognition of postoperative conduction block and need for pacing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electrocardiography",
+      "to": "implantable-pacemaker",
+      "type": "enables",
+      "note": "Rhythm traces showed when pacing was necessary and whether it worked.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "string-electrocardiograph",
+      "to": "implantable-pacemaker",
+      "type": "enables",
+      "note": "Reliable rhythm diagnosis identified conduction disorders amenable to electrical stimulation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transistor",
+      "to": "implantable-pacemaker",
+      "type": "enables",
+      "note": "Compact switches reduced the size and power draw of pulse generators.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "eeg-brain-computer-interface",
+      "to": "implanted-brain-interface",
+      "type": "enables",
+      "note": "Early EEG interfaces demonstrated the feasibility of interpreting neural activity for computer interaction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electroencephalography",
+      "to": "implanted-brain-interface",
+      "type": "enables",
+      "note": "Prior recordings showed that electrical brain activity varied with intended actions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "implanted-brain-interface",
+      "type": "requires",
+      "note": "A computer translates neural activity into an output signal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "implantable-pacemaker",
+      "to": "implanted-brain-interface",
+      "type": "enables",
+      "note": "Cardiac devices established clinical experience with implanted leads and long-term follow-up.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "messenger-rna",
+      "to": "in-vitro-mrna-transcription",
+      "type": "requires",
+      "note": "The method reproduced functional messenger RNA as an information-bearing molecule.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Krieg and Melton · Functional messenger RNAs produced by SP6 in vitro transcription",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6207484/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "in-vitro-mrna-transcription",
+      "type": "enables",
+      "note": "Cloned DNA supplied a defined template for the published transcription method.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Krieg and Melton · Functional messenger RNAs produced by SP6 in vitro transcription",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6207484/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "hela-cell-line",
+      "to": "inactivated-polio-vaccine",
+      "type": "enables",
+      "note": "The continuously available human cell line supported poliovirus studies and vaccine testing.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Johns Hopkins Medicine · The importance of HeLa cells",
+          "url": "https://www.hopkinsmedicine.org/henrietta-lacks/importance-of-hela-cells",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "randomized-clinical-trial",
+      "to": "inactivated-polio-vaccine",
+      "type": "enables",
+      "note": "Controlled evaluation established the vaccine's protective effect.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vaccination",
+      "to": "inactivated-polio-vaccine",
+      "type": "derives-from",
+      "note": "Salk's vaccine applied immunization to poliomyelitis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "viral-tissue-culture",
+      "to": "inactivated-polio-vaccine",
+      "type": "enables",
+      "note": "Cell culture made virus-based vaccine research and production practical.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "WHO · History of polio vaccination",
+          "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-polio-vaccination",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "microscope",
+      "to": "induced-pluripotent-stem-cell",
+      "type": "enables",
+      "note": "Cell shape helped researchers recognize changes in developmental state.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "induced-pluripotent-stem-cell",
+      "type": "enables",
+      "note": "Molecular genetics made the roles of cell identity genes experimentally accessible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "antiseptic-surgery",
+      "to": "insulin-therapy",
+      "type": "enables",
+      "note": "Infection control made repeated injections safer.",
       "confidence": "inferred"
     },
     {
       "from": "blood-circulation",
-      "to": "electrocardiography",
+      "to": "insulin-therapy",
       "type": "enables",
-      "note": "The cardiac cycle supplied a physical interpretation for repeating deflections.",
+      "note": "The circulation model explained how a hormone could act on distant tissues.",
       "confidence": "inferred"
     },
     {
-      "from": "electromagnetic-induction",
-      "to": "x-ray-imaging",
+      "from": "automated-insulin-delivery",
+      "to": "islet-replacement",
       "type": "enables",
-      "note": "An induction coil supplied the high voltage.",
-      "confidence": "inferred"
+      "note": "Automated treatment supplies a benchmark for daily glucose control.",
+      "confidence": "projected"
     },
     {
-      "from": "photography",
-      "to": "x-ray-imaging",
+      "from": "continuous-glucose-monitor",
+      "to": "islet-replacement",
       "type": "enables",
-      "note": "Photographic plates retained a record of the pattern of transmitted rays.",
-      "confidence": "inferred"
+      "note": "Continuous readings help assess how the graft responds to meals.",
+      "confidence": "projected"
+    },
+    {
+      "from": "induced-pluripotent-stem-cell",
+      "to": "islet-replacement",
+      "type": "requires",
+      "note": "Reprogrammed cells supply replacement insulin-producing tissue.",
+      "confidence": "projected"
+    },
+    {
+      "from": "induced-pluripotent-stem-cell",
+      "to": "kidney-organoid",
+      "type": "requires",
+      "note": "Reprogrammed human cells supplied the starting tissue in this study.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Takasato et al. · Human kidney organoids",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26444236/",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "microscope",
-      "to": "blood-typing",
+      "to": "kidney-organoid",
       "type": "enables",
-      "note": "Magnification helped observers distinguish clusters of red cells from individual cells.",
+      "note": "Images revealed the arrangement of specialized structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ionizable-lipid-nanoparticles",
+      "to": "lipid-nanoparticle-rna-therapy",
+      "type": "requires",
+      "note": "Patisiran used an ionizable lipid carrier to deliver its RNA cargo to liver cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rna-interference",
+      "to": "lipid-nanoparticle-rna-therapy",
+      "type": "requires",
+      "note": "The approved RNA therapeutic acts through RNA interference.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "FDA · New class of drugs fulfils promise of RNA-based medicine",
+          "url": "https://www.fda.gov/drugs/spotlight-cder-science/new-class-drugs-fulfills-promise-rna-based-medicine",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "randomized-clinical-trial",
+      "to": "malaria-vaccine",
+      "type": "enables",
+      "note": "Trials distinguished protection from changes in seasonal transmission.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vaccination",
+      "to": "malaria-vaccine",
+      "type": "requires",
+      "note": "Immunization prepares a child’s immune response before exposure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "massively-parallel-sequencing",
+      "type": "enables",
+      "note": "Earlier sequence determination established the analytical task addressed at greater throughput.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "human-genome",
+      "to": "massively-parallel-sequencing",
+      "type": "enables",
+      "note": "Reference genomes created a framework and demand for higher-throughput sequencing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "antiseptic-surgery",
+      "to": "matched-transfusion",
+      "type": "enables",
+      "note": "Cleaner instruments reduced infection risks when accessing blood vessels.",
       "confidence": "inferred"
     },
     {
@@ -1868,94 +3963,241 @@
       ]
     },
     {
-      "from": "antiseptic-surgery",
-      "to": "matched-transfusion",
+      "from": "dna-structure",
+      "to": "messenger-rna",
       "type": "enables",
-      "note": "Cleaner instruments reduced infection risks when accessing blood vessels.",
+      "note": "The structure of DNA supplied the molecular framework for transient information transfer.",
       "confidence": "inferred"
     },
     {
-      "from": "blood-circulation",
-      "to": "insulin-therapy",
+      "from": "blood-typing",
+      "to": "monoclonal-antibodies",
       "type": "enables",
-      "note": "The circulation model explained how a hormone could act on distant tissues.",
+      "note": "Blood group tests had established a clinical use for highly specific antibody recognition.",
       "confidence": "inferred"
     },
     {
-      "from": "antiseptic-surgery",
-      "to": "insulin-therapy",
+      "from": "ct-scanner",
+      "to": "mri",
       "type": "enables",
-      "note": "Infection control made repeated injections safer.",
+      "note": "Clinical experience with reconstructed slices made sectional scans easier to interpret.",
       "confidence": "inferred"
     },
     {
-      "from": "electrocardiography",
-      "to": "electroencephalography",
-      "type": "derives-from",
-      "note": "Recording tiny voltage differences at the body surface extended from the heart to the brain.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "germ-theory",
-      "to": "penicillin",
+      "from": "electronic-computer",
+      "to": "mri",
       "type": "enables",
-      "note": "Identifying bacteria as causes of infection gave physicians a specific target for treatment.",
+      "note": "Computers converted measured signals into a spatial map.",
       "confidence": "inferred"
     },
     {
-      "from": "microscope",
-      "to": "penicillin",
+      "from": "fast-fourier-transform",
+      "to": "mri",
       "type": "enables",
-      "note": "Cell observations helped investigators distinguish bacterial responses.",
+      "note": "Fast transforms made it practical to reconstruct spatial images from frequency measurements.",
       "confidence": "inferred"
     },
     {
-      "from": "blood-circulation",
-      "to": "hemodialysis",
+      "from": "high-field-superconducting-magnet",
+      "to": "mri",
+      "type": "enables",
+      "note": "Superconducting coils sustained strong fields in later whole-body clinical scanners, extending the early imaging demonstrations.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Frontiers in Physics · Ultra-High Field NMR and MRI",
+          "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2017.00033/full",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "nmr-tissue-contrast",
+      "to": "mri",
+      "type": "enables",
+      "note": "Damadian's tumour relaxation experiments helped inspire Lauterbur's investigation of spatial localization by NMR.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Physics Today · Lauterbur and Mansfield awarded Nobel medicine prize for MRI",
+          "url": "https://physicstoday.aip.org/news/lauterbur-and-mansfield-awarded-nobel-medicine-prize-for-magnetic-resonance-imaging",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "nuclear-magnetic-resonance",
+      "to": "mri",
       "type": "requires",
-      "note": "Blood passes outside the body and returns to the circulation.",
+      "note": "Magnetic resonance signals reveal properties of tissue at different locations.",
       "confidence": "inferred"
     },
     {
-      "from": "antiseptic-surgery",
-      "to": "hemodialysis",
+      "from": "ionizable-lipid-nanoparticles",
+      "to": "mrna-vaccine",
       "type": "enables",
-      "note": "Clean vascular access reduced infection during treatment.",
-      "confidence": "inferred"
+      "note": "Ionizable lipids helped the particles carry vaccine RNA into cells and release it there.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NIAID · Product Development Plan for a Generic Vaccine",
+          "url": "https://pubweb-prod.niaid.nih.gov/sites/default/files/pdp-generic-vaccine-2023.pdf#page=22",
+          "kind": "institutional"
+        }
+      ]
     },
     {
-      "from": "scientific-journal",
-      "to": "randomized-clinical-trial",
+      "from": "lipid-nanoparticle-rna-therapy",
+      "to": "mrna-vaccine",
       "type": "enables",
-      "note": "Publication exposed the allocation rules and results to independent scrutiny.",
-      "confidence": "inferred"
+      "note": "Clinical RNA carrier development established a precedent for lipid-based delivery of RNA medicines.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Nobel Assembly · Scientific background to the 2023 medicine prize",
+          "url": "https://www.nobelprizemedicine.org/wp-content/uploads/2023/10/Scientific_background_01.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
     },
     {
-      "from": "x-ray-imaging",
-      "to": "randomized-clinical-trial",
+      "from": "massively-parallel-sequencing",
+      "to": "mrna-vaccine",
       "type": "enables",
-      "note": "Chest films let assessors compare lung changes between groups.",
+      "note": "Rapid sequence readout supplied genetic information for vaccine research.",
       "confidence": "inferred"
     },
     {
-      "from": "statistical-experiment-design",
-      "to": "randomized-clinical-trial",
-      "type": "derives-from",
-      "note": "Random allocation carried the principles of controlled experiments into treatment comparisons.",
-      "confidence": "inferred"
+      "from": "nucleoside-modified-mrna",
+      "to": "mrna-vaccine",
+      "type": "requires",
+      "note": "Reduced innate recognition of modified messenger RNA supported the vaccine platform.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Nobel Assembly · Scientific background to the 2023 medicine prize",
+          "url": "https://www.nobelprizemedicine.org/wp-content/uploads/2023/10/Scientific_background_01.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
     },
     {
-      "from": "x-ray-crystallography",
-      "to": "dna-structure",
+      "from": "randomized-clinical-trial",
+      "to": "mrna-vaccine",
       "type": "enables",
-      "note": "Diffraction patterns constrained the proposed dimensions and symmetry of the helix.",
+      "note": "Controlled studies measured protection against symptomatic disease.",
       "confidence": "inferred"
     },
     {
-      "from": "scientific-journal",
-      "to": "dna-structure",
+      "from": "vaccination",
+      "to": "mrna-vaccine",
+      "type": "requires",
+      "note": "The clinical benefit depends on inducing protective immune memory.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crispr",
+      "to": "multi-organ-gene-editing",
+      "type": "requires",
+      "note": "Each treatment depends on a clinically useful edit.",
+      "confidence": "projected"
+    },
+    {
+      "from": "crispr-base-editing",
+      "to": "multi-organ-gene-editing",
       "type": "enables",
-      "note": "Adjacent papers presented the model and experimental evidence to the same readers.",
+      "note": "A route to precise nucleotide substitution may extend the set of clinically addressable changes.",
+      "confidence": "projected"
+    },
+    {
+      "from": "crispr-prime-editing",
+      "to": "multi-organ-gene-editing",
+      "type": "enables",
+      "note": "Precise small sequence changes may expand the range of therapeutically addressable variants.",
+      "confidence": "projected"
+    },
+    {
+      "from": "edited-blood-therapy",
+      "to": "multi-organ-gene-editing",
+      "type": "enables",
+      "note": "Approved cell therapies provide a precedent for monitoring lasting effects.",
+      "confidence": "projected"
+    },
+    {
+      "from": "ct-scanner",
+      "to": "multicancer-mortality-screen",
+      "type": "enables",
+      "note": "Follow-up scans help locate the source of a positive blood result.",
+      "confidence": "projected"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "multicancer-mortality-screen",
+      "type": "enables",
+      "note": "Sequence measurements can reveal tumour-associated signals in blood.",
+      "confidence": "projected"
+    },
+    {
+      "from": "randomized-clinical-trial",
+      "to": "multicancer-mortality-screen",
+      "type": "requires",
+      "note": "Random allocation separates the effect of screening from differences in baseline risk.",
+      "confidence": "projected"
+    },
+    {
+      "from": "domestication",
+      "to": "natural-selection",
+      "type": "enables",
+      "note": "Artificial selection gave Darwin an empirical analogue for differential reproduction.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Darwin Correspondence Project · Natural selection",
+          "url": "https://www.darwinproject.ac.uk/commentary/evolution/natural-selection",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "nuclear-magnetic-resonance",
+      "to": "nmr-tissue-contrast",
+      "type": "requires",
+      "note": "Relaxation measurements relied on the response of nuclei to magnetic resonance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "in-vitro-mrna-transcription",
+      "to": "nucleoside-modified-mrna",
+      "type": "requires",
+      "note": "Synthetic RNA transcription enabled comparison of RNA with altered nucleosides.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Nobel Assembly · Scientific background to the 2023 medicine prize",
+          "url": "https://www.nobelprizemedicine.org/wp-content/uploads/2023/10/Scientific_background_01.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "inactivated-polio-vaccine",
+      "to": "oral-polio-vaccine",
+      "type": "enables",
+      "note": "The earlier vaccine established clinical immunity to poliovirus as a feasible prevention strategy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rabies-vaccine",
+      "to": "oral-polio-vaccine",
+      "type": "enables",
+      "note": "Earlier attenuation-based vaccination established a precedent for immunization using modified infectious agents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "viral-tissue-culture",
+      "to": "oral-polio-vaccine",
+      "type": "enables",
+      "note": "Cultured cells supported studies of poliovirus and vaccine development.",
       "confidence": "inferred"
     },
     {
@@ -1987,129 +4229,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "telephone",
-      "to": "cochlear-implant",
+      "from": "penicillin-deep-tank-fermentation",
+      "to": "organ-transplant",
       "type": "enables",
-      "note": "Telephone transducers supplied a familiar way to convert sound into electrical signals.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "antiseptic-surgery",
-      "to": "cochlear-implant",
-      "type": "enables",
-      "note": "Clean surgery reduced the risks of leaving electrodes in tissue.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "piezoelectricity",
-      "to": "clinical-ultrasound",
-      "type": "enables",
-      "note": "Transducers turn electrical pulses into sound and returning echoes into voltages.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "anatomical-atlas",
-      "to": "clinical-ultrasound",
-      "type": "enables",
-      "note": "Anatomical sections helped operators interpret cross-sections built from echoes.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "x-ray-imaging",
-      "to": "clinical-ultrasound",
-      "type": "enables",
-      "note": "Radiology departments provided a setting for comparing images with surgical findings.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electrocardiography",
-      "to": "implantable-pacemaker",
-      "type": "enables",
-      "note": "Rhythm traces showed when pacing was necessary and whether it worked.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "transistor",
-      "to": "implantable-pacemaker",
-      "type": "enables",
-      "note": "Compact switches reduced the size and power draw of pulse generators.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "antiseptic-surgery",
-      "to": "implantable-pacemaker",
-      "type": "enables",
-      "note": "An implanted device needs protection from infection during surgery.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "dna-structure",
-      "to": "dna-synthesis",
-      "type": "enables",
-      "note": "The double helix supplied a structural model for a synthetic gene.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "x-ray-imaging",
-      "to": "ct-scanner",
-      "type": "requires",
-      "note": "Each view measures X-ray transmission through the patient.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electronic-computer",
-      "to": "ct-scanner",
-      "type": "requires",
-      "note": "The scanner reconstructs cross-sections numerically from many views.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "nuclear-magnetic-resonance",
-      "to": "mri",
-      "type": "requires",
-      "note": "Magnetic resonance signals reveal properties of tissue at different locations.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electronic-computer",
-      "to": "mri",
-      "type": "enables",
-      "note": "Computers converted measured signals into a spatial map.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "ct-scanner",
-      "to": "mri",
-      "type": "enables",
-      "note": "Clinical experience with reconstructed slices made sectional scans easier to interpret.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "fast-fourier-transform",
-      "to": "mri",
-      "type": "enables",
-      "note": "Fast transforms made it practical to reconstruct spatial images from frequency measurements.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "dna-structure",
-      "to": "recombinant-dna",
-      "type": "enables",
-      "note": "Shared molecular structure explained why DNA from different sources could be compatible.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "blood-typing",
-      "to": "monoclonal-antibodies",
-      "type": "enables",
-      "note": "Blood group tests had established a clinical use for highly specific antibody recognition.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "dna-structure",
-      "to": "dna-sequencing",
-      "type": "enables",
-      "note": "Complementarity connected the sequence being read to its molecular copy.",
+      "note": "Industrial antibiotic availability improved the practicality of treating perioperative bacterial infection.",
       "confidence": "inferred"
     },
     {
@@ -2127,360 +4250,80 @@
       "confidence": "inferred"
     },
     {
-      "from": "electronic-computer",
-      "to": "implanted-brain-interface",
-      "type": "requires",
-      "note": "A computer translates neural activity into an output signal.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electroencephalography",
-      "to": "implanted-brain-interface",
-      "type": "enables",
-      "note": "Prior recordings showed that electrical brain activity varied with intended actions.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "implantable-pacemaker",
-      "to": "implanted-brain-interface",
-      "type": "enables",
-      "note": "Cardiac devices established clinical experience with implanted leads and long-term follow-up.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "insulin-therapy",
-      "to": "continuous-glucose-monitor",
-      "type": "enables",
-      "note": "Adjusting insulin created a clinical use for glucose trends between meals.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "microprocessor",
-      "to": "continuous-glucose-monitor",
-      "type": "enables",
-      "note": "Local processing converted changing sensor signals into time series.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "dna-sequencing",
-      "to": "human-genome",
-      "type": "requires",
-      "note": "The reference consists of ordered DNA sequence measurements.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "National Human Genome Research Institute · Project results",
-          "url": "https://www.genome.gov/human-genome-project/results",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "from": "pcr",
-      "to": "human-genome",
-      "type": "enables",
-      "note": "Amplification made small samples easier to examine.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electronic-computer",
-      "to": "human-genome",
-      "type": "enables",
-      "note": "Computers assembled overlapping sequence records.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "recombinant-dna",
-      "to": "induced-pluripotent-stem-cell",
-      "type": "enables",
-      "note": "Molecular genetics made the roles of cell identity genes experimentally accessible.",
-      "confidence": "inferred"
-    },
-    {
       "from": "microscope",
-      "to": "induced-pluripotent-stem-cell",
+      "to": "penicillin",
       "type": "enables",
-      "note": "Cell shape helped researchers recognize changes in developmental state.",
+      "note": "Cell observations helped investigators distinguish bacterial responses.",
       "confidence": "inferred"
     },
     {
-      "from": "dna-sequencing",
-      "to": "single-cell-sequencing",
-      "type": "requires",
-      "note": "The assay reads a DNA representation of the cell’s RNA.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "pcr",
-      "to": "single-cell-sequencing",
+      "from": "solid-agar-culture",
+      "to": "penicillin",
       "type": "enables",
-      "note": "Amplification helped make the minute signal detectable.",
+      "note": "A plate containing isolated bacterial growth made Fleming's inhibitory observation visible.",
       "confidence": "inferred"
     },
     {
-      "from": "dna-sequencing",
-      "to": "crispr",
-      "type": "enables",
-      "note": "Sequence comparisons helped researchers interpret the biological function of CRISPR.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "recombinant-dna",
-      "to": "crispr",
-      "type": "enables",
-      "note": "Earlier molecular genetics supplied tools for studying gene function.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "induced-pluripotent-stem-cell",
-      "to": "kidney-organoid",
-      "type": "requires",
-      "note": "Reprogrammed human cells supplied the starting tissue in this study.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Takasato et al. · Human kidney organoids",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/26444236/",
-          "kind": "paper"
-        }
-      ]
-    },
-    {
-      "from": "microscope",
-      "to": "kidney-organoid",
-      "type": "enables",
-      "note": "Images revealed the arrangement of specialized structures.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "continuous-glucose-monitor",
-      "to": "automated-insulin-delivery",
-      "type": "requires",
-      "note": "The controller needs recurring sensor measurements to adjust delivery.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "US Food and Drug Administration · MiniMed 670G approval",
-          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160017B.pdf",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "from": "insulin-therapy",
-      "to": "automated-insulin-delivery",
-      "type": "requires",
-      "note": "Insulin is the treatment the pump regulates.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "US Food and Drug Administration · MiniMed 670G approval",
-          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160017B.pdf",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "from": "recombinant-dna",
-      "to": "car-t-therapy",
-      "type": "requires",
-      "note": "The treatment depends on an engineered receptor expressed by the patient’s cells.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "monoclonal-antibodies",
-      "to": "car-t-therapy",
-      "type": "enables",
-      "note": "Antibody recognition informed the receptor’s ability to distinguish target cells.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "vaccination",
-      "to": "mrna-vaccine",
-      "type": "requires",
-      "note": "The clinical benefit depends on inducing protective immune memory.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "randomized-clinical-trial",
-      "to": "mrna-vaccine",
-      "type": "enables",
-      "note": "Controlled studies measured protection against symptomatic disease.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "dna-sequencing",
-      "to": "mrna-vaccine",
-      "type": "enables",
-      "note": "Sequence records identified the information used in the vaccine.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "deep-learning",
-      "to": "alphafold",
-      "type": "requires",
-      "note": "Trained neural networks infer spatial relationships within a protein.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "transformer",
-      "to": "alphafold",
+      "from": "fermentation",
+      "to": "penicillin-deep-tank-fermentation",
       "type": "derives-from",
-      "note": "Attention layers adapted ideas from sequence modelling.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "dna-sequencing",
-      "to": "alphafold",
-      "type": "enables",
-      "note": "Genome projects supplied protein sequences for evolutionary comparisons.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "vaccination",
-      "to": "malaria-vaccine",
-      "type": "requires",
-      "note": "Immunization prepares a child’s immune response before exposure.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "randomized-clinical-trial",
-      "to": "malaria-vaccine",
-      "type": "enables",
-      "note": "Trials distinguished protection from changes in seasonal transmission.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "implanted-brain-interface",
-      "to": "speech-neuroprosthesis",
-      "type": "requires",
-      "note": "The decoder receives signals recorded from the speaker’s brain.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "deep-learning",
-      "to": "speech-neuroprosthesis",
-      "type": "enables",
-      "note": "Sequence models turn noisy patterns into likely words.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "crispr",
-      "to": "edited-blood-therapy",
-      "type": "requires",
-      "note": "Casgevy uses CRISPR editing for its therapeutic effect.",
+      "note": "Industrial fermentation experience supported the move to large-scale antibiotic production.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "US Food and Drug Administration · Sickle cell gene therapies",
-          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+          "title": "American Chemical Society · Penicillin production through deep-tank fermentation",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/penicillin.html",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "human-genome",
-      "to": "edited-blood-therapy",
+      "from": "systemic-penicillin-therapy",
+      "to": "penicillin-deep-tank-fermentation",
       "type": "enables",
-      "note": "Reference coordinates give clinicians a common way to report genetic changes.",
+      "note": "Clinical efficacy drove efforts to increase the supply of the drug.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "American Chemical Society · Penicillin production through deep-tank fermentation",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/penicillin.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "ct-scanner",
+      "to": "pet-imaging",
+      "type": "enables",
+      "note": "Tomographic reconstruction demonstrated the clinical utility of cross-sectional imaging.",
       "confidence": "inferred"
     },
     {
-      "from": "monoclonal-antibodies",
-      "to": "amyloid-blood-test",
+      "from": "cyclotron",
+      "to": "pet-imaging",
       "type": "enables",
-      "note": "Selective binding helps distinguish closely related proteins in a blood sample.",
+      "note": "Cyclotrons supplied short-lived positron emitters near the scanner.",
       "confidence": "inferred"
     },
     {
-      "from": "mri",
-      "to": "amyloid-blood-test",
+      "from": "induced-radioactivity",
+      "to": "pet-imaging",
       "type": "enables",
-      "note": "Structural scans complement the blood result by revealing other explanations for symptoms.",
+      "note": "Artificially produced positron emitters supplied the signal for imaging the tracer distribution.",
       "confidence": "inferred"
     },
     {
-      "from": "speech-neuroprosthesis",
-      "to": "home-speech-implant",
-      "type": "requires",
-      "note": "A home system must already decode attempted speech.",
-      "confidence": "projected"
-    },
-    {
-      "from": "cochlear-implant",
-      "to": "home-speech-implant",
+      "from": "radiochemistry",
+      "to": "pet-imaging",
       "type": "enables",
-      "note": "Hearing implants provide a precedent for home use with periodic clinical fitting.",
-      "confidence": "projected"
+      "note": "Chemical separation and labelling let researchers follow the distribution of a radioactive tracer through tissue.",
+      "confidence": "inferred"
     },
     {
-      "from": "crispr",
-      "to": "multi-organ-gene-editing",
-      "type": "requires",
-      "note": "Each treatment depends on a clinically useful edit.",
-      "confidence": "projected"
-    },
-    {
-      "from": "edited-blood-therapy",
-      "to": "multi-organ-gene-editing",
-      "type": "enables",
-      "note": "Approved cell therapies provide a precedent for monitoring lasting effects.",
-      "confidence": "projected"
-    },
-    {
-      "from": "implanted-brain-interface",
-      "to": "chronic-high-bandwidth-bci",
-      "type": "requires",
-      "note": "Persistent neural recording requires a functioning implant.",
-      "confidence": "projected"
-    },
-    {
-      "from": "speech-neuroprosthesis",
-      "to": "chronic-high-bandwidth-bci",
-      "type": "enables",
-      "note": "Communication trials reveal how signal drift affects everyday use.",
-      "confidence": "projected"
-    },
-    {
-      "from": "hemodialysis",
-      "to": "wearable-dialysis",
-      "type": "requires",
-      "note": "The portable device must remove waste from circulating blood.",
-      "confidence": "projected"
-    },
-    {
-      "from": "lithium-ion-battery",
-      "to": "wearable-dialysis",
-      "type": "enables",
-      "note": "Rechargeable cells supply power away from a wall outlet.",
-      "confidence": "projected"
-    },
-    {
-      "from": "induced-pluripotent-stem-cell",
-      "to": "islet-replacement",
-      "type": "requires",
-      "note": "Reprogrammed cells supply replacement insulin-producing tissue.",
-      "confidence": "projected"
-    },
-    {
-      "from": "continuous-glucose-monitor",
-      "to": "islet-replacement",
-      "type": "enables",
-      "note": "Continuous readings help assess how the graft responds to meals.",
-      "confidence": "projected"
-    },
-    {
-      "from": "automated-insulin-delivery",
-      "to": "islet-replacement",
-      "type": "enables",
-      "note": "Automated treatment supplies a benchmark for daily glucose control.",
-      "confidence": "projected"
-    },
-    {
-      "from": "single-cell-sequencing",
+      "from": "ai-de-novo-protein-design",
       "to": "predictive-virtual-cell",
-      "type": "requires",
-      "note": "Cell-specific measurements define the reference responses.",
+      "type": "enables",
+      "note": "Designed proteins could support evaluation of model predictions about molecular interactions.",
       "confidence": "projected"
     },
     {
@@ -2505,67 +4348,151 @@
       ]
     },
     {
-      "from": "malaria-vaccine",
-      "to": "durable-malaria-protection",
+      "from": "single-cell-sequencing",
+      "to": "predictive-virtual-cell",
       "type": "requires",
-      "note": "The milestone extends protection conferred by malaria immunization.",
+      "note": "Cell-specific measurements define the reference responses.",
       "confidence": "projected"
     },
     {
-      "from": "randomized-clinical-trial",
-      "to": "durable-malaria-protection",
-      "type": "requires",
-      "note": "Comparable groups are needed to measure year-by-year efficacy.",
-      "confidence": "projected"
-    },
-    {
-      "from": "randomized-clinical-trial",
-      "to": "multicancer-mortality-screen",
-      "type": "requires",
-      "note": "Random allocation separates the effect of screening from differences in baseline risk.",
-      "confidence": "projected"
-    },
-    {
-      "from": "ct-scanner",
-      "to": "multicancer-mortality-screen",
+      "from": "spatial-transcriptomics",
+      "to": "predictive-virtual-cell",
       "type": "enables",
-      "note": "Follow-up scans help locate the source of a positive blood result.",
+      "note": "Spatial expression maps can constrain models of cell state and tissue context.",
       "confidence": "projected"
     },
     {
-      "from": "dna-sequencing",
-      "to": "multicancer-mortality-screen",
-      "type": "enables",
-      "note": "Sequence measurements can reveal tumour-associated signals in blood.",
-      "confidence": "projected"
-    },
-    {
-      "from": "induced-pluripotent-stem-cell",
-      "to": "bioengineered-kidney",
+      "from": "protein-xray-structure",
+      "to": "protein-data-bank",
       "type": "requires",
-      "note": "Reprogrammed cells supply the patient-specific tissue.",
-      "confidence": "projected"
+      "note": "Experimentally determined structural coordinates supplied the archive's initial records.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RCSB Protein Data Bank · PDB history",
+          "url": "https://www.rcsb.org/pages/about-us/history",
+          "kind": "institutional"
+        }
+      ]
     },
     {
-      "from": "organ-transplant",
-      "to": "bioengineered-kidney",
+      "from": "x-ray-crystallography",
+      "to": "protein-xray-structure",
       "type": "requires",
-      "note": "A functioning organ must connect to the recipient’s circulation and urinary tract.",
+      "note": "Diffraction measurements provided evidence for the three-dimensional protein structure.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Kendrew et al. · A three-dimensional model of the myoglobin molecule",
+          "url": "https://www.nature.com/articles/181662a0?error=cookies_not_supported",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "germ-theory",
+      "to": "rabies-vaccine",
+      "type": "enables",
+      "note": "The infectious-disease framework guided research on specific protective immunity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vaccination",
+      "to": "rabies-vaccine",
+      "type": "derives-from",
+      "note": "Pasteur extended the principle of immunization to a new disease.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Institut Pasteur · History of the first rabies vaccination",
+          "url": "https://www.pasteur.fr/en/whats-new/latest-news/news/history-first-rabies-vaccination-1885",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "scientific-journal",
+      "to": "randomized-clinical-trial",
+      "type": "enables",
+      "note": "Publication exposed the allocation rules and results to independent scrutiny.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "statistical-experiment-design",
+      "to": "randomized-clinical-trial",
+      "type": "derives-from",
+      "note": "Random allocation carried the principles of controlled experiments into treatment comparisons.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-imaging",
+      "to": "randomized-clinical-trial",
+      "type": "enables",
+      "note": "Chest films let assessors compare lung changes between groups.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "deep-learning",
+      "to": "real-time-neural-speech-prosthesis",
+      "type": "requires",
+      "note": "The specified decoder uses a trained deep network to interpret attempted speech.",
       "confidence": "projected"
     },
     {
-      "from": "kidney-organoid",
-      "to": "bioengineered-kidney",
-      "type": "enables",
-      "note": "Miniature tissues offer evidence about how kidney structures develop.",
+      "from": "electroencephalography",
+      "to": "real-time-neural-speech-prosthesis",
+      "type": "requires",
+      "note": "The device obtains its input from electrical recordings at the scalp.",
       "confidence": "projected"
     },
     {
-      "from": "clinical-ultrasound",
-      "to": "bioengineered-kidney",
+      "from": "speech-neuroprosthesis",
+      "to": "real-time-neural-speech-prosthesis",
       "type": "enables",
-      "note": "Clinicians can check blood flow in the graft without another operation.",
+      "note": "Implanted speech trials provide comparison tasks and measures of intelligibility and delay.",
       "confidence": "projected"
+    },
+    {
+      "from": "restriction-endonucleases",
+      "to": "recombinant-dna",
+      "type": "requires",
+      "note": "Sequence-specific DNA cleavage furnished defined fragments for the original recombinant DNA methods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "insulin-therapy",
+      "to": "recombinant-human-insulin",
+      "type": "enables",
+      "note": "Established clinical efficacy provided the therapeutic basis for recombinant human insulin.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "recombinant-human-insulin",
+      "type": "requires",
+      "note": "The approved drug was made using genetically engineered production.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "FDA · 100 years of insulin",
+          "url": "https://www.fda.gov/about-fda/fda-history-exhibits/100-years-insulin",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "dna-structure",
+      "to": "restriction-endonucleases",
+      "type": "enables",
+      "note": "Sequence-specific recognition became interpretable in terms of DNA's molecular structure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "messenger-rna",
+      "to": "reverse-transcriptase",
+      "type": "enables",
+      "note": "Recognition of RNA as an information carrier framed the significance of RNA-directed DNA synthesis.",
+      "confidence": "inferred"
     },
     {
       "from": "organ-transplant",
@@ -2582,39 +4509,261 @@
       "confidence": "projected"
     },
     {
-      "from": "dna-synthesis",
-      "to": "de-novo-synthetic-cell",
+      "from": "messenger-rna",
+      "to": "rna-interference",
       "type": "requires",
-      "note": "The definition calls for a lineage with a synthetic DNA genome.",
-      "confidence": "projected"
+      "note": "Sequence-specific suppression acts on expression mediated by messenger RNA.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Nature Reviews Genetics · Silencing by stealth",
+          "url": "https://www.nature.com/articles/miledna17",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "rna-interference",
+      "type": "enables",
+      "note": "Molecular genetics supplied experimental means to measure specific gene expression.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "blood-circulation",
+      "to": "rotating-drum-dialyzer",
+      "type": "requires",
+      "note": "The device exchanged dissolved waste across a membrane while blood circulated.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "germ-theory",
+      "to": "salvarsan",
+      "type": "enables",
+      "note": "Identification of the infectious cause of syphilis made selective drug evaluation meaningful.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-dye",
+      "to": "salvarsan",
+      "type": "enables",
+      "note": "Ehrlich's selective dye-binding research informed his search for selective chemotherapy.",
+      "confidence": "inferred"
     },
     {
       "from": "dna-sequencing",
-      "to": "de-novo-synthetic-cell",
-      "type": "enables",
-      "note": "Sequence records can provide independent evidence of inheritance.",
-      "confidence": "projected"
+      "to": "single-cell-sequencing",
+      "type": "requires",
+      "note": "The assay reads a DNA representation of the cell’s RNA.",
+      "confidence": "inferred"
     },
     {
-      "from": "electroencephalography",
-      "to": "real-time-neural-speech-prosthesis",
+      "from": "massively-parallel-sequencing",
+      "to": "single-cell-sequencing",
+      "type": "enables",
+      "note": "Parallel sequence readout supported the measurement of many transcripts in single cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pcr",
+      "to": "single-cell-sequencing",
+      "type": "enables",
+      "note": "Amplification helped make the minute signal detectable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reverse-transcriptase",
+      "to": "single-cell-sequencing",
       "type": "requires",
-      "note": "The device obtains its input from electrical recordings at the scalp.",
-      "confidence": "projected"
+      "note": "RNA sequencing relied on representing transcripts as complementary DNA.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "germ-theory",
+      "to": "solid-agar-culture",
+      "type": "enables",
+      "note": "Microbial explanations of disease motivated isolation of distinct organisms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microscope",
+      "to": "solid-agar-culture",
+      "type": "enables",
+      "note": "Microscopic examination helped distinguish isolated colonies and organisms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "massively-parallel-sequencing",
+      "to": "spatial-transcriptomics",
+      "type": "requires",
+      "note": "The method used parallel sequence readout to measure transcript distributions.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Ståhl et al. · Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27365449/",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "deep-learning",
-      "to": "real-time-neural-speech-prosthesis",
+      "to": "speech-neuroprosthesis",
+      "type": "enables",
+      "note": "Sequence models turn noisy patterns into likely words.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "implanted-brain-interface",
+      "to": "speech-neuroprosthesis",
       "type": "requires",
-      "note": "The specified decoder uses a trained deep network to interpret attempted speech.",
+      "note": "The decoder receives signals recorded from the speaker’s brain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "anatomical-atlas",
+      "to": "stethoscope",
+      "type": "enables",
+      "note": "Maps of chest organs helped clinicians localize the source of a sound.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "blood-circulation",
+      "to": "stethoscope",
+      "type": "enables",
+      "note": "The pump model helped physicians relate chest sounds to successive phases of a heartbeat.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electrocardiography",
+      "to": "string-electrocardiograph",
+      "type": "derives-from",
+      "note": "The instrument improved the sensitivity and reproducibility of earlier cardiac electrical recordings.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Einthoven's string galvanometer: the first electrocardiograph",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2435435/",
+          "kind": "paper"
+        },
+        {
+          "title": "The invention of electrocardiography machine",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6881865/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "salvarsan",
+      "to": "sulfonamide-antibacterials",
+      "type": "derives-from",
+      "note": "Systematic antimicrobial chemotherapy provided the intellectual precedent for sulfonamide drug discovery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gram-staining",
+      "to": "systemic-penicillin-therapy",
+      "type": "enables",
+      "note": "Differential stains helped distinguish bacterial infections for clinical antibiotic assessment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "penicillin",
+      "to": "systemic-penicillin-therapy",
+      "type": "requires",
+      "note": "The treatment exploited penicillin's antibacterial activity.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "American Chemical Society · Discovery and development of penicillin",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "sulfonamide-antibacterials",
+      "to": "systemic-penicillin-therapy",
+      "type": "enables",
+      "note": "Successful systemic antibacterial drugs supplied an established therapeutic comparison.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pcr",
+      "to": "thermostable-pcr-polymerase",
+      "type": "derives-from",
+      "note": "The new enzyme made the previously demonstrated amplification method amenable to repeated thermal cycling.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "DNA polymerases as useful reagents for biotechnology: history of developmental research",
+          "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2014.00465/full",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "domestication",
+      "to": "vaccination",
+      "type": "enables",
+      "note": "Dairy workers’ contact with cattle made the link between cowpox and immunity visible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "variolation",
+      "to": "vaccination",
+      "type": "derives-from",
+      "note": "Jenner adapted the existing practice of deliberate immunization.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "World Health Organization · History of vaccination",
+          "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "writing",
+      "to": "variolation",
+      "type": "enables",
+      "note": "Written accounts preserved comparisons of outcomes across communities.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cell-theory",
+      "to": "viral-tissue-culture",
+      "type": "enables",
+      "note": "Understanding cells as living biological units supported the development of tissue-culture methods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hemodialysis",
+      "to": "wearable-dialysis",
+      "type": "requires",
+      "note": "The portable device must remove waste from circulating blood.",
       "confidence": "projected"
     },
     {
-      "from": "speech-neuroprosthesis",
-      "to": "real-time-neural-speech-prosthesis",
+      "from": "lithium-ion-battery",
+      "to": "wearable-dialysis",
       "type": "enables",
-      "note": "Implanted speech trials provide comparison tasks and measures of intelligibility and delay.",
+      "note": "Rechargeable cells supply power away from a wall outlet.",
       "confidence": "projected"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "x-ray-imaging",
+      "type": "enables",
+      "note": "An induction coil supplied the high voltage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photography",
+      "to": "x-ray-imaging",
+      "type": "enables",
+      "note": "Photographic plates retained a record of the pattern of transmitted rays.",
+      "confidence": "inferred"
     }
   ]
 }
