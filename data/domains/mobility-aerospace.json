@@ -680,6 +680,40 @@
       ]
     },
     {
+      "id": "ground-effect-craft",
+      "name": "Large ground-effect craft",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1966,
+      "date_label": "1966",
+      "era": "atomic-digital",
+      "summary": "By 1966 Rostislav Alekseev’s team had flown the KM over the Caspian Sea. The large craft relied on the change in lift and drag close to the water.",
+      "novelty": "A vessel can cruise just above the surface on aerodynamic lift, clear of water resistance.",
+      "rediscovery": "The Soviet KM flew close to the sea in the 1960s. REGENT revived the idea for passenger travel with electric propulsion and hydrofoils that lift the hull before takeoff.",
+      "sources": [
+        {
+          "title": "Smithsonian Air & Space · When Ships Have Wings",
+          "url": "https://www.smithsonianmag.com/air-space-magazine/when-ships-have-wings-6/",
+          "kind": "institutional"
+        },
+        {
+          "title": "REGENT · Viceroy crewed seaglider flight report",
+          "url": "https://www.regentcraft.com/news/regent-viceroy-seaglider-worlds-first-human-crewed-seaglider-flight",
+          "kind": "primary"
+        },
+        {
+          "title": "MIT News · Electric seaglider created by MIT alumni takes flight",
+          "url": "https://news.mit.edu/2026/electric-seaglider-from-mit-alumni-takes-flight-1125",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "moon-landing",
       "name": "Crewed Moon landing",
       "domain": "mobility-aerospace",
@@ -778,6 +812,45 @@
           "title": "The Space Shuttle - NASA",
           "url": "https://www.nasa.gov/reference/the-space-shuttle/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ceramic-gas-turbine",
+      "name": "Ceramic automotive gas turbine",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1987,
+      "date_label": "1987",
+      "era": "atomic-digital",
+      "summary": "The Garrett and Ford AGT101 programme ended in 1987 after engine tests accumulated over 250 hours on ceramic components in an automotive gas turbine.",
+      "novelty": "Ceramic parts survived sustained operation inside a vehicle turbine’s hot section.",
+      "rediscovery": "AGT101 tested ceramic parts in a car engine. GE later used fibres to reinforce ceramic composites for turbine shrouds in commercial jet engines.",
+      "sources": [
+        {
+          "title": "NASA · Advanced Gas Turbine technology development project, final report",
+          "url": "https://ntrs.nasa.gov/citations/19880010846",
+          "kind": "primary"
+        },
+        {
+          "title": "NASA · ATTAP/AGT101 ceramics technology update",
+          "url": "https://ntrs.nasa.gov/citations/19900036759",
+          "kind": "paper"
+        },
+        {
+          "title": "GE Aviation · Manufacturing milestones for LEAP engine parts",
+          "url": "https://www.geaerospace.com/news/press-releases/other-news-information/ge-aviation-reaches-new-milestones-advanced-manufacturing",
+          "kind": "primary"
+        },
+        {
+          "title": "NASA · The AGT 101 advanced automotive gas turbine",
+          "url": "https://ntrs.nasa.gov/citations/19820051786",
+          "kind": "paper"
         }
       ]
     },
@@ -903,6 +976,7 @@
       "era": "contemporary",
       "summary": "Nissan launched the Leaf, a battery-electric car with a lithium-ion pack and a permanent-magnet traction motor.",
       "novelty": "A series-production passenger car could recharge from the grid and cover everyday trips entirely on stored electricity.",
+      "rediscovery": "Electric cars competed in the 1890s before cheap petrol cars displaced them. Lithium-ion batteries and rare-earth traction magnets helped bring the electric car back to mass production.",
       "sources": [
         {
           "title": "Nissan · Lithium-ion batteries for electric vehicles",
@@ -913,6 +987,11 @@
           "title": "Nissan · Rare earth elements in traction motors",
           "url": "https://www.nissan-global.com/EN/SUSTAINABILITY/ENVIRONMENT/GREENPROGRAM/DEPENDENCY/RESOURCES/",
           "kind": "primary"
+        },
+        {
+          "title": "US Department of Energy · The History of the Electric Car",
+          "url": "https://www.energy.gov/articles/history-electric-car",
+          "kind": "institutional"
         }
       ]
     },
@@ -1055,6 +1134,34 @@
       ]
     },
     {
+      "id": "electric-seaglider",
+      "name": "Crewed electric seaglider",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2026,
+      "date_label": "2026",
+      "era": "contemporary",
+      "summary": "In September 2026 REGENT reported a crewed flight of its Viceroy prototype. The craft rides on hydrofoils before taking off into ground effect.",
+      "novelty": "An electric passenger craft combines a low-drag waterborne takeoff with wing-borne flight just above the sea.",
+      "sources": [
+        {
+          "title": "REGENT · Viceroy crewed seaglider flight report",
+          "url": "https://www.regentcraft.com/news/regent-viceroy-seaglider-worlds-first-human-crewed-seaglider-flight",
+          "kind": "primary"
+        },
+        {
+          "title": "MIT News · Electric seaglider created by MIT alumni takes flight",
+          "url": "https://news.mit.edu/2026/electric-seaglider-from-mit-alumni-takes-flight-1125",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "fully-reusable-heavy-launch",
       "name": "Fully reusable heavy launch",
       "domain": "mobility-aerospace",
@@ -1082,6 +1189,15 @@
         "Deliver ≥ 50 metric tonnes of payload to low Earth orbit",
         "Re-fly both of the same stages to launch another orbital payload ≤ 7 days after the original liftoff"
       ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; weeks between test flights",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Recovery leaves the heat shield and engines to qualify for another launch. Reflight of the same upper stage with a public refurbishment timetable would change the median most."
+      },
       "sources": [
         {
           "title": "Federal Aviation Administration · Starship and Super Heavy at Kennedy Space Center",
@@ -1123,6 +1239,15 @@
         "≥ 100 international port-to-port voyages by ships carrying ≥ 500 loaded containers each with 0 crew aboard",
         "≥ 99% of voyages completed berth to berth without remote steering and 0 collisions over the full series"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 100 voyages",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Berthing, port clearances and rare encounters dominate an international service. Repeated loaded crossings with audited remote steering logs and approval at both ends would shorten the rollout estimate."
+      },
       "sources": [
         {
           "title": "NYK Group Companies Participate in Trial to Simulate the Actual Operation of Fully Autonomous Ship | NYK Line",
@@ -1164,6 +1289,15 @@
         "Deliver ≥ 50 metric tonnes of cryogenic propellant to ≥ 2 visiting spacecraft in low Earth orbit after ≥ 90 days of storage",
         "Total storage loss ≤ 3% of the initial inventory during those 90 days"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–6 years; 90 days in storage",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Launch cadence determines how quickly a depot can fill. A measured inventory after 90 days followed by transfer to a second customer would reduce uncertainty about losses and repeat use."
+      },
       "sources": [
         {
           "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies  - NASA",
@@ -1205,6 +1339,21 @@
         "≥ 100 million driverless km in ≥ 10 countries including urban, rural and motorway trips with 0 onboard drivers and 0 remote steering interventions",
         "Injury crashes per km ≤ 20% of matched human rate across those trips, adjusted for road class, time and weather"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 100 million km",
+        "capital": "megacap",
+        "ai_acceleration": "high",
+        "development_signal": "commercial-race",
+        "rationale": "Training improves faster than geographical coverage. Matched injury rates on rural roads and motorways in several countries, with all remote interventions counted, would bring the median forward.",
+        "scifi_lineage": {
+          "work": "Magic Motorways",
+          "author": "Norman Bel Geddes",
+          "year": 1940,
+          "note": "Bel Geddes pictured highways controlling cars automatically to reduce driver error."
+        }
+      },
       "sources": [
         {
           "title": "Safety Impact",
@@ -1214,6 +1363,11 @@
         {
           "title": "Grand Challenge | DARPA",
           "url": "https://www.darpa.mil/about/innovation-timeline/grand-challenge",
+          "kind": "institutional"
+        },
+        {
+          "title": "Federal Highway Administration · Don’t Blame the Future",
+          "url": "https://highways.dot.gov/highway-history/general-highway-history/rambler/dont-blame-future",
           "kind": "institutional"
         }
       ]
@@ -1246,6 +1400,15 @@
         "≥ 1,000 scheduled passenger trips on a route ≥ 250 km long with peak speed ≥ 250 km/h and 0 onboard drivers",
         "≥ 99.9% of those trips completed without remote driving"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–6 years; 1,000 scheduled trips",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "The slow step is certifying unattended approaches, departures and degraded service on a whole line. A public operating record through a winter without remote driving would narrow the range."
+      },
       "sources": [
         {
           "title": "JR East · Driverless operation on the Joetsu Shinkansen",
@@ -1286,6 +1449,15 @@
       "targets": [
         "Deliver ≥ 10 metric tonnes of freight per trip from low Earth orbit to lunar orbit on ≥ 3 round trips by the same tug within 5 years"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–7 years; 3 round trips in ≤5 years",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "Long thrust periods and radiation exposure accumulate on the same vehicle. Power and propulsion margins measured after a loaded lunar round trip would make the next two easier to forecast."
+      },
       "sources": [
         {
           "title": "What is Electric propulsion?",
@@ -1331,6 +1503,21 @@
       "targets": [
         "≥ 4 people present on the lunar surface at the same base continuously for ≥ 365 days"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5–10 years; 365 days occupied",
+        "capital": "megacap",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "A depot, relays and returning cargo vehicles must sustain successive crews. A winter of reliable surface power and two on-time resupply missions would bring year-round residence closer. Spending includes shared lunar systems.",
+        "scifi_lineage": {
+          "work": "2001: A Space Odyssey",
+          "author": "Stanley Kubrick and Arthur C. Clarke",
+          "year": 1968,
+          "note": "The film depicts regular passenger service to an inhabited base on the Moon."
+        }
+      },
       "sources": [
         {
           "title": "Moon Base - NASA",
@@ -1345,6 +1532,11 @@
         {
           "title": "50 Years Ago: Launch of Salyut, the World’s First Space Station - NASA",
           "url": "https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · 50 Years Ago, 1968 Welcomed 2001",
+          "url": "https://www.nasa.gov/history/50-years-ago-1968-welcomed-2001/",
           "kind": "institutional"
         }
       ]
@@ -1377,6 +1569,15 @@
         "≥ 10 metric tonnes of liquid oxygen made from lunar soil on the Moon in 12 months at ≥ 99.5% purity",
         "Transfer ≥ 1 metric tonne of that oxygen into a flight vehicle on the lunar surface"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–8 years; 12 months of production",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "A permanent base supplies power and maintenance. Continuous operation on local soil with measured storage losses and a transfer into a vehicle would bring the production estimate forward."
+      },
       "sources": [
         {
           "title": "NASA Kennedy Breathes Life into Moon Soil Testing - NASA",
@@ -1417,6 +1618,21 @@
       "targets": [
         "≥ 2 people return safely to Earth after each spending ≥ 30 days on the Martian surface during the same mission"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5–15 years; 30 days on Mars and return",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "A missed Mars departure can cost about 26 months. Repeated orbital refuelling and a successful uncrewed landing at crew scale would shorten the expected campaign. Dedicated spending is uncertain.",
+        "scifi_lineage": {
+          "work": "Das Marsprojekt",
+          "author": "Wernher von Braun",
+          "year": 1952,
+          "note": "Von Braun planned an expedition around the ships and supplies needed to get a crew to Mars and back."
+        }
+      },
       "sources": [
         {
           "title": "NASA · Human Mars architecture study",
@@ -1432,6 +1648,334 @@
           "title": "NASA's Perseverance Mars Rover Extracts First Oxygen From Red Planet | NASA Jet Propulsion Laboratory (JPL)",
           "url": "https://www.jpl.nasa.gov/news/nasas-perseverance-mars-rover-extracts-first-oxygen-from-red-planet/",
           "kind": "institutional"
+        },
+        {
+          "title": "NASA · Origins of 21st-Century Space Travel",
+          "url": "https://www.nasa.gov/wp-content/uploads/2019/05/origins_of_21st_century-tagged.pdf",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "nuclear-thermal-propulsion",
+      "name": "Nuclear thermal flight stage",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2050,
+      "year_range": [
+        2034,
+        2095
+      ],
+      "date_label": "c. 2050 (2034–2095)",
+      "era": "near-frontier",
+      "summary": "A rocket uses reactor heat to accelerate a spacecraft. The date marks sustained thrust measured in space after decades of work on the ground.",
+      "novelty": "A spacecraft can draw thrust directly from fission heat in flight.",
+      "bottlenecks": [
+        "Flight qualification and launch approval",
+        "Long-term propellant storage"
+      ],
+      "targets": [
+        "An uncrewed flight records ≥ 10 cumulative minutes of nuclear thermal thrust and ≥ 800 s vacuum specific impulse during a continuous burn of ≥ 60 s."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5–10 years per flight programme",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rediscovery": "Rover and NERVA ended in 1973 after ground tests. NASA revived the flight concept with new fuel qualification work and industry reactor studies.",
+        "rationale": "Ground tests settled basic feasibility. A funded flight with a safety review and a launch slot would bring the median closer. The earlier programme ended before flight and current flight spending is unclear.",
+        "scifi_lineage": {
+          "work": "Project Rover",
+          "author": "US Atomic Energy Commission and Los Alamos",
+          "year": 1955,
+          "note": "Rover explored reactor heat for rocket propulsion. Ground tests preceded cancellation of the flight programme."
+        }
+      },
+      "sources": [
+        {
+          "title": "NASA · Nuclear Thermal Propulsion Ground Test History",
+          "url": "https://ntrs.nasa.gov/citations/20140008771",
+          "kind": "paper"
+        },
+        {
+          "title": "NASA · Space Nuclear Propulsion",
+          "url": "https://www.nasa.gov/space-technology-mission-directorate/tdm/space-nuclear-propulsion/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "rotating-space-habitat",
+      "name": "Rotating orbital habitat",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2075,
+      "year_range": [
+        2047,
+        2160
+      ],
+      "date_label": "c. 2075 (2047–2160)",
+      "era": "deep-frontier",
+      "summary": "A rotating truss connects inhabited modules in orbit. The date marks six months of residence with measurable artificial gravity.",
+      "novelty": "Residents have weight at the floor while the station falls freely around Earth.",
+      "bottlenecks": [
+        "Assembly accuracy under changing loads",
+        "Crew adaptation and access during rotation"
+      ],
+      "targets": [
+        "≥ 4 occupants live aboard for ≥ 180 consecutive days on a robotically assembled truss meeting the 100 m orbital assembly test.",
+        "Floor acceleration stays within 10% of a set point of ≥ 0.3 g for ≥ 95% of occupied hours."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5–12 years; 180 occupied days",
+        "capital": "underfunded",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "At a radius of 50 m, about 2.3 turns per minute gives 0.3 g. Financing and qualifying a structure of that size dominate. A rotating orbital truss that survives repeated docking would bring crew trials closer.",
+        "scifi_lineage": {
+          "work": "The Colonization of Space",
+          "author": "Gerard K. O’Neill",
+          "year": 1974,
+          "note": "Rotation gives residents of O’Neill’s space settlements apparent weight at the rim."
+        }
+      },
+      "sources": [
+        {
+          "title": "O’Neill · The Colonization of Space",
+          "url": "https://nss.org/the-colonization-of-space-gerard-k-o-neill-physics-today-1974/",
+          "kind": "paper"
+        },
+        {
+          "title": "NASA · Space Settlements, A Design Study",
+          "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19770014162.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "subsurface-lunar-lava-tube-habitat",
+      "name": "Lunar lava tube habitat",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2075,
+      "year_range": [
+        2049,
+        2160
+      ],
+      "date_label": "c. 2075 (2049–2160)",
+      "era": "deep-frontier",
+      "summary": "A permanent lunar base expands into a natural lava tube. The date marks a year of residence with radiation measurements underground and at the surface.",
+      "novelty": "A crew uses natural rock overhead to reduce radiation exposure throughout a long stay.",
+      "bottlenecks": [
+        "Confirming cave geometry and stability",
+        "Reliable access, utilities and evacuation",
+        "Continuous matched dosimetry"
+      ],
+      "targets": [
+        "≥ 4 crew from a permanent lunar base live for ≥ 365 consecutive days in pressurized quarters entirely inside a confirmed natural lunar lava tube.",
+        "Cumulative radiation dose in the quarters is ≥ 50% below simultaneous measurements at a matched surface site."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5–10 years; 365 days occupied",
+        "capital": "underfunded",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "Radar evidence leaves the cave’s stability and access unresolved. A robot survey finding a stable passage near a supplied base would advance the date. A poor site could make surface shielding cheaper indefinitely.",
+        "scifi_lineage": {
+          "work": "A search for intact lava tubes on the Moon: Possible lunar base habitats",
+          "author": "Cassandra R. Coombs and B. Ray Hawke",
+          "year": 1992,
+          "note": "The authors surveyed lunar terrain for natural shelters that could protect a base."
+        }
+      },
+      "sources": [
+        {
+          "title": "Coombs and Hawke · A search for intact lava tubes on the Moon",
+          "url": "https://ntrs.nasa.gov/citations/19930008249",
+          "kind": "paper"
+        },
+        {
+          "title": "NASA · Radar evidence for a lunar cave",
+          "url": "https://science.nasa.gov/solar-system/new-evidence-adds-to-findings-hinting-at-network-of-caves-on-moon/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lunar-electromagnetic-mass-driver",
+      "name": "Lunar electromagnetic freight launcher",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2100,
+      "year_range": [
+        2060,
+        2250
+      ],
+      "date_label": "c. 2100 (2060–2250)",
+      "era": "deep-frontier",
+      "summary": "An electromagnetic launcher at a permanent lunar base sends locally sourced cargo to a receiver in lunar orbit. The date marks repeated deliveries.",
+      "novelty": "A lunar freight route can launch bulk material without carrying chemical propellant on the ascent.",
+      "bottlenecks": [
+        "Dust and wear in surface equipment",
+        "Power availability and orbital traffic safety",
+        "Repeatable capture without cargo loss"
+      ],
+      "targets": [
+        "An orbital receiver captures ≥ 1 tonne of lunar material in total from ≥ 10 separate launches by a linear electric motor at a continuously occupied lunar base."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5–15 years; 10 deliveries",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "A tonne at lunar orbital speed carries about 1.4 GJ of kinetic energy. Funding for reliable capture depends on demand for bulk cargo. An order for construction materials in orbit would bring the median forward.",
+        "scifi_lineage": {
+          "work": "Transport of lunar material to the sites of the colonies",
+          "author": "T. A. Heppenheimer",
+          "year": 1977,
+          "note": "The study paired a lunar electromagnetic launcher with a receiver in space to supply construction sites."
+        }
+      },
+      "sources": [
+        {
+          "title": "Heppenheimer · Transport of lunar material to the sites of the colonies",
+          "url": "https://ntrs.nasa.gov/citations/19770052951",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "laser-sail-interstellar-probe",
+      "name": "Laser sail on an interstellar trajectory",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2120,
+      "year_range": [
+        2070,
+        2300
+      ],
+      "date_label": "c. 2120 (2070–2300)",
+      "era": "deep-frontier",
+      "summary": "A laser propels a sail carrying a working probe out of the Solar System. The date marks confirmation of speed and instrument survival during departure.",
+      "novelty": "A small scientific payload reaches a tenth of light speed without carrying its own propulsion energy.",
+      "bottlenecks": [
+        "Sail stability and survival under illumination",
+        "Lightweight instrumentation and communications",
+        "Independent tracking and safety approval"
+      ],
+      "targets": [
+        "A laser sail carries ≥ 1 g of instruments excluding the sail onto a solar escape trajectory at ≥ 0.1 times light speed relative to the Sun.",
+        "Independent tracking confirms the speed. The probe returns ≥ 1 fresh instrument reading by laser from beyond lunar distance after acceleration."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5–15 years per flight campaign",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "At a tenth of light speed, even a gram carries about 450 GJ. Surviving acceleration and sending data back set the median. A working precursor at 1% of light speed would advance it. Programme costs could prevent flight.",
+        "scifi_lineage": {
+          "work": "Breakthrough Starshot",
+          "author": "Breakthrough Initiatives",
+          "year": 2016,
+          "note": "The programme proposed pushing tiny spacecraft toward Alpha Centauri with light from a distant source."
+        }
+      },
+      "sources": [
+        {
+          "title": "Breakthrough Initiatives · Launch of Breakthrough Starshot",
+          "url": "https://breakthroughinitiatives.org/events/2",
+          "kind": "primary"
+        },
+        {
+          "title": "Parkin · The Breakthrough Starshot System Model",
+          "url": "https://arxiv.org/abs/1805.01306",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "fusion-propulsion-stage",
+      "name": "Fusion propulsion stage",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2120,
+      "year_range": [
+        2060,
+        2300
+      ],
+      "date_label": "c. 2120 (2060–2300)",
+      "era": "deep-frontier",
+      "summary": "An uncrewed spacecraft draws propulsion energy from onboard inertial fusion. The date marks independent verification of its performance in space.",
+      "novelty": "A spacecraft can sustain a large change in velocity using fusion energy generated in flight.",
+      "bottlenecks": [
+        "Net energy from a flightworthy system",
+        "Heat rejection and system mass",
+        "Flight safety and independent measurement"
+      ],
+      "targets": [
+        "A spacecraft sustains propulsion from onboard laser-driven inertial fusion for ≥ 10 cumulative hours with measured vacuum specific impulse ≥ 3,000 s.",
+        "Independent tracking attributes ≥ 100 km/s of velocity change to the stage, with onboard fusion supplying > 50% of propulsion energy."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "8–15 years per integrated stage",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "At 3,000 s specific impulse, 100 km/s calls for a mass ratio near 30 even before losses. Sustained ground tests showing greater exhaust speed within a flight mass budget would advance the median. Flight funding is uncertain.",
+        "scifi_lineage": {
+          "work": "Interplanetary propulsion using inertial fusion",
+          "author": "C. D. Orth et al.",
+          "year": 1987,
+          "note": "The authors studied how fusion could propel a spacecraft between planets."
+        }
+      },
+      "sources": [
+        {
+          "title": "Orth et al. · Interplanetary propulsion using inertial fusion",
+          "url": "https://ntrs.nasa.gov/citations/19880003158",
+          "kind": "paper"
         }
       ]
     }
@@ -2702,6 +3246,167 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "nuclear-reactor",
+      "to": "nuclear-thermal-propulsion",
+      "type": "requires",
+      "note": "The stage draws heat from a controlled fission reaction.",
+      "confidence": "projected"
+    },
+    {
+      "from": "liquid-fuel-rocket",
+      "to": "nuclear-thermal-propulsion",
+      "type": "enables",
+      "note": "Liquid rocket programmes supply flight experience with cryogenic propellants.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orbital-propellant-depot",
+      "to": "nuclear-thermal-propulsion",
+      "type": "enables",
+      "note": "Orbital loading could extend a stage’s useful range without requiring a larger launch vehicle.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orbital-assembly",
+      "to": "rotating-space-habitat",
+      "type": "bottlenecks",
+      "note": "The occupied modules ride on a long truss that robots must assemble and qualify in orbit.",
+      "confidence": "projected"
+    },
+    {
+      "from": "space-station",
+      "to": "rotating-space-habitat",
+      "type": "requires",
+      "note": "The rotating structure must support people living and working in orbit for months.",
+      "confidence": "projected"
+    },
+    {
+      "from": "permanent-lunar-base",
+      "to": "lunar-electromagnetic-mass-driver",
+      "type": "bottlenecks",
+      "note": "The occupied base supplies and maintains the surface terminal for repeated cargo dispatches.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electric-motor",
+      "to": "lunar-electromagnetic-mass-driver",
+      "type": "requires",
+      "note": "A linear electric motor accelerates the outbound freight.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orbital-docking",
+      "to": "lunar-electromagnetic-mass-driver",
+      "type": "enables",
+      "note": "Experience with precise rendezvous helps a receiver meet incoming payloads.",
+      "confidence": "projected"
+    },
+    {
+      "from": "deep-space-laser-link",
+      "to": "laser-sail-interstellar-probe",
+      "type": "requires",
+      "note": "Lasers supply the driving light and carry instrument readings back from beyond lunar distance.",
+      "confidence": "projected"
+    },
+    {
+      "from": "deep-space-optical-network",
+      "to": "laser-sail-interstellar-probe",
+      "type": "enables",
+      "note": "A network of optical stations increases the chance of recovering a faint post-acceleration signal.",
+      "confidence": "projected"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "laser-sail-interstellar-probe",
+      "type": "enables",
+      "note": "Miniature electronics leave more of the payload mass available for scientific instruments.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fusion-ignition",
+      "to": "fusion-propulsion-stage",
+      "type": "bottlenecks",
+      "note": "The specified inertial approach depends on energy release from ignited fusion targets.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fusion-grid-power",
+      "to": "fusion-propulsion-stage",
+      "type": "enables",
+      "note": "Power plant experience could inform heat management and maintenance even though a flight stage has no grid connection.",
+      "confidence": "projected"
+    },
+    {
+      "from": "permanent-lunar-base",
+      "to": "subsurface-lunar-lava-tube-habitat",
+      "type": "bottlenecks",
+      "note": "The habitat extends a year-round surface base whose crew and utilities support the underground quarters.",
+      "confidence": "projected"
+    },
+    {
+      "from": "radar",
+      "to": "subsurface-lunar-lava-tube-habitat",
+      "type": "enables",
+      "note": "Remote radar measurements help identify promising cavities before a crew visits the site.",
+      "confidence": "projected"
+    },
+    {
+      "from": "al-jazari-crankshaft",
+      "to": "four-stroke-engine",
+      "type": "enables",
+      "note": "The crank principle also works in reverse, turning a piston’s stroke into shaft rotation. Direct transmission of the design is uncertain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "powered-flight",
+      "to": "ground-effect-craft",
+      "type": "requires",
+      "note": "Engines sustain wing-borne flight immediately above the water.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ground-effect-craft",
+      "to": "electric-seaglider",
+      "type": "requires",
+      "note": "The Viceroy cruises on wing lift close to the water surface.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "REGENT · Viceroy crewed seaglider flight report",
+          "url": "https://www.regentcraft.com/news/regent-viceroy-seaglider-worlds-first-human-crewed-seaglider-flight",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "electric-motor",
+      "to": "electric-seaglider",
+      "type": "requires",
+      "note": "Electric motors drive the propellers during takeoff and flight.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automobile",
+      "to": "ceramic-gas-turbine",
+      "type": "enables",
+      "note": "The AGT101 programme set out to provide a gas turbine powertrain for passenger cars.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · The AGT 101 advanced automotive gas turbine",
+          "url": "https://ntrs.nasa.gov/citations/19820051786",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "turbojet",
+      "to": "ceramic-gas-turbine",
+      "type": "enables",
+      "note": "Aircraft turbine practice supplied experience with high-temperature rotating machinery.",
+      "confidence": "inferred"
     }
   ]
 }

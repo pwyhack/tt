@@ -178,6 +178,38 @@
       ]
     },
     {
+      "id": "khipu",
+      "name": "Inka khipu accounting",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1450,
+      "year_range": [
+        1400,
+        1533
+      ],
+      "date_label": "c. 1450",
+      "era": "early-modern",
+      "summary": "The date represents Inka administration in the fifteenth century. Record keepers encoded quantities by tying different knots at specific positions on pendant cords.",
+      "novelty": "A portable cord record could hold several related decimal accounts.",
+      "sources": [
+        {
+          "title": "Maxwell Museum · Inka khipu",
+          "url": "https://maxwellmuseum.unm.edu/maxwell-at-home/objects/object-monday-inka-khipu",
+          "kind": "institutional"
+        },
+        {
+          "title": "Open Khipu Research Laboratory · Open Khipu Repository",
+          "url": "https://github.com/khipulab/open-khipu-repository",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "printing-press",
       "name": "Movable-type printing press",
       "domain": "information-comms",
@@ -1055,6 +1087,34 @@
       ]
     },
     {
+      "id": "open-khipu-repository",
+      "name": "Open Khipu Repository",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2021,
+      "date_label": "2021",
+      "era": "contemporary",
+      "summary": "The Khipu Database Project became the Open Khipu Repository in 2021. It publishes structured descriptions of surviving cords and knots from collections across the world.",
+      "novelty": "Researchers can compare the physical structure of dispersed records in a shared, machine-readable archive.",
+      "sources": [
+        {
+          "title": "Open Khipu Research Laboratory · Open Khipu Repository",
+          "url": "https://github.com/khipulab/open-khipu-repository",
+          "kind": "primary"
+        },
+        {
+          "title": "Advances in Archaeological Practice · The Khipu-Biblio Cross-Reference",
+          "url": "https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/connecting-objects-and-literature-a-case-study-with-khipus-the-khipubiblio-crossreference/2736F37CFEC0FD9A041B6B92B8D5BEA5",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "mobile-2030-framework",
       "name": "Sixth-generation mobile network framework",
       "domain": "information-comms",
@@ -1155,6 +1215,15 @@
       "targets": [
         "≥ 99% of successful connections in a monthly sample of ≥ 1 million public web origins use standardized post-quantum key exchange and certificates"
       ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 1 monthly sample",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "commercial-race",
+        "rationale": "Browsers and servers can update key exchange faster than every certificate chain changes. Independent surveys measuring both together above 90% of origins would shorten the expected migration."
+      },
       "sources": [
         {
           "title": "National Institute of Standards and Technology · Migration programme",
@@ -1195,6 +1264,15 @@
       "targets": [
         "≥ 3 national networks using approved IMT-2030 radios each achieve ≥ 1 Gbit/s median download across ≥ 10,000 independently sampled outdoor subscriber tests"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–7 years per network generation",
+        "capital": "megacap",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Standards and spectrum decisions precede national rollout. Outdoor medians from ordinary phones in the first two networks would change the estimate more than a peak laboratory data rate."
+      },
       "sources": [
         {
           "title": "International Telecommunication Union · IMT-2030 framework",
@@ -1235,51 +1313,20 @@
       "targets": [
         "≥ 10,000 production links each deliver ≥ 1 Tbit/s across ≥ 10 m at ≤ 2 pJ per delivered bit including both endpoints for 12 months"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6–18 months; 12 months in service",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Driver and receiver power can erase the emitter’s advantage. A production lot meeting the energy budget at both ends over ten metres would start the reliability clock."
+      },
       "sources": [
         {
           "title": "Microsoft · MicroLED links for data centres",
           "url": "https://news.microsoft.com/source/features/innovation/using-inexpensive-microleds-microsoft-networking-innovation-aims-to-make-datacenters-more-efficient/",
           "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "id": "ipv6-majority-access",
-      "name": "Near-universal IPv6 access",
-      "domain": "information-comms",
-      "subdomain": "networking",
-      "kind": "system",
-      "layer": "L5",
-      "tier": 2,
-      "status": "active-rd",
-      "trl": 7,
-      "year": 2036,
-      "year_range": [
-        2029,
-        2055
-      ],
-      "date_label": "c. 2036 (2029–2055)",
-      "era": "near-frontier",
-      "summary": "Internet Protocol version 6 would carry almost all measured end-user connections in every major region.",
-      "novelty": "Operators could plan services around a single widely reachable addressing system.",
-      "bottlenecks": [
-        "Older access equipment",
-        "Uneven deployment across providers",
-        "Compatibility costs for small networks"
-      ],
-      "targets": [
-        "≥ 95% of successful connections to dual-stack test sites use IPv6 in each of 5 regional registry areas for 12 consecutive months"
-      ],
-      "sources": [
-        {
-          "title": "Asia Pacific Network Information Centre · IPv6 deployment",
-          "url": "https://blog.apnic.net/2025/12/22/advancing-digital-connectivity-and-innovation-in-china/",
-          "kind": "institutional"
-        },
-        {
-          "title": "RFC 1883 · Internet Protocol version 6",
-          "url": "https://www.rfc-editor.org/info/rfc1883/",
-          "kind": "standard"
         }
       ]
     },
@@ -1310,6 +1357,15 @@
       "targets": [
         "In public drills across ≥ 50 countries, ≥ 99% of sampled local and roaming handsets in the target area display a warning within 30 seconds"
       ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years per group of countries",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "National warning systems can pass domestic tests while visitors miss the alert. Joint drills publishing separate roaming results and delivery times across ten countries would support faster expansion."
+      },
       "sources": [
         {
           "title": "International Telecommunication Union · Public warning systems",
@@ -1350,6 +1406,21 @@
       "targets": [
         "Deliver ≥ 100 Mbit/s from ≥ 1 astronomical unit during ≥ 90% of scheduled time over 12 consecutive months"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–7 years; 12 months of service",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "A successful distant downlink leaves a year of pointing and weather losses to cover. A season of scheduled passes near one astronomical unit with measured station handovers would narrow the range.",
+        "scifi_lineage": {
+          "work": "Feasibility studies of optical space communications and tracking, and other activities of the JPL quantum electronics group",
+          "author": "W. H. Wells",
+          "year": 1966,
+          "note": "Wells examined whether optical signals could carry spacecraft messages and support tracking."
+        }
+      },
       "sources": [
         {
           "title": "Jet Propulsion Laboratory · Deep Space Optical Communications",
@@ -1360,6 +1431,11 @@
           "title": "NASA · Delay-tolerant networking",
           "url": "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/",
           "kind": "institutional"
+        },
+        {
+          "title": "Wells · Feasibility studies of optical space communications and tracking",
+          "url": "https://ntrs.nasa.gov/citations/19680022294",
+          "kind": "paper"
         }
       ]
     },
@@ -1390,6 +1466,15 @@
       "targets": [
         "≥ 3 independent lunar far-side missions each deliver ≥ 99% of test messages to Earth within 1 hour for 180 days using ≥ 2 relay providers"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–6 years; 180 days of service",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Two providers need overlapping coverage and compatible service. Timed far-side deliveries through both providers for one mission would bring the three-mission test closer."
+      },
       "sources": [
         {
           "title": "NASA · LunaNet standards",
@@ -1430,6 +1515,15 @@
       "targets": [
         "Distribute entanglement over ≥ 1,000 km through ≥ 5 repeaters at ≥ 1 pair/s with fidelity ≥ 0.9 over 24 hours"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6–24 months; 24-hour run",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Memory losses compound while neighbouring links wait for one another. Maintaining the target fidelity and rate across two field repeaters for a day would lower the risk of a long redesign."
+      },
       "sources": [
         {
           "title": "Quantum Internet Alliance · Repeater programme",
@@ -1471,11 +1565,31 @@
         "Write ≥ 1 TB of user data per day per instrument at ≤ $100 per TB in 2026 US dollars including consumables",
         "Recover the full ≥ 1 TB test archive with 0 uncorrected errors in an independent readback"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6–18 months per writer revision",
+        "capital": "niche",
+        "ai_acceleration": "high",
+        "development_signal": "active-pilots",
+        "rationale": "Writing cost and throughput have to improve on the same instrument. An independent readback of a full day’s output with audited consumables per terabyte would change the forecast most.",
+        "scifi_lineage": {
+          "work": "Next-Generation Digital Information Storage in DNA",
+          "author": "George M. Church, Yuan Gao and Sriram Kosuri",
+          "year": 2012,
+          "note": "The authors encoded a book in DNA and considered how densely an archive could store information."
+        }
+      },
       "sources": [
         {
           "title": "Microsoft Research · Random-access DNA archive",
           "url": "https://www.microsoft.com/en-us/research/publication/random-access-in-large-scale-dna-data-storage/",
           "kind": "paper"
+        },
+        {
+          "title": "Harvard Wyss Institute · Writing the Book in DNA",
+          "url": "https://wyss.harvard.edu/news/writing-the-book-in-dna/",
+          "kind": "institutional"
         }
       ]
     },
@@ -1506,11 +1620,130 @@
       "targets": [
         "≥ 98% of people aged 15 and over in each inhabited continent report internet use within the prior 3 months in 2 consecutive annual surveys"
       ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–10 years; 2 annual surveys",
+        "capital": "megacap",
+        "ai_acceleration": "low",
+        "development_signal": "commercial-race",
+        "rationale": "Network coverage can spread faster than affordable, regular use. Consecutive surveys showing the least connected continent closing its rural use gap would advance the median. Spending covers broader access programmes."
+      },
       "sources": [
         {
           "title": "International Telecommunication Union · Internet use estimates",
           "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ipv6-majority-access",
+      "name": "Near-universal IPv6 access",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2050,
+      "year_range": [
+        2037,
+        2085
+      ],
+      "date_label": "c. 2050 (2037–2085)",
+      "era": "near-frontier",
+      "summary": "Internet Protocol version 6 would carry almost all measured end-user connections in every major region.",
+      "novelty": "Operators could plan services around a single widely reachable addressing system.",
+      "bottlenecks": [
+        "Older access equipment",
+        "Uneven deployment across providers",
+        "Compatibility costs for small networks"
+      ],
+      "targets": [
+        "≥ 95% of successful connections to dual-stack test sites use IPv6 in each of 5 regional registry areas for 12 consecutive months"
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 12 months of measurement",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "APNIC measured 42% global capability in 2026 and 4% in the AFRINIC region in 2025. Actual use must reach 95% in every region. Persistent gains in the slowest region would advance the median. Migration spending is unclear."
+      },
+      "sources": [
+        {
+          "title": "Asia Pacific Network Information Centre · IPv6 deployment",
+          "url": "https://blog.apnic.net/2025/12/22/advancing-digital-connectivity-and-innovation-in-china/",
+          "kind": "institutional"
+        },
+        {
+          "title": "RFC 1883 · Internet Protocol version 6",
+          "url": "https://www.rfc-editor.org/info/rfc1883/",
+          "kind": "standard"
+        },
+        {
+          "title": "APNIC · Google hits 50% IPv6",
+          "url": "https://blog.apnic.net/2026/04/28/google-hits-50-ipv6/",
+          "kind": "institutional"
+        },
+        {
+          "title": "APNIC · IPv6 capability by region, April 2025",
+          "url": "https://blog.apnic.net/2025/04/23/ipv6-capability-reaches-50-in-the-asia-pacific-region/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "volumetric-holographic-display",
+      "name": "Multi-viewer holographic video display",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2050,
+      "year_range": [
+        2034,
+        2090
+      ],
+      "date_label": "c. 2050 (2034–2090)",
+      "era": "near-frontier",
+      "summary": "A panel reconstructs a moving optical wavefront so two viewers can focus at different depths without headsets. The date marks independent optical tests.",
+      "novelty": "Unaided viewers see the same moving scene from different angles with natural focus cues.",
+      "bottlenecks": [
+        "Fitting enough optical detail across a wide screen",
+        "Computing full colour frames in real time",
+        "Speckle and optical efficiency"
+      ],
+      "targets": [
+        "A computer-generated full-colour laser hologram spans ≥ 0.3 m diagonally with ≥ 0.2 m depth at ≥ 30 frames/s.",
+        "Across a ≥ 30° horizontal zone, ≥ 2 simultaneous unaided viewers resolve ≥ 3 independently verified focal planes with correct motion parallax."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6–18 months per panel",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "The viewing angle tends to shrink as a hologram grows. Simultaneous focus tests for two viewers at half the target aperture would reduce the expected number of panel revisions. Dedicated spending is uncertain.",
+        "scifi_lineage": {
+          "work": "Slim-panel holographic video display",
+          "author": "Jungkwuen An et al.",
+          "year": 2020,
+          "note": "A research panel reconstructed moving images with optical depth cues and steered the viewing window toward a viewer."
+        }
+      },
+      "sources": [
+        {
+          "title": "Samsung Advanced Institute of Technology · Interview on slim-panel holographic displays",
+          "url": "https://news.samsung.com/global/interview-samsung-researchers-open-a-new-chapter-for-holographic-displays",
+          "kind": "primary"
         }
       ]
     }
@@ -2663,6 +2896,69 @@
       "type": "enables",
       "note": "Local access points can share one backhaul among many users.",
       "confidence": "projected"
+    },
+    {
+      "from": "laser",
+      "to": "volumetric-holographic-display",
+      "type": "requires",
+      "note": "Coherent illumination lets the display reconstruct the optical wavefront.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "volumetric-holographic-display",
+      "type": "requires",
+      "note": "A computer calculates changing holograms for each frame.",
+      "confidence": "projected"
+    },
+    {
+      "from": "graphics-processor",
+      "to": "volumetric-holographic-display",
+      "type": "enables",
+      "note": "Parallel calculation can update many points in a scene at video rates.",
+      "confidence": "projected"
+    },
+    {
+      "from": "twisted-cord",
+      "to": "khipu",
+      "type": "requires",
+      "note": "Knots on pendant cords carry the numerical records.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Maxwell Museum · Inka khipu",
+          "url": "https://maxwellmuseum.unm.edu/maxwell-at-home/objects/object-monday-inka-khipu",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "khipu",
+      "to": "open-khipu-repository",
+      "type": "requires",
+      "note": "The archive records the construction and knot patterns of surviving khipus.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Open Khipu Research Laboratory · Open Khipu Repository",
+          "url": "https://github.com/khipulab/open-khipu-repository",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "world-wide-web",
+      "to": "open-khipu-repository",
+      "type": "enables",
+      "note": "Web distribution lets researchers consult shared records across museum collections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "camera-obscura",
+      "to": "photography",
+      "type": "derives-from",
+      "note": "Early photographic cameras placed light-sensitive plates inside a camera obscura to fix its projected image.",
+      "confidence": "inferred"
     }
   ]
 }

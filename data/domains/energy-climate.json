@@ -168,6 +168,11 @@
       "novelty": "Water power drove a machine with a back-and-forth stroke, giving furnaces a strong and tireless blast.",
       "sources": [
         {
+          "title": "Science and Technology Daily · Shuipai: water-powered bellows",
+          "url": "https://www.stdaily.com/web/English/2026-11/17/content_611619.html",
+          "kind": "institutional"
+        },
+        {
           "title": "Wikipedia · Du Shi",
           "url": "https://en.wikipedia.org/wiki/Du_Shi",
           "kind": "encyclopedia"
@@ -194,6 +199,11 @@
       "summary": "Vertical-axis windmills are recorded in Sistan, on the border of Iran and Afghanistan. Horizontal-axis post mills appeared in Europe in the 12th century.",
       "novelty": "Wind could turn millstones and pumps in places without a usable river.",
       "sources": [
+        {
+          "title": "U.S. Energy Information Administration · History of wind power",
+          "url": "https://www.eia.gov/energyexplained/wind/history-of-wind-power.php",
+          "kind": "institutional"
+        },
         {
           "title": "Wikipedia · Panemone windmill",
           "url": "https://en.wikipedia.org/wiki/Panemone_windmill",
@@ -226,6 +236,16 @@
       "summary": "Drillers in Sichuan, China, dropped a heavy bit on a cable to bore narrow wells for brine. The wells also yielded natural gas for boiling it.",
       "novelty": "Fluids and gas deep underground could be reached through a narrow hole that no one had to dig.",
       "sources": [
+        {
+          "title": "AAPG Explorer · Big Drilling in Ancient China",
+          "url": "https://www.aapg.org/news-and-media/explorer/big-drilling-in-ancient-china/",
+          "kind": "institutional"
+        },
+        {
+          "title": "An investigation on the craft of Tianche, salt well structures of Sichuan",
+          "url": "https://doi.org/10.1186/s40494-024-01290-6",
+          "kind": "paper"
+        },
         {
           "title": "Wikipedia · Salt well",
           "url": "https://en.wikipedia.org/wiki/Salt_well",
@@ -330,6 +350,40 @@
         {
           "title": "Science Museum Group · Voltaic pile",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co7214/voltaic-pile-given-to-faraday-1813-1827-replica",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "stirling-engine",
+      "name": "Stirling engine",
+      "domain": "energy-climate",
+      "subdomain": "mechanical-power",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1816,
+      "date_label": "1816",
+      "era": "industrial",
+      "summary": "Robert Stirling, a Scottish minister, patented an engine that heats and cools a sealed gas and saves heat between strokes in a regenerator.",
+      "novelty": "Any source of heat could drive an engine without a high-pressure boiler.",
+      "rediscovery": "Steam and petrol engines took its markets. Bearings that never touch revived it for spacecraft power: three NASA test units have each run for over 17 years without maintenance.",
+      "sources": [
+        {
+          "title": "University of Edinburgh · Robert Stirling",
+          "url": "https://alumni.ed.ac.uk/services/notable-alumni/alumni-in-history/robert-stirling",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · Free-piston Stirling convertor history, 2007",
+          "url": "https://ntrs.nasa.gov/citations/20070022840",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA Glenn · Dynamic Thermal Energy Conversion",
+          "url": "https://www.nasa.gov/glenn/research/dynamic-thermal-energy-conversion/",
           "kind": "institutional"
         }
       ]
@@ -948,6 +1002,100 @@
       ]
     },
     {
+      "id": "heat-pipe",
+      "name": "Heat pipe",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1963,
+      "year_range": [
+        1963,
+        1964
+      ],
+      "date_label": "1963",
+      "era": "atomic-digital",
+      "summary": "A sealed tube whose liquid boils at the hot end and returns through a wick from the cold end. George Grover’s group at Los Alamos developed it for a space reactor programme.",
+      "novelty": "Large amounts of heat could move along a thin tube with no pump and almost no drop in temperature.",
+      "rediscovery": "R. S. Gaugler of General Motors patented the idea in 1942, but it was not developed. Los Alamos invented it again in 1963, when spacecraft needed cooling without pumps.",
+      "sources": [
+        {
+          "title": "Los Alamos National Laboratory · Father of the heat pipe passes away",
+          "url": "https://www.lanl.gov/media/publications/national-security-science/0719-father-of-the-heat-pipe-passes-away",
+          "kind": "institutional"
+        },
+        {
+          "title": "Gaugler · Heat transfer device, U.S. patent 2,350,348",
+          "url": "https://patents.google.com/patent/US2350348A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Wikipedia · Heat pipe",
+          "url": "https://en.wikipedia.org/wiki/Heat_pipe",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "molten-salt-reactor",
+      "name": "Molten-salt reactor",
+      "domain": "energy-climate",
+      "subdomain": "nuclear",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1965,
+      "date_label": "1965",
+      "era": "atomic-digital",
+      "summary": "Oak Ridge’s test reactor, started in June 1965, ran on uranium dissolved in hot liquid salt until December 1969. It produced heat, not electricity.",
+      "novelty": "Reactor fuel could be a liquid at low pressure, to be adjusted or cleaned without a shutdown to swap fuel rods.",
+      "rediscovery": "The United States chose sodium-cooled breeder reactors and closed this programme in 1973. China took up the design, and its TMSR-LF1 test reactor went critical in October 2023.",
+      "sources": [
+        {
+          "title": "Oak Ridge National Laboratory · MSRE’s 50th",
+          "url": "https://www.ornl.gov/news/msres-50th",
+          "kind": "institutional"
+        },
+        {
+          "title": "AVEVA · China’s TMSR-LF1",
+          "url": "https://www.aveva.com/en/our-industrial-life/type/article/chinas-tmsr-lf1-fuses-two-nuclear-breakthroughs-in-one-reactor/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "geothermal-binary-cycle",
+      "name": "Geothermal binary cycle",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967",
+      "era": "atomic-digital",
+      "summary": "At Paratunka in Kamchatka, warm groundwater boiled Freon, which drove a turbine. The plant made about 670 kW. An earlier trial on Ischia, Italy, is poorly documented.",
+      "novelty": "Water too cool to make useful steam could still generate electricity.",
+      "sources": [
+        {
+          "title": "DiPippo · Geothermal power plants of the Soviet Union",
+          "url": "https://www.osti.gov/biblio/6273490",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wikipedia · Binary cycle",
+          "url": "https://en.wikipedia.org/wiki/Binary_cycle",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
       "id": "tokamak",
       "name": "Tokamak",
       "domain": "energy-climate",
@@ -1072,6 +1220,69 @@
       ]
     },
     {
+      "id": "concentrating-solar-thermal",
+      "name": "Round-the-clock solar thermal power",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2011,
+      "date_label": "2011",
+      "era": "contemporary",
+      "summary": "The 19.9 MW Gemasolar plant near Seville focused sunlight on a tower and stored the heat in molten salt. In June 2011 it supplied power for 24 hours without a break.",
+      "novelty": "A solar plant could keep its turbine running through the night on heat stored by day.",
+      "rediscovery": "Frank Shuman’s curved mirrors ran an irrigation pump at Maadi, Egypt, in 1913. War and cheap oil ended the work. Oil shocks revived it, and salt storage later added night-time power.",
+      "sources": [
+        {
+          "title": "POWER · Spanish Power Tower Supplies 24 Hours of Electricity",
+          "url": "https://www.powermag.com/spanish-power-tower-supplies-24-hours-of-electricity/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wikipedia · Frank Shuman",
+          "url": "https://en.wikipedia.org/wiki/Frank_Shuman",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "solid-state-transformer",
+      "name": "Solid-state transformer in service",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2012,
+      "date_label": "2012",
+      "era": "contemporary",
+      "summary": "ABB replaced the heavy transformer of a Swiss shunting locomotive with fast semiconductor switches and small medium-frequency transformers. It began work at Geneva in February 2012.",
+      "novelty": "Changing voltage no longer needed a large iron core, and the same unit could control the flow of power.",
+      "rediscovery": "William McMurray of General Electric applied for a patent on an electronic transformer in 1968. It became practical once semiconductor switches could handle thousands of volts.",
+      "sources": [
+        {
+          "title": "ABB Review · Traction transformation",
+          "url": "https://library.e.abb.com/public/fc192d38056fa3b3c12579f20055483b/11-17%201m211_EN_72dpi.pdf",
+          "kind": "primary"
+        },
+        {
+          "title": "McMurray · U.S. patent 3,517,300",
+          "url": "https://patents.google.com/patent/US3517300A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Modular silicon carbide solid-state transformer",
+          "url": "https://www.osti.gov/pages/biblio/1971329-modular-sic-high-frequency-solid-state-transformer-medium-voltage-applications-design-implementation-testing",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "direct-air-capture",
       "name": "Direct air capture",
       "domain": "energy-climate",
@@ -1152,6 +1363,35 @@
           "title": "Lawrence Livermore National Laboratory · Fusion ignition",
           "url": "https://www.llnl.gov/article/49306/lawrence-livermore-national-laboratory-achieves-fusion-ignition",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "redox-flow-battery",
+      "name": "Grid-scale flow battery",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2022,
+      "date_label": "2022",
+      "era": "contemporary",
+      "summary": "A 100 MW / 400 MWh vanadium flow battery in Dalian, China, was connected to the grid. It stores energy in tanks of liquid pumped past electrodes.",
+      "novelty": "Hours of storage could be added by enlarging the tanks, without adding more cells.",
+      "rediscovery": "NASA’s Lawrence Thaller patented an iron–chromium flow cell in 1976, when grids had little need for long storage. Wind and solar power created that need decades later.",
+      "sources": [
+        {
+          "title": "Chinese Academy of Sciences · Largest flow battery station connected to grid",
+          "url": "https://english.cas.cn/Special_Reports/rd/2022/202410/t20241031_693355.shtml",
+          "kind": "institutional"
+        },
+        {
+          "title": "Thaller · Rechargeable redox flow cell, U.S. patent 3,996,064",
+          "url": "https://ntrs.nasa.gov/citations/19770007638",
+          "kind": "primary"
         }
       ]
     },
@@ -1247,7 +1487,16 @@
           "url": "https://www.nlr.gov/pv/cell-efficiency",
           "kind": "institutional"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-24 months",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "commercial-race",
+        "rationale": "Proving durability at full module size sets the median; efficiency records are ahead of it. Accepted 25-year accelerated tests on a commercial panel would move it earlier."
+      }
     },
     {
       "id": "solid-state-ev-battery",
@@ -1284,6 +1533,68 @@
           "url": "https://doi.org/10.1038/s41560-020-0575-z",
           "kind": "paper"
         }
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-24 months",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Yield and cycling at low pressure set the median, then a factory must reach 10 GWh a year. Independent data for 1,000 cycles at ≤ 1 MPa would move it earlier. Vehicle demonstrations do not."
+      }
+    },
+    {
+      "id": "commercial-enhanced-geothermal",
+      "name": "Large-scale enhanced geothermal field",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2033,
+      "year_range": [
+        2029,
+        2048
+      ],
+      "date_label": "c. 2033 (2029–2048)",
+      "era": "near-frontier",
+      "summary": "One engineered hot-rock field that delivers as much power as a large conventional plant and holds its output. A first 33 MW block in Utah began commercial operation in 2026.",
+      "novelty": "Steady geothermal power could be built like a factory line, far from natural hot springs.",
+      "bottlenecks": [
+        "Rock around each well cools over time, and few fields have run long enough to show how fast",
+        "Many wells must be drilled at steady cost and quality",
+        "Water losses and small earthquakes must stay within permit limits",
+        "New power lines can take longer to build than the plant"
+      ],
+      "targets": [
+        "≥ 500 MWe net from one enhanced geothermal field, averaged over ≥ 12 months",
+        "≤ 3% a year decline in output per production well, measured over ≥ 2 years"
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "18-24 months; 2-year decline test",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rediscovery": "Los Alamos researchers patented heat extraction from dry fractured rock in the 1970s. Horizontal drilling and staged fracturing from the shale industry later made the flow rates useful.",
+        "scifi_lineage": {
+          "work": "Method of extracting heat from dry geothermal reservoirs",
+          "author": "R. M. Potter, E. S. Robinson and M. C. Smith",
+          "year": 1974,
+          "note": "Patent, not fiction: fracture hot dry rock and circulate water through it."
+        },
+        "rationale": "Drilling pace and proof of slow decline set the median. The developer aims for 400 MW by 2028; blocks finished on time with steady output would move it earlier, and early cooling would move it later."
+      },
+      "sources": [
+        {
+          "title": "TechCrunch · Fervo Energy’s federal loan and Cape Station, December 2026",
+          "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+          "kind": "institutional"
+        }
       ]
     },
     {
@@ -1296,12 +1607,12 @@
       "tier": 1,
       "status": "active-rd",
       "trl": 7,
-      "year": 2033,
+      "year": 2036,
       "year_range": [
-        2029,
-        2045
+        2030,
+        2055
       ],
-      "date_label": "c. 2033 (2029–2045)",
+      "date_label": "c. 2036 (2030–2055)",
       "era": "near-frontier",
       "summary": "Large batteries that store energy by rusting iron and reversing the reaction. They are designed to discharge for about 100 hours at low cost.",
       "novelty": "A grid could ride through several windless, dark days without burning gas.",
@@ -1331,7 +1642,16 @@
           "url": "https://en.wikipedia.org/wiki/Form_Energy",
           "kind": "encyclopedia"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "12-24 months; 1,000-cycle test",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Cycle proof sets the median: 1,000 full 100-hour discharges take over 11 years. A validated shorter test or shallower cycles would move it earlier; large orders alone do not."
+      }
     },
     {
       "id": "superhot-rock-geothermal",
@@ -1374,7 +1694,22 @@
           "url": "https://www.pnnl.gov/publications/newberry-shr-demonstration-project-bipartisan-infrastructure-law-enhanced-geothermal",
           "kind": "institutional"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3-7 years",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "Los Alamos hot dry rock geothermal project",
+          "author": "D. W. Brown and R. A. Pettitt",
+          "year": 1977,
+          "note": "Engineering vision, not fiction: heat drawn from deep rock with no natural water."
+        },
+        "rationale": "Well survival at ≥ 400 °C sets the median, and each deep well teaches slowly. A producing well at that heat for a year would move it earlier. Progress in ordinary hot rock does not."
+      }
     },
     {
       "id": "low-cost-electrolytic-hydrogen",
@@ -1416,7 +1751,22 @@
           "url": "https://doi.org/10.1126/science.aba6118",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2-5 years",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "The Mysterious Island",
+          "author": "Jules Verne",
+          "year": 1874,
+          "note": "An engineer predicts that water, split into hydrogen and oxygen, will one day replace coal as fuel."
+        },
+        "rationale": "The price of electricity sets the median, since it is most of the cost. Audited costs from a plant of ≥ 100 MW would move it in either direction."
+      }
     },
     {
       "id": "factory-built-reactor",
@@ -1459,7 +1809,16 @@
           "url": "https://www.energy.gov/ne/advanced-small-modular-reactors-smrs",
           "kind": "institutional"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-12 years",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Licensing and building ten units of one design set the median. A firm order for a fleet, with the third unit cheaper and faster than the first, would move it earlier."
+      }
     },
     {
       "id": "fusion-grid-power",
@@ -1506,7 +1865,22 @@
           "url": "https://www.energy.gov/science/fes/fusion-energy-sciences",
           "kind": "institutional"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-15 years",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "The Internal Constitution of the Stars",
+          "author": "Arthur S. Eddington",
+          "year": 1926,
+          "note": "Speculation in a science book: we sometimes dream that man will learn to release the energy that powers stars."
+        },
+        "rationale": "Tritium recovery sets the median: no plant has bred its own fuel. Net energy gain in SPARC, expected in 2027, would move P10; a working breeding blanket would move P50."
+      }
     },
     {
       "id": "superconducting-transmission",
@@ -1541,6 +1915,124 @@
         {
           "title": "Stemmle et al. · AmpaCity superconducting cable in a city centre",
           "url": "https://doi.org/10.1109/asemd.2013.6780785",
+          "kind": "paper"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-15 years",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Few buyers need a 100 km link, so siting and funding set the median rather than physics. Tape at a fraction of today’s price, or a contract for a link of tens of km, would move it earlier."
+      }
+    },
+    {
+      "id": "ocean-thermal-energy-conversion",
+      "name": "Utility-scale ocean thermal plant",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2055,
+      "year_range": [
+        2037,
+        2100
+      ],
+      "date_label": "c. 2055 (2037–2100)",
+      "era": "deep-frontier",
+      "summary": "A tropical plant that makes power from the difference between warm surface water and cold deep water. A detailed study modelled a 100 MW plant, but only small ones have run.",
+      "novelty": "Tropical islands could draw steady power, day and night, from heat stored in the sea.",
+      "bottlenecks": [
+        "A difference of about 20 °C limits efficiency to a few percent",
+        "Pumps use a large share of the gross power",
+        "Deep cold-water pipes several metres wide must survive storms",
+        "High first cost, with few buyers near suitable water"
+      ],
+      "targets": [
+        "≥ 50 MWe net from one closed-cycle plant, averaged over ≥ 1,000 hours, counting all pumps",
+        "≥ 80% availability over ≥ 12 months"
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-10 years; 12-month operation",
+        "capital": "underfunded",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "scifi_lineage": {
+          "work": "Twenty Thousand Leagues Under the Sea",
+          "author": "Jules Verne",
+          "year": 1870,
+          "note": "Captain Nemo says wires sunk to different depths could draw electricity from the difference in temperature."
+        },
+        "rationale": "Finance for a first large plant sets the median, not physics. A 10 MW plant with a deep pipe surviving several storm seasons would move it earlier. Funding is our estimate."
+      },
+      "sources": [
+        {
+          "title": "Ascari et al. · Ocean Thermal Extractable Energy Visualization",
+          "url": "https://www.osti.gov/biblio/1055457",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "direct-ocean-carbon-capture",
+      "name": "Electrochemical ocean carbon removal",
+      "domain": "energy-climate",
+      "subdomain": "carbon-management",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2062,
+      "year_range": [
+        2040,
+        2130
+      ],
+      "date_label": "c. 2062 (2040–2130)",
+      "era": "deep-frontier",
+      "summary": "Plants that use electricity to draw dissolved carbon out of seawater and bury it. The treated water then absorbs more CO₂ from the air. Laboratory cells and small trials exist.",
+      "novelty": "The ocean surface could do the work of collecting CO₂ from the air, with no giant fans.",
+      "bottlenecks": [
+        "Vast volumes of seawater must be pumped and filtered",
+        "Uptake from the air is slow and hard to measure",
+        "Effects on marine life are little studied",
+        "Electrodes and membranes foul in seawater"
+      ],
+      "targets": [
+        "≥ 10 Mt of CO₂ removed from the air in 12 months, net of process emissions",
+        "≥ 95% of it in geological storage expected to last ≥ 1,000 years, independently verified"
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2-6 years",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "CO2 extraction from seawater using bipolar membrane electrodialysis",
+          "author": "Matthew D. Eisaman and colleagues",
+          "year": 2012,
+          "note": "Research paper, not fiction: an electrochemical cell that draws CO₂ from seawater."
+        },
+        "rationale": "Proving how much CO₂ the sea takes back sets the median, along with energy cost. An agreed method of measurement and a plant of ≥ 100,000 t a year would move it earlier."
+      },
+      "sources": [
+        {
+          "title": "MIT News · How to pull carbon dioxide out of seawater",
+          "url": "https://news.mit.edu/2023/carbon-dioxide-out-seawater-ocean-decorbonization-0216",
+          "kind": "institutional"
+        },
+        {
+          "title": "Eisaman et al. · CO2 extraction from seawater",
+          "url": "https://www.sri.com/publication/co2-extraction-from-seawater-using-bipolar-membrane-electrodialysis/",
           "kind": "paper"
         }
       ]
@@ -1585,6 +2077,78 @@
           "title": "McQueen et al. · A review of direct air capture",
           "url": "https://doi.org/10.1088/2516-1083/abf1ce",
           "kind": "paper"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3-10 years per site",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "Carbon Dioxide Extraction from Air: Is It an Option?",
+          "author": "Klaus Lackner, Hans-Joachim Ziock and Patrick Grimes",
+          "year": 1999,
+          "note": "Engineering proposal, not fiction: collect CO₂ from open air, away from its source."
+        },
+        "rationale": "Paying for a billion tonnes a year sets the median: it needs policy and thousands of sites. Audited removal at ≤ $200 per tonne and ≥ 1 Mt a year from one plant would move it earlier."
+      }
+    },
+    {
+      "id": "space-based-solar-power",
+      "name": "Space-based solar power",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2085,
+      "year_range": [
+        2050,
+        2200
+      ],
+      "date_label": "c. 2085 (2050–2200)",
+      "era": "deep-frontier",
+      "summary": "Solar panels in orbit that beam power to a receiver on the ground, day and night. Small beaming tests have been planned or flown, but no useful power has reached a grid.",
+      "novelty": "Sunlight could supply a grid without clouds, seasons or night.",
+      "bottlenecks": [
+        "Launch and assembly of thousands of tonnes cost far more than panels on the ground",
+        "Much of the power is lost in converting it to a beam and back",
+        "A safe beam needs international agreement on spectrum and orbits",
+        "Ground solar with batteries keeps getting cheaper"
+      ],
+      "targets": [
+        "≥ 100 MW of electricity delivered to a grid from orbit, averaged over ≥ 1,000 hours",
+        "≥ 10% of the sunlight energy striking the array delivered to the grid"
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-15 years",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "Reason",
+          "author": "Isaac Asimov",
+          "year": 1941,
+          "note": "A short story set on a space station that collects solar energy and beams it to planets."
+        },
+        "rationale": "Cost sets the median: NASA found it dearer than power made on the ground. Launch at a small fraction of today’s price and a megawatt-scale beam from orbit would move it earlier."
+      },
+      "sources": [
+        {
+          "title": "NASA · Space-Based Solar Power report",
+          "url": "https://www.nasa.gov/organizations/otps/space-based-solar-power-report/",
+          "kind": "institutional"
+        },
+        {
+          "title": "IEEE Spectrum · A Great Idea Whose Time May Never Come",
+          "url": "https://spectrum.ieee.org/space-based-solar-power-2668422542",
+          "kind": "institutional"
         }
       ]
     }
@@ -2555,6 +3119,223 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "steam-engine",
+      "to": "stirling-engine",
+      "type": "derives-from",
+      "note": "It kept the piston engine but replaced steam with heated air, partly to avoid boiler explosions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "heat-pipe",
+      "type": "requires",
+      "note": "It relies on the large heat absorbed and released as a fluid boils and condenses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-reactor",
+      "to": "heat-pipe",
+      "type": "enables",
+      "note": "Work on reactors for space created the need to move intense heat without pumps.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-reactor",
+      "to": "molten-salt-reactor",
+      "type": "requires",
+      "note": "It sustains and controls the same chain reaction, in liquid fuel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geothermal-power",
+      "to": "geothermal-binary-cycle",
+      "type": "derives-from",
+      "note": "It extended power from natural steam to ordinary hot water.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-turbine",
+      "to": "geothermal-binary-cycle",
+      "type": "requires",
+      "note": "A vapour turbine turns the heat into motion, as in a steam plant.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "geothermal-binary-cycle",
+      "type": "enables",
+      "note": "Its low-boiling working fluid came from refrigeration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-turbine",
+      "to": "concentrating-solar-thermal",
+      "type": "requires",
+      "note": "Stored solar heat raises steam for a turbine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-grid",
+      "to": "concentrating-solar-thermal",
+      "type": "requires",
+      "note": "The plant sells its power to a grid.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "power-transformer",
+      "to": "solid-state-transformer",
+      "type": "derives-from",
+      "note": "It keeps transformer isolation but raises the frequency, which shrinks the core.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transistor",
+      "to": "solid-state-transformer",
+      "type": "requires",
+      "note": "Its power switches are a high-voltage type of transistor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-railway",
+      "to": "solid-state-transformer",
+      "type": "enables",
+      "note": "Trains carry their transformer with them, so saving weight matters most there.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fuel-cell",
+      "to": "redox-flow-battery",
+      "type": "derives-from",
+      "note": "Like a fuel cell, it feeds reactants past fixed electrodes on either side of a membrane.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-grid",
+      "to": "redox-flow-battery",
+      "type": "requires",
+      "note": "The station stores and returns power for a city grid.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "enhanced-geothermal",
+      "to": "commercial-enhanced-geothermal",
+      "type": "requires",
+      "note": "The field multiplies the horizontal, fractured well pairs first proven in Nevada.",
+      "confidence": "projected"
+    },
+    {
+      "from": "geothermal-binary-cycle",
+      "to": "commercial-enhanced-geothermal",
+      "type": "enables",
+      "note": "At 100–250 °C, a separate low-boiling fluid is the preferred way to run the turbines.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "Dichter · Water-Based Geothermal Binary Cycles, 2025",
+          "url": "https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2025/Dichter.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "electric-grid",
+      "to": "ocean-thermal-energy-conversion",
+      "type": "requires",
+      "note": "The target is net power delivered to a grid.",
+      "confidence": "projected"
+    },
+    {
+      "from": "geothermal-binary-cycle",
+      "to": "ocean-thermal-energy-conversion",
+      "type": "requires",
+      "note": "A closed-cycle plant also needs a low-boiling fluid turbine, at an even smaller temperature difference.",
+      "confidence": "projected"
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "direct-ocean-carbon-capture",
+      "type": "requires",
+      "note": "The chosen route splits water to make the acid and base that release the carbon.",
+      "confidence": "projected"
+    },
+    {
+      "from": "carbon-capture-storage",
+      "to": "direct-ocean-carbon-capture",
+      "type": "requires",
+      "note": "Extracted CO₂ must be buried and monitored.",
+      "confidence": "projected"
+    },
+    {
+      "from": "low-energy-desalination",
+      "to": "direct-ocean-carbon-capture",
+      "type": "enables",
+      "note": "Sharing intakes and pumps with desalination would cut the cost of moving seawater.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orbital-assembly",
+      "to": "space-based-solar-power",
+      "type": "requires",
+      "note": "An array hundreds of metres across must be put together in orbit by machines.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electric-grid",
+      "to": "space-based-solar-power",
+      "type": "requires",
+      "note": "The target is power delivered to a grid.",
+      "confidence": "projected"
+    },
+    {
+      "from": "silicon-solar-cell",
+      "to": "space-based-solar-power",
+      "type": "enables",
+      "note": "Silicon cells are one candidate for turning sunlight into current in orbit.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fully-reusable-heavy-launch",
+      "to": "space-based-solar-power",
+      "type": "enables",
+      "note": "Thousands of tonnes in orbit are affordable only with cheap launch.",
+      "confidence": "projected"
+    },
+    {
+      "from": "heat-pipe",
+      "to": "space-based-solar-power",
+      "type": "enables",
+      "note": "Heat pipes can carry waste heat to radiators without pumps.",
+      "confidence": "projected"
+    },
+    {
+      "from": "stirling-engine",
+      "to": "superconducting-transmission",
+      "type": "enables",
+      "note": "Run in reverse, the cycle makes coolers that keep liquid nitrogen cold along a cable.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "Stirling Cryogenics · Superconducting cable cooling",
+          "url": "https://stirlingcryogenics.com/products/cooling-of-superconducting-ac-power-cables/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "molten-salt-reactor",
+      "to": "factory-built-reactor",
+      "type": "enables",
+      "note": "Low-pressure salt is one route to small reactors with thinner, factory-made vessels.",
+      "confidence": "projected"
+    },
+    {
+      "from": "heat-pipe",
+      "to": "factory-built-reactor",
+      "type": "enables",
+      "note": "Heat pipes can cool the smallest reactors without pumps.",
+      "confidence": "projected"
     }
   ]
 }

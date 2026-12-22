@@ -42,6 +42,30 @@
       ]
     },
     {
+      "id": "zhang-heng-seismoscope",
+      "name": "Zhang Heng’s seismoscope",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 132,
+      "date_label": "132 CE",
+      "era": "classical",
+      "summary": "Zhang Heng of Han China described a vessel in which a shock moved a pendulum and dropped a ball on the side facing the earthquake. It is the earliest known seismoscope.",
+      "novelty": "A distant earthquake could be noticed, and its direction recorded, by an instrument.",
+      "rediscovery": "The original is lost, and only written descriptions survive. Modern models, such as one in London’s Science Museum, are reconstructions of how it may have worked.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Model of the Zhang Heng seismoscope",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co54055/model-of-the-zhang-heng-seismoscope",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "optics-theory",
       "name": "Theory of vision and light",
       "domain": "physics-instrumentation",
@@ -65,6 +89,33 @@
           "title": "Al-Khalili · In retrospect: Book of Optics",
           "url": "https://doi.org/10.1038/518164a",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "camera-obscura",
+      "name": "Camera obscura in optics",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1021,
+      "year_range": [
+        1011,
+        1021
+      ],
+      "date_label": "c. 1011–1021",
+      "era": "medieval",
+      "summary": "Ibn al-Haytham used a dark chamber with a small opening to study how light forms an image. The effect was noticed earlier, but he made it a tool of experiment.",
+      "novelty": "A scene could be projected onto a surface and studied, long before it could be recorded.",
+      "sources": [
+        {
+          "title": "MacTutor, University of St Andrews · Ibn al-Haytham",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/",
+          "kind": "institutional"
         }
       ]
     },
@@ -97,6 +148,34 @@
           "title": "Wikipedia · Compass",
           "url": "https://en.wikipedia.org/wiki/Compass",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "su-song-escapement",
+      "name": "Su Song’s water-driven escapement",
+      "domain": "physics-instrumentation",
+      "subdomain": "timekeeping",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1088,
+      "year_range": [
+        1088,
+        1094
+      ],
+      "date_label": "1088",
+      "era": "medieval",
+      "summary": "Su Song’s astronomical clock tower in Song China used a waterwheel as an escapement, releasing its motion in equal steps. European clocks with mechanical escapements came about two centuries later.",
+      "novelty": "A large machine could turn at a steady, controlled rate to keep time and follow the sky.",
+      "rediscovery": "The clock left no known successors. Scholars brought Su Song’s own account back to notice in the 1960s, and the Science Museum in London built a scale model in 1965.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Su Song’s water-balance escapement",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co894",
+          "kind": "institutional"
         }
       ]
     },
@@ -1262,7 +1341,16 @@
           "url": "https://bipm.org/faq-redefinition-second",
           "kind": "institutional"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2-4 years",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "The calendar sets the median: a decision needs clock comparisons first, then a vote at a scheduled conference. Three institutes agreeing at the 10⁻¹⁸ level would firm up 2030."
+      }
     },
     {
       "id": "quantum-inertial-navigation",
@@ -1303,7 +1391,16 @@
           "url": "https://doi.org/10.1038/s41467-018-03040-2",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-18 months",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Holding ≤ 1 km for 30 days on a moving vehicle sets the median; vibration still upsets the sensors. A sealed-package trial at sea lasting weeks, with published drift, would move it earlier."
+      }
     },
     {
       "id": "quantum-gravity-survey",
@@ -1339,7 +1436,16 @@
           "url": "https://doi.org/10.1038/s41586-021-04315-3",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "3-12 months",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Survey speed sets the median: one instrument found a tunnel, but slowly. Blind tests that cover a hectare in a day would move it earlier. Funding for this narrow use is our estimate."
+      }
     },
     {
       "id": "tabletop-attosecond-metrology",
@@ -1381,7 +1487,16 @@
           "url": "https://doi.org/10.1126/science.1218497",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-18 months",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "X-ray brightness sets the median: too few photons reach the sample. A drive laser giving 10¹⁰ photons a second at 500 eV for days without service would move it earlier."
+      }
     },
     {
       "id": "nuclear-optical-clock",
@@ -1422,7 +1537,16 @@
           "url": "https://arxiv.org/abs/2606.08870",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-24 months",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Closing a gap of many orders of magnitude in accuracy sets the median. A strong continuous laser at 148 nm, or a trapped-ion clock with a full error budget, would move it earlier."
+      }
     },
     {
       "id": "compact-neutron-source",
@@ -1459,7 +1583,16 @@
           "url": "https://doi.org/10.1007/s43673-021-00022-3",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "12-24 months",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Target survival at 100 kW sets the median, then a full year of user operation. A target running for ≥ 1,000 hours at full power would move it earlier."
+      }
     },
     {
       "id": "space-gravitational-wave-observatory",
@@ -1505,7 +1638,22 @@
           "url": "https://sci.esa.int/web/lisa/-/61367-mission-summary",
           "kind": "institutional"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-15 years",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "LISA Mission Concept Study",
+          "author": "W. M. Folkner, P. L. Bender and R. T. Stebbins",
+          "year": 1998,
+          "note": "Engineering study, not fiction: spacecraft linked by lasers to detect gravitational waves."
+        },
+        "rationale": "The planned launch around 2037 sets the median, followed by transfer and 12 months of data. A slip or cancellation would move it later; almost nothing can move it earlier."
+      }
     },
     {
       "id": "plasma-accelerator-light-source",
@@ -1547,7 +1695,16 @@
           "url": "https://doi.org/10.1103/PhysRevLett.43.267",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-24 months",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Shot-to-shot stability sets the median: beams good enough for a laser are not yet steady at high rates. Lasing at ≥ 100 shots a second for a day would move it earlier."
+      }
     },
     {
       "id": "single-molecule-x-ray-imaging",
@@ -1588,7 +1745,16 @@
           "url": "https://doi.org/10.1063/1.4918726",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-24 months",
+        "capital": "niche",
+        "ai_acceleration": "high",
+        "development_signal": "stealth-or-early",
+        "rationale": "Photon count sets the median: one protein scatters too few. Better algorithms help, but need brighter pulses and cleaner samples. A 5 Å image of one protein would move it earlier."
+      }
     },
     {
       "id": "muon-collider",
@@ -1630,7 +1796,16 @@
           "url": "https://doi.org/10.1038/s41586-020-1958-9",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-15 years",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "Muon cooling sets the median, then a multibillion-dollar international project. A demonstrator that cools a beam in all six dimensions would move P10. No host has committed."
+      }
     }
   ],
   "edges": [
@@ -2403,6 +2578,34 @@
       "type": "enables",
       "note": "Very high-field magnets would shorten the rings and improve cooling.",
       "confidence": "projected"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "zhang-heng-seismoscope",
+      "type": "requires",
+      "note": "The instrument was a large cast-bronze vessel with moving parts inside.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "camera-obscura",
+      "type": "derives-from",
+      "note": "The dark chamber put his account of light travelling in straight lines to the test.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-clock",
+      "to": "su-song-escapement",
+      "type": "derives-from",
+      "note": "A steady flow of water set the rate, as in earlier water clocks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "su-song-escapement",
+      "type": "requires",
+      "note": "The waterwheel both drove the clock and acted as its escapement.",
+      "confidence": "inferred"
     }
   ]
 }

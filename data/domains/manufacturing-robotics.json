@@ -297,6 +297,34 @@
       ]
     },
     {
+      "id": "al-jazari-crankshaft",
+      "name": "Al-Jazari’s crank mechanism",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1206,
+      "date_label": "1206",
+      "era": "medieval",
+      "summary": "Al-Jazari’s illustrated book of machines, completed in 1206 in southeastern Anatolia, describes a crank mechanism for water lifting.",
+      "novelty": "A turning shaft can drive a repeating back-and-forth stroke.",
+      "sources": [
+        {
+          "title": "Ohio University · History of Mechanisms",
+          "url": "https://people.ohio.edu/williams/html/PDF/HistoryOfMechanisms.pdf#page=20",
+          "kind": "institutional"
+        },
+        {
+          "title": "Qatar National Library · Al-Jazari, his book and the crankshaft",
+          "url": "https://exhibits.qnl.qa/en/3556-2/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "flying-shuttle",
       "name": "Flying shuttle",
       "domain": "manufacturing-robotics",
@@ -877,11 +905,17 @@
       "era": "atomic-digital",
       "summary": "Scott Crump filed a patent for building objects by depositing material from a moving dispenser.",
       "novelty": "A machine could build a solid shape by laying down narrow tracks of softened material.",
+      "rediscovery": "Crump’s filament process first reached buyers in costly industrial machines. Open RepRap designs and the 2009 patent expiry helped bring extrusion printers to hobbyists.",
       "sources": [
         {
           "title": "Apparatus and method for creating three-dimensional objects",
           "url": "https://patents.google.com/patent/US5121329",
           "kind": "primary"
+        },
+        {
+          "title": "MIT Center for Bits and Atoms · Material extrusion and open-source printing",
+          "url": "https://fab.cba.mit.edu/classes/865.24/topics/additive/pages/matext.html",
+          "kind": "institutional"
         }
       ]
     },
@@ -1080,6 +1114,34 @@
       ]
     },
     {
+      "id": "ceramic-turbine-shrouds",
+      "name": "Volume production of ceramic turbine shrouds",
+      "domain": "manufacturing-robotics",
+      "subdomain": "production-systems",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2021,
+      "date_label": "2021",
+      "era": "contemporary",
+      "summary": "In 2021 GE Aviation reported shipping its 100,000th ceramic matrix composite turbine shroud for LEAP aircraft engines.",
+      "novelty": "A production line could deliver heat-resistant, fibre-reinforced ceramic components in large numbers for commercial aviation.",
+      "sources": [
+        {
+          "title": "GE Aviation · Manufacturing milestones for LEAP engine parts",
+          "url": "https://www.geaerospace.com/news/press-releases/other-news-information/ge-aviation-reaches-new-milestones-advanced-manufacturing",
+          "kind": "primary"
+        },
+        {
+          "title": "GE Aviation · 2021 year in review",
+          "url": "https://www.geaerospace.com/news/articles/product/year-review-first-flights-50-years-service",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "autonomous-suturing",
       "name": "Autonomous laparoscopic suturing",
       "domain": "manufacturing-robotics",
@@ -1158,12 +1220,12 @@
       "tier": 1,
       "status": "active-rd",
       "trl": 6,
-      "year": 2031,
+      "year": 2030,
       "year_range": [
         2028,
         2041
       ],
-      "date_label": "c. 2031 (2028–2041)",
+      "date_label": "c. 2030 (2028–2041)",
       "era": "near-frontier",
       "summary": "A factory would ship logic chips with dense wiring printed by wide-aperture extreme ultraviolet scanners at sustained yield.",
       "novelty": "A fine wiring layer could go through production with one exposure per field at commercial scale.",
@@ -1176,6 +1238,15 @@
         "≥ 10,000 logic wafers of 300 mm diameter per month for 6 consecutive months with ≥ 1 single-exposure metal layer at ≤ 16 nm pitch",
         "≥ 80% functional die yield on that run for dies ≥ 100 mm²"
       ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "4–18 months; 6 months of production",
+        "capital": "megacap",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Intel’s million wafers include research and tool tests. Defects on large logic dies set the pace. A month at 10,000 wafers with 80% yield at the specified pitch would bring the six-month run closer."
+      },
       "sources": [
         {
           "title": "Imec achieves new milestones in single patterning High NA EUV | imec",
@@ -1185,6 +1256,11 @@
         {
           "title": "TSMC 2019 Annual Report Website",
           "url": "https://investor.tsmc.com/static/annualReports/2019/english/index.html",
+          "kind": "primary"
+        },
+        {
+          "title": "Intel Foundry and ASML · High-NA EUV production and testing, September 2026",
+          "url": "https://investor.asml.com/news-releases/news-release-details/intel-foundry-and-asml-collaborate-accelerate-industry-readiness-high-na-euv",
           "kind": "primary"
         }
       ]
@@ -1217,6 +1293,15 @@
         "≥ 99% of 1,000 consecutive metal parts across ≥ 3 printers pass independent tomography at ≤ 0.01% pore volume",
         "≥ 95% of 100 deliberately seeded layer defects corrected during the build without operator input"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "3–12 months; 1,000-part run",
+        "capital": "niche",
+        "ai_acceleration": "high",
+        "development_signal": "active-pilots",
+        "rationale": "A controller can learn on one printer and fail on another. Blind tomography showing that repairs hold across three machines would cut the expected number of revisions."
+      },
       "sources": [
         {
           "title": "Better Control Over 3D Printing | NIST",
@@ -1226,6 +1311,72 @@
         {
           "title": "GE Aviation reaches new milestones in advanced manufacturing for more fuel-efficient jet engines | GE Aerospace News",
           "url": "https://www.geaerospace.com/news/press-releases/other-news-information/ge-aviation-reaches-new-milestones-advanced-manufacturing",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "general-purpose-robot",
+      "name": "General-purpose robot",
+      "domain": "manufacturing-robotics",
+      "subdomain": "robotics",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2034,
+      "year_range": [
+        2029,
+        2052
+      ],
+      "date_label": "c. 2034 (2029–2052)",
+      "era": "near-frontier",
+      "summary": "One robot learns from varied demonstrations and works through unfamiliar physical jobs without task-specific programming.",
+      "novelty": "A change in assignment could be expressed in ordinary instructions instead of a new control program.",
+      "bottlenecks": [
+        "Recovery after a failed grasp",
+        "Transfer to unseen tools",
+        "Joint wear during continuous work"
+      ],
+      "targets": [
+        "≥ 95% success on 1,000 independently assigned physical tasks withheld from training, without operator help",
+        "≥ 1,000 operating hours between failures on average over ≥ 10,000 fleet hours"
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "3–18 months; 10,000 fleet hours",
+        "capital": "well-funded",
+        "ai_acceleration": "high",
+        "development_signal": "commercial-race",
+        "rationale": "Figure reports 56% success on three chores in unfamiliar homes. The median allows for both broader skills and mechanical wear. Independent results on hundreds of withheld jobs with fleet failure logs would move it earlier.",
+        "scifi_lineage": {
+          "work": "I, Robot",
+          "author": "Isaac Asimov",
+          "year": 1950,
+          "note": "The stories follow robots through varied assignments in homes, mines and space stations."
+        }
+      },
+      "sources": [
+        {
+          "title": "RT-2: New model translates vision and language into action — Google DeepMind",
+          "url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/",
+          "kind": "primary"
+        },
+        {
+          "title": "AI & Robotics | Timeline of Computer History | Computer History Museum",
+          "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Encyclopedia.com · I, Robot",
+          "url": "https://www.encyclopedia.com/arts/educational-magazines/i-robot",
+          "kind": "encyclopedia"
+        },
+        {
+          "title": "Figure · Helix 2.5 trials in 30 unfamiliar homes",
+          "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
           "kind": "primary"
         }
       ]
@@ -1258,6 +1409,15 @@
         "≥ 95% of batteries removed intact from 10,000 mixed devices across ≥ 100 unseen models",
         "≥ 100 devices per hour over an 8-hour shift with 0 manual sorting steps"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "3–12 months; 8-hour shift",
+        "capital": "niche",
+        "ai_acceleration": "high",
+        "development_signal": "active-pilots",
+        "rationale": "A line dedicated to one phone family avoids most unfamiliar fasteners. Unsorted returns processed for a full shift with both high throughput and intact batteries would bring the median forward."
+      },
       "sources": [
         {
           "title": "Apple adds Earth Day donations to trade-in and recycling program - Apple",
@@ -1268,47 +1428,6 @@
           "title": "RT-2: New model translates vision and language into action — Google DeepMind",
           "url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/",
           "kind": "primary"
-        }
-      ]
-    },
-    {
-      "id": "general-purpose-robot",
-      "name": "General-purpose robot",
-      "domain": "manufacturing-robotics",
-      "subdomain": "robotics",
-      "kind": "system",
-      "layer": "L5",
-      "tier": 1,
-      "status": "active-rd",
-      "trl": 5,
-      "year": 2036,
-      "year_range": [
-        2030,
-        2052
-      ],
-      "date_label": "c. 2036 (2030–2052)",
-      "era": "near-frontier",
-      "summary": "One robot learns from varied demonstrations and works through unfamiliar physical jobs without task-specific programming.",
-      "novelty": "A change in assignment could be expressed in ordinary instructions instead of a new control program.",
-      "bottlenecks": [
-        "Recovery after a failed grasp",
-        "Transfer to unseen tools",
-        "Joint wear during continuous work"
-      ],
-      "targets": [
-        "≥ 95% success on 1,000 independently assigned physical tasks withheld from training, without operator help",
-        "≥ 1,000 operating hours between failures on average over ≥ 10,000 fleet hours"
-      ],
-      "sources": [
-        {
-          "title": "RT-2: New model translates vision and language into action — Google DeepMind",
-          "url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/",
-          "kind": "primary"
-        },
-        {
-          "title": "AI & Robotics | Timeline of Computer History | Computer History Museum",
-          "url": "https://www.computerhistory.org/timeline/ai-robotics/",
-          "kind": "institutional"
         }
       ]
     },
@@ -1340,6 +1459,15 @@
         "≥ 95% of 500 consecutive gallbladder dissections across ≥ 3 hospitals completed without manual instrument intervention",
         "30-day serious complication rate ≤ matched surgeon-led rate plus 1 percentage point"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 30-day follow-up",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Soft tissue varies between patients and hospitals. A consecutive clinical series reporting every takeover and complication across several centres would move the estimate more than another selected case."
+      },
       "sources": [
         {
           "title": "Robot performs first realistic surgery without human help | Hub",
@@ -1381,6 +1509,21 @@
         "Assemble a truss ≥ 100 m long from ≥ 20 separately handled modules in orbit with 0 human motion commands",
         "≤ 10 mm joint displacement under the design load after ≥ 100 thermal cycles"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–7 years; 100 thermal cycles",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Heavy launch determines when long trusses become practical to test. An autonomous assembly flight with independent joint measurements after thermal cycling would shorten the qualification estimate.",
+        "scifi_lineage": {
+          "work": "Space Settlements: A Design Study",
+          "author": "NASA and ASEE study team",
+          "year": 1977,
+          "note": "The study explored construction of large structures in orbit for permanent settlements."
+        }
+      },
       "sources": [
         {
           "title": "Test Results for Autonomous Assembly of Modular Space Structures",
@@ -1391,6 +1534,11 @@
           "title": "The history of Canadarm2 | Canadian Space Agency",
           "url": "https://www.asc-csa.gc.ca/eng/iss/canadarm2/history-of-canadarm2.asp",
           "kind": "institutional"
+        },
+        {
+          "title": "NASA · Space Settlements, A Design Study",
+          "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19770014162.pdf",
+          "kind": "primary"
         }
       ]
     },
@@ -1421,6 +1569,21 @@
       "targets": [
         "≥ 1 metric tonne of product manufactured in orbit, returned and sold to customers on Earth in 12 consecutive months, excluding packaging"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–7 years; 12 months of sales",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Repeat launches and paying customers for returned goods set the pace. Contracts fulfilled over several return flights with published saleable mass would support an earlier tonne per year.",
+        "scifi_lineage": {
+          "work": "The Colonization of Space",
+          "author": "Gerard K. O’Neill",
+          "year": 1974,
+          "note": "O’Neill imagined orbital industry processing raw materials delivered from the Moon."
+        }
+      },
       "sources": [
         {
           "title": "Optical Fiber Production - NASA",
@@ -1431,6 +1594,11 @@
           "title": "W-1 • Varda Space Industries",
           "url": "https://www.varda.com/mission/w-1",
           "kind": "primary"
+        },
+        {
+          "title": "O’Neill · The Colonization of Space",
+          "url": "https://nss.org/the-colonization-of-space-gerard-k-o-neill-physics-today-1974/",
+          "kind": "paper"
         }
       ]
     },
@@ -1462,6 +1630,21 @@
         "≥ 100 unrelated products made from digital designs and passing independent acceptance tests within 30 consecutive days",
         "0 people on site and 0 remote manual machine operations during those 30 days"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6–24 months; 30 days unattended",
+        "capital": "niche",
+        "ai_acceleration": "high",
+        "development_signal": "stealth-or-early",
+        "rationale": "The robot must recover from tool wear, jams and changes of product without a technician. A week of independently accepted mixed output with no manual resets would narrow the gap. Dedicated spending is unclear.",
+        "scifi_lineage": {
+          "work": "Autofac",
+          "author": "Philip K. Dick",
+          "year": 1955,
+          "note": "Automated factories keep producing and distributing goods even when people want them to stop."
+        }
+      },
       "sources": [
         {
           "title": "Intelligent Flexible Manufacturing Cell",
@@ -1472,6 +1655,11 @@
           "title": "RT-2: New model translates vision and language into action — Google DeepMind",
           "url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/",
           "kind": "primary"
+        },
+        {
+          "title": "Philip K. Dick archive · Autofac",
+          "url": "https://www.philipdick.com/mirror/websites/pkdweb/short_stories/Autofac.htm",
+          "kind": "institutional"
         }
       ]
     },
@@ -1502,6 +1690,21 @@
       "targets": [
         "≥ 1 mg of a designed 3D structure with ≤ 1 misplaced atom per million lattice sites, verified by independent sampling"
       ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "simulation-to-bench",
+        "cycle_time": "1–6 weeks per experimental batch",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "Single-site control leaves no proven way to build and inspect a milligram. Independent defect counts that stay low as three-dimensional samples grow would justify an earlier median. Direct funding is unclear.",
+        "scifi_lineage": {
+          "work": "Engines of Creation",
+          "author": "K. Eric Drexler",
+          "year": 1986,
+          "note": "Drexler imagined molecular machines placing atoms in designed structures."
+        }
+      },
       "sources": [
         {
           "title": "Atom-scale Devices: Engineering, Metrology and Manufacturability | NIST",
@@ -1512,6 +1715,123 @@
           "title": "Positioning single atoms with a scanning tunnelling microscope",
           "url": "https://research.ibm.com/publications/positioning-single-atoms-with-a-scanning-tunnelling-microscope",
           "kind": "paper"
+        },
+        {
+          "title": "Drexler · Engines of Creation, chapter 1",
+          "url": "https://web.mit.edu/cortiz/www/3.052/3.052CourseReader/3_EnginesofCreation.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "programmable-matter-claytronics",
+      "name": "Programmable matter from robotic modules",
+      "domain": "manufacturing-robotics",
+      "subdomain": "robotics",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2100,
+      "year_range": [
+        2060,
+        2250
+      ],
+      "date_label": "c. 2100 (2060–2250)",
+      "era": "deep-frontier",
+      "summary": "Thousands of small robotic units rearrange themselves into solid objects. The date marks repeatable changes among three specified shapes.",
+      "novelty": "A single set of modules can become several different three-dimensional objects without external assembly.",
+      "bottlenecks": [
+        "Power and attachment at millimetre scale",
+        "Coordinating motion through a crowded volume",
+        "Recovery from individual failures"
+      ],
+      "targets": [
+        "≥ 10,000 modules with individual integrated digital controllers, each ≤ 5 mm across, form ≥ 3 prescribed stable 3D shapes without manual repositioning.",
+        "Each ordered transition succeeds within 1 hour in ≥ 90 of 100 independent trials."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6–24 months; 100 trials per transition",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "Small modules have moved individually. Power and attachment within a dense three-dimensional group set the pace. A thousand units repeatedly changing shape would justify fewer hardware revisions. Dedicated funding is unclear.",
+        "scifi_lineage": {
+          "work": "Claytronics: An Instance of Programmable Matter",
+          "author": "Seth Copen Goldstein and Todd C. Mowry",
+          "year": 2004,
+          "note": "The authors imagined physical objects made of small robots that rearrange themselves on command."
+        }
+      },
+      "sources": [
+        {
+          "title": "Goldstein and Mowry · Claytronics",
+          "url": "https://www.cs.cmu.edu/~claytronics/papers/goldstein-waci04.html",
+          "kind": "paper"
+        },
+        {
+          "title": "Carnegie Mellon · Millimeter Scale Catoms",
+          "url": "https://www.cs.cmu.edu/~claytronics/hardware/milliscale.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "self-replicating-lunar-foundry",
+      "name": "Self-expanding lunar foundry",
+      "domain": "manufacturing-robotics",
+      "subdomain": "production-systems",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2150,
+      "year_range": [
+        2080,
+        2300
+      ],
+      "date_label": "c. 2150 (2080–2300)",
+      "era": "deep-frontier",
+      "summary": "An automated lunar factory builds a working copy from mostly local material. The date marks independent acceptance of the second factory and its output.",
+      "novelty": "A lunar settlement can duplicate production equipment while importing a small share of its mass.",
+      "bottlenecks": [
+        "Local supply of precision parts and raw materials",
+        "Machine maintenance without operators",
+        "Independent quality control at both sites"
+      ],
+      "targets": [
+        "At a permanent lunar base, 1 parent builds 1 independently operational duplicate with ≥ 95% lunar dry mass and ≤ 5% imported dry mass.",
+        "Both factories pass the 100-product autonomous factory test over 30 days. The copy makes ≥ 1 qualified spare for each major machine class."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "10–15 years; 30-day acceptance test",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "A factory can import precision parts, but a 5% mass allowance leaves most machinery to local production. A lunar shop replacing half its own mass would bring the median forward. Demand for a second plant is uncertain.",
+        "scifi_lineage": {
+          "work": "A Self-Replicating, Growing Lunar Factory",
+          "author": "Robert A. Freitas Jr. and William B. Zachary",
+          "year": 1981,
+          "note": "The authors explored machinery that could expand industry on the Moon by building more of itself."
+        }
+      },
+      "sources": [
+        {
+          "title": "Freitas and Zachary · A Self-Replicating, Growing Lunar Factory",
+          "url": "https://www.rfreitas.com/Astro/GrowingLunarFactory1981.htm",
+          "kind": "paper"
+        },
+        {
+          "title": "NASA · Advanced automation for space missions",
+          "url": "https://ntrs.nasa.gov/citations/19820045716",
+          "kind": "primary"
         }
       ]
     }
@@ -2466,6 +2786,62 @@
       "type": "enables",
       "note": "Self-limiting growth could cover completed layers without disturbing them.",
       "confidence": "projected"
+    },
+    {
+      "from": "autonomous-general-factory",
+      "to": "self-replicating-lunar-foundry",
+      "type": "bottlenecks",
+      "note": "The parent and copy both have to pass the complete unattended mixed-product manufacturing test.",
+      "confidence": "projected"
+    },
+    {
+      "from": "permanent-lunar-base",
+      "to": "self-replicating-lunar-foundry",
+      "type": "requires",
+      "note": "The factory pair operates at a continuously occupied lunar settlement that supplies the imported fraction.",
+      "confidence": "projected"
+    },
+    {
+      "from": "lunar-oxygen-production",
+      "to": "self-replicating-lunar-foundry",
+      "type": "enables",
+      "note": "Handling local soil at industrial scale provides experience operating dusty machinery on the Moon.",
+      "confidence": "projected"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "programmable-matter-claytronics",
+      "type": "requires",
+      "note": "Each millimetre-scale module contains an integrated controller that interprets its own commands.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mobile-robot",
+      "to": "programmable-matter-claytronics",
+      "type": "enables",
+      "note": "Local motion planning helps individual modules navigate around neighbours as the shape changes.",
+      "confidence": "projected"
+    },
+    {
+      "from": "water-wheel",
+      "to": "al-jazari-crankshaft",
+      "type": "enables",
+      "note": "A turning waterwheel provides a continuous drive for the lifting mechanism.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ceramic-gas-turbine",
+      "to": "ceramic-turbine-shrouds",
+      "type": "enables",
+      "note": "Earlier engine tests established that ceramic parts could withstand turbine heat. The later shrouds use a different composite material.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "jet-airliner",
+      "to": "ceramic-turbine-shrouds",
+      "type": "enables",
+      "note": "Large commercial engine orders justify a dedicated line for repeatable shroud production.",
+      "confidence": "inferred"
     }
   ]
 }

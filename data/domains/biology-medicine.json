@@ -921,10 +921,21 @@
       "era": "contemporary",
       "summary": "Regulators authorized vaccines against COVID-19 based on messenger RNA in 2020.",
       "novelty": "A temporary genetic message could teach the immune system to recognize a threat.",
+      "rediscovery": "Early work on RNA medicines stalled over inflammation. Karikó and Weissman showed in 2005 that changing the RNA could temper that response, reviving interest in vaccines.",
       "sources": [
         {
           "title": "Nobel Prize in Medicine 2023 · Vaccine discoveries",
           "url": "https://www.nobelprize.org/uploads/2023/10/Speakersmanuscript_Medicine_2023_NobelPrizeLessons_2.pdf#page=3",
+          "kind": "institutional"
+        },
+        {
+          "title": "Penn Medicine · Vaccine Q&A with Drew Weissman",
+          "url": "https://www.pennmedicine.org/conditions/coronavirus-covid-19/vaccine/qa-with-drew-weissman",
+          "kind": "primary"
+        },
+        {
+          "title": "Penn Medicine · Karikó and Weissman’s mRNA research",
+          "url": "https://www.pennmedicine.org/news/katalin-kariko-and-drew-weissman-win-2023-nobel-prize-in-medicine?redirect=1&source=fsu",
           "kind": "institutional"
         }
       ]
@@ -1081,6 +1092,15 @@
       "targets": [
         "≥ 50 users each sustain ≥ 60 words/minute with ≤ 10% word error on monthly unseen prompts over 12 months at home without technician assistance"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–4 years; 12 months at home",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "A decoder can work during a visit and still drift between visits. Six months of independent home use by dozens of speakers at the target error rate would bring the median forward."
+      },
       "sources": [
         {
           "title": "Stanford · Speech decoding study",
@@ -1121,6 +1141,15 @@
       "targets": [
         "Regulators approve in-body CRISPR therapies targeting ≥ 3 distinct organs other than the liver"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–8 years per indication",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Each approval needs evidence in a different organ. A second successful non-liver trial with durable clinical benefit would make the third approval easier to time."
+      },
       "sources": [
         {
           "title": "National Eye Institute · Clinical retinal editing trial",
@@ -1130,46 +1159,6 @@
         {
           "title": "US Food and Drug Administration · Clinical editing precedent",
           "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "id": "chronic-high-bandwidth-bci",
-      "name": "Long-lived high-channel brain interface",
-      "domain": "biology-medicine",
-      "subdomain": "neurotechnology",
-      "kind": "system",
-      "layer": "L3",
-      "tier": 1,
-      "status": "active-rd",
-      "trl": 5,
-      "year": 2039,
-      "year_range": [
-        2032,
-        2056
-      ],
-      "date_label": "c. 2039 (2032–2056)",
-      "era": "near-frontier",
-      "summary": "An implanted brain–computer interface would maintain thousands of usable recording channels for years.",
-      "novelty": "People with paralysis could rely on a stable communication interface between clinic visits.",
-      "bottlenecks": [
-        "Long-term signal loss at electrodes",
-        "Heat and power limits",
-        "Five-year clinical retention"
-      ],
-      "targets": [
-        "≥ 10,000 channels per participant record usable neural signals at every monthly check for ≥ 5 years in ≥ 100 people"
-      ],
-      "sources": [
-        {
-          "title": "Kennedy and Bakay · Direct neural communication",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/9665587/",
-          "kind": "paper"
-        },
-        {
-          "title": "National Institutes of Health · Restoring communication",
-          "url": "https://newsinhealth.nih.gov/2026/10/restoring-communication",
           "kind": "institutional"
         }
       ]
@@ -1201,6 +1190,15 @@
       "targets": [
         "≥ 100 patients complete ≥ 90 days of prescribed dialysis while mobile with a ≤ 5 kg device and 0 scheduled in-centre sessions"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 90 days mobile",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "A short wearable trial leaves months of fluid control and device reliability untested. A lighter unit completing a month of unsupervised use across several centres would move the median earlier."
+      },
       "sources": [
         {
           "title": "Clinical trial of a wearable artificial kidney",
@@ -1236,6 +1234,16 @@
       "targets": [
         "≥ 80 of 100 consecutive recipients of reprogrammed-cell grafts maintain glycated haemoglobin < 7% for 3 years with 0 external insulin doses or immunosuppressive drugs"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–7 years; 3-year follow-up",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rediscovery": "Donor islet transplants restored insulin independence but scarce pancreases limited access. Stem-cell-derived islets offer a renewable supply. Immune rejection remains a hurdle.",
+        "rationale": "An effective graft still has to survive immune attack. A year free of both insulin and immune suppression in consecutive recipients would justify starting the clock on a larger cohort."
+      },
       "sources": [
         {
           "title": "Clinical study of stem-cell-derived islets",
@@ -1245,6 +1253,11 @@
         {
           "title": "Patient-derived islets for type 1 diabetes",
           "url": "https://pubmed.ncbi.nlm.nih.gov/pubmed/39326417/",
+          "kind": "paper"
+        },
+        {
+          "title": "Developments in stem cell-derived islet replacement therapy for treating type 1 diabetes",
+          "url": "https://www.med.upenn.edu/cstr/assets/user-content/Fall%202024/PIIS1934590923001200.pdf#page=2",
           "kind": "paper"
         }
       ]
@@ -1276,11 +1289,31 @@
       "targets": [
         "Across ≥ 100 human cell types, mean squared error on held-out drug responses is ≤ the error between independent replicates in each type"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "simulation-to-bench",
+        "cycle_time": "1–6 weeks per measured panel",
+        "capital": "well-funded",
+        "ai_acceleration": "high",
+        "development_signal": "active-pilots",
+        "rationale": "Training can run ahead of the measurements needed to judge it. Matching replicate error on unseen drugs in 20 cell types in an independent lab would make the jump to 100 more credible.",
+        "scifi_lineage": {
+          "work": "E-CELL: software environment for whole-cell simulation",
+          "author": "Masaru Tomita et al.",
+          "year": 1999,
+          "note": "E-CELL brought several cellular processes into a single computer model."
+        }
+      },
       "sources": [
         {
           "title": "Arc Institute · Virtual Cell Challenge results",
           "url": "https://arcinstitute.org/news/virtual-cell-challenge-2025-wrap-up",
           "kind": "institutional"
+        },
+        {
+          "title": "Tomita et al. · E-CELL",
+          "url": "https://www.jcvi.org/publications/e-cell-software-environment-whole-cell-simulation",
+          "kind": "paper"
         }
       ]
     },
@@ -1311,6 +1344,15 @@
       "targets": [
         "Vaccine efficacy against clinical malaria ≥ 80% in each of 5 consecutive years after the initial series at ≥ 3 sites with 0 boosters"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–5 years; 5 years of follow-up",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Protection can wane even after an excellent first season. Three sites retaining 80% efficacy through year three without boosters would bring the median forward. Years four and five must still elapse."
+      },
       "sources": [
         {
           "title": "World Health Organization · Malaria vaccines",
@@ -1325,6 +1367,71 @@
       ]
     },
     {
+      "id": "chronic-high-bandwidth-bci",
+      "name": "Long-lived high-channel brain interface",
+      "domain": "biology-medicine",
+      "subdomain": "neurotechnology",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2043,
+      "year_range": [
+        2035,
+        2062
+      ],
+      "date_label": "c. 2043 (2035–2062)",
+      "era": "near-frontier",
+      "summary": "An implanted brain–computer interface would maintain thousands of usable recording channels for years.",
+      "novelty": "People with paralysis could rely on a stable communication interface between clinic visits.",
+      "bottlenecks": [
+        "Long-term signal loss at electrodes",
+        "Heat and power limits",
+        "Five-year clinical retention"
+      ],
+      "targets": [
+        "≥ 10,000 channels per participant record usable neural signals at every monthly check for ≥ 5 years in ≥ 100 people"
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–4 years; 5-year follow-up",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "A 2035 result needs 100 people recording on 10,000 channels each by 2030. The median allows for redesign after signal loss. Monthly channel retention from the first qualifying implants would narrow the range.",
+        "scifi_lineage": {
+          "work": "Neuromancer",
+          "author": "William Gibson",
+          "year": 1984,
+          "note": "Gibson’s characters experience simulated worlds through direct neural connections."
+        }
+      },
+      "sources": [
+        {
+          "title": "Kennedy and Bakay · Direct neural communication",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9665587/",
+          "kind": "paper"
+        },
+        {
+          "title": "National Institutes of Health · Restoring communication",
+          "url": "https://newsinhealth.nih.gov/2026/10/restoring-communication",
+          "kind": "institutional"
+        },
+        {
+          "title": "EBSCO · Neuromancer by William Gibson",
+          "url": "https://www.ebsco.com/research-starters/literature-and-writing/neuromancer-william-gibson/",
+          "kind": "encyclopedia"
+        },
+        {
+          "title": "Neuralink · Clinical programme updates",
+          "url": "https://neuralink.com/updates/company/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "multicancer-mortality-screen",
       "name": "Multi-cancer blood screening with survival benefit",
       "domain": "biology-medicine",
@@ -1334,12 +1441,12 @@
       "tier": 1,
       "status": "active-rd",
       "trl": 5,
-      "year": 2042,
+      "year": 2044,
       "year_range": [
         2034,
-        2063
+        2066
       ],
-      "date_label": "c. 2042 (2034–2063)",
+      "date_label": "c. 2044 (2034–2066)",
       "era": "near-frontier",
       "summary": "A population trial would show fewer cancer deaths after adding a single blood screen for several cancers.",
       "novelty": "Health systems could judge benefit directly despite the apparent survival gains that earlier diagnosis alone creates.",
@@ -1351,11 +1458,76 @@
       "targets": [
         "A randomized trial of ≥ 100,000 asymptomatic adults screened for ≥ 5 cancers shows ≥ 10% lower cancer mortality at 10 years with a 95% interval excluding zero benefit"
       ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3 years to enrol; 10-year follow-up",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "NHS-Galleri missed its primary endpoint for late-stage cancer. Follow-up of that cohort keeps 2034 possible. The median allows a fresh trial and a decade to count deaths. Fewer deaths in the original cohort would bring it forward."
+      },
       "sources": [
         {
           "title": "National Cancer Institute · Vanguard Study",
           "url": "https://www.prevention.cancer.gov/research-areas/networks-consortia-programs/csrn/vanguard-study",
           "kind": "institutional"
+        },
+        {
+          "title": "The ASCO Post · NHS-Galleri randomized screening trial results",
+          "url": "https://ascopost.com/articles/2026/06-june/annual-galleri-screening-reduced-stage-iv-cancer-diagnoses-but-missed-primary-endpoint-in-first-randomized-mced-trial/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "reversible-organ-cryopreservation",
+      "name": "Cryogenic banking of transplant kidneys",
+      "domain": "biology-medicine",
+      "subdomain": "surgery",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2050,
+      "year_range": [
+        2033,
+        2090
+      ],
+      "date_label": "c. 2050 (2033–2090)",
+      "era": "near-frontier",
+      "summary": "Donor kidneys return to function after months in cryogenic storage. The date marks one year of follow-up in human transplant recipients.",
+      "novelty": "Transplant teams could match patients to organs held in a bank for months.",
+      "bottlenecks": [
+        "Recovery of function at human organ size",
+        "Long-term graft health",
+        "Clinical approval and follow-up"
+      ],
+      "targets": [
+        "≥ 20 recipients receive human kidneys banked by vitrification for ≥ 90 days and recovered by nanowarming.",
+        "At 12 months ≥ 80% are dialysis-free with estimated filtration ≥ 30 mL/min/1.73 m²."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–7 years; 90 days banked, 1 year after",
+        "capital": "underfunded",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "Rat grafts survived long storage. The median allows for organ size, clinical review and a year of follow-up. Sustained function after comparable storage in a large animal would advance it. Trial funding is uncertain.",
+        "scifi_lineage": {
+          "work": "Vitrification and nanowarming enable long-term organ cryopreservation and life-sustaining kidney transplantation in a rat model",
+          "author": "Zonghu Han, Joseph Sushil Rao et al.",
+          "year": 2023,
+          "note": "Rat kidneys recovered function after long storage, suggesting that transplant organs might be banked."
+        }
+      },
+      "sources": [
+        {
+          "title": "Han et al. · Long-term organ cryopreservation and kidney transplantation in rats",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10256770/",
+          "kind": "paper"
         }
       ]
     },
@@ -1386,6 +1558,21 @@
       "targets": [
         "≥ 10 recipients sustain graft function without dialysis for ≥ 5 years while taking 0 immunosuppressive drugs"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5–10 years; 5-year follow-up",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "Kidney organoids leave a large gap to sustained filtration in a recipient. Year-long function in a large animal without immune suppression would shorten the expected wait for human trials.",
+        "scifi_lineage": {
+          "work": "Generation of histocompatible tissues using nuclear transplantation",
+          "author": "Robert P. Lanza et al.",
+          "year": 2002,
+          "note": "The team studied genetically matched renal tissue in cattle. The engineered units had only some kidney functions."
+        }
+      },
       "sources": [
         {
           "title": "Takasato et al. · Human kidney organoids",
@@ -1400,6 +1587,112 @@
         {
           "title": "Imaging after kidney transplantation",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8764918/",
+          "kind": "paper"
+        },
+        {
+          "title": "Advanced Cell Technology · Lanza and colleagues on matched renal tissue",
+          "url": "https://www.advancedcell.com/pr_2002-06-02.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "real-time-neural-speech-prosthesis",
+      "name": "Non-invasive neural speech prosthesis",
+      "domain": "biology-medicine",
+      "subdomain": "neurotechnology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 3,
+      "year": 2055,
+      "year_range": [
+        2035,
+        2110
+      ],
+      "date_label": "c. 2055 (2035–2110)",
+      "era": "deep-frontier",
+      "summary": "A wearable decoder turns attempted speech into audible words from scalp recordings. The date marks independent clinical validation over six months.",
+      "novelty": "People unable to speak could converse through a neural interface without implanted electrodes.",
+      "bottlenecks": [
+        "Limited signal through the skull",
+        "Unfamiliar language and variation across speakers",
+        "Long-term comfort and reliability"
+      ],
+      "targets": [
+        "≥ 50 people with severe speech impairment each use a deep learning scalp EEG decoder for ≥ 6 months with 0 implanted electrodes and no acoustic speech input.",
+        "Each achieves ≥ 100 words/minute with ≤ 10% word error on unseen conversational prompts and median time from attempted speech to sound ≤ 500 ms."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 6 months of use",
+        "capital": "niche",
+        "ai_acceleration": "high",
+        "development_signal": "stealth-or-early",
+        "rationale": "Language models can fill gaps in predictable sentences. The uncertainty is how much new speech information reaches the scalp. Independent low-error decoding of unfamiliar utterances across speakers would move the median.",
+        "scifi_lineage": {
+          "work": "Towards Voice Reconstruction from EEG during Imagined Speech",
+          "author": "Young-Eun Lee, Seo-Hyun Lee, Sang-Ho Kim and Seong-Whan Lee",
+          "year": 2023,
+          "note": "The study explored turning non-invasive recordings associated with imagined speech into a voice."
+        }
+      },
+      "sources": [
+        {
+          "title": "Lee et al. · Towards Voice Reconstruction from EEG during Imagined Speech",
+          "url": "https://arxiv.org/abs/2301.07173",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "de-novo-synthetic-cell",
+      "name": "Bottom-up synthetic cell",
+      "domain": "biology-medicine",
+      "subdomain": "bioengineering",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 3,
+      "year": 2060,
+      "year_range": [
+        2038,
+        2115
+      ],
+      "date_label": "c. 2060 (2038–2115)",
+      "era": "deep-frontier",
+      "summary": "A contained, nonpathogenic cell lineage starts from nonliving components. The date marks independent confirmation of sustained reproduction and inheritance.",
+      "novelty": "A living lineage originates without an intact donor cell.",
+      "bottlenecks": [
+        "Sustaining cellular function across generations",
+        "Independent assessment of inheritance and containment"
+      ],
+      "targets": [
+        "≥ 2 independent laboratories verify a contained lineage originating with 0 intact donor cells and retaining an inherited synthetic DNA genome over ≥ 10 generations.",
+        "Independent assessments confirm metabolism and ≥ 90% viability among sampled daughter cells."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "simulation-to-bench",
+        "cycle_time": "1–3 weeks; 10 generations to observe",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "The uncertain step is whether all vital functions can persist together across generations. Independent confirmation of sustained inheritance in a contained model would move the median. Funding for this precise test is unclear.",
+        "scifi_lineage": {
+          "work": "Synthesizing life",
+          "author": "Jack W. Szostak, David P. Bartel and Pier Luigi Luisi",
+          "year": 2001,
+          "note": "The authors asked what separates a collection of chemicals from a minimal living cell."
+        }
+      },
+      "sources": [
+        {
+          "title": "Szostak, Bartel and Luisi · Synthesizing life",
+          "url": "https://ntrs.nasa.gov/citations/20040112556",
           "kind": "paper"
         }
       ]
@@ -2272,6 +2565,55 @@
       "to": "bioengineered-kidney",
       "type": "enables",
       "note": "Clinicians can check blood flow in the graft without another operation.",
+      "confidence": "projected"
+    },
+    {
+      "from": "organ-transplant",
+      "to": "reversible-organ-cryopreservation",
+      "type": "requires",
+      "note": "A recovered kidney has to function as a transplant in a recipient.",
+      "confidence": "projected"
+    },
+    {
+      "from": "refrigeration",
+      "to": "reversible-organ-cryopreservation",
+      "type": "requires",
+      "note": "The organ bank has to maintain cryogenic storage for months.",
+      "confidence": "projected"
+    },
+    {
+      "from": "dna-synthesis",
+      "to": "de-novo-synthetic-cell",
+      "type": "requires",
+      "note": "The definition calls for a lineage with a synthetic DNA genome.",
+      "confidence": "projected"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "de-novo-synthetic-cell",
+      "type": "enables",
+      "note": "Sequence records can provide independent evidence of inheritance.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electroencephalography",
+      "to": "real-time-neural-speech-prosthesis",
+      "type": "requires",
+      "note": "The device obtains its input from electrical recordings at the scalp.",
+      "confidence": "projected"
+    },
+    {
+      "from": "deep-learning",
+      "to": "real-time-neural-speech-prosthesis",
+      "type": "requires",
+      "note": "The specified decoder uses a trained deep network to interpret attempted speech.",
+      "confidence": "projected"
+    },
+    {
+      "from": "speech-neuroprosthesis",
+      "to": "real-time-neural-speech-prosthesis",
+      "type": "enables",
+      "note": "Implanted speech trials provide comparison tasks and measures of intelligibility and delay.",
       "confidence": "projected"
     }
   ]

@@ -153,9 +153,46 @@
       "novelty": "Brick and stone, weak in tension, could span wide openings.",
       "sources": [
         {
+          "title": "Creighton University · Introduction to Ashkelon",
+          "url": "https://moses.creighton.edu/vr/Ashkelon/txt/intro.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "The Harvard Crimson · Dig Explores Israeli Coast, 1992",
+          "url": "https://www.thecrimson.com/article/1992/10/7/dig-explores-israeli-coast-pa-series/",
+          "kind": "institutional"
+        },
+        {
           "title": "Wikipedia · Arch",
           "url": "https://en.wikipedia.org/wiki/Arch",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "qanat",
+      "name": "Qanat",
+      "domain": "infrastructure-math",
+      "subdomain": "water-sanitation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -700,
+      "year_range": [
+        -1000,
+        -550
+      ],
+      "date_label": "c. 7th century BCE",
+      "era": "bronze-iron",
+      "summary": "A gently sloping tunnel, dug from a line of shafts, that brings groundwater to the surface by gravity. It arose in or near Iran. The date is debated, and some studies propose much earlier ones.",
+      "novelty": "Dry plains could draw on distant groundwater all year with no pump and little evaporation.",
+      "sources": [
+        {
+          "title": "De Feo et al. · Historical and Technical Notes on Aqueducts",
+          "url": "https://doi.org/10.3390/w5041996",
+          "kind": "paper"
         }
       ]
     },
@@ -207,6 +244,11 @@
       "summary": "Construction of the Appian Way began, part of a growing Roman road network.",
       "novelty": "Engineered, drained roads allowed reliable movement in most weather.",
       "sources": [
+        {
+          "title": "Livy · History of Rome, book 9, chapter 29",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.%209.29",
+          "kind": "primary"
+        },
         {
           "title": "Wikipedia · Appian Way",
           "url": "https://en.wikipedia.org/wiki/Appian_Way",
@@ -1068,7 +1110,8 @@
           "url": "https://doi.org/10.1007/s12046-009-0001-5",
           "kind": "paper"
         }
-      ]
+      ],
+      "rediscovery": "For decades few mathematicians used proof checkers, because writing formal proofs was so laborious. Language models that draft such proofs have brought the idea back since the 2020s."
     },
     {
       "id": "potable-water-reuse",
@@ -1209,12 +1252,12 @@
       "tier": 1,
       "status": "active-rd",
       "trl": 5,
-      "year": 2032,
+      "year": 2031,
       "year_range": [
         2028,
         2043
       ],
-      "date_label": "c. 2032 (2028–2043)",
+      "date_label": "c. 2031 (2028–2043)",
       "era": "near-frontier",
       "summary": "Automatic translation of published mathematics into proofs a computer can check. Hand-built libraries cover only a small part of current research.",
       "novelty": "Results could be trusted, searched and reused without rechecking them by hand.",
@@ -1238,7 +1281,22 @@
           "url": "https://doi.org/10.1145/3372885.3373824",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "digital-instant",
+        "cycle_time": "seconds-hours",
+        "capital": "niche",
+        "ai_acceleration": "transformative",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "The QED Manifesto",
+          "author": "The QED project",
+          "year": 1994,
+          "note": "A manifesto: one computer system holding all important mathematics, checked by machine."
+        },
+        "rationale": "Faithful translation of statements sets the median: 20 papers in 2026 is far from 100,000. A cheap, reliable test that a formal statement says what the author meant would move it earlier."
+      }
     },
     {
       "id": "ai-open-conjecture-proofs",
@@ -1250,12 +1308,12 @@
       "tier": 1,
       "status": "active-rd",
       "trl": 5,
-      "year": 2032,
+      "year": 2031,
       "year_range": [
         2028,
         2046
       ],
-      "date_label": "c. 2032 (2028–2046)",
+      "date_label": "c. 2031 (2028–2046)",
       "era": "near-frontier",
       "summary": "AI systems that settle well-known open problems largely on their own. In 2026 an agent resolved 9 of 353 open Erdős problems with formal proofs.",
       "novelty": "Long-standing questions could be settled as a matter of computation and choice.",
@@ -1280,7 +1338,16 @@
           "url": "https://doi.org/10.1038/s41586-025-09833-y",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "digital-instant",
+        "cycle_time": "seconds to check; days to search",
+        "capital": "niche",
+        "ai_acceleration": "transformative",
+        "development_signal": "active-pilots",
+        "rationale": "Famous problems set the median: success so far is on less-studied ones. One well-known conjecture settled with ≤ 1 hour of human help would move it earlier. Its two parents also limit it."
+      }
     },
     {
       "id": "structural-digital-twin",
@@ -1316,7 +1383,16 @@
           "url": "https://doi.org/10.1098/rsta.2006.1928",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2-5 years; 5 years of monitoring",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Five years of monitoring on 10,000 bridges sets the median. A national programme fitting sensors to every major bridge before 2028 would move it earlier."
+      }
     },
     {
       "id": "automated-urban-water-reuse",
@@ -1358,44 +1434,16 @@
           "url": "https://www.pub.gov.sg/Public/WaterLoop/OurWaterStory/NEWater",
           "kind": "institutional"
         }
-      ]
-    },
-    {
-      "id": "self-healing-concrete",
-      "name": "Self-healing concrete",
-      "domain": "infrastructure-math",
-      "subdomain": "construction",
-      "kind": "material",
-      "layer": "L1",
-      "tier": 2,
-      "status": "active-rd",
-      "trl": 6,
-      "year": 2036,
-      "year_range": [
-        2029,
-        2054
       ],
-      "date_label": "c. 2036 (2029–2054)",
-      "era": "near-frontier",
-      "summary": "Concrete that seals its own cracks with embedded bacteria or capsules. It has been used in trials, but not in routine structures.",
-      "novelty": "Tunnels, tanks and sea walls could last much longer without repair.",
-      "bottlenecks": [
-        "Bacteria and capsules must survive mixing and decades of waiting",
-        "Added cost comes at once, but savings come decades later",
-        "Building codes give no credit for healing"
-      ],
-      "targets": [
-        "Cracks of ≥ 0.5 mm sealed within ≤ 60 days, after ≥ 10 years in service",
-        "≤ 20% added cost over ordinary structural concrete",
-        "≥ 1 million m³ placed in 12 months"
-      ],
-      "sources": [
-        {
-          "title": "Jonkers et al. · Bacteria as self-healing agent in concrete",
-          "url": "https://doi.org/10.1016/j.ecoleng.2008.12.036",
-          "kind": "paper"
-        }
-      ]
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3-8 years; 12-month operation",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "City construction and approval set the median, since the treatment already works. A regulator accepting automatic control in a city of a million would move it earlier."
+      }
     },
     {
       "id": "low-energy-desalination",
@@ -1436,7 +1484,68 @@
           "url": "https://doi.org/10.1016/j.desal.2017.10.046",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2-6 years; 12-month average",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Losses outside the membrane set the median: pumps, intake and fouling. A large plant reporting ≤ 2.3 kWh per m³ for a year would move it earlier. Physics leaves little room beyond that."
+      }
+    },
+    {
+      "id": "self-healing-concrete",
+      "name": "Self-healing concrete",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2039,
+      "year_range": [
+        2030,
+        2058
+      ],
+      "date_label": "c. 2039 (2030–2058)",
+      "era": "near-frontier",
+      "summary": "Concrete that seals its own cracks with embedded bacteria or capsules. It has been used in trials, but not in routine structures.",
+      "novelty": "Tunnels, tanks and sea walls could last much longer without repair.",
+      "bottlenecks": [
+        "Bacteria and capsules must survive mixing and decades of waiting",
+        "Added cost comes at once, but savings come decades later",
+        "Building codes give no credit for healing"
+      ],
+      "targets": [
+        "Cracks of ≥ 0.5 mm sealed within ≤ 60 days, after ≥ 10 years in service",
+        "≤ 20% added cost over ordinary structural concrete",
+        "≥ 1 million m³ placed in 12 months"
+      ],
+      "sources": [
+        {
+          "title": "Jonkers et al. · Bacteria as self-healing agent in concrete",
+          "url": "https://doi.org/10.1016/j.ecoleng.2008.12.036",
+          "kind": "paper"
+        },
+        {
+          "title": "MIT News · Why was Roman concrete so durable?",
+          "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+          "kind": "institutional"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "3-12 months; 10 years in service",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rediscovery": "Roman builders hot-mixed quicklime into concrete, leaving lime clasts that seal cracks. A 2023 study explained how, and its test samples healed within two weeks.",
+        "rationale": "Ten years in service sets the median: concrete placed in 2027 qualifies no earlier than 2037. Documented older trial sites whose cracks still seal would move it earlier."
+      }
     },
     {
       "id": "brine-mineral-recovery",
@@ -1478,7 +1587,16 @@
           "url": "https://doi.org/10.1038/s41929-018-0218-y",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2-5 years; 12-month operation",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Markets set the median: large plants would flood the demand for some salts. A buyer committing to magnesium or alkali from a full-size plant would move it earlier."
+      }
     },
     {
       "id": "robotic-building-construction",
@@ -1524,7 +1642,16 @@
           "url": "https://tctmagazine.com/three-storey-apartment-building-marks-important-milestone-in-3d-printing-for-construction/",
           "kind": "institutional"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2-5 years",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Pipes, wiring and finishes set the median, and wait for a general robot. One occupied multi-storey block built with a tenth of the usual site labour would move it earlier."
+      }
     },
     {
       "id": "rapid-tunneling",
@@ -1565,7 +1692,22 @@
           "url": "https://www.robbinstbm.com/esme-world-records/",
           "kind": "institutional"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3-8 years",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "Der Tunnel",
+          "author": "Bernhard Kellermann",
+          "year": 1913,
+          "note": "A novel about building a tunnel under the Atlantic over 26 years."
+        },
+        "rationale": "Continuous lining and cutter wear set the median. A machine that bores while lining at twice today’s best monthly rate over several km would move it earlier."
+      }
     },
     {
       "id": "seismic-metamaterial-shield",
@@ -1605,6 +1747,73 @@
           "title": "Colombi et al. · Forests as a natural seismic metamaterial",
           "url": "https://doi.org/10.1038/srep19238",
           "kind": "paper"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-15 years",
+        "capital": "underfunded",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "The wait for a magnitude 6 earthquake under a finished shield sets the median. Building in very active regions, or a hectare-scale test with strong artificial shaking, would move it earlier."
+      }
+    },
+    {
+      "id": "urban-underground-freight-network",
+      "name": "Underground urban freight network",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "forecast",
+      "trl": 3,
+      "year": 2060,
+      "year_range": [
+        2037,
+        2120
+      ],
+      "date_label": "c. 2060 (2037–2120)",
+      "era": "deep-frontier",
+      "summary": "Automated carriers moving goods through dedicated tunnels between hubs in and around a city. A Swiss project was judged technically feasible, but its planning was halted in 2025.",
+      "novelty": "Most deliveries between depots could leave the streets, day and night.",
+      "bottlenecks": [
+        "Tunnels cost far more than using existing roads",
+        "Rights of way cross many owners and authorities",
+        "Carriers and hubs need standard loads that all shippers accept",
+        "A partial network carries too little freight to pay for itself"
+      ],
+      "targets": [
+        "≥ 20 km of bored freight-only tunnel joining ≥ 5 automated hubs",
+        "≥ 1 million tonnes of paid freight carried in 12 months with 0 onboard drivers"
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "10-15 years; 12-month operation",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "stalled",
+        "rediscovery": "Chicago ran about 60 miles of small freight railway under its streets from 1906 to 1959. Automatic carriers and robotic hubs now replace the crews and hand loading.",
+        "scifi_lineage": {
+          "work": "Looking Backward",
+          "author": "Edward Bellamy",
+          "year": 1888,
+          "note": "A novel in which goods reach city districts from central stores through large tubes."
+        },
+        "rationale": "Finance and permission set the median: the leading project stopped after a government decision, not a technical failure. A restart with public backing, or tunnels at half the cost, would move it earlier."
+      },
+      "sources": [
+        {
+          "title": "Cargo sous terrain · Project status",
+          "url": "https://www.cst.ch/fr/avancement/",
+          "kind": "primary"
+        },
+        {
+          "title": "Wikipedia · Chicago Tunnel Company",
+          "url": "https://en.wikipedia.org/wiki/Chicago_Tunnel_Company",
+          "kind": "encyclopedia"
         }
       ]
     }
@@ -2476,6 +2685,41 @@
       "to": "seismic-metamaterial-shield",
       "type": "requires",
       "note": "The tunable shield uses latching cells to reset resonator stiffness as soil conditions shift, keeping the protected frequency band in place without continuous power.",
+      "confidence": "projected"
+    },
+    {
+      "from": "irrigation",
+      "to": "qanat",
+      "type": "enables",
+      "note": "Farming with channelled water created the need for a steady supply in dry land.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "qanat",
+      "type": "enables",
+      "note": "Iron tools made long tunnels through hard ground practical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tunnel-boring-machine",
+      "to": "urban-underground-freight-network",
+      "type": "requires",
+      "note": "The target specifies bored tunnels, since cities cannot be dug open.",
+      "confidence": "projected"
+    },
+    {
+      "from": "warehouse-robot",
+      "to": "urban-underground-freight-network",
+      "type": "requires",
+      "note": "Hubs must load and sort pallets without people.",
+      "confidence": "projected"
+    },
+    {
+      "from": "rapid-tunneling",
+      "to": "urban-underground-freight-network",
+      "type": "enables",
+      "note": "Faster tunnelling would remove much of the cost.",
       "confidence": "projected"
     }
   ]

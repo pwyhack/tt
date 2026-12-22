@@ -30,6 +30,11 @@
       "novelty": "Positions on a board could hold and carry values during arithmetic.",
       "sources": [
         {
+          "title": "Computer History Museum · Salamis tablet",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/1/128",
+          "kind": "institutional"
+        },
+        {
           "title": "Wikipedia · Abacus",
           "url": "https://en.wikipedia.org/wiki/Abacus",
           "kind": "encyclopedia"
@@ -198,6 +203,34 @@
           "title": "IEEE · De Forest’s Audion patent application",
           "url": "https://reach.ieee.org/primary-sources/lee-de-forest-audion/",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "differential-analyzer",
+      "name": "Differential analyzer",
+      "domain": "computation-ai",
+      "subdomain": "mechanical-computing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1931,
+      "year_range": [
+        1928,
+        1931
+      ],
+      "date_label": "1931",
+      "era": "industrial",
+      "summary": "Vannevar Bush’s team at MIT built a room-sized machine of shafts, gears and spinning discs that solved differential equations by motion.",
+      "novelty": "Equations too hard to solve by hand, in power networks and ballistics, could be run on a machine.",
+      "rediscovery": "Every new problem meant resetting shafts by hand, so digital computers displaced it. Analog computing has returned in chips that do matrix arithmetic with currents or light.",
+      "sources": [
+        {
+          "title": "Computer History Museum · Bush’s Analog Solution",
+          "url": "https://www.computerhistory.org/revolution/story/143",
+          "kind": "institutional"
         }
       ]
     },
@@ -1188,12 +1221,12 @@
       "tier": 0,
       "status": "active-rd",
       "trl": 5,
-      "year": 2031,
+      "year": 2030,
       "year_range": [
         2028,
         2045
       ],
-      "date_label": "c. 2031 (2028–2045)",
+      "date_label": "c. 2030 (2028–2045)",
       "era": "near-frontier",
       "summary": "An AI system that picks a question, runs the study and reports a finding that others can reproduce. By 2026 one had passed review at a conference workshop.",
       "novelty": "Research could proceed in fields where there are too few people to do it.",
@@ -1217,7 +1250,22 @@
           "url": "https://doi.org/10.1038/s41586-023-06792-0",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "digital-instant",
+        "cycle_time": "minutes-hours; months to replicate",
+        "capital": "well-funded",
+        "ai_acceleration": "transformative",
+        "development_signal": "commercial-race",
+        "scifi_lineage": {
+          "work": "Functional genomic hypothesis generation and experimentation by a robot scientist",
+          "author": "Ross D. King and colleagues",
+          "year": 2004,
+          "note": "Research paper, not fiction: a robot that formed and tested its own hypotheses in yeast genetics."
+        },
+        "rationale": "Peer review and independent replication set the median, not the speed of the agent. Ten replicated findings in digital fields would settle it. Laboratory work would take longer."
+      }
     },
     {
       "id": "autonomous-chip-design",
@@ -1253,7 +1301,16 @@
           "url": "https://doi.org/10.1038/s41586-021-03544-w",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "3-9 months",
+        "capital": "well-funded",
+        "ai_acceleration": "high",
+        "development_signal": "active-pilots",
+        "rationale": "First silicon sets the median: design runs in hours, but fabrication takes months. A mostly automatic processor working on its first run would move it earlier."
+      }
     },
     {
       "id": "neuromorphic-inference",
@@ -1289,7 +1346,16 @@
           "url": "https://doi.org/10.1038/s41586-024-08253-8",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "4-12 months",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "A moving target sets the median: ordinary chips improve every year. A billion-parameter model within 100 mW on real silicon, measured by outsiders, would move it earlier."
+      }
     },
     {
       "id": "fault-tolerant-quantum-computer",
@@ -1330,7 +1396,22 @@
           "url": "https://arxiv.org/abs/2505.15917",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-24 months",
+        "capital": "megacap",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "Fault-tolerant quantum computation",
+          "author": "Peter W. Shor",
+          "year": 1996,
+          "note": "Theory paper, not fiction: showed how long quantum programs could survive imperfect parts."
+        },
+        "rationale": "Scaling corrected qubits sets the median. IBM’s roadmap promises this size by 2029, but a roadmap is not delivery. Its intermediate machines arriving on time, or late, would move the date."
+      }
     },
     {
       "id": "photonic-ai-accelerator",
@@ -1372,7 +1453,17 @@
           "url": "https://doi.org/10.1038/nphoton.2017.93",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-18 months",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rediscovery": "Joseph Goodman’s group multiplied matrices with light in 1978. Digital chips improved faster. Neural networks then made that operation dominant, and silicon photonics put the optics on a chip.",
+        "rationale": "Converting between light and electronic signals sets the median, since it uses much of the energy saved. Measured energy that counts lasers and conversion would move it either way."
+      }
     },
     {
       "id": "verified-operating-system",
@@ -1414,7 +1505,16 @@
           "url": "https://arxiv.org/abs/2602.08384",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "digital-instant",
+        "cycle_time": "seconds-hours; 24 months in use",
+        "capital": "niche",
+        "ai_acceleration": "high",
+        "development_signal": "active-pilots",
+        "rationale": "Proof effort sets the median, then 24 months of field exposure on a million devices. Models that write and repair proofs of driver code would move it earlier."
+      }
     },
     {
       "id": "monolithic-3d-computer",
@@ -1451,7 +1551,22 @@
           "url": "https://doi.org/10.1038/nature22994",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-24 months",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "There’s Plenty of Room at the Bottom",
+          "author": "Richard P. Feynman",
+          "year": 1959,
+          "note": "A visionary talk: evaporate layer on layer of wire and insulator until a block holds a whole computer."
+        },
+        "rationale": "Yield across stacked layers sets the median, along with heat. A foundry offering two active logic layers in volume would move it earlier. The parent on high-NA fabrication limits P10."
+      }
     },
     {
       "id": "quantum-chemistry-simulation",
@@ -1492,7 +1607,16 @@
           "url": "https://doi.org/10.1073/pnas.2203533119",
           "kind": "paper"
         }
-      ]
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-24 months",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "The error-corrected computer it needs sets the median, then laboratory confirmation of three predictions. Better algorithms that need fewer qubits would move it earlier."
+      }
     },
     {
       "id": "scalable-ai-oversight",
@@ -1531,6 +1655,66 @@
         {
           "title": "Marks et al. · Auditing language models for hidden objectives",
           "url": "https://arxiv.org/abs/2503.10965",
+          "kind": "paper"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "digital-instant",
+        "cycle_time": "minutes-days",
+        "capital": "niche",
+        "ai_acceleration": "high",
+        "development_signal": "active-pilots",
+        "rationale": "Missing ground truth sets the median: nobody can list every way a more capable system may fail. Outside teams finding ≥ 90% of hidden flaws in blind tests would move it earlier."
+      }
+    },
+    {
+      "id": "molecular-dna-biocomputer",
+      "name": "DNA computer for diagnosis",
+      "domain": "computation-ai",
+      "subdomain": "electronics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 3,
+      "year": 2052,
+      "year_range": [
+        2032,
+        2100
+      ],
+      "date_label": "c. 2052 (2032–2100)",
+      "era": "deep-frontier",
+      "summary": "A sealed test in which DNA strands read many molecular signals, combine them by logic and show a diagnosis, with no electronic processor. A 2004 circuit handled a few signals.",
+      "novelty": "A test tube could weigh many signs of disease at once and give one answer.",
+      "bottlenecks": [
+        "Strands react when they should not, which gives false signals",
+        "Reactions slow down at the low concentrations found in blood",
+        "Electronic readers with simple tests are cheap and accurate"
+      ],
+      "targets": [
+        "≥ 16 molecular inputs combined by logic into ≥ 4 diagnostic classes, with 0 electronic processing",
+        "≥ 95% correct on ≥ 1,000 blinded samples, each within ≤ 60 minutes"
+      ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "simulation-to-bench",
+        "cycle_time": "1-4 weeks; clinical samples 1-2 years",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "scifi_lineage": {
+          "work": "Blood Music",
+          "author": "Greg Bear",
+          "year": 1985,
+          "note": "A novel in which a scientist turns living cells into tiny computers."
+        },
+        "rationale": "Leaky reactions set the median, and cheap electronic tests weaken demand. A circuit with 16 inputs that works in real blood samples would move it earlier. Funding is our estimate."
+      },
+      "sources": [
+        {
+          "title": "Benenson et al. · An autonomous molecular computer",
+          "url": "https://doi.org/10.1038/nature02551",
           "kind": "paper"
         }
       ]
@@ -1573,6 +1757,77 @@
           "title": "Bérut et al. · Experimental verification of Landauer’s principle",
           "url": "https://doi.org/10.1038/nature10872",
           "kind": "paper"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-24 months",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "Noise at low voltage sets the median, and ordinary chips take most of the money. A million-gate circuit that recycles its signal energy at room temperature would move it earlier."
+      }
+    },
+    {
+      "id": "whole-brain-connectome-emulation",
+      "name": "Working model of a whole mouse brain",
+      "domain": "computation-ai",
+      "subdomain": "machine-learning",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2110,
+      "year_range": [
+        2055,
+        2300
+      ],
+      "date_label": "c. 2110 (2055–never)",
+      "era": "deep-frontier",
+      "summary": "A computer model, built from the full wiring of one mouse brain, that predicts how the same animal responds. Complete maps exist for a fruit fly, and for a small part of a mouse brain.",
+      "novelty": "Ideas about how a brain works could be tested on a complete copy of its circuits.",
+      "bottlenecks": [
+        "A mouse brain has hundreds of times more cells than any complete map so far",
+        "Wiring alone does not show how strong or changeable each connection is",
+        "Recording and then mapping one whole brain destroys it, so nothing can be measured twice",
+        "No agreed test says when a model behaves like the animal"
+      ],
+      "targets": [
+        "≥ 90% of neurons and chemical synapses mapped in 1 adult mouse brain, checked by independent sampling",
+        "Error ≤ 1.25× the animal’s own test–retest variation on ≥ 10 withheld tasks"
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "2-5 years per brain",
+        "capital": "niche",
+        "ai_acceleration": "high",
+        "development_signal": "stealth-or-early",
+        "scifi_lineage": {
+          "work": "Permutation City",
+          "author": "Greg Egan",
+          "year": 1994,
+          "note": "A novel in which people run software copies of their own brains and bodies."
+        },
+        "rationale": "Missing physiology sets the median: a wiring map does not say how each synapse behaves. A fly model that predicts behaviour from its map alone would move it earlier. It may never work."
+      },
+      "sources": [
+        {
+          "title": "Google Research · Complete male fruit fly brain",
+          "url": "https://www.research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/",
+          "kind": "institutional"
+        },
+        {
+          "title": "MICrONS · Functional connectomics of mouse visual cortex",
+          "url": "https://doi.org/10.1038/s41586-025-08790-w",
+          "kind": "paper"
+        },
+        {
+          "title": "Sandberg and Bostrom · Whole Brain Emulation: A Roadmap",
+          "url": "https://gwern.net/doc/ai/scaling/hardware/2008-sandberg-wholebrainemulationroadmap.pdf",
+          "kind": "institutional"
         }
       ]
     }
@@ -2788,6 +3043,76 @@
       "type": "requires",
       "note": "In the stacked circuit design, short vertical links replace long lateral wires whose charging energy alone would exceed the budget per operation.",
       "confidence": "projected"
+    },
+    {
+      "from": "calculus",
+      "to": "differential-analyzer",
+      "type": "requires",
+      "note": "Its wheel-and-disc integrators carried out integration mechanically.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-motor",
+      "to": "differential-analyzer",
+      "type": "enables",
+      "note": "Electric motors turned the long shafts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electron-microscope",
+      "to": "whole-brain-connectome-emulation",
+      "type": "requires",
+      "note": "Tracing every synapse needs images finer than visible light allows.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "whole-brain-connectome-emulation",
+      "type": "requires",
+      "note": "The model must be run, not only drawn.",
+      "confidence": "projected"
+    },
+    {
+      "from": "deep-learning",
+      "to": "whole-brain-connectome-emulation",
+      "type": "enables",
+      "note": "Neural networks trace cells through images far faster than people can.",
+      "confidence": "projected"
+    },
+    {
+      "from": "dna-synthesis",
+      "to": "molecular-dna-biocomputer",
+      "type": "requires",
+      "note": "The circuit is built from DNA strands made to a chosen sequence.",
+      "confidence": "projected"
+    },
+    {
+      "from": "switching-logic",
+      "to": "molecular-dna-biocomputer",
+      "type": "requires",
+      "note": "The target defines the diagnosis as a Boolean function of its inputs.",
+      "confidence": "projected"
+    },
+    {
+      "from": "differential-analyzer",
+      "to": "switching-logic",
+      "type": "enables",
+      "note": "As a student, Shannon worked on the relay circuits that controlled Bush’s machine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "differential-analyzer",
+      "to": "electronic-computer",
+      "type": "enables",
+      "note": "ENIAC took over ballistics calculations of the kind run on these machines, with some of the same staff.",
+      "confidence": "inferred",
+      "sources": [
+        {
+          "title": "Computer History Museum · ENIAC",
+          "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78",
+          "kind": "institutional"
+        }
+      ]
     }
   ]
 }

@@ -327,6 +327,44 @@
       ]
     },
     {
+      "id": "chinampas",
+      "name": "Chinampa field systems",
+      "domain": "agriculture-ecology",
+      "subdomain": "cultivation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1300,
+      "year_range": [
+        1000,
+        1399
+      ],
+      "date_label": "c. 1300",
+      "era": "medieval",
+      "summary": "By the fourteenth century, farmers around Xaltocan in the Basin of Mexico had built extensive raised fields divided by canals. The date represents cultivation before the city’s conquest.",
+      "novelty": "Raised beds and waterways turned shallow lake margins into productive farmland.",
+      "rediscovery": "Traditional raised fields persisted as Xochimilco’s wetlands declined. Farmers and ecologists added fish barriers to the canals, restoring native habitat alongside cultivation.",
+      "sources": [
+        {
+          "title": "Antiquity · The chronology and collapse of pre-Aztec raised field agriculture in the northern Basin of Mexico",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/chronology-and-collapse-of-preaztec-raised-field-chinampa-agriculture-in-the-northern-basin-of-mexico/BC6BC8C642CE26C50A3DA254BDF42ABA",
+          "kind": "paper"
+        },
+        {
+          "title": "Morehart · Mapping ancient chinampa landscapes in the Basin of Mexico",
+          "url": "https://anthrome.wordpress.com/wp-content/uploads/2013/07/chinampa-mapping_morehart_jas_2012.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "Sustainability · Agroecological food production and ecological restoration in Xochimilco",
+          "url": "https://www.mdpi.com/2071-1050/14/15/9641",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "seed-drill",
       "name": "Horse-drawn row drill",
       "domain": "agriculture-ecology",
@@ -1017,6 +1055,7 @@
       "era": "contemporary",
       "summary": "Farm trials in Yunnan and Laos tested rice that could regrow for successive harvests after one planting.",
       "novelty": "Farmers could skip soil preparation and transplanting between harvests.",
+      "rediscovery": "The International Rice Research Institute closed its programme in 2003 for lack of funds. Chinese grants and Land Institute support helped researchers in Yunnan take perennial rice into field trials.",
       "sources": [
         {
           "title": "International Rice Research Institute · Perennial rice trials",
@@ -1027,6 +1066,16 @@
           "title": "Sustained productivity of perennial rice",
           "url": "https://www.nature.com/articles/s41893-022-00997-3",
           "kind": "paper"
+        },
+        {
+          "title": "The Land Institute · Perennial rice research timeline",
+          "url": "https://landinstitute.org/our-work/perennial-crops/perennial-rice/",
+          "kind": "primary"
+        },
+        {
+          "title": "Yale Environment 360 · Perennial rice field trials in Yunnan",
+          "url": "https://e360.yale.edu/features/perennial_rice_in_search_of_a_greener_hardier_staple_crop",
+          "kind": "institutional"
         }
       ]
     },
@@ -1128,6 +1177,29 @@
       ]
     },
     {
+      "id": "chinampa-refuges",
+      "name": "Chinampa canal refuges",
+      "domain": "agriculture-ecology",
+      "subdomain": "ecosystem-management",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2022,
+      "date_label": "2022",
+      "era": "contemporary",
+      "summary": "In 2022 researchers reported improved local water quality and habitat on working chinampas in Xochimilco, Mexico City. Farmers used canal filters to keep invasive fish out of refuge areas.",
+      "novelty": "Farm canals can shelter native aquatic species while growers continue to cultivate the adjoining beds.",
+      "sources": [
+        {
+          "title": "Sustainability · Agroecological food production and ecological restoration in Xochimilco",
+          "url": "https://www.mdpi.com/2071-1050/14/15/9641",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "autonomous-grain-harvest",
       "name": "Uncrewed grain harvest and transfer",
       "domain": "agriculture-ecology",
@@ -1154,6 +1226,15 @@
       "targets": [
         "Harvest and transfer ≥ 10,000 hectares of grain in 1 season with 0 onboard staff, ≤ 1 remote intervention per 100 ha and ≤ 2% grain loss"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6–18 months; 1 harvest season",
+        "capital": "well-funded",
+        "ai_acceleration": "high",
+        "development_signal": "active-pilots",
+        "rationale": "The combine must keep unloading as trucks, weather and field boundaries change. Independent logs of low grain loss and rare interventions over 1,000 hectares would support an earlier full season."
+      },
       "sources": [
         {
           "title": "Deere · Automated unloading",
@@ -1195,6 +1276,15 @@
         "≥ 100 off-grid dairies each process ≥ 500 litres/day for 12 months using ≥ 95% on-site solar electricity",
         "At those sites ≤ 2% of received milk solids are lost across pasteurized milk and cheese production over 12 months"
       ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 12 months of operation",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Financing and servicing 100 remote sites takes longer than equipping one dairy. A year of milk-solids balances through the least sunny months at ten sites would reduce the expected rollout time."
+      },
       "sources": [
         {
           "title": "Food and Agriculture Organization · Milk processing",
@@ -1235,6 +1325,15 @@
       "targets": [
         "Across ≥ 100,000 ha of drip-irrigated maize for 5 seasons, consumptive water use per tonne is ≥ 35% below matched conventional fields at equal or greater yield per hectare"
       ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 5 growing seasons",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "A smaller irrigation bill can hide unchanged crop water consumption. Matched measurements across the first 10,000 hectares at equal yield would tell us whether five more seasons at scale are worth funding."
+      },
       "sources": [
         {
           "title": "US Agricultural Research Service · Irrigation management",
@@ -1270,6 +1369,15 @@
       "targets": [
         "Across ≥ 50 farms for ≥ 3 years, enteric methane per kg of energy-corrected milk falls ≥ 60% versus matched herds with ≤ 2% yield loss"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–4 years; 3 years of herd records",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Milk output and methane have to hold together through changes of feed and season. A full year near 60% on ten commercial farms would advance the median. A fading effect would delay it."
+      },
       "sources": [
         {
           "title": "Penn State · Dairy methane trial",
@@ -1305,6 +1413,15 @@
       "targets": [
         "Independent surveillance confirms ≥ 90% suppression of a malaria mosquito population across ≥ 1,000 km² for ≥ 24 months versus matched comparison areas"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–8 years; 24 months of surveillance",
+        "capital": "underfunded",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "Independent review, community agreement and ecological safeguards govern whether a field study can proceed. A publicly approved study with independent oversight would narrow the window. Funding for that study is uncertain."
+      },
       "sources": [
         {
           "title": "World Health Organization · Oversight of modified mosquitoes",
@@ -1345,6 +1462,15 @@
       "targets": [
         "Engineered staple grain yields ≥ 20% more edible dry mass per hectare than its parent at each of ≥ 3 sites over ≥ 3 seasons with equal inputs"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–6 years; 3 growing seasons",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Field gains in soybean leave open how much extra carbon ends up in edible grain. A second season with a 20% grain gain at equal inputs across three sites would bring the median forward."
+      },
       "sources": [
         {
           "title": "University of Illinois · Field results in soybean",
@@ -1380,6 +1506,15 @@
       "targets": [
         "At ≥ 3 sites, one planting yields ≥ 90% of annually replanted local rice over 5 years including ≥ 2 floods lasting ≥ 14 days each"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–6 years; 5 years with 2 floods",
+        "capital": "underfunded",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Regrowth and flood tolerance have separate field records. Yield after the second prolonged flood in a perennial trial would change the estimate most. Funding for the combined trial is unclear."
+      },
       "sources": [
         {
           "title": "Sustained productivity of perennial rice",
@@ -1420,6 +1555,15 @@
       "targets": [
         "Over ≥ 1 million paid hectares, native canopy cover and native vertebrate richness each rise ≥ 20% relative to matched controls over 10 years"
       ],
+      "forecast": {
+        "prereq_readiness": "assembled",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 10 years of observation",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "The early date assumes matched plots already under observation. An inventory showing baseline counts of native vertebrates across a million contracted hectares would settle when the ten-year comparison could finish."
+      },
       "sources": [
         {
           "title": "United Nations Environment Programme · Restoration progress",
@@ -1460,6 +1604,15 @@
       "targets": [
         "≥ 50% of plant nitrogen comes from fixation and grain yield equals or exceeds a fully fertilized control at ≥ 3 sites over ≥ 3 seasons"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–8 years; 3 growing seasons",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "Evidence from Mexican maize leaves open whether a commercial cereal can match fully fertilized grain yield. Independent nitrogen balances alongside harvest weights across contrasting sites would narrow the range."
+      },
       "sources": [
         {
           "title": "University of California, Davis · Nitrogen in Mexican maize",
@@ -1501,6 +1654,21 @@
         "For ≥ 4 people aboard a space station for ≥ 365 days, recycle ≥ 98% of water and ≥ 95% of oxygen consumed",
         "Over the same ≥ 365 days, produce ≥ 50% of crew food calories on board with recycled nutrients"
       ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–10 years; 365 days in orbit",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Water recovery is ahead of food production. A ground habitat feeding four people half their calories from recycled nutrients for a year would bring orbital trials closer. Flight funding remains uncertain.",
+        "scifi_lineage": {
+          "work": "A closed life-support system for space colonies",
+          "author": "R. D. Johnson, H. J. Jebens and H. C. Sweet",
+          "year": 1977,
+          "note": "The design study examined how a permanent settlement could recycle resources when resupply from Earth was costly."
+        }
+      },
       "sources": [
         {
           "title": "European Space Agency · MELiSSA closed loop",
@@ -1511,6 +1679,11 @@
           "title": "NASA · Space station water recovery",
           "url": "https://www.nasa.gov/missions/station/iss-research/nasas-2023-space-station-achievements/",
           "kind": "institutional"
+        },
+        {
+          "title": "Johnson, Jebens and Sweet · A closed life-support system for space colonies",
+          "url": "https://ntrs.nasa.gov/citations/19770064007",
+          "kind": "paper"
         }
       ]
     }
@@ -2528,6 +2701,27 @@
           "title": "NASA · Contributions to vertical farming",
           "url": "https://ntrs.nasa.gov/citations/20205008832",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "agriculture",
+      "to": "chinampas",
+      "type": "requires",
+      "note": "Raised beds furnish plots for cultivating crops on lake margins.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chinampas",
+      "to": "chinampa-refuges",
+      "type": "requires",
+      "note": "Farmers fit filters to the canals between active chinampas to create refuges for native aquatic species.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Sustainability · Agroecological food production and ecological restoration in Xochimilco",
+          "url": "https://www.mdpi.com/2071-1050/14/15/9641",
+          "kind": "paper"
         }
       ]
     }
