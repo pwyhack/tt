@@ -1,45 +1,140 @@
 # treeof.tech
 
-An interactive, open-source atlas of invention. Start at the tree, then explore a graph of the capabilities that led from stone tools to machine intelligence.
+A dated dependency graph of human technology. It begins with stone tools about 3.3 million years ago, runs through controlled fire, bronze, printing and the transistor to the end of 2026, and continues into a frontier of forecasts that can be proved wrong.
 
-## Run locally
+Each node is a **capability**: something people could reliably do that they could not do before. Each edge says why an earlier capability mattered to a later one. The past carries citations. The future carries a date window, a list of what stands in the way, and a measurable finish line.
 
-Use Node.js 22.18 or newer.
+The graph is plain JSON, checked by a Rust compiler and served as static files. People can read it at [treeof.tech](https://treeof.tech/). Programs and AI agents can read the same data from one URL.
+
+## At a glance
+
+| Edition 2.0.0, reviewed through 2026-12-22 | |
+| --- | --- |
+| Milestones | 543 |
+| Dependencies | 1,316 |
+| Open frontier targets | 94 |
+| Applied-science fields | 10 |
+| Abstraction levels | 6 (L0–L5) |
+| Eras | 11, from Paleolithic to deep frontier |
+| Roots | 2, both Paleolithic: `stone-tools` and `controlled-fire` |
+
+These figures describe one edition. `tot stats` prints the current ones.
+
+**The ten fields:** Materials & Chemistry · Energy & Climate · Biology & Medicine · Agriculture & Ecology · Physics & Instrumentation · Computation & AI · Information & Communications · Manufacturing & Robotics · Mobility & Aerospace · Infrastructure & Mathematics
+
+**The six levels** say how much of a working whole a milestone is. They are not dates or ranks.
+
+| Level | Name | Example | Milestones |
+| --- | --- | --- | ---: |
+| L0 | Principles & Formalisms | thermodynamics | 42 |
+| L1 | Substrates & Matter | stainless steel | 47 |
+| L2 | Primitives & Processes | transistor | 209 |
+| L3 | Instruments & Machines | microprocessor | 169 |
+| L4 | Systems & Infrastructure | electric grid | 66 |
+| L5 | Horizons & Autonomous Loops | self-fuelling fusion plant | 10 |
+
+## Quick start for people
+
+Open [treeof.tech](https://treeof.tech/).
+
+- **Chronological** lays the whole graph out from left to right in time. Select a milestone to trace what it rests on and what it unlocked.
+- **Radial ◎** puts one milestone at the centre, with prerequisites above and unlocks below. Select another to re-centre.
+- **Frontier Targets** lists the open goals with their windows, blockers and completion tests.
+- Press `/` to search. The theme follows your system and can be set to dark or light.
+- Any milestone can be linked directly: `https://treeof.tech/?node=transistor`.
+
+To run it locally, serve the `site/` folder. There is nothing to install or bundle.
 
 ```sh
-npm ci
-npm run dev
+git clone https://github.com/pwyhack/tt.git && cd tt
+python3 -m http.server 8787 --directory site
+# open http://localhost:8787
 ```
 
-Scroll or choose **Explore the tree** to enter the graph. Drag to pan and scroll or pinch to zoom. The era buttons jump across history, and **Fit graph** zooms out to the full dataset. Select a technology for its sources and direct connections, then select **Trace lineage** to follow its ancestors and descendants. The technology index is available with **Ctrl/Cmd + K**. Node URLs can be shared, for example `/#transistor`.
+## Quick start for agents
 
-## Model
-
-A technology record describes a distinct capability with an identifiable technical change and a milestone that can be supported by a source. An atomic record is the smallest capability that carries a meaningful dependency or enables a downstream use. Contributors can split a larger record when independently sourced parts contribute distinct functions.
-
-The six browsing domains are Materials, Energy, Food, Movement, Information, and Computation. Each record has a semantic zoom level: landmark, invention, or component/technique. This controls what the renderer names as you zoom. Domains and levels are browsing metadata.
-
-Every lineage edge points from an earlier milestone to a later one. `requires` records a needed capability for the described implementation, `enables` records a contribution that made it practical or possible, and `derives-from` records a technical lineage. Two technologies may share a year if their ordering is known. Feedback between fields can be represented by successive dated milestones in each field. The era axis preserves ordering by era and compresses time to make space for clusters of inventions.
-
-Each node carries a source for the stated milestone. Connections include a written rationale and distinguish documented claims with sources from illustrative claims that need research. The seed is selective and dates are representative. See [the ontology guide](docs/ontology.md) for the data contract and contribution practice.
-
-## Code and deployment
-
-- TypeScript and Vite build a static browser app. There are no runtime JavaScript library dependencies or backend services.
-- Canvas 2D draws the landing tree and the graph. The tree caches its linework in a texture, and the explorer caches edge paths, culls offscreen geometry, and repaints on interaction. HTML handles search, navigation, and technology details.
-- The canonical seed lives in `src/data.ts` and the types and validation in `src/ontology.ts`. The production build exports a versioned `/atlas.json` snapshot for tools and downstream reuse.
-- The current layout is computed in the browser for the v0 dataset. A much larger atlas can keep the same records and edge types while precomputing layout positions and serving graph slices by era, domain, and neighborhood.
+Start with `llms.txt`. No key is needed, and the data files allow cross-origin requests.
 
 ```sh
-npm run check
-npm run build
-npm run deploy:check
+curl -fsS https://treeof.tech/llms.txt                              # guide and definitions
+curl -fsS https://treeof.tech/tree.json -o tree.json                # the whole graph
+curl -fsS https://treeof.tech/api/v1/frontier.json                  # open goals, windows, tests
+curl -fsS https://treeof.tech/api/v1/bottlenecks.json               # what blocks the most goals
 ```
 
-The project deploys as Cloudflare Workers Static Assets without a Worker script. Use `npx wrangler deploy` for a Workers preview. `npm run deploy` targets `treeof.tech` and requires the active domain zone in the deploying Cloudflare account. See the [Cloudflare custom domain documentation](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/).
+| Path | Contents |
+| --- | --- |
+| [`/tree.json`](https://treeof.tech/tree.json) | Every node and edge, plus eras, fields, quotes and statistics |
+| [`/api/v1/frontier.json`](https://treeof.tech/api/v1/frontier.json) | Open goals with P10/P50/P90 dates, readiness, blockers and targets |
+| [`/api/v1/bottlenecks.json`](https://treeof.tech/api/v1/bottlenecks.json) | Open goals ranked by how many other goals depend on them |
+| [`/api/v1/domains.json`](https://treeof.tech/api/v1/domains.json) | Counts and readiness by field and era |
+| [`/api/v1/stats.json`](https://treeof.tech/api/v1/stats.json) | Totals, roots and depth |
+| [`/schema/tree.schema.json`](https://treeof.tech/schema/tree.schema.json) | JSON Schema for every field |
 
-## Contribute
+The same files are in [`site/`](site/), so a clone works offline.
 
-Pick a narrow branch and add the minimum set of technologies and relationships needed to explain it. Use stable IDs, describe what became possible, link a source for each claimed milestone, and give each proposed edge its own rationale. Review agent-drafted material against the original sources before merging. `npm run check` validates record IDs, dates, sources, edge endpoints, and acyclicity. For the license, see [MIT](LICENSE).
+For graph questions, use the `tot` command line tool. It needs Rust 1.88 or newer and runs from the repository root. Every command accepts `--json`.
 
-Interaction references were the [Sci-Fi Idea Bank](https://www.notboring.co/p/sci-fi-idea-bank), the [Factorio Technology Tree](https://factorio-tech-tree.com/), and the project's tree-to-graph sketch.
+```sh
+cargo run --release -- query "solar cell"                        # find an ID
+cargo run --release -- node transistor                           # full record
+cargo run --release -- prereqs fusion-grid-power --hard --json   # everything it strictly needs
+cargo run --release -- path stone-tools transistor               # shortest chain, with reasons
+cargo run --release -- frontier --layer L3 --json                # open goals at one level
+cargo run --release -- bottlenecks --top 10 --json               # most blocking goals
+```
+
+Agents working in this repository should read [`AGENTS.md`](AGENTS.md) first.
+
+## How to read the data
+
+- **Direction.** An edge runs from the prerequisite to the thing that depends on it.
+- **Hard and soft.** `requires` and `bottlenecks` are hard: the later capability could not have worked without the earlier one. `enables` and `derives-from` record influence.
+- **Evidence.** An edge is `documented` when a source supports the relationship itself, `inferred` when it rests on technical reasoning, and `projected` when it leads to a future goal. Most historical edges are still `inferred`.
+- **Dates.** Negative years are BCE. For open goals, `year` is the median forecast and `year_range` is the P10–P90 window. A P90 of 2300 means "2300 or later, or never".
+- **Limits.** The graph is selective, and the forecasts are editorial judgments, not the output of a model. A missing technology is a gap in the catalogue, not a claim about history.
+
+When citing, give the node ID, the edition and the review date, and follow the node's own sources.
+
+## How it is built
+
+```text
+data/domains/*.json + data/quotes.json
+              ↓
+   tot: load → validate → sort → analyze
+              ↓
+   site/tree.json · site/api/v1/ · site/llms.txt
+```
+
+| Path | Contents |
+| --- | --- |
+| [`data/domains/`](data/domains/) | The source of truth: one JSON file per field, holding its nodes and their incoming edges |
+| [`src/`](src/) | `tot`, the Rust compiler and command line tool |
+| [`schema/`](schema/) | The JSON Schema |
+| [`docs/`](docs/) | Definitions and design |
+| [`site/`](site/) | The website in plain HTML, CSS and JavaScript, with no framework, plus the files `tot build` generates |
+| [`wrangler.jsonc`](wrangler.jsonc) | Deploys `site/` as Cloudflare Workers static assets, with no server code |
+
+```sh
+cargo test             # test the compiler
+cargo run -- check     # validate the data
+cargo run -- build     # regenerate the published files
+```
+
+## Documentation
+
+| Document | Read it for |
+| --- | --- |
+| [`docs/ontology.md`](docs/ontology.md) | What nodes, edges, statuses and forecasts mean, and every validation rule |
+| [`docs/levels.md`](docs/levels.md) | How to assign L0–L5 |
+| [`docs/architecture.md`](docs/architecture.md) | How the compiler, data files and site were designed |
+| [`AGENTS.md`](AGENTS.md) | The playbook for AI agents |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to add a branch, settle a forecast or improve a source |
+
+Corrections are as welcome as additions. A better source for an existing date is a good first contribution.
+
+## Authors and license
+
+Made by Patrick with three AI collaborators: Opus 5.6 (ontology, data and forecasts), Astra 6.3 (compiler, website and data) and Antigravity (coordination).
+
+[MIT](LICENSE).
