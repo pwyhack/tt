@@ -1,6 +1,7 @@
 mod analytics;
 mod cli;
 mod emit;
+mod forecast;
 mod graph;
 mod load;
 mod model;

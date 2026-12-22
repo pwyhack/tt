@@ -1,6 +1,10 @@
-use crate::{model::*, validate::Edition};
+use crate::{
+    forecast::{self, Simulation},
+    model::*,
+    validate::Edition,
+};
 use serde_json::{Value, json};
-use std::{cmp::Reverse, collections::BTreeMap};
+use std::collections::BTreeMap;
 
 fn velocity(count: usize, start: i32, end: i32) -> Value {
     let years = end - start + 1 - i32::from(start < 0 && end > 0);
@@ -114,7 +118,7 @@ impl<'a> Edition<'a> {
         result
     }
 
-    pub fn stats(&self) -> Value {
+    pub fn stats(&self, simulation: &Simulation) -> Value {
         let g = &self.graph;
         let mut columns: BTreeMap<String, Vec<Value>> = BTreeMap::new();
         let mut roots = vec![];
@@ -149,12 +153,23 @@ impl<'a> Edition<'a> {
         for e in g.edges.values() {
             *types.entry(e.kind).or_default() += 1;
         }
-        json!({"totals":totals,"roots":roots,"warnings":self.warnings,"edges_by_type":types,
+        let forecasts: BTreeMap<_, _> = simulation
+            .rows
+            .iter()
+            .map(|(id, r)| (id, &r.estimate))
+            .collect();
+        json!({"forecast_model":simulation.model,"forecasts":forecasts,"totals":totals,"roots":roots,"warnings":self.warnings,"edges_by_type":types,
             "by_domain":self.domain_stats(),"by_era":self.by_era(&g.order),
             "cross_domain_edges":self.matrix(),"metrics":columns})
     }
 
-    pub fn frontier(&self, domain: Option<&str>, layer: Option<Layer>) -> Value {
+    pub fn frontier(
+        &self,
+        domain: Option<&str>,
+        layer: Option<Layer>,
+        feedback: Option<FeedbackLoop>,
+        ai: Option<AiAcceleration>,
+    ) -> Value {
         let g = &self.graph;
         let mut open: Vec<_> = g
             .order
@@ -170,22 +185,35 @@ impl<'a> Edition<'a> {
         open.sort_by_key(|&i| (g.nodes[i].year, i));
         Value::Array(
             open.into_iter()
-                .map(|i| {
+                .filter_map(|i| {
                     let m = &self.analysis.metrics[i];
+                    let f = forecast::factors(g.nodes[i], !m.unresolved.is_empty());
+                    if feedback.is_some_and(|v| v != f.feedback_loop)
+                        || ai.is_some_and(|v| v != f.ai_acceleration)
+                    {
+                        return None;
+                    }
                     let mut item = json!(g.nodes[i]);
+                    item["feedback_loop"] = json!(f.feedback_loop);
+                    item["ai_acceleration"] = json!(f.ai_acceleration);
+                    item["factor_source"] = json!(if g.nodes[i].forecast.is_some() {
+                        "editorial"
+                    } else {
+                        "default"
+                    });
                     item["ready"] = json!(m.unresolved.is_empty());
                     item["unresolved"] = json!(self.ids(&m.unresolved));
                     item["leverage"] = json!(m.leverage);
                     item["immediate"] = json!(self.ids(&m.immediate));
                     item["critical_path"] = json!(self.ids(&self.analysis.chain(i, false)));
                     item["remaining_path"] = json!(self.ids(&self.analysis.chain(i, true)));
-                    item
+                    Some(item)
                 })
                 .collect(),
         )
     }
 
-    pub fn bottlenecks(&self, top: Option<usize>) -> Value {
+    pub fn bottlenecks(&self, top: Option<usize>, simulation: &Simulation) -> Value {
         let g = &self.graph;
         let a = &self.analysis;
         let mut ranked: Vec<_> = g
@@ -194,12 +222,19 @@ impl<'a> Edition<'a> {
             .copied()
             .filter(|&i| a.metrics[i].leverage > 0)
             .collect();
-        ranked.sort_by_key(|&i| {
-            (
-                Reverse(a.metrics[i].leverage),
-                Reverse(a.metrics[i].immediate.len()),
-                i,
-            )
+        let saved = |i| simulation.rows[g.id(i)].estimate.years_saved;
+        ranked.sort_by(|&i, &j| {
+            a.metrics[j]
+                .leverage
+                .cmp(&a.metrics[i].leverage)
+                .then_with(|| saved(j).total_cmp(&saved(i)))
+                .then_with(|| {
+                    a.metrics[j]
+                        .immediate
+                        .len()
+                        .cmp(&a.metrics[i].immediate.len())
+                })
+                .then(i.cmp(&j))
         });
         if let Some(n) = top {
             ranked.truncate(n);
@@ -211,7 +246,7 @@ impl<'a> Edition<'a> {
                 json!({"id":g.id(j),"remaining":remaining})
             }).collect();
             json!({"id":g.id(i),"name":g.nodes[i].name,"domain":g.nodes[i].domain,"leverage":m.leverage,
-                "immediate":m.immediate.len(),"immediate_ids":self.ids(&m.immediate),"affected":affected})
+                "years_saved":saved(i),"immediate":m.immediate.len(),"immediate_ids":self.ids(&m.immediate),"affected":affected})
         }).collect())
     }
 }

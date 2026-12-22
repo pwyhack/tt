@@ -7,7 +7,8 @@ Edition 2.0.0 reviewed through 2026-12-22. 543 milestones, 1316 directed depende
 - [JSON Schema](https://treeof.tech/schema/tree.schema.json) defines fields and enums.
 - [Statistics](https://treeof.tech/api/v1/stats.json) includes roots, depths and counts by status and layer.
 - [Frontier](https://treeof.tech/api/v1/frontier.json) lists measurable targets and unresolved inputs.
-- [Bottlenecks](https://treeof.tech/api/v1/bottlenecks.json) ranks by leverage, then immediate unlocks, then ID.
+- [Bottlenecks](https://treeof.tech/api/v1/bottlenecks.json) ranks by leverage, then years saved, immediate unlocks and ID.
+- [Forecasts](https://treeof.tech/api/v1/forecasts.json) compares editorial windows with correlated hard-DAG simulations and ranks bottlenecks by expected frontier-years saved.
 - [Domains](https://treeof.tech/api/v1/domains.json) includes readiness, historical rates and dependencies.
 
 Read each report's data field. Match version and hash across downloads. Use node IDs for joins.
@@ -26,6 +27,12 @@ year_range gives P10 and P90, and 2300 as P90 allows later or never. TRL measure
 readiness. Cite the node ID, edition, review date and original sources. Forecast dates
 are judgments. Inspect the evidence before using a claim.
 
+stats.forecasts maps open IDs to model estimates. Simulated years round up and cap at 2300.
+The model uses scenario assumptions. Check factor_source for defaults. Science-fiction
+lineage records provenance only. The Amdahl multiplier is a speed-up. Binding probability
+counts trials in which a hard prerequisite was last to finish. Years saved sums time
+gained across distinct downstream goals if one goal were solved today, averaged over trials.
+
 ## Download and explore
 
     curl -fsS https://treeof.tech/tree.json -o tree.json
@@ -39,3 +46,5 @@ With tot installed, run these from the source repository.
     tot frontier --domain computation-ai --layer L5 --json
     tot query solar --layer L2 --json
     tot bottlenecks --top 10 --json
+    tot simulate --trials 4000 --json
+    tot forecast fusion-grid-power --json

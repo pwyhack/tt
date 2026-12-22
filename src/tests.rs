@@ -55,6 +55,7 @@ fn input(f: Value) -> Input {
             format!("data/domains/{}.json", DOMAINS[0]),
             serde_json::from_value(f).unwrap(),
         )],
+        hash: format!("sha256:{}", "01".repeat(32)),
         ..Input::default()
     }
 }
@@ -90,7 +91,7 @@ fn diamond_counts_distinct_paths_and_immediate_unlocks() {
         assert_eq!(e.metric(g.index["aa"])["depth"], 3);
         assert_eq!(e.metric(g.index["aa"])["critical_parent"], "cc");
         assert_eq!(e.metric(g.index["aa"])["unresolved"], 2);
-        assert_eq!(e.bottlenecks(Some(1))[0]["id"], "bb");
+        assert_eq!(e.bottlenecks(Some(1), &e.simulate(100))[0]["id"], "bb");
         assert_eq!(
             e.ids(&g.shortest(g.index["bb"], g.index["aa"], false).unwrap()),
             ["bb", "cc", "aa"]
@@ -229,7 +230,7 @@ fn cross_domain_ownership_partial_references_and_readiness() {
         serde_json::from_value(domain(DOMAINS[1])).unwrap(),
     ));
     let ed = validate(&inp, true, DATE, &mut Diagnostics::default()).unwrap();
-    let stats = ed.stats();
+    let stats = ed.stats(&ed.simulate(100));
     assert_eq!(stats["cross_domain_edges"][DOMAINS[1]][DOMAINS[0]], 1);
     assert_eq!(stats["by_domain"][DOMAINS[0]]["readiness"], 0.25);
     assert!(stats["by_domain"][DOMAINS[1]]["readiness"].is_null());
@@ -546,11 +547,294 @@ fn domain_readiness_uses_external_open_parents() {
     assert_eq!(stats[DOMAINS[1]]["readiness"], 0.5);
     assert_eq!(stats[DOMAINS[1]]["median_frontier_trl"], 3.5);
     assert_eq!(
-        e.frontier(Some(DOMAINS[1]), None)[1]["unresolved"],
+        e.frontier(Some(DOMAINS[1]), None, None, None)[1]["unresolved"],
         json!(["bb"])
     );
     assert_eq!(
-        e.bottlenecks(Some(1))[0]["immediate_ids"],
+        e.bottlenecks(Some(1), &e.simulate(100))[0]["immediate_ids"],
         json!(["cc", "dd", "late"])
+    );
+}
+
+fn authored_factors() -> Value {
+    json!({
+        "prereq_readiness":"partial", "feedback_loop":"megaproject-regulatory",
+        "cycle_time":"2-4 years; 5-year follow-up", "capital":"well-funded",
+        "ai_acceleration":"low", "development_signal":"active-pilots",
+        "rediscovery":"An earlier prototype supplied field data.",
+        "scifi_lineage":{"work":"A story","author":"A writer","year":1955,"note":"Described the idea."},
+        "rationale":"Recordings must last five years."
+    })
+}
+
+#[test]
+fn forecast_wire_format_and_status_rules() {
+    let mut f = diamond();
+    f["nodes"][0]["rediscovery"] = json!("Revived in a later application.");
+    f["nodes"][1]["forecast"] = authored_factors();
+    let decoded = decode::<DomainFile>(&serde_json::to_vec(&f).unwrap()).unwrap();
+    assert_eq!(json!(decoded), f);
+    assert!(
+        !diagnostics(&input(f.clone()))
+            .iter()
+            .any(|d| d.code == "E01")
+    );
+    for (path, value) in [
+        ("/nodes/0/rediscovery", Value::Null),
+        ("/nodes/1/forecast", Value::Null),
+        ("/nodes/1/forecast/scifi_lineage", Value::Null),
+        ("/nodes/1/forecast/rediscovery", Value::Null),
+        ("/nodes/1/forecast/feedback_loop", json!("hardware")),
+        ("/nodes/1/forecast/prereq_readiness", json!("missing_core")),
+    ] {
+        let mut bad = f.clone();
+        *bad.pointer_mut(path).unwrap() = value;
+        assert!(
+            decode::<DomainFile>(&serde_json::to_vec(&bad).unwrap()).is_err(),
+            "{path}"
+        );
+    }
+    for path in ["/nodes/1/forecast", "/nodes/1/forecast/scifi_lineage"] {
+        let mut bad = f.clone();
+        bad.pointer_mut(path).unwrap()["extra"] = json!(true);
+        assert!(serde_json::from_value::<DomainFile>(bad).is_err());
+    }
+    f["nodes"][0]["forecast"] = authored_factors();
+    check_code(f.clone(), "E01");
+    f["nodes"][0]["status"] = json!("demonstrated");
+    f["nodes"][0]["trl"] = json!(8);
+    for (status, trl) in [("active-rd", 5), ("forecast", 2)] {
+        let mut case = f.clone();
+        case["nodes"][1]["status"] = json!(status);
+        case["nodes"][1]["trl"] = json!(trl);
+        assert!(
+            !diagnostics(&input(case.clone()))
+                .iter()
+                .any(|d| d.code == "E01")
+        );
+        case["nodes"][1]["rediscovery"] = json!("Misplaced note");
+        check_code(case, "E01");
+    }
+}
+
+#[test]
+fn forecast_text_and_lineage_bounds() {
+    let mut f = diamond();
+    f["nodes"][1]["forecast"] = authored_factors();
+    f["nodes"][0]["rediscovery"] = json!("Prior art");
+    for (path, limit) in [
+        ("/nodes/0/rediscovery", 200),
+        ("/nodes/1/forecast/rediscovery", 200),
+        ("/nodes/1/forecast/cycle_time", 40),
+        ("/nodes/1/forecast/rationale", 260),
+        ("/nodes/1/forecast/scifi_lineage/work", 160),
+        ("/nodes/1/forecast/scifi_lineage/author", 80),
+        ("/nodes/1/forecast/scifi_lineage/note", 160),
+    ] {
+        let mut case = f.clone();
+        *case.pointer_mut(path).unwrap() = json!("é".repeat(limit));
+        assert!(
+            !diagnostics(&input(case.clone()))
+                .iter()
+                .any(|d| d.code == "E01")
+        );
+        for bad in [
+            json!(""),
+            json!(" leading"),
+            json!("trailing "),
+            json!("é".repeat(limit + 1)),
+        ] {
+            *case.pointer_mut(path).unwrap() = bad;
+            check_code(case.clone(), "E01");
+        }
+    }
+    for y in [-4_000_001, 0, 2301] {
+        f["nodes"][1]["forecast"]["scifi_lineage"]["year"] = json!(y);
+        check_code(f.clone(), "E01");
+    }
+}
+
+fn simulation(f: Value) -> Value {
+    let inp = input(f);
+    let ed = validate(&inp, true, DATE, &mut Diagnostics::default()).unwrap();
+    ed.simulate(crate::forecast::TRIALS).report(None)
+}
+
+#[test]
+fn merge_delays_child_and_counterfactual_reuses_draws() {
+    let mut f = diamond();
+    let both = simulation(f.clone());
+    let rows = &both["forecasts"];
+    assert_eq!(rows["bb"]["leverage"], 3);
+    assert!(rows["bb"]["years_saved"].as_f64().unwrap() > 0.);
+    assert_eq!(rows["aa"]["years_saved"], 0.);
+    assert_eq!(rows["cc"]["binding_prereq"], "bb");
+    assert_eq!(rows["cc"]["binding_prob"], 1.);
+    let p = rows["aa"]["binding_prob"].as_f64().unwrap();
+    assert!((0.5..0.56).contains(&p));
+    assert_eq!(
+        rows["aa"]["binding_probabilities"]
+            .as_object()
+            .unwrap()
+            .len(),
+        2
+    );
+    f["edges"][4]["type"] = json!("enables");
+    let one = simulation(f.clone());
+    let child = &one["forecasts"]["aa"];
+    assert!(rows["aa"]["model_p50"].as_i64() > child["model_p50"].as_i64());
+    assert_eq!(child["binding_prereq"], "cc");
+    assert_eq!(child["binding_prob"], 1.);
+    assert_eq!(one["forecasts"]["dd"]["years_saved"], 0.);
+    // An absolute floor that binds in every draw removes all benefit.
+    f["nodes"][4]["targets"] = json!(["Observe for 300 years"]);
+    let blocked = simulation(f);
+    assert_eq!(blocked["forecasts"]["aa"]["model_p10"], 2300);
+    assert_eq!(blocked["forecasts"]["cc"]["years_saved"], 0.);
+}
+
+#[test]
+fn amdahl_compresses_work_but_cannot_shorten_observation() {
+    let mut f = diamond();
+    f["nodes"][1]["forecast"] = authored_factors();
+    let mut last_median = 2300;
+    let mut last_speedup = 1.;
+    for ai in ["low", "moderate", "high", "transformative"] {
+        f["nodes"][1]["forecast"]["ai_acceleration"] = json!(ai);
+        let report = simulation(f.clone());
+        let row = &report["forecasts"]["bb"];
+        let median = row["model_p50"].as_i64().unwrap();
+        let speedup = row["amdahl_multiplier"].as_f64().unwrap();
+        assert!(last_median > median && speedup > last_speedup);
+        assert_eq!(row["duration"]["floor_years"], 5.);
+        last_median = median;
+        last_speedup = speedup;
+    }
+    let n = &mut f["nodes"][1];
+    n["status"] = json!("active-rd");
+    n["trl"] = json!(7);
+    n["forecast"]["capital"] = json!("megacap");
+    n["forecast"]["feedback_loop"] = json!("digital-instant");
+    assert_eq!(simulation(f.clone())["forecasts"]["bb"]["model_p50"], 2031);
+    f["nodes"][1]["targets"] = json!([
+        "Mortality at 10 years",
+        "Efficiency over 25 years by accelerated tests",
+        "Ship within 20 years"
+    ]);
+    let r = simulation(f.clone());
+    assert_eq!(r["forecasts"]["bb"]["model_p10"], 2036);
+    assert_eq!(r["forecasts"]["bb"]["p_by_2035"], 0.);
+    f["nodes"][1]["forecast"]["cycle_time"] = json!("5-15 years");
+    f["nodes"][1]["targets"] = json!([
+        "Each question open ≥ 25 years",
+        "Storage expected to last ≥ 1,000 years"
+    ]);
+    assert_eq!(
+        simulation(f)["forecasts"]["bb"]["duration"]["floor_years"],
+        0.
+    );
+}
+
+#[test]
+fn forecast_cli_artifacts_and_repeatability() {
+    let fx = Fixture::new(false);
+    let path = fx.0.join(format!("data/domains/{}.json", DOMAINS[0]));
+    let mut f = diamond();
+    f["nodes"][1]["forecast"] = authored_factors();
+    fs::write(path, f.to_string()).unwrap();
+    let report = fx.run("simulate", 0);
+    let data = &report["data"];
+    assert_eq!(data["open"], 4);
+    assert_eq!(data["defaulted"], 3);
+    assert_eq!(data["forecast_model"]["trials"], 4000);
+    assert_eq!(
+        fx.run("simulate --domain energy-climate", 0)["data"]["open"],
+        0
+    );
+    let row = &fx.run("forecast bb --trials 12", 0)["data"];
+    assert_eq!(row["forecast_model"]["trials"], 12);
+    assert_eq!(row["factors"], authored_factors());
+    let filtered = fx.run(
+        "frontier --feedback-loop megaproject-regulatory --ai-accel low",
+        0,
+    );
+    assert_eq!(filtered["data"].as_array().unwrap().len(), 1);
+    assert_eq!(filtered["data"][0]["id"], "bb");
+    for bad in [
+        "forecast bb --trials 0",
+        "simulate --trials -1",
+        "simulate --trials abc",
+        "frontier --feedback-loop fast",
+        "frontier --ai-accel fast",
+    ] {
+        fx.run(bad, 2);
+    }
+    for missing in ["forecast root", "forecast xyz", "simulate --domain unknown"] {
+        fx.run(missing, 3);
+    }
+    let artifact = fx.0.join("site/api/v1/forecasts.json");
+    fx.run("build", 0);
+    let first = fs::read(&artifact).unwrap();
+    assert_eq!(serde_json::from_slice::<Value>(&first).unwrap(), report);
+    fx.run("build", 0);
+    assert_eq!(first, fs::read(&artifact).unwrap());
+    let tree = fx.run("build --stdout", 0);
+    assert_eq!(tree["stats"]["forecast_model"], data["forecast_model"]);
+    for (id, estimate) in tree["stats"]["forecasts"].as_object().unwrap() {
+        let fields = estimate.as_object().unwrap();
+        assert_eq!(fields.len(), 10);
+        for (key, v) in fields {
+            assert_eq!(v, &data["forecasts"][id][key]);
+        }
+    }
+}
+
+#[test]
+fn solving_a_shared_parent_counts_each_descendant_once() {
+    // A fixed 10-year wait on bb delays both branches and the join equally.
+    // The common draws must cancel even with a single trial.
+    let mut f = diamond();
+    for n in &mut f["nodes"].as_array_mut().unwrap()[1..] {
+        n["status"] = json!("active-rd");
+        n["trl"] = json!(7);
+        n["forecast"] = authored_factors();
+        n["forecast"]["feedback_loop"] = json!("digital-instant");
+        n["forecast"]["cycle_time"] = json!("seconds");
+        n["forecast"]["ai_acceleration"] = json!("transformative");
+    }
+    f["nodes"][1]["targets"] = json!(["Measure 100 samples after ten years in service"]);
+    let inp = input(f);
+    let ed = validate(&inp, true, DATE, &mut Diagnostics::default()).unwrap();
+    let sim = ed.simulate(1);
+    assert!((sim.rows["bb"].estimate.years_saved - 30.).abs() < 1e-9);
+}
+
+#[test]
+fn rediscovery_tightens_spread_and_lineage_only_describes_provenance() {
+    let mut f = diamond();
+    f["nodes"][1]["forecast"] = authored_factors();
+    let both = simulation(f.clone());
+    f["nodes"][1]["forecast"]
+        .as_object_mut()
+        .unwrap()
+        .remove("scifi_lineage");
+    let no_lineage = simulation(f.clone());
+    let mut expected = both.clone();
+    expected["forecasts"]["bb"]["factors"]
+        .as_object_mut()
+        .unwrap()
+        .remove("scifi_lineage");
+    assert_eq!(expected, no_lineage);
+    f["nodes"][1]["forecast"]
+        .as_object_mut()
+        .unwrap()
+        .remove("rediscovery");
+    let neither = simulation(f);
+    let duration = &neither["forecasts"]["bb"]["duration"];
+    let prior = &both["forecasts"]["bb"]["duration"];
+    assert_eq!(duration["own_median_years"], prior["own_median_years"]);
+    assert_eq!(
+        duration["sigma"].as_f64().unwrap() * 0.92,
+        prior["sigma"].as_f64().unwrap()
     );
 }

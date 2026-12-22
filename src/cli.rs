@@ -1,6 +1,7 @@
 use crate::{
+    forecast::TRIALS,
     load::*,
-    model::{DOMAINS, Layer},
+    model::{AiAcceleration, DOMAINS, FeedbackLoop, Layer},
     validate::*,
 };
 use serde_json::{Value, json};
@@ -15,7 +16,9 @@ const HELP: &str = "Usage (all commands accept --json)
   tot prereqs <id> [--hard]
   tot unlocks <id> [--hard]
   tot path <from> <to> [--hard]
-  tot frontier [--domain <id>] [--layer <L0..L5>]
+  tot frontier [--domain <id>] [--layer <L0..L5>] [--feedback-loop <val>] [--ai-accel <val>]
+  tot simulate [--trials <N>] [--domain <id>]
+  tot forecast <id> [--trials <N>]
   tot bottlenecks [--top <N>]";
 
 #[derive(Default)]
@@ -29,6 +32,9 @@ struct Args<'a> {
     domain: Option<&'a str>,
     layer: Option<Layer>,
     top: Option<usize>,
+    trials: Option<usize>,
+    feedback: Option<FeedbackLoop>,
+    ai: Option<AiAcceleration>,
 }
 fn parse(args: &[String]) -> Option<Args<'_>> {
     let mut a = Args::default();
@@ -44,7 +50,16 @@ fn parse(args: &[String]) -> Option<Args<'_>> {
             "--pretty" if a.cmd == "build" => a.pretty = true,
             "--stdout" if a.cmd == "build" => a.stdout = true,
             "--hard" if matches!(a.cmd, "prereqs" | "unlocks" | "path") => a.hard = true,
-            "--domain" if a.cmd == "frontier" => {
+            "--trials" if matches!(a.cmd, "simulate" | "forecast") => {
+                a.trials = Some(it.next()?.parse::<u32>().ok().filter(|&n| n > 0)? as usize);
+            }
+            "--feedback-loop" if a.cmd == "frontier" => {
+                a.feedback = Some(serde_json::from_value(json!(it.next()?)).ok()?);
+            }
+            "--ai-accel" if a.cmd == "frontier" => {
+                a.ai = Some(serde_json::from_value(json!(it.next()?)).ok()?);
+            }
+            "--domain" if matches!(a.cmd, "frontier" | "simulate") => {
                 let v = it.next()?;
                 if v.is_empty() || v.starts_with('-') {
                     return None;
@@ -63,8 +78,8 @@ fn parse(args: &[String]) -> Option<Args<'_>> {
         }
     }
     let n = match a.cmd {
-        "check" | "build" | "stats" | "frontier" | "bottlenecks" => 0,
-        "query" | "node" | "prereqs" | "unlocks" => 1,
+        "check" | "build" | "stats" | "frontier" | "bottlenecks" | "simulate" => 0,
+        "query" | "node" | "prereqs" | "unlocks" | "forecast" => 1,
         "path" => 2,
         _ => return None,
     };
@@ -80,17 +95,27 @@ impl Edition<'_> {
                 .copied()
                 .ok_or_else(|| format!("unknown node {id}"))
         };
+        if let Some(id) = a.domain
+            && !DOMAINS.contains(&id)
+        {
+            return Err(format!("unknown domain {id}"));
+        }
+        let trials = a.trials.unwrap_or(TRIALS);
         let data = match a.cmd {
-            "stats" => self.stats(),
-            "frontier" => {
-                if let Some(id) = a.domain
-                    && !DOMAINS.contains(&id)
-                {
-                    return Err(format!("unknown domain {id}"));
+            "stats" => self.stats(&self.simulate(trials)),
+            "frontier" => self.frontier(a.domain, a.layer, a.feedback, a.ai),
+            "simulate" => self.simulate(trials).report(a.domain),
+            "forecast" => {
+                let id = a.words[0];
+                if !g.nodes[lookup(id)?].open() {
+                    return Err(format!("{id} is not an open milestone"));
                 }
-                self.frontier(a.domain, a.layer)
+                let simulation = self.simulate(trials);
+                let mut row = json!(simulation.rows[id]);
+                row["forecast_model"] = simulation.model;
+                row
             }
-            "bottlenecks" => self.bottlenecks(a.top),
+            "bottlenecks" => self.bottlenecks(a.top, &self.simulate(trials)),
             "query" => {
                 let q = a.words[0].to_lowercase();
                 let mut results = vec![];
@@ -202,10 +227,159 @@ fn sources(out: &mut String, items: &Value) {
     }
 }
 
+fn forecast_text(out: &mut String, r: &Value) {
+    let f = &r["factors"];
+    let d = &r["duration"];
+    let factor = |key: &str| f[key].as_str().unwrap();
+    let percent = |key: &str| 100.0 * r[key].as_f64().unwrap();
+    writeln!(
+        out,
+        "{}  {}  TRL {}  {} trials",
+        r["id"].as_str().unwrap(),
+        r["name"].as_str().unwrap(),
+        r["trl"],
+        r["forecast_model"]["trials"]
+    )
+    .unwrap();
+    writeln!(
+        out,
+        "Model P50 {} [{}, {}]  Editorial P50 {} {}  Difference {:+} years",
+        r["model_p50"],
+        r["model_p10"],
+        r["model_p90"],
+        r["editorial_p50"],
+        r["year_range"],
+        r["delta_p50"].as_i64().unwrap()
+    )
+    .unwrap();
+    writeln!(
+        out,
+        "By 2035 {:.2}%   By 2050 {:.2}%   {} downstream   {:.2} frontier-years saved",
+        percent("p_by_2035"),
+        percent("p_by_2050"),
+        r["leverage"],
+        r["years_saved"].as_f64().unwrap()
+    )
+    .unwrap();
+    writeln!(
+        out,
+        "Targets  {}\n\n{} factors  {}",
+        list(&r["targets"], " · "),
+        r["factor_source"].as_str().unwrap(),
+        factor("rationale")
+    )
+    .unwrap();
+    writeln!(out, "A  Prerequisites  {}", factor("prereq_readiness")).unwrap();
+    for (id, p) in r["binding_probabilities"].as_object().unwrap() {
+        writeln!(
+            out,
+            "   {id} binds in {:.2}% of trials",
+            p.as_f64().unwrap() * 100.
+        )
+        .unwrap();
+    }
+    writeln!(
+        out,
+        "B  Feedback  {}  {}  Floor {:.2} years",
+        factor("feedback_loop"),
+        factor("cycle_time"),
+        d["floor_years"].as_f64().unwrap()
+    )
+    .unwrap();
+    writeln!(
+        out,
+        "C  Capital  {}  ×{}",
+        factor("capital"),
+        d["capital_multiplier"]
+    )
+    .unwrap();
+    writeln!(
+        out,
+        "D  AI  {}  {:.2}× speed-up at {}× cognitive speed",
+        factor("ai_acceleration"),
+        r["amdahl_multiplier"].as_f64().unwrap(),
+        r["forecast_model"]["ai_speedup_param"]
+    )
+    .unwrap();
+    if let Some(note) = f["rediscovery"].as_str() {
+        writeln!(out, "E  Rediscovery  {note}").unwrap();
+    }
+    writeln!(
+        out,
+        "F  Development  {}  ×{}",
+        factor("development_signal"),
+        d["signal_multiplier"]
+    )
+    .unwrap();
+    let g = &f["scifi_lineage"];
+    if g.is_object() {
+        writeln!(
+            out,
+            "G  Fictional provenance  {}, {} ({})  {}",
+            g["work"].as_str().unwrap(),
+            g["author"].as_str().unwrap(),
+            g["year"],
+            g["note"].as_str().unwrap()
+        )
+        .unwrap();
+    }
+    writeln!(
+        out,
+        "Baseline {} years   Adjusted standalone median {:.2} years   Log sigma {:.3}",
+        d["baseline_years"],
+        d["own_median_years"].as_f64().unwrap(),
+        d["sigma"].as_f64().unwrap()
+    )
+    .unwrap();
+}
+
 fn human(cmd: &str, report: &Value) -> String {
     let data = &report["data"];
     let mut out = String::new();
     match cmd {
+        "simulate" => {
+            writeln!(
+                out,
+                "{} open goals, {} with default factors, {} trials, seed {}",
+                data["open"],
+                data["defaulted"],
+                data["forecast_model"]["trials"],
+                data["forecast_model"]["seed_prefix"].as_str().unwrap()
+            )
+            .unwrap();
+            writeln!(out, "\nExpected frontier-years saved if solved today").unwrap();
+            for row in data["bottlenecks"].as_array().unwrap().iter().take(10) {
+                writeln!(
+                    out,
+                    "{:8.2} years  {:>3} downstream  {}",
+                    row["years_saved"].as_f64().unwrap(),
+                    row["leverage"],
+                    row["id"].as_str().unwrap()
+                )
+                .unwrap();
+            }
+            writeln!(
+                out,
+                "\nLargest median differences   Model and editorial P50 [P10, P90]"
+            )
+            .unwrap();
+            for id in data["divergences"].as_array().unwrap() {
+                let id = id.as_str().unwrap();
+                let r = &data["forecasts"][id];
+                writeln!(
+                    out,
+                    "{:+5} yr  {} [{}, {}]  {} {}  {id}",
+                    r["delta_p50"].as_i64().unwrap(),
+                    r["model_p50"],
+                    r["model_p10"],
+                    r["model_p90"],
+                    r["editorial_p50"],
+                    r["year_range"]
+                )
+                .unwrap();
+            }
+        }
+        "forecast" => forecast_text(&mut out, data),
         "stats" => {
             let t = &data["totals"];
             writeln!(
@@ -252,8 +426,10 @@ fn human(cmd: &str, report: &Value) -> String {
                 match cmd {
                     "bottlenecks" => writeln!(
                         out,
-                        "{} downstream  {} immediate  {id}  {name}",
-                        row["leverage"], row["immediate"]
+                        "{} downstream  {} immediate  {:.2} years saved  {id}  {name}",
+                        row["leverage"],
+                        row["immediate"],
+                        row["years_saved"].as_f64().unwrap()
                     ),
                     "frontier" => writeln!(
                         out,
@@ -445,7 +621,7 @@ pub fn run(base: &Path, args: &[String]) -> (u8, String) {
     }
     let ed = edition.unwrap();
     let report = if a.stdout {
-        ed.tree()
+        ed.tree(&ed.simulate(TRIALS))
     } else if a.cmd == "build" {
         match ed.build(base, a.pretty) {
             Ok(v) => v,

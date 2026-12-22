@@ -1,4 +1,8 @@
-use crate::{model::Quote, validate::Edition};
+use crate::{
+    forecast::{Simulation, TRIALS},
+    model::Quote,
+    validate::Edition,
+};
 use serde_json::{Value, json};
 use std::{fs, io, path::Path};
 
@@ -9,7 +13,7 @@ impl Edition<'_> {
     pub fn report(&self, data: Value) -> Value {
         json!({"api_version":"v1","version":VERSION,"hash":self.input.hash,"as_of":self.as_of,"data":data})
     }
-    pub fn tree(&self) -> Value {
+    pub fn tree(&self, simulation: &Simulation) -> Value {
         let g = &self.graph;
         let nodes: Vec<_> = g.order.iter().map(|&i| g.nodes[i]).collect();
         let mut edges = Vec::new();
@@ -30,7 +34,7 @@ impl Edition<'_> {
             .chain(self.input.quotes.iter().flat_map(|q| &q.quotes))
             .collect();
         json!({"format":"treeof/tree@2","version":VERSION,"hash":self.input.hash,"as_of":self.as_of,
-            "eras":self.eras,"domains":self.domains(),"nodes":nodes,"edges":edges,"quotes":quotes,"stats":self.stats()})
+            "eras":self.eras,"domains":self.domains(),"nodes":nodes,"edges":edges,"quotes":quotes,"stats":self.stats(simulation)})
     }
     fn guide(&self, stats: &Value) -> String {
         let t = &stats["totals"];
@@ -44,7 +48,8 @@ Edition {VERSION} reviewed through {}. {} milestones, {} directed dependencies,
 - [JSON Schema](https://treeof.tech/schema/tree.schema.json) defines fields and enums.
 - [Statistics](https://treeof.tech/api/v1/stats.json) includes roots, depths and counts by status and layer.
 - [Frontier](https://treeof.tech/api/v1/frontier.json) lists measurable targets and unresolved inputs.
-- [Bottlenecks](https://treeof.tech/api/v1/bottlenecks.json) ranks by leverage, then immediate unlocks, then ID.
+- [Bottlenecks](https://treeof.tech/api/v1/bottlenecks.json) ranks by leverage, then years saved, immediate unlocks and ID.
+- [Forecasts](https://treeof.tech/api/v1/forecasts.json) compares editorial windows with correlated hard-DAG simulations and ranks bottlenecks by expected frontier-years saved.
 - [Domains](https://treeof.tech/api/v1/domains.json) includes readiness, historical rates and dependencies.
 
 Read each report's data field. Match version and hash across downloads. Use node IDs for joins.
@@ -63,6 +68,12 @@ year_range gives P10 and P90, and 2300 as P90 allows later or never. TRL measure
 readiness. Cite the node ID, edition, review date and original sources. Forecast dates
 are judgments. Inspect the evidence before using a claim.
 
+stats.forecasts maps open IDs to model estimates. Simulated years round up and cap at 2300.
+The model uses scenario assumptions. Check factor_source for defaults. Science-fiction
+lineage records provenance only. The Amdahl multiplier is a speed-up. Binding probability
+counts trials in which a hard prerequisite was last to finish. Years saved sums time
+gained across distinct downstream goals if one goal were solved today, averaged over trials.
+
 ## Download and explore
 
     curl -fsS https://treeof.tech/tree.json -o tree.json
@@ -76,6 +87,8 @@ With tot installed, run these from the source repository.
     tot frontier --domain computation-ai --layer L5 --json
     tot query solar --layer L2 --json
     tot bottlenecks --top 10 --json
+    tot simulate --trials 4000 --json
+    tot forecast fusion-grid-power --json
 "#,
             self.as_of,
             t["nodes"],
@@ -90,7 +103,8 @@ With tot installed, run these from the source repository.
     }
 
     pub fn build(&self, base: &Path, pretty: bool) -> io::Result<Value> {
-        let tree = self.tree();
+        let simulation = self.simulate(TRIALS);
+        let tree = self.tree(&simulation);
         let stats = &tree["stats"];
         let encode = |v: &Value| {
             if pretty {
@@ -106,11 +120,15 @@ With tot installed, run these from the source repository.
             ("api/v1/stats.json", encode(&self.report(stats.clone()))?),
             (
                 "api/v1/frontier.json",
-                encode(&self.report(self.frontier(None, None)))?,
+                encode(&self.report(self.frontier(None, None, None, None)))?,
             ),
             (
                 "api/v1/bottlenecks.json",
-                encode(&self.report(self.bottlenecks(None)))?,
+                encode(&self.report(self.bottlenecks(None, &simulation)))?,
+            ),
+            (
+                "api/v1/forecasts.json",
+                encode(&self.report(simulation.report(None)))?,
             ),
             ("api/v1/domains.json", encode(&self.report(domains))?),
         ];

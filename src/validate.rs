@@ -118,6 +118,59 @@ impl Diagnostics {
             self.source(&format!("{at}/source"), &q.source);
         }
     }
+    fn forecast(&mut self, at: &str, n: &Node) {
+        if let Some(note) = &n.rediscovery {
+            self.shape(at, !n.open(), "open nodes must use forecast.rediscovery");
+            self.shape(
+                at,
+                text(note, 200),
+                "expected trimmed rediscovery of 1–200 characters",
+            );
+        }
+        let Some(f) = &n.forecast else { return };
+        self.shape(
+            at,
+            n.status != Status::Achieved,
+            "achieved node cannot have forecast",
+        );
+        let at = &format!("{at}/forecast");
+        self.shape(
+            at,
+            text(&f.cycle_time, 40),
+            "expected trimmed cycle_time of 1–40 characters",
+        );
+        self.shape(
+            at,
+            text(&f.rationale, 260),
+            "expected trimmed rationale of 1–260 characters",
+        );
+        if let Some(note) = &f.rediscovery {
+            self.shape(
+                at,
+                text(note, 200),
+                "expected trimmed rediscovery of 1–200 characters",
+            );
+        }
+        if let Some(g) = &f.scifi_lineage {
+            let at = &format!("{at}/scifi_lineage");
+            self.shape(
+                at,
+                text(&g.work, 160),
+                "expected trimmed work of 1–160 characters",
+            );
+            self.shape(
+                at,
+                text(&g.author, 80),
+                "expected trimmed author of 1–80 characters",
+            );
+            self.shape(at, year(g.year), "invalid lineage year");
+            self.shape(
+                at,
+                text(&g.note, 160),
+                "expected trimmed note of 1–160 characters",
+            );
+        }
+    }
     fn node(&mut self, at: &str, n: &Node, now: i32, eras: &[Era]) {
         self.shape(
             at,
@@ -155,6 +208,7 @@ impl Diagnostics {
                 );
             }
         }
+        self.forecast(at, n);
         self.sources(at, &n.sources);
         if n.sources.iter().all(|s| s.kind == SourceKind::Encyclopedia) {
             self.add(

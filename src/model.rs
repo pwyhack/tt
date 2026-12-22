@@ -159,6 +159,18 @@ pub struct Node {
         skip_serializing_if = "Option::is_none"
     )]
     pub targets: Option<Vec<String>>,
+    #[serde(
+        default,
+        deserialize_with = "present",
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub forecast: Option<Forecast>,
+    #[serde(
+        default,
+        deserialize_with = "present",
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub rediscovery: Option<String>,
     pub sources: Vec<Source>,
 }
 
@@ -254,4 +266,81 @@ pub enum Confidence {
     Documented,
     Inferred,
     Projected,
+}
+
+#[derive(Serialize, Deserialize, Clone)]
+#[serde(deny_unknown_fields)]
+pub struct Forecast {
+    pub prereq_readiness: PrereqReadiness,
+    pub feedback_loop: FeedbackLoop,
+    pub cycle_time: String,
+    pub capital: Capital,
+    pub ai_acceleration: AiAcceleration,
+    pub development_signal: DevelopmentSignal,
+    #[serde(
+        default,
+        deserialize_with = "present",
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub rediscovery: Option<String>,
+    #[serde(
+        default,
+        deserialize_with = "present",
+        skip_serializing_if = "Option::is_none"
+    )]
+    pub scifi_lineage: Option<ScifiLineage>,
+    pub rationale: String,
+}
+
+#[derive(Serialize, Deserialize, Clone)]
+#[serde(deny_unknown_fields)]
+pub struct ScifiLineage {
+    pub work: String,
+    pub author: String,
+    pub year: i32,
+    pub note: String,
+}
+
+#[derive(Serialize, Deserialize, Clone, Copy, PartialEq, Eq)]
+#[serde(rename_all = "kebab-case")]
+pub enum PrereqReadiness {
+    Assembled,
+    Partial,
+    MissingCore,
+}
+
+#[derive(Serialize, Deserialize, Clone, Copy, PartialEq, Eq)]
+#[serde(rename_all = "kebab-case")]
+pub enum FeedbackLoop {
+    DigitalInstant,
+    SimulationToBench,
+    HardwareFab,
+    MegaprojectRegulatory,
+}
+
+#[derive(Serialize, Deserialize, Clone, Copy, PartialEq, Eq)]
+#[serde(rename_all = "kebab-case")]
+pub enum Capital {
+    Underfunded,
+    Niche,
+    WellFunded,
+    Megacap,
+}
+
+#[derive(Serialize, Deserialize, Clone, Copy, PartialEq, Eq)]
+#[serde(rename_all = "kebab-case")]
+pub enum AiAcceleration {
+    Low,
+    Moderate,
+    High,
+    Transformative,
+}
+
+#[derive(Serialize, Deserialize, Clone, Copy, PartialEq, Eq)]
+#[serde(rename_all = "kebab-case")]
+pub enum DevelopmentSignal {
+    StealthOrEarly,
+    ActivePilots,
+    CommercialRace,
+    Stalled,
 }
