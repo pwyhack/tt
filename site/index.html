@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tree of Tech</title>
+  <meta name="description" content="Trace the technologies behind an invention, from early tools to the research frontier. Explore dependencies, evidence and measurable targets.">
+  <link rel="canonical" href="https://treeof.tech/">
+  <meta property="og:title" content="Tree of Tech">
+  <meta property="og:description" content="A chronological and forecasted dependency graph of all human technology — from early stone tools and fire through 2026 and into falsifiable frontier R&amp;D targets.">
+  <meta property="og:url" content="https://treeof.tech/">
+  <meta property="og:site_name" content="Tree of Tech">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://treeof.tech/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tree of Tech editorial card showing the concentric radial lineage graph from prerequisites to frontier targets across 10 fields and abstraction layers L0–L5.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tree of Tech">
+  <meta name="twitter:description" content="Chronological and forecasted DAG of human technology across 10 applied-science fields and abstraction levels L0–L5.">
+  <meta name="twitter:image" content="https://treeof.tech/og.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <script>(function(){var t=localStorage.getItem('tot-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t})()</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="mast">
+      <h1><a id="top" href="?">Tree of Tech</a></h1>
+      <nav class="actions" aria-label="Site">
+        <a href="?view=tree" data-view="tree" aria-current="page">Tech Tree</a>
+        <a href="?view=frontier" data-view="frontier">Frontier Targets</a>
+        <a href="?view=domains" data-view="domains">Domains &amp; Velocity</a>
+        <a href="?view=agents" data-view="agents">Agents &amp; API</a>
+        <a href="?view=about" data-view="about">About</a>
+      </nav>
+      <div class="edition">
+        <button id="theme-toggle" aria-label="Color theme">Theme · Auto</button>
+        <button id="marginalia" aria-haspopup="dialog" hidden>Marginalia</button>
+        <button id="feed-status" aria-haspopup="dialog" disabled>Loading edition…</button>
+      </div>
+    </div>
+    <div class="tools">
+      <div id="controls" hidden>
+        <div class="segment" role="group" aria-label="Layout">
+          <button data-layout="chronological">Chronological</button><button data-layout="radial">Radial ◎</button>
+        </div>
+        <div class="filters">
+          <div id="domain"></div><div id="tier"></div><div id="layer"></div><div id="era"></div>
+        </div>
+        <div class="zoom">
+          <button id="minus" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="plus" aria-label="Zoom in">+</button>
+        </div>
+      </div>
+      <div class="search">
+        <input id="search" type="search" placeholder="Search technologies    /" aria-label="Search technologies" autocomplete="off" aria-controls="results">
+        <div id="results" hidden></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <p id="notice" role="status">Loading the technology record…</p>
+    <button id="retry" hidden>Retry</button>
+    <section id="view-tree" hidden aria-label="Tech Tree">
+      <div id="overlay">
+        <div class="hero-center">
+          <div id="radial-tools" hidden>
+            <nav id="trail" aria-label="Radial trail"></nav>
+            <div id="direction"></div>
+            <div class="depth" role="group" aria-label="Depth">
+              Depth <button data-depth="2">2</button><button data-depth="3">3</button><button data-depth="4">4</button>
+            </div>
+          </div>
+          <div id="tree-stage">
+            <canvas id="dag-canvas" tabindex="0" aria-label="Technology graph. Up and down browse milestones, left follows inputs and right follows unlocks." aria-describedby="instructions"></canvas>
+            <div id="tip" class="tooltip" hidden></div>
+          </div>
+          <div id="hero-caption">
+            <button id="plot-key" aria-haspopup="dialog">Chart key</button>
+            <span id="counts" aria-live="polite"></span>
+            <span id="guide"></span>
+            <button id="explore" aria-pressed="false">Explore by touch</button>
+          </div>
+        </div>
+        <aside id="inspector" aria-labelledby="focus-name" hidden>
+          <button id="clear" aria-label="Close inspector">×</button>
+          <div id="dossier"></div>
+        </aside>
+      </div>
+      <section class="section">
+        <div class="section-bar"><h2 id="strip-title"></h2><a href="?view=frontier" data-view="frontier">All frontier targets →</a></div>
+        <div id="ledger" class="grid"></div>
+      </section>
+      <details id="index"><summary>Chronological index <span id="index-count"></span></summary><ol id="entries"></ol></details>
+    </section>
+    <section class="section" id="view-frontier" hidden>
+      <div class="section-bar">
+        <h2>Frontier Targets <span id="total"></span></h2>
+        <div id="scope"></div><div id="sort"></div>
+      </div>
+      <p>What would change if a project succeeded? Leverage counts every open goal downstream through hard prerequisites. Immediate unlocks need just this one remaining input.</p>
+      <p class="note">Horizon bars share a time scale from the review year to 2300. The tick marks the median. A late bound of 2300+ includes possible non-arrival.</p>
+      <table>
+        <thead><tr><th>Rank</th><th>Technology &amp; headline target</th><th>Domain</th><th>Status &amp; TRL</th><th>P10 – P50 – P90</th><th>Unresolved hard prerequisites</th><th>Leverage / Immediate</th></tr></thead>
+        <tbody id="rankings"></tbody>
+      </table>
+    </section>
+    <section id="view-domains" class="section" hidden>
+      <h2>Domains &amp; Velocity</h2>
+      <p>Each bar counts milestones in one era, from the Paleolithic to the deep frontier. Hatching marks projections. Select a domain to explore its tree.</p>
+      <p class="note">Each plot scales to its own peak. Velocity counts entries per century in the contemporary record. Readiness is the share of frontier goals with all hard inputs observed.</p>
+      <div class="grid" id="multiples"></div>
+    </section>
+    <article id="view-agents" class="prose" hidden>
+      <h2>Agents &amp; API</h2>
+      <p>Start with <a href="/llms.txt">the agent guide</a> or download <a href="/tree.json">the full graph</a>. Each edge runs from prerequisite to dependent. Join records by permanent ID. The columns in <code>stats.metrics</code> follow the topological node order.</p>
+      <h3>Static edition</h3>
+      <p>Read the <code>data</code> field in each v1 response. Match <code>version</code> and <code>hash</code> before combining reports. Cite the ID, review date and original sources.</p>
+      <div id="requests"></div>
+      <h3>From the repository</h3>
+      <p>Run <code>tot</code> at the repository root. Substitute a node ID in <code>tot unlocks &lt;id&gt; --hard --json</code> or follow a route with <code>tot path &lt;from&gt; &lt;to&gt;</code>.</p>
+      <div id="commands"></div>
+      <h3>Propose a branch</h3>
+      <p>Follow the <a href="/schema/tree.schema.json">JSON Schema</a> and <a href="https://github.com/pwyhack/tt/blob/main/docs/ontology.md">ontology</a>. Describe a distinct capability in one domain, keep existing IDs stable and file each edge with its destination. Cite the date and explain the relationship. Give open goals a numeric test, bottleneck, readiness level and forecast window. Run <code>tot check</code> and disclose uncertain assumptions and AI assistance in the pull request.</p>
+    </article>
+    <article id="view-about" class="prose" hidden>
+      <h2>About Tree of Tech</h2>
+      <p>What had to exist before a transistor could be built? Which inventions depended on it? Tree of Tech treats history as a set of questions a computer can follow through the record.</p>
+      <h3>Applied science, one capability at a time</h3>
+      <p>Each entry marks something people learned to do. A method, material, device or theory earns a place when it makes a distinct capability possible. Dates mark specific milestones. Earlier evidence can change them.</p>
+      <h3>Reading a research chain</h3>
+      <p>Like a research tree in Factorio, the graph links each goal to its inputs. Hard links record necessary steps or bottlenecks. Soft links trace enabling conditions and intellectual descent. A different route might have been possible. Successive generations let us represent feedback while keeping the dated graph acyclic.</p>
+      <h3>Forecasts that can be checked</h3>
+      <p>Each open goal has a measurable finish line. P10, P50 and P90 are judgments about when the chance of completion reaches 10%, 50% and 90%. The median includes the chance of failure. A P90 of 2300 leaves room for later success or none at all.</p>
+      <p>We compare similar projects, consider the slowest prerequisite and allow time for deployment. Keeping prior editions makes calibration possible. Over many predictions, roughly eight in ten completions should fall within their forecast windows.</p>
+      <h3>Credits</h3>
+      <p>Co-authored by Patrick, Opus and Astra. The editorial design draws on <a href="https://simulation-index.org/">Simulation Index</a>. The <a href="https://github.com/pwyhack/tt">public repository</a> holds the evidence, editorial decisions and compiler.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p id="instructions">Drag to pan · Wheel or pinch to zoom · / search · + / − zoom · 0 fit · F center selection · Esc clear · Enter inspect</p>
+    <p><strong>Tree of Tech</strong> · <a href="/tree.json">Raw JSON</a> · <a href="/api/v1/frontier.json">Frontier</a> · <a href="/api/v1/bottlenecks.json">Bottlenecks</a> · <a href="/api/v1/domains.json">Domains</a> · <a href="/api/v1/stats.json">Stats</a> · <a href="/llms.txt">llms.txt</a> · <a href="https://github.com/pwyhack/tt">GitHub</a></p>
+  </footer>
+  <dialog id="detail" aria-labelledby="modal-title">
+    <button id="close" aria-label="Close">×</button>
+    <div id="body" tabindex="-1"><h2 id="modal-title"></h2><div id="content"></div></div>
+  </dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

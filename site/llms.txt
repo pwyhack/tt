@@ -1,0 +1,41 @@
+# Tree of Tech
+
+Edition 2.0.0 reviewed through 2026-12-22. 543 milestones, 1316 directed dependencies,
+10 domains and 94 open goals. Snapshot sha256:180513c03913cff0195f2ff0a0ef26cb15e75198b5f57dca02f0135ffb28936c.
+
+- [Full graph](https://treeof.tech/tree.json) contains treeof/tree@2 nodes in topological order, edges, domains, eras, quotes and stats.
+- [JSON Schema](https://treeof.tech/schema/tree.schema.json) defines fields and enums.
+- [Statistics](https://treeof.tech/api/v1/stats.json) includes roots, depths and counts by status and layer.
+- [Frontier](https://treeof.tech/api/v1/frontier.json) lists measurable targets and unresolved inputs.
+- [Bottlenecks](https://treeof.tech/api/v1/bottlenecks.json) ranks by leverage, then immediate unlocks, then ID.
+- [Domains](https://treeof.tech/api/v1/domains.json) includes readiness, historical rates and dependencies.
+
+Read each report's data field. Match version and hash across downloads. Use node IDs for joins.
+Node layer describes how much of a working whole the milestone represents. L0 covers
+principles, L1 materials, L2 parts and processes, L3 machines, L4 systems and L5
+self-directing, self-supplying or worldwide capabilities. See stats.totals.by_layer for counts.
+Each stats.metrics column follows nodes array order. Parent values are IDs or null.
+An edge points from prerequisite to dependent. Only requires and bottlenecks are hard.
+For forecasts, hard links describe the route assumed in the edge note. Other routes
+may reach the same target. Sources on projected links give background on the mechanism.
+Leverage counts distinct downstream open goals on hard paths. Immediate counts goals
+with just this one unresolved hard input. Velocity measures catalog coverage per century.
+
+Negative years are BCE. There is no year zero. For active-rd and forecast, year is P50,
+year_range gives P10 and P90, and 2300 as P90 allows later or never. TRL measures current
+readiness. Cite the node ID, edition, review date and original sources. Forecast dates
+are judgments. Inspect the evidence before using a claim.
+
+## Download and explore
+
+    curl -fsS https://treeof.tech/tree.json -o tree.json
+    curl -fsS https://treeof.tech/api/v1/frontier.json | jq '.data[] | select(.ready) | .id'
+    jq '.nodes[] | select(.id == "controlled-fire")' tree.json
+
+With tot installed, run these from the source repository.
+
+    tot node controlled-fire --json
+    tot unlocks controlled-fire --hard --json
+    tot frontier --domain computation-ai --layer L5 --json
+    tot query solar --layer L2 --json
+    tot bottlenecks --top 10 --json
