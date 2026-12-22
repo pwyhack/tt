@@ -4,7 +4,7 @@ treeof.tech is a dated dependency graph of human technology. It runs from stone 
 
 Each node is a **capability**: something people could reliably do that they could not do before. Each edge says why an earlier capability mattered to a later one. The past is a record and carries citations. The future is a set of judgments, and each one carries a window, a bottleneck and a measurable finish line. The two are never drawn or worded alike.
 
-This document is the authority on meaning. [`schema/tree.schema.json`](../schema/tree.schema.json) is the authority on shape. [`levels.md`](levels.md) defines the abstraction levels, L0–L5. The words MUST and SHOULD are used deliberately: the compiler rejects a MUST violation and warns on a SHOULD.
+This document is the authority on meaning. [`schema/tree.schema.json`](../schema/tree.schema.json) is the authority on shape. [`levels.md`](levels.md) defines the abstraction levels, L0–L5. [`forecasting.md`](forecasting.md) defines the seven factors behind each forecast. The words MUST and SHOULD are used deliberately: the compiler rejects a MUST violation and warns on a SHOULD.
 
 **Contents:** [1 Scope](#1-scope) · [2 Domains](#2-domains) · [3 Eras](#3-eras) · [4 Nodes](#4-nodes) · [5 Edges](#5-edges) · [6 Forecasting](#6-forecasting) · [7 Invariants](#7-invariants) · [8 Contributing](#8-contributing) · [9 Frontier anchors](#9-frontier-anchors) · [10 Migrating v1](#10-migrating-v1)
 
@@ -84,6 +84,7 @@ Eras are global year bins for navigation. The labels follow common archaeologica
 | `domain` | yes | One of the ten IDs above. |
 | `subdomain` | no | Kebab-case grouping. Prefer the suggested values. |
 | `kind` | yes | See the table below. |
+| `layer` | yes | `L0`–`L5`: how much of a working whole it is. See below. |
 | `tier` | yes | `0` civilizational landmark, `1` major branch, `2` component or milestone. |
 | `status` | yes | See the table below. |
 | `trl` | yes | Integer 1–9. Readiness **today**, not at the forecast year. |
@@ -95,9 +96,11 @@ Eras are global year bins for navigation. The labels follow common archaeologica
 | `novelty` | yes | What became newly possible. Up to 200 characters. |
 | `bottlenecks` | future nodes | 1–5 short statements of what currently stands in the way. |
 | `targets` | future nodes | 1–5 measurable completion tests. |
+| `forecast` | no | The seven factors behind a forecast. Allowed on `demonstrated`, `active-rd` and `forecast` nodes. See [section 6](#the-seven-factors). |
+| `rediscovery` | no | Past nodes only. How the capability was lost, shelved or premature, and what brought it back. Up to 200 characters. |
 | `sources` | yes | 1–5 of `{title, url, kind}`. |
 
-"Future nodes" are those with status `active-rd` or `forecast`. `bottlenecks` and `targets` are optional on `demonstrated` nodes and MUST be absent on `achieved` ones.
+"Future nodes" are those with status `active-rd` or `forecast`. `bottlenecks` and `targets` are optional on `demonstrated` nodes and MUST be absent on `achieved` ones, as MUST `forecast`. On future nodes, prior art goes in `forecast.rediscovery`, not in `rediscovery`.
 
 ### Kind
 
@@ -112,9 +115,9 @@ Eras are global year bins for navigation. The labels follow common archaeologica
 | `theory` | an explanatory or formal framework | information theory |
 | `standard` | an agreed specification or unit | shipping container dimensions |
 
-### Layer (proposed)
+### Layer
 
-`layer` says how much of a working whole a node is: `L0` a principle, `L1` matter, `L2` a part or step, `L3` a machine, `L4` a system of machines, `L5` a self-directing, self-supplying or worldwide capability. It is independent of domain and era, and it does not change when a forecast resolves. [`levels.md`](levels.md) gives the tests, the hard cases and a proposed layer for every node. The field is not yet in the schema.
+`layer` says how much of a working whole a node is: `L0` a principle, `L1` matter, `L2` a part or step, `L3` a machine, `L4` a system of machines, `L5` a self-directing, self-supplying or worldwide capability. It is independent of domain and era, and it does not change when a forecast resolves. [`levels.md`](levels.md) gives the tests and the hard cases. The field is ratified, required and set on every node.
 
 ### Tier
 
@@ -165,6 +168,7 @@ A tier 0 node MUST have at least one source that is not an encyclopedia. Other n
   "domain": "computation-ai",
   "subdomain": "electronics",
   "kind": "device",
+  "layer": "L2",
   "tier": 0,
   "status": "achieved",
   "trl": 9,
@@ -244,6 +248,22 @@ These starting windows are **house priors**: judgment, not a fitted model. Depar
 | 3–4 | 3–80 |
 | 1–2 | 15 to the horizon |
 
+### The seven factors
+
+The optional `forecast` object records why a window sits where it does. It holds no dates: `year` and `year_range` remain the forecast. [`forecasting.md`](forecasting.md) is the authority on what each value means and when a factor may move a date.
+
+| Factor | Field | Question |
+| :---: | --- | --- |
+| A | `prereq_readiness` | Do the hard prerequisites exist today? |
+| B | `feedback_loop`, `cycle_time` | How long is the slowest loop, and what must simply be waited out? |
+| C | `capital` | How much is spent on this each year? |
+| D | `ai_acceleration` | How much of the critical path is cognitive work? |
+| E | `rediscovery` | Does this revive earlier work? |
+| F | `development_signal` | What is being built or tested now? |
+| G | `scifi_lineage` | Which published work described the idea? |
+
+`rationale` names the factor that sets the median and the evidence that would move it. If the object is present, only E and G may be left out.
+
 ### Writing targets
 
 Each target is a metric, a comparison, a number with a unit, and the conditions. A stranger should be able to rule on it without asking the author.
@@ -307,6 +327,7 @@ E07 and E11 together guarantee that every node traces back to a Paleolithic root
 | `W06` | A forecast window with no late tail: P90 − P50 is smaller than P50 − P10. |
 | `W07` | A file's `as_of` is more than 12 months old. |
 | `W08` | A domain falls outside 45–60 nodes. |
+| `W09` | `layer` is outside the usual range for the node's `kind`. Often legitimate: confirm it with [`levels.md`](levels.md#6-schema-and-compiler-rules). |
 
 ## 8. Contributing
 
@@ -341,7 +362,7 @@ These rules are the same for people and AI agents.
 
 - what was added or changed, by ID
 - which source supports each date, and what the date marks
-- for forecasts: the analogues used, the slowest prerequisite, and what evidence would move the median by five years
+- for forecasts: the factor that sets the median, the analogues used, the slowest prerequisite, and what evidence would move the median by five years
 - what you are least sure of
 - whether an AI agent drafted it, and which one
 
@@ -479,7 +500,7 @@ The v1 atlas (`.collab/legacy-atlas.json`) is seed material, not settled fact. A
 
 | v1 | v2 |
 | --- | --- |
-| `level` | `tier` (not the proposed `layer`) |
+| `level` | `tier` (not `layer`) |
 | `dateLabel` | `date_label` |
 | kind `concept` | `theory`, or `technique`, `process` or `protocol` where that fits better |
 | relation status `documented` | confidence `documented` |

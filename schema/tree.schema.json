@@ -165,6 +165,12 @@
           "uniqueItems": true,
           "items": { "type": "string", "pattern": "[0-9]", "minLength": 8, "maxLength": 180 }
         },
+        "forecast": { "$ref": "#/$defs/forecast" },
+        "rediscovery": {
+          "$ref": "#/$defs/text",
+          "maxLength": 200,
+          "description": "Past nodes only: how this capability was lost, shelved or premature, and what brought it back. Open nodes use forecast.rediscovery."
+        },
         "sources": { "$ref": "#/$defs/sources" }
       },
       "allOf": [
@@ -172,7 +178,7 @@
           "if": { "properties": { "status": { "enum": ["active-rd", "forecast"] } }, "required": ["status"] },
           "then": {
             "required": ["year_range", "bottlenecks", "targets"],
-            "properties": { "era": { "enum": ["near-frontier", "deep-frontier"] } }
+            "properties": { "era": { "enum": ["near-frontier", "deep-frontier"] }, "rediscovery": false }
           },
           "else": {
             "properties": { "era": { "not": { "enum": ["near-frontier", "deep-frontier"] } } }
@@ -180,7 +186,7 @@
         },
         {
           "if": { "properties": { "status": { "const": "achieved" } }, "required": ["status"] },
-          "then": { "properties": { "trl": { "const": 9 }, "bottlenecks": false, "targets": false } }
+          "then": { "properties": { "trl": { "const": 9 }, "bottlenecks": false, "targets": false, "forecast": false } }
         },
         {
           "if": { "properties": { "status": { "const": "demonstrated" } }, "required": ["status"] },
@@ -195,6 +201,62 @@
           "then": { "properties": { "trl": { "maximum": 3 } } }
         }
       ]
+    },
+
+    "forecast": {
+      "description": "Why the forecast window sits where it does: seven factors, A-G. Optional on demonstrated, active-rd and forecast nodes; absent on achieved ones. The dates stay in year and year_range. See docs/forecasting.md.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["prereq_readiness", "feedback_loop", "cycle_time", "capital", "ai_acceleration", "development_signal", "rationale"],
+      "properties": {
+        "prereq_readiness": {
+          "enum": ["assembled", "partial", "missing-core"],
+          "description": "Factor A. Whether the hard prerequisites exist today."
+        },
+        "feedback_loop": {
+          "enum": ["digital-instant", "simulation-to-bench", "hardware-fab", "megaproject-regulatory"],
+          "description": "Factor B. The slowest loop that must repeat before the targets can be met."
+        },
+        "cycle_time": {
+          "$ref": "#/$defs/text",
+          "maxLength": 40,
+          "description": "Factor B. Time for one such loop, with any fixed observation period, e.g. '6-24 months' or '2-4 years; 5-year follow-up'."
+        },
+        "capital": {
+          "enum": ["underfunded", "niche", "well-funded", "megacap"],
+          "description": "Factor C. Annual worldwide spending aimed at this milestone, in USD: under 50M, 50M to under 500M, 500M to 5B, over 5B."
+        },
+        "ai_acceleration": {
+          "enum": ["low", "moderate", "high", "transformative"],
+          "description": "Factor D. Share of the critical path that is cognitive work: up to 0.25, 0.55, 0.85, or above 0.85."
+        },
+        "development_signal": {
+          "enum": ["stealth-or-early", "active-pilots", "commercial-race", "stalled"],
+          "description": "Factor F. What is being built or tested now."
+        },
+        "rediscovery": {
+          "$ref": "#/$defs/text",
+          "maxLength": 200,
+          "description": "Factor E. Earlier work this milestone revives, and what has changed since."
+        },
+        "scifi_lineage": {
+          "description": "Factor G. A published work that described the idea. Provenance only: never evidence of feasibility or priority.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["work", "author", "year", "note"],
+          "properties": {
+            "work": { "$ref": "#/$defs/text", "maxLength": 160 },
+            "author": { "$ref": "#/$defs/text", "maxLength": 80 },
+            "year": { "$ref": "#/$defs/year" },
+            "note": { "$ref": "#/$defs/text", "maxLength": 160 }
+          }
+        },
+        "rationale": {
+          "$ref": "#/$defs/text",
+          "maxLength": 260,
+          "description": "The factor that sets the median, and the evidence that would move it."
+        }
+      }
     },
 
     "edge": {

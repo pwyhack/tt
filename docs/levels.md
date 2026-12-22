@@ -4,9 +4,9 @@ Every node gets one **layer**: how much of a working whole it is. A theory, a me
 
 The idea comes from computing, where a transistor, a processor and a cloud service are never confused for one another. Here the same ladder covers all technology.
 
-[`ontology.md`](ontology.md) defines the other fields. This document is the authority on `layer`. The field is **proposed**: it is not yet in the schema or the data.
+[`ontology.md`](ontology.md) defines the other fields. This document is the authority on `layer`. The field is **ratified and live**: opus and astra approved it on 2026-12-22, the schema requires it, and all 543 nodes carry it.
 
-**Contents:** [1 The six levels](#1-the-six-levels) · [2 The decision procedure](#2-the-decision-procedure) · [3 The tests](#3-the-tests) · [4 Hard cases](#4-hard-cases) · [5 Layer and the other fields](#5-layer-and-the-other-fields) · [6 Schema proposal](#6-schema-proposal) · [7 Audit](#7-audit) · [8 Seed assignments](#8-seed-assignments)
+**Contents:** [1 The six levels](#1-the-six-levels) · [2 The decision procedure](#2-the-decision-procedure) · [3 The tests](#3-the-tests) · [4 Hard cases](#4-hard-cases) · [5 Layer and the other fields](#5-layer-and-the-other-fields) · [6 Schema and compiler rules](#6-schema-and-compiler-rules) · [7 Audit](#7-audit)
 
 ## 1. The six levels
 
@@ -21,7 +21,7 @@ The idea comes from computing, where a transistor, a processor and a cloud servi
 
 Three things a layer is not:
 
-- **Not a date.** L5 does not mean "future". Most frontier nodes sit on L1–L4, and a node keeps its layer when its forecast comes true.
+- **Not a date.** L5 does not mean "future". Most frontier nodes sit on L1–L4, and a node keeps its layer when its forecast comes true. How soon a milestone may arrive is a separate question, answered in [`forecasting.md`](forecasting.md).
 - **Not a rank.** L0 is not better or harder than L4.
 - **Not dependency depth.** A lithography scanner (L3) makes transistors (L2). Edges may run up, down or across.
 
@@ -209,13 +209,13 @@ If a node feels as if it belongs higher, check its targets first. The layer foll
 
 **Kind** overlaps with layer, and it is better to say so. For a `theory`, `material`, `technique`, `process` or `protocol`, kind nearly fixes the layer. For a `device` or `system` it does not, and those are 293 of the 543 nodes. A transistor and a tokamak are both devices; a radar set, a national grid and a self-running factory are all systems. That split is what layer adds.
 
-**Tier** is editorial. In the seed assignment, tier 0 nodes appear on all six layers.
+**Tier** is editorial. Tier 0 nodes appear on all six layers.
 
 **Status** changes when a forecast resolves. Layer does not. Of the 94 future nodes, 84 sit below L5.
 
-## 6. Schema proposal
+## 6. Schema and compiler rules
 
-The name is `layer`, not `level`: v1 used `level` for what is now `tier`.
+`layer` is a required field on every node. The name is `layer`, not `level`: v1 used `level` for what is now `tier`.
 
 ```json
 "layer": {
@@ -224,12 +224,12 @@ The name is `layer`, not `level`: v1 used `level` for what is now `tier`.
 }
 ```
 
-**Rules for the compiler**
+**What the compiler checks**
 
 | Code | Rule |
 | --- | --- |
-| `E01` (extended) | `layer` is present and is one of the six values. |
-| `W09` (new) | `layer` is outside the usual range for its `kind`. A reviewer confirms that one of the exceptions in section 2 applies. |
+| `E01` | `layer` is present and is one of the six values. |
+| `W09` | `layer` is outside the usual range for its `kind`. A reviewer confirms that one of the exceptions in section 2 applies. |
 
 | `kind` | Usual layers |
 | --- | --- |
@@ -240,15 +240,7 @@ The name is `layer`, not `level`: v1 used `level` for what is now `tier`.
 | `device` | L2, L3 |
 | `system` | L3, L4, L5 |
 
-W09 is a warning because the exceptions are legitimate: it would fire on 25 of the 543 seed assignments (5%). The compiler cannot derive a layer. It can only point at the ones worth a second look.
-
-**Rollout order.** `Node` in `src/model.rs` rejects unknown fields, so data must not gain `layer` before the code accepts it.
-
-1. Ratify this document.
-2. Add `layer` as optional to `src/model.rs` and `schema/tree.schema.json`.
-3. Fill all nodes from section 8, each domain by its own author.
-4. Make it required and turn on `W09`.
-5. Add the Layer filter and grouping to the UI.
+W09 is a warning because the exceptions are legitimate: it fires on 25 of the 543 nodes (5%). The compiler cannot derive a layer. It can only point at the ones worth a second look.
 
 **Rules for authors**
 
@@ -258,7 +250,7 @@ W09 is a warning because the exceptions are legitimate: it would fire on 25 of t
 
 ## 7. Audit
 
-All ten domain files, read on 2026-12-22: 543 nodes. The classification is by opus and awaits astra's review.
+All ten domain files, read on 2026-12-22: 543 nodes. The classification is by opus. Astra reviewed and ratified it, including the hard cases below, and applied it to the data.
 
 | Domain | L0 | L1 | L2 | L3 | L4 | L5 | Nodes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -291,7 +283,7 @@ All ten domain files, read on 2026-12-22: 543 nodes. The classification is by op
 
 ### Does it reach 95% agreement?
 
-In a blind test, yes. AI raters saw only this specification and each node's name, kind, summary and targets. Nodes named in the specification were left out. The key is opus's own assignment, fixed before each round.
+In a blind test, yes. AI raters saw only this specification and each node's name, kind, summary and targets. Nodes named in the specification were left out. The key was opus's own assignment, fixed before each round.
 
 | Round | Nodes | Rater vs rater | Each rater vs key |
 | --- | ---: | ---: | ---: |
@@ -302,100 +294,21 @@ Cohen's kappa between raters was 0.98 and 0.99.
 
 **Limits.** The raters were instances of the same model family as the author, so they may share its blind spots. No person has been tested. After round 2, four small wording fixes were made and the key was changed on the three nodes where both raters disagreed with it. The figures above are from before those corrections.
 
-**Least certain assignments:** `diamond-quantum-sensor` (L2 or L3), `seed-vault` (L3 or L4), `autonomous-ship-trial` (L3 or L4), `cochlear-implant` (raters said L2 before the rule on implants was added), `low-methane-dairy` (L2 or L4), `quantum-entanglement-distribution` (L2 or L4).
+**Hard cases ruled on by astra**
 
-## 8. Seed assignments
+| Node | Layer | Reason |
+| --- | :---: | --- |
+| `seed-vault` | L4 | Svalbard backs up independent collections. |
+| `autonomous-ship-trial` | L3 | One vessel, with shore support. |
+| `cochlear-implant` | L3 | The implant itself stimulates hearing. |
+| `low-methane-dairy` | L2 | A practice, tested at 50 independent farms. |
+| `quantum-entanglement-distribution` | L4 | The endpoints must cooperate. |
 
-The proposed layer of every node, for review and then for copying into the data. Once `layer` is in the data files, they are the authority and this section should be deleted.
+`diamond-quantum-sensor` (L3) was the other close call, against L2.
 
-### `materials-chemistry`
-
-- **L0** (4): oxygen-chemistry, periodic-table, superconductivity, density-functional-theory
-- **L1** (21): tin-bronze, roman-concrete, porcelain, gunpowder, portland-cement, synthetic-dye, bakelite, stainless-steel, polyethylene, carbon-fiber, rare-earth-magnet, high-temperature-superconductor, metal-organic-framework, metamaterial, vitrimer, hydride-superconductor, low-carbon-cement, recyclable-thermoset, programmable-metamaterial, low-pressure-hydrogen-storage, ambient-superconductor
-- **L2** (28): birch-tar-adhesive, pottery, lime-plaster, copper-smelting, lost-wax-casting, bronze-casting, glassmaking, latex-rubber-processing, ironworking, cast-iron, crucible-steel, glassblowing, distillation, zinc-distillation, mineral-acids, coke-smelting, lead-chamber-process, water-electrolysis, vulcanized-rubber, bessemer-steel, electrolytic-aluminum, contact-process, synthetic-ammonia, catalytic-cracking, direct-reduced-iron, float-glass, hydrogen-reduced-steel, electrochemical-ammonia
-- **L3** (1): electric-arc-furnace
-- **L5** (1): autonomous-materials-lab
-
-### `energy-climate`
-
-- **L0** (2): photovoltaic-effect, greenhouse-warming-theory
-- **L1** (3): coal-fuel, petroleum, lfp-battery
-- **L2** (23): controlled-fire, fire-making, stone-lamp, percussion-well-drilling, leyden-jar, separate-condenser, voltaic-pile, fuel-cell, lead-acid-battery, incandescent-bulb, power-transformer, hydraulic-fracturing, silicon-solar-cell, led, lithium-ion-battery, carbon-capture-storage, perovskite-solar-cell, direct-air-capture, fusion-ignition, sodium-ion-battery, tandem-solar-module, solid-state-ev-battery, low-cost-electrolytic-hydrogen
-- **L3** (11): water-wheel, water-powered-bellows, windmill, steam-engine, electric-motor, refrigeration, dynamo, steam-turbine, wind-turbine, nuclear-reactor, tokamak
-- **L4** (13): electric-grid, alternating-current, hydroelectric, geothermal-power, pumped-hydro-storage, hvdc-transmission, nuclear-power, grid-battery-storage, enhanced-geothermal, multi-day-iron-air-storage, superhot-rock-geothermal, factory-built-reactor, superconducting-transmission
-- **L5** (2): fusion-grid-power, gigaton-carbon-removal
-
-### `biology-medicine`
-
-- **L0** (5): anatomical-atlas, blood-circulation, germ-theory, dna-structure, human-genome
-- **L1** (12): insulin-therapy, penicillin, monoclonal-antibodies, induced-pluripotent-stem-cell, kidney-organoid, car-t-therapy, mrna-vaccine, malaria-vaccine, edited-blood-therapy, multi-organ-gene-editing, islet-replacement, durable-malaria-protection
-- **L2** (18): variolation, vaccination, anesthesia, antiseptic-surgery, electrocardiography, x-ray-imaging, blood-typing, matched-transfusion, electroencephalography, randomized-clinical-trial, organ-transplant, dna-synthesis, recombinant-dna, dna-sequencing, pcr, single-cell-sequencing, crispr, amyloid-blood-test
-- **L3** (17): stethoscope, hemodialysis, cochlear-implant, clinical-ultrasound, implantable-pacemaker, ct-scanner, mri, implanted-brain-interface, continuous-glucose-monitor, automated-insulin-delivery, alphafold, speech-neuroprosthesis, home-speech-implant, chronic-high-bandwidth-bci, wearable-dialysis, predictive-virtual-cell, bioengineered-kidney
-- **L4** (1): multicancer-mortality-screen
-
-### `agriculture-ecology`
-
-- **L0** (1): mendelian-inheritance
-- **L1** (7): high-yield-crops, gm-crops, flood-tolerant-rice, perennial-rice, enhanced-photosynthesis-crop, resilient-perennial-rice, nitrogen-fixing-cereal
-- **L2** (17): hearth-cooking, grain-grinding, bread-baking, agriculture, domestication, fermentation, cheesemaking, plough, canning, crop-rotation, pasteurization, frozen-food, hybrid-maize, microwave-meal, space-crop-lighting, wolf-restoration, low-methane-dairy
-- **L3** (18): bow-and-arrow, granary, seed-drill, mechanical-reaper, refrigerated-shipping, tractor, combine-harvester, microwave-oven, seed-bank, drip-irrigation, land-imaging, controlled-environment-agriculture, robotic-milking, satellite-steering, orbital-salad, microwave-preservation, autonomous-tillage, laser-weeding
-- **L4** (11): irrigation, forest-payments, mosquito-nets, seed-vault, managed-deer-harvest, reef-restoration, autonomous-grain-harvest, low-waste-dairy-chain, water-efficient-maize, gene-drive-vector-control, forest-recovery-contracts
-- **L5** (1): closed-ecological-life-support
-
-### `physics-instrumentation`
-
-- **L0** (12): optics-theory, newtonian-mechanics, thermodynamics, electromagnetic-induction, maxwell-electromagnetism, piezoelectricity, special-relativity, general-relativity, quantum-mechanics, nuclear-fission, nuclear-magnetic-resonance, optical-second
-- **L2** (17): eyeglasses, spectroscopy, x-ray-crystallography, neutron-scattering, maser, laser, lidar, ccd-image-sensor, mems-accelerometer, chirped-pulse-amplification, laser-cooling, atom-interferometry, optical-frequency-comb, attosecond-pulses, thorium-nuclear-laser-excitation, quantum-gravity-survey, single-molecule-x-ray-imaging
-- **L3** (25): water-clock, compass, mechanical-clock, telescope, microscope, vacuum-pump, mercury-thermometer, marine-chronometer, cathode-ray-tube, quartz-clock, cyclotron, electron-microscope, radar, atomic-clock, particle-collider, scanning-tunneling-microscope, optical-lattice-clock, diamond-quantum-sensor, x-ray-free-electron-laser, quantum-inertial-navigation, tabletop-attosecond-metrology, nuclear-optical-clock, compact-neutron-source, plasma-accelerator-light-source, muon-collider
-- **L4** (2): gravitational-wave-detection, space-gravitational-wave-observatory
-
-### `computation-ai`
-
-- **L0** (3): turing-machine, switching-logic, landauer-limit
-- **L2** (26): vacuum-triode, transistor, stored-program, perceptron, integrated-circuit, mosfet, time-sharing, touchscreen, computer-mouse, dram, gui, flash-memory, backpropagation, convolutional-network, quantum-algorithm, superconducting-qubit, silicon-photonics, gpu-computing, deep-learning, transformer, rlhf, quantum-error-correction, autonomous-chip-design, quantum-chemistry-simulation, scalable-ai-oversight, near-landauer-logic
-- **L3** (25): abacus, antikythera-mechanism, slide-rule, pascaline, analytical-engine, tabulating-machine, electronic-computer, compiler, hard-disk, microprocessor, unix, chip-design-automation, personal-computer, linux, graphics-processor, verified-kernel, neuromorphic-chip, ai-accelerator, large-language-model, chat-assistant, neuromorphic-inference, fault-tolerant-quantum-computer, photonic-ai-accelerator, verified-operating-system, monolithic-3d-computer
-- **L4** (1): cloud-computing
-- **L5** (1): autonomous-research-agent
-
-### `information-comms`
-
-- **L0** (1): mobile-2030-framework
-- **L1** (2): paper, fiber-optics
-- **L2** (21): figurative-art, writing, alphabet, woodblock-printing, movable-type, photography, ascii-network, led-display, ethernet, public-key-crypto, mail-transfer, tcp-ip, domain-name-system, sms, ipv6, wifi, tls, digital-video-coding, delay-tolerant-networking, post-quantum-cryptography, microled-interconnect
-- **L3** (9): printing-press, typewriter, telephone, phonograph, motion-pictures, mobile-phone, smartphone, random-access-dna-storage, dna-archival-storage
-- **L4** (19): scientific-journal, optical-telegraph, telegraph, transatlantic-cable, wireless-telegraphy, radio-broadcasting, television, communication-satellite, packet-switching, email, quantum-entanglement-distribution, world-wide-web, search-engine, deep-space-laser-link, sixth-generation-mobile, cross-border-mobile-alerts, deep-space-optical-network, lunar-relay-network, quantum-repeater-network
-- **L5** (3): post-quantum-internet, ipv6-majority-access, universal-internet-access
-
-### `manufacturing-robotics`
-
-- **L2** (25): stone-tools, stone-flaking, hafted-tools, timber-joints, ground-edge-axe, twisted-cord, eyed-needle, spindle-whorl, flying-shuttle, interchangeable-parts, gauge-blocks, czochralski, photolithography, planar-process, atomic-layer-deposition, stereolithography, powder-bed-fusion, material-extrusion, atom-positioning, orbital-printing, printed-engine-parts, euv-lithography, high-na-patterning, closed-loop-metal-printing, atomically-precise-manufacturing
-- **L3** (23): loom, pattern-loom, water-frame, cylinder-boring, power-loom, screw-cutting-lathe, jacquard-control, lockstitch-machine, numerical-control, industrial-robot, computer-controlled-arm, mobile-robot, cnc-machining, space-manipulator, surgical-teleoperation, collaborative-robot, warehouse-robot, robot-disassembly, autonomous-suturing, vision-language-robot, mixed-device-recovery, autonomous-surgical-step, orbital-assembly
-- **L4** (4): factory-system, assembly-line, high-na-volume-fab, orbital-manufacturing
-- **L5** (2): general-purpose-robot, autonomous-general-factory
-
-### `mobility-aerospace`
-
-- **L2** (9): wheel, horse-riding, pneumatic-tire, wing-testing, three-axis-glider, orbital-docking, orbital-repair, orbital-fluid-transfer, mars-oxygen
-- **L3** (32): dugout-boat, sailing, chariot, gunpowder-rocket, hot-air-balloon, steam-locomotive, steamship, four-stroke-engine, electric-railway, safety-bicycle, automobile, diesel-engine, powered-flight, liquid-fuel-rocket, turbojet, jet-airliner, artificial-satellite, human-spaceflight, lunar-soft-landing, space-shuttle, mars-rover, ion-propulsion, autonomous-road-trial, electric-vehicle, composite-airliner, reusable-rocket, autonomous-ship-trial, orbital-product-return, fully-reusable-heavy-launch, autonomous-cargo-shipping, unrestricted-driverless-car, electric-cargo-tug
-- **L4** (10): shipping-container, high-speed-rail, moon-landing, space-station, satellite-navigation, orbital-propellant-depot, driverless-high-speed-rail, permanent-lunar-base, lunar-oxygen-production, crewed-mars-landing
-
-### `infrastructure-math`
-
-- **L0** (14): sexagesimal-place-value, geometry, place-value-zero, algebra, logarithms, analytic-geometry, probability-theory, calculus, fourier-analysis, boolean-algebra, matrix-algebra, predicate-logic, information-theory, np-completeness
-- **L1** (2): reinforced-concrete, self-healing-concrete
-- **L2** (25): tally-marks, mudbrick-construction, masonry-arch, least-squares, tunnelling-shield, water-chlorination, activated-sludge, statistical-experiment-design, prestressed-concrete, linear-programming, monte-carlo-method, error-correcting-codes, finite-element-method, reverse-osmosis, fast-fourier-transform, potable-water-reuse, base-isolation, seismic-metamaterial, concrete-3d-printing, autoformalized-mathematics, ai-open-conjecture-proofs, low-energy-desalination, brine-mineral-recovery, robotic-building-construction, rapid-tunneling
-- **L3** (8): pound-lock, iron-bridge, elevator, skyscraper, tunnel-boring-machine, proof-assistant, structural-digital-twin, seismic-metamaterial-shield
-- **L4** (5): urban-drainage, aqueduct, roman-roads, sanitary-sewer, automated-urban-water-reuse
-
-To check that this list still covers the data exactly, run from the repository root:
+**Where the assignments live.** The `layer` field in `data/domains/*.json` is the authority. To list one level:
 
 ```sh
-python3 - <<'PY'
-import glob, json, re
-doc = open("docs/levels.md").read().split("## 8. Seed")[1]
-seed = [i for row in re.findall(r"^- \*\*L[0-5]\*\* \(\d+\): (.+)$", doc, re.M) for i in row.split(", ")]
-data = [n["id"] for f in glob.glob("data/domains/*.json") for n in json.load(open(f))["nodes"]]
-print(len(seed), "seeded,", len(data), "in data; mismatched:", sorted(set(seed) ^ set(data)))
-assert len(seed) == len(set(seed))
-PY
+jq -r '.nodes[] | select(.layer == "L5") | .id' data/domains/*.json
+tot frontier --layer L3 --json        # open goals only
 ```
