@@ -1,0 +1,297 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://treeof.tech/schema/tree.schema.json",
+  "title": "treeof.tech v2",
+  "description": "Validates both a modular source file (data/domains/<domain>.json) and the compiled artifact (site/tree.json). The `format` field selects which. Graph-level rules (acyclicity, chronology, reachability, era/year agreement, forecast quantile order) are enforced by the compiler; see docs/ontology.md section 7.",
+  "type": "object",
+  "required": ["format"],
+  "properties": {
+    "format": { "enum": ["treeof/domain@2", "treeof/tree@2", "treeof/quotes@2"] }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "format": { "const": "treeof/domain@2" } } },
+      "then": { "$ref": "#/$defs/domainFile" }
+    },
+    {
+      "if": { "properties": { "format": { "const": "treeof/tree@2" } } },
+      "then": { "$ref": "#/$defs/compiledTree" }
+    },
+    {
+      "if": { "properties": { "format": { "const": "treeof/quotes@2" } } },
+      "then": { "$ref": "#/$defs/quotesFile" }
+    }
+  ],
+
+  "$defs": {
+    "domainFile": {
+      "description": "One author-editable file per domain. Holds the domain's nodes and every edge that points INTO one of them.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "as_of", "domain", "roots", "nodes", "edges"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "format": { "const": "treeof/domain@2" },
+        "as_of": { "$ref": "#/$defs/isoDate", "description": "Date this file was last reviewed. Status and TRL are judged as of this date." },
+        "domain": { "$ref": "#/$defs/domain" },
+        "roots": {
+          "description": "IDs in this file deliberately left without prerequisites. Paleolithic only.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/id" }
+        },
+        "nodes": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/node" } },
+        "edges": { "type": "array", "items": { "$ref": "#/$defs/edge" } },
+        "quotes": { "type": "array", "items": { "$ref": "#/$defs/quote" } }
+      }
+    },
+
+    "quotesFile": {
+      "description": "Marginal editorial quotations flanking the main figure.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "as_of", "quotes"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "format": { "const": "treeof/quotes@2" },
+        "as_of": { "$ref": "#/$defs/isoDate" },
+        "quotes": { "type": "array", "items": { "$ref": "#/$defs/quote" } }
+      }
+    },
+
+    "quote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text", "author", "source", "side"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "text": { "$ref": "#/$defs/text", "maxLength": 360 },
+        "author": { "$ref": "#/$defs/text", "maxLength": 80 },
+        "year": { "$ref": "#/$defs/year" },
+        "source": { "$ref": "#/$defs/source" },
+        "side": { "enum": ["left", "right"] }
+      }
+    },
+
+    "compiledTree": {
+      "description": "Canonical single-file artifact, emitted deterministically by the compiler. Never edited by hand.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "version", "as_of", "eras", "domains", "nodes", "edges"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "format": { "const": "treeof/tree@2" },
+        "version": { "type": "string", "pattern": "^2\\.[0-9]+\\.[0-9]+$" },
+        "as_of": { "$ref": "#/$defs/isoDate", "description": "Earliest as_of among the source files, so the artifact never claims to be fresher than its stalest part." },
+        "hash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$", "description": "Digest of the source content. Used instead of a build timestamp so that builds are reproducible." },
+        "stats": { "type": "object", "description": "Compiler-owned counts and graph metrics." },
+        "eras": { "type": "array", "minItems": 11, "maxItems": 11, "items": { "$ref": "#/$defs/era" } },
+        "domains": { "type": "array", "minItems": 10, "maxItems": 10, "items": { "$ref": "#/$defs/domain" } },
+        "nodes": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/node" } },
+        "edges": { "type": "array", "items": { "$ref": "#/$defs/edge" } },
+        "quotes": { "type": "array", "items": { "$ref": "#/$defs/quote" } }
+      }
+    },
+
+    "quotesFile": {
+      "description": "Marginal editorial quotations flanking the main figure.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "as_of", "quotes"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "format": { "const": "treeof/quotes@2" },
+        "as_of": { "$ref": "#/$defs/isoDate" },
+        "quotes": { "type": "array", "items": { "$ref": "#/$defs/quote" } }
+      }
+    },
+
+    "quote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text", "author", "source", "side"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "text": { "$ref": "#/$defs/text", "maxLength": 360 },
+        "author": { "$ref": "#/$defs/text", "maxLength": 80 },
+        "year": { "$ref": "#/$defs/year" },
+        "source": { "$ref": "#/$defs/source" },
+        "side": { "enum": ["left", "right"] }
+      }
+    },
+
+    "node": {
+      "description": "One dated capability.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "domain", "kind", "layer", "tier", "status", "trl", "year", "date_label", "era", "summary", "novelty", "sources"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "$ref": "#/$defs/text", "maxLength": 60 },
+        "domain": { "$ref": "#/$defs/domainId" },
+        "subdomain": { "$ref": "#/$defs/id" },
+        "kind": { "enum": ["technique", "process", "device", "material", "system", "protocol", "theory", "standard"] },
+        "layer": {
+          "enum": ["L0", "L1", "L2", "L3", "L4", "L5"],
+          "description": "How much of a working whole the capability is. See docs/levels.md."
+        },
+        "tier": { "enum": [0, 1, 2], "description": "0 civilizational landmark, 1 major branch, 2 component or milestone." },
+        "status": { "enum": ["achieved", "demonstrated", "active-rd", "forecast"] },
+        "trl": { "type": "integer", "minimum": 1, "maximum": 9, "description": "Readiness of the milestone today (as_of), not at its forecast year." },
+        "year": { "$ref": "#/$defs/year", "description": "Representative year. For active-rd and forecast: the median (P50) year." },
+        "year_range": {
+          "description": "[min, max] with min <= year <= max. Dating uncertainty for past nodes; the P10-P90 window for active-rd and forecast. A maximum of 2300 means 2300 or later, or never.",
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "$ref": "#/$defs/year" }
+        },
+        "date_label": { "$ref": "#/$defs/text", "maxLength": 48 },
+        "era": { "$ref": "#/$defs/eraId" },
+        "summary": { "$ref": "#/$defs/text", "maxLength": 280 },
+        "novelty": { "$ref": "#/$defs/text", "maxLength": 200 },
+        "bottlenecks": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 5,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/text", "maxLength": 140 }
+        },
+        "targets": {
+          "description": "Measurable completion tests. Each must contain a number. Together they define when the node is achieved.",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 5,
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "[0-9]", "minLength": 8, "maxLength": 180 }
+        },
+        "sources": { "$ref": "#/$defs/sources" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "enum": ["active-rd", "forecast"] } }, "required": ["status"] },
+          "then": {
+            "required": ["year_range", "bottlenecks", "targets"],
+            "properties": { "era": { "enum": ["near-frontier", "deep-frontier"] } }
+          },
+          "else": {
+            "properties": { "era": { "not": { "enum": ["near-frontier", "deep-frontier"] } } }
+          }
+        },
+        {
+          "if": { "properties": { "status": { "const": "achieved" } }, "required": ["status"] },
+          "then": { "properties": { "trl": { "const": 9 }, "bottlenecks": false, "targets": false } }
+        },
+        {
+          "if": { "properties": { "status": { "const": "demonstrated" } }, "required": ["status"] },
+          "then": { "properties": { "trl": { "minimum": 4, "maximum": 8 } } }
+        },
+        {
+          "if": { "properties": { "status": { "const": "active-rd" } }, "required": ["status"] },
+          "then": { "properties": { "trl": { "minimum": 3, "maximum": 7 } } }
+        },
+        {
+          "if": { "properties": { "status": { "const": "forecast" } }, "required": ["status"] },
+          "then": { "properties": { "trl": { "maximum": 3 } } }
+        }
+      ]
+    },
+
+    "edge": {
+      "description": "Directed dependency from an earlier capability to a later one. At most one edge per (from, to) pair.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from", "to", "type", "note", "confidence"],
+      "properties": {
+        "from": { "$ref": "#/$defs/id" },
+        "to": { "$ref": "#/$defs/id" },
+        "type": {
+          "enum": ["requires", "enables", "derives-from", "bottlenecks"],
+          "description": "requires and bottlenecks are hard dependencies; enables and derives-from are soft."
+        },
+        "note": { "$ref": "#/$defs/text", "maxLength": 180 },
+        "confidence": {
+          "enum": ["documented", "inferred", "projected"],
+          "description": "projected if and only if the target node is active-rd or forecast."
+        },
+        "sources": { "$ref": "#/$defs/sources" }
+      },
+      "if": { "properties": { "confidence": { "const": "documented" } }, "required": ["confidence"] },
+      "then": { "required": ["sources"] }
+    },
+
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "url", "kind"],
+      "properties": {
+        "title": { "$ref": "#/$defs/text", "maxLength": 140 },
+        "url": { "type": "string", "pattern": "^https://[^\\s]+$" },
+        "kind": { "enum": ["primary", "institutional", "paper", "standard", "encyclopedia"] }
+      }
+    },
+    "sources": { "type": "array", "minItems": 1, "maxItems": 5, "uniqueItems": true, "items": { "$ref": "#/$defs/source" } },
+
+    "domain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "description"],
+      "properties": {
+        "id": { "$ref": "#/$defs/domainId" },
+        "label": { "$ref": "#/$defs/text", "maxLength": 40 },
+        "description": { "$ref": "#/$defs/text", "maxLength": 200 }
+      }
+    },
+    "era": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "start", "end"],
+      "properties": {
+        "id": { "$ref": "#/$defs/eraId" },
+        "label": { "$ref": "#/$defs/text", "maxLength": 40 },
+        "start": { "$ref": "#/$defs/year" },
+        "end": { "$ref": "#/$defs/year", "description": "Inclusive." }
+      }
+    },
+
+    "domainId": {
+      "enum": [
+        "materials-chemistry",
+        "energy-climate",
+        "biology-medicine",
+        "agriculture-ecology",
+        "physics-instrumentation",
+        "computation-ai",
+        "information-comms",
+        "manufacturing-robotics",
+        "mobility-aerospace",
+        "infrastructure-math"
+      ]
+    },
+    "eraId": {
+      "enum": [
+        "paleolithic",
+        "neolithic",
+        "bronze-iron",
+        "classical",
+        "medieval",
+        "early-modern",
+        "industrial",
+        "atomic-digital",
+        "contemporary",
+        "near-frontier",
+        "deep-frontier"
+      ]
+    },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "minLength": 2, "maxLength": 48 },
+    "text": { "type": "string", "minLength": 1, "pattern": "^\\S(.*\\S)?$" },
+    "year": {
+      "description": "Whole calendar year. Negative is BCE (-300 is 300 BCE). There is no year 0.",
+      "type": "integer",
+      "minimum": -4000000,
+      "maximum": 2300,
+      "not": { "const": 0 }
+    },
+    "isoDate": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+  }
+}
