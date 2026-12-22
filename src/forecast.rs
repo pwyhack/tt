@@ -149,11 +149,58 @@ fn observation_years(text: &str, fixed_clause: bool) -> f64 {
             || suffix.starts_with(&["in", "service"])
             || suffix.starts_with(&["of", "continuous"])
             || suffix.starts_with(&["of", "operation"])
+            || matches!(
+                activity,
+                ["science", "data", ..] | [_, "band", "science", "data", ..]
+            )
         {
             floor = floor.max(years);
         }
     }
     floor
+}
+
+// A cycle count alone says nothing about elapsed time. For storage tests
+// assume full rated discharges in sequence, excluding recharging time.
+fn discharge_years(cycle_time: &str, targets: &[String]) -> f64 {
+    let Some(cycles) = cycle_time.split(';').find_map(|clause| {
+        clause
+            .trim()
+            .strip_suffix("-cycle test")?
+            .replace(',', "")
+            .parse::<u32>()
+            .ok()
+    }) else {
+        return 0.;
+    };
+    targets
+        .iter()
+        .filter(|s| !s.contains("accelerated"))
+        .filter_map(|s| {
+            let normalized = s.replace(['’', '\''], "").replace(">=", "≥");
+            let (prefix, _) = normalized.split_once(" hours duration")?;
+            let (_, hours) = prefix.rsplit_once('≥')?;
+            hours.trim().parse::<u32>().ok()
+        })
+        .max()
+        .map_or(0., |hours| f64::from(cycles) * f64::from(hours) / 8760.)
+}
+
+// Only explicit start events count. A publication date, price base year
+// or the editorial quantiles must never set a project's earliest start.
+fn observation_start(rationale: &str) -> Option<i32> {
+    let lower = rationale.to_lowercase();
+    let words: Vec<_> = lower.split_whitespace().collect();
+    words
+        .windows(3)
+        .filter_map(|phrase| match phrase {
+            ["placed", "in", year] | ["launch", "around" | "in", year] => {
+                year.trim_end_matches(['.', ',', ';', ':']).parse().ok()
+            }
+            _ => None,
+        })
+        .filter(|year| (1000..=HORIZON).contains(year))
+        .max()
 }
 
 pub fn factors(n: &Node, has_open_parent: bool) -> Forecast {
@@ -232,10 +279,12 @@ struct Duration {
     own_median_years: f64,
     sigma: f64,
     floor_years: f64,
+    #[serde(skip)]
+    sequential_years: f64,
 }
 
 impl Duration {
-    fn new(n: &Node, f: &Forecast) -> Self {
+    fn new(n: &Node, f: &Forecast, start: i32) -> Self {
         // Scenario priors. TRL 3 can occur in either status.
         let (baseline_years, spread) = match n.trl {
             7 => (3.5, 0.38),
@@ -278,7 +327,8 @@ impl Duration {
             DevelopmentSignal::StealthOrEarly => 1.12,
             DevelopmentSignal::Stalled => 1.45,
         };
-        let floor_years = f
+        let discharge = discharge_years(&f.cycle_time, n.targets.as_deref().unwrap_or_default());
+        let observation = f
             .cycle_time
             .split(';')
             .enumerate()
@@ -289,7 +339,16 @@ impl Duration {
                     .flatten()
                     .map(|s| observation_years(s, false)),
             )
-            .fold(0.0, f64::max);
+            .fold(discharge, f64::max);
+        let gate = observation_start(&f.rationale);
+        let floor_years = (observation + f64::from(gate.unwrap_or(start) - start)).max(discharge);
+        // A dated cohort must first be placed or launched. Other observation
+        // periods may already be running alongside development.
+        let sequential_years = if gate.is_some_and(|year| year >= start) {
+            observation
+        } else {
+            discharge
+        };
         let own_median_years =
             baseline_years * loop_multiplier * capital_multiplier * signal_multiplier
                 / amdahl(cognitive_fraction);
@@ -302,6 +361,7 @@ impl Duration {
             own_median_years,
             sigma,
             floor_years,
+            sequential_years,
         }
     }
     fn sample(&self, z: f64) -> f64 {
@@ -403,7 +463,9 @@ struct Step<'a> {
 
 impl Step<'_> {
     fn finish(&self, ready: f64, own: f64) -> f64 {
-        (ready + own).max(self.earliest).min(HORIZON as f64)
+        (ready + own + self.duration.sequential_years)
+            .max(self.earliest)
+            .min(HORIZON as f64)
     }
 }
 
@@ -454,7 +516,7 @@ impl<'a> Edition<'a> {
                 let n = g.nodes[i];
                 let parents = &self.analysis.metrics[i].unresolved;
                 let factors = factors(n, !parents.is_empty());
-                let duration = Duration::new(n, &factors);
+                let duration = Duration::new(n, &factors, start);
                 Step {
                     index: i,
                     domain: DOMAINS.iter().position(|&d| d == n.domain).unwrap(),

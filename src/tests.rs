@@ -74,6 +74,27 @@ fn check_code(f: Value, code: &str) {
 }
 
 #[test]
+fn domain_size_warning_has_inclusive_bounds() {
+    for count in [84, 85, 140, 141] {
+        let mut f = domain(DOMAINS[0]);
+        for i in 1..count {
+            let id = format!("item-{i}");
+            f["nodes"]
+                .as_array_mut()
+                .unwrap()
+                .push(node(&id, DOMAINS[0], -10000));
+            f["roots"].as_array_mut().unwrap().push(json!(id));
+        }
+        let warnings = diagnostics(&input(f));
+        assert_eq!(
+            warnings.iter().any(|d| d.code == "W08"),
+            count == 84 || count == 141,
+            "{count} nodes"
+        );
+    }
+}
+
+#[test]
 fn diamond_counts_distinct_paths_and_immediate_unlocks() {
     for soft in [false, true] {
         let mut f = diamond();
@@ -732,6 +753,81 @@ fn amdahl_compresses_work_but_cannot_shorten_observation() {
     assert_eq!(
         simulation(f)["forecasts"]["bb"]["duration"]["floor_years"],
         0.
+    );
+}
+
+#[test]
+fn discharge_test_needs_both_cycle_count_and_rated_duration() {
+    let mut f = diamond();
+    let n = &mut f["nodes"][1];
+    n["forecast"] = authored_factors();
+    n["forecast"]["cycle_time"] = json!("12-24 months; 1,000-cycle test");
+    n["targets"] = json!(["≥ 40% round-trip efficiency after ≥ 1,000 cycles"]);
+    assert_eq!(
+        simulation(f.clone())["forecasts"]["bb"]["duration"]["floor_years"],
+        0.
+    );
+    f["nodes"][1]["targets"]
+        .as_array_mut()
+        .unwrap()
+        .push(json!("Systems of ≥ 100 hours’ duration"));
+    let r = simulation(f.clone());
+    let row = &r["forecasts"]["bb"];
+    assert_eq!(row["duration"]["floor_years"], 100_000. / 8760.);
+    assert!(row["model_p10"].as_i64().unwrap() >= 2038);
+    f["nodes"][1]["forecast"]["cycle_time"] = json!("12-24 months");
+    assert_eq!(
+        simulation(f)["forecasts"]["bb"]["duration"]["floor_years"],
+        0.
+    );
+}
+
+#[test]
+fn service_observation_follows_placement_and_preserves_spread() {
+    let mut f = diamond();
+    let n = &mut f["nodes"][1];
+    n["status"] = json!("active-rd");
+    n["trl"] = json!(6);
+    n["forecast"] = authored_factors();
+    n["forecast"]["feedback_loop"] = json!("hardware-fab");
+    n["forecast"]["capital"] = json!("underfunded");
+    n["forecast"]["ai_acceleration"] = json!("moderate");
+    n["forecast"]["cycle_time"] = json!("3-12 months; 10 years in service");
+    n["forecast"]["rationale"] = json!("Concrete placed in 2027 qualifies no earlier than 2037.");
+    n["targets"] = json!(["Cracks sealed after ≥ 10 years in service"]);
+    let r = simulation(f.clone());
+    let row = &r["forecasts"]["bb"];
+    assert_eq!(row["duration"]["floor_years"], 11.);
+    let year = |q: &str| row[q].as_i64().unwrap();
+    assert!(year("model_p10") >= 2037);
+    assert!(year("model_p10") < year("model_p50"));
+    assert!(year("model_p50") < year("model_p90"));
+    f["nodes"][1]["forecast"]["rationale"] = json!("Existing cohort placed in 2024.");
+    assert_eq!(
+        simulation(f)["forecasts"]["bb"]["duration"]["floor_years"],
+        8.
+    );
+}
+
+#[test]
+fn science_data_collection_cannot_precede_launch() {
+    let mut f = diamond();
+    let n = &mut f["nodes"][1];
+    n["status"] = json!("active-rd");
+    n["trl"] = json!(5);
+    n["forecast"] = authored_factors();
+    n["forecast"]["cycle_time"] = json!("5-15 years");
+    n["forecast"]["rationale"] = json!("The planned launch around 2037 precedes data collection.");
+    n["targets"] = json!(["≥ 12 months of millihertz-band science data from ≥ 3 spacecraft"]);
+    let r = simulation(f.clone());
+    let row = &r["forecasts"]["bb"];
+    assert_eq!(row["duration"]["floor_years"], 12.);
+    assert_eq!(row["model_p10"], 2038);
+    assert_eq!(row["p_by_2035"], 0.);
+    f["nodes"][1]["forecast"]["rationale"] = json!("Costs use constant 2037 dollars.");
+    assert_eq!(
+        simulation(f)["forecasts"]["bb"]["duration"]["floor_years"],
+        1.
     );
 }
 
