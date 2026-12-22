@@ -1,0 +1,2668 @@
+{
+  "$schema": "../../schema/tree.schema.json",
+  "format": "treeof/domain@2",
+  "as_of": "2026-12-22",
+  "domain": {
+    "id": "information-comms",
+    "label": "Information & Communications",
+    "description": "Recording, transmitting and securing messages."
+  },
+  "roots": [],
+  "nodes": [
+    {
+      "id": "figurative-art",
+      "name": "Figurative cave painting",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -49200,
+      "year_range": [
+        -60000,
+        -49200
+      ],
+      "date_label": "c. 49200 BCE",
+      "era": "paleolithic",
+      "summary": "Mineral deposits give a minimum age of 51,200 years for a scene of human-like figures and a pig on Sulawesi. The painting may be older.",
+      "novelty": "People could preserve an encounter in a form another person could see long afterward.",
+      "sources": [
+        {
+          "title": "Griffith University · Dating the Sulawesi scene",
+          "url": "https://news.griffith.edu.au/2024/07/04/cave-painting-in-indonesia-is-the-oldest-known-picture-story/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Narrative cave art in Indonesia",
+          "url": "https://www.nature.com/articles/s41586-024-07541-7",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "system",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": -3200,
+      "year_range": [
+        -3400,
+        -3000
+      ],
+      "date_label": "c. 3200 BCE",
+      "era": "bronze-iron",
+      "summary": "Clay tablets from southern Mesopotamia preserve early accounts in proto-cuneiform. Writing arose independently in other regions as well.",
+      "novelty": "Places, goods, and quantities could be recorded in a durable system of signs.",
+      "sources": [
+        {
+          "title": "Metropolitan Museum of Art · Origins of writing",
+          "url": "https://www.metmuseum.org/it/essays/the-origins-of-writing",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "alphabet",
+      "name": "Alphabet",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "system",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1800,
+      "year_range": [
+        -2000,
+        -1500
+      ],
+      "date_label": "c. 1800 BCE",
+      "era": "bronze-iron",
+      "summary": "Proto-Sinaitic inscriptions use signs for individual consonants.",
+      "novelty": "A compact set of signs could represent the consonants of many different words.",
+      "sources": [
+        {
+          "title": "Metropolitan Museum of Art · Alphabet origins",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "name": "Paper as a writing surface",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 50,
+      "year_range": [
+        1,
+        100
+      ],
+      "date_label": "c. 50 CE",
+      "era": "classical",
+      "summary": "Paper was in use for writing in China by the first century CE. It became widespread in the third century.",
+      "novelty": "Sheets made from plant fiber offered a light, flexible surface for writing and printing.",
+      "sources": [
+        {
+          "title": "Library of Congress · Printing in Asia",
+          "url": "https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "woodblock-printing",
+      "name": "Dated woodblock book printing",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 868,
+      "date_label": "868 CE",
+      "era": "medieval",
+      "summary": "The Diamond Sutra of 868 is an early surviving dated example of full-length woodblock printing.",
+      "novelty": "A carved page could be inked repeatedly to reproduce text and images.",
+      "sources": [
+        {
+          "title": "Library of Congress · Diamond Sutra, 868",
+          "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/93/50/2020719350/2020719350.pdf#page=53",
+          "kind": "institutional"
+        },
+        {
+          "title": "Library of Congress · Printing in Asia",
+          "url": "https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "movable-type",
+      "name": "Movable type",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1044,
+      "year_range": [
+        1041,
+        1048
+      ],
+      "date_label": "c. 1044",
+      "era": "medieval",
+      "summary": "Shen Kuo recorded Bi Sheng’s method of arranging reusable pieces of ceramic type in Song China.",
+      "novelty": "Individual characters could be rearranged to compose new pages.",
+      "sources": [
+        {
+          "title": "Library of Congress · Printing in Asia",
+          "url": "https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "printing-press",
+      "name": "Movable-type printing press",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1455,
+      "year_range": [
+        1450,
+        1455
+      ],
+      "date_label": "c. 1455",
+      "era": "early-modern",
+      "summary": "The Gutenberg Bible documents a European printing system based on metal type, ink, and a press.",
+      "novelty": "A coordinated system of reusable type and mechanical pressing supported consistent runs of books.",
+      "sources": [
+        {
+          "title": "Library of Congress · Gutenberg Bible",
+          "url": "https://wwws.loc.gov/exhibits/bibles/interactives/gutenberg/index.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "scientific-journal",
+      "name": "Scientific journal",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1665,
+      "date_label": "1665",
+      "era": "early-modern",
+      "summary": "Henry Oldenburg launched Philosophical Transactions in London. The journal carried letters and reports of experiments.",
+      "novelty": "Researchers could circulate findings in dated instalments and respond in later issues.",
+      "sources": [
+        {
+          "title": "Royal Society · History of Philosophical Transactions",
+          "url": "https://www.royalsociety.org/journals/publishing-activities/publishing350/history-philosophical-transactions/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "optical-telegraph",
+      "name": "Optical semaphore network",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1794,
+      "date_label": "1794",
+      "era": "industrial",
+      "summary": "The Chappe line between Paris and Lille entered service in France in 1794.",
+      "novelty": "Operators could relay coded messages across a region much faster than a courier.",
+      "sources": [
+        {
+          "title": "Musée des Arts et Métiers · Chappe telegraph",
+          "url": "https://www.arts-et-metiers.net/musee/modele-telegraphe-optique-systeme-chappe",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "photography",
+      "name": "Daguerreotype photography",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1839,
+      "date_label": "1839",
+      "era": "industrial",
+      "summary": "The daguerreotype process was publicly announced in Paris in 1839.",
+      "novelty": "Light in a camera could leave a detailed permanent image on a metal plate.",
+      "sources": [
+        {
+          "title": "Library of Congress · Daguerreian timeline",
+          "url": "https://www.loc.gov/pictures/collection/dag/timeline.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "telegraph",
+      "name": "Morse electric telegraph",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1844,
+      "date_label": "1844",
+      "era": "industrial",
+      "summary": "Morse sent a public message over the Washington–Baltimore telegraph line in May 1844.",
+      "novelty": "A message could travel electrically, independently of the speed of a messenger.",
+      "sources": [
+        {
+          "title": "Library of Congress · Morse message of 24 May 1844",
+          "url": "https://www.loc.gov/item/mcc.019/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Library of Congress · Inventions and innovations",
+          "url": "https://www.loc.gov/classroom-materials/inventions-and-innovations/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "transatlantic-cable",
+      "name": "Transatlantic telegraph cable",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1858,
+      "date_label": "1858",
+      "era": "industrial",
+      "summary": "A cable briefly linked Ireland and Newfoundland. A durable link followed in 1866.",
+      "novelty": "Messages could cross an ocean in minutes rather than weeks by ship.",
+      "sources": [
+        {
+          "title": "Smithsonian Libraries · The underwater web",
+          "url": "https://www.sil.si.edu/exhibitions/underwater-web/uw-bold-and-cautious-02.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "typewriter",
+      "name": "Keyboard typewriter",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1868,
+      "date_label": "1868",
+      "era": "industrial",
+      "summary": "Sholes, Glidden and Soule patented a typewriter that led to commercial manufacture in the 1870s.",
+      "novelty": "An individual writer could produce uniform printed letters at a desk.",
+      "sources": [
+        {
+          "title": "Library of Congress · Sholes and Glidden",
+          "url": "https://guides.loc.gov/this-month-in-business-history/march/typewriter-production-began",
+          "kind": "institutional"
+        },
+        {
+          "title": "US patent 79,265",
+          "url": "https://patents.google.com/patent/US79265A/en",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "telephone",
+      "name": "Telephone",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1876,
+      "date_label": "1876",
+      "era": "industrial",
+      "summary": "Alexander Graham Bell demonstrated intelligible speech transmission over a wire.",
+      "novelty": "Two callers could converse across a wire without an operator transcribing each word.",
+      "sources": [
+        {
+          "title": "Library of Congress · Invention of the telephone",
+          "url": "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "phonograph",
+      "name": "Phonograph",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1877,
+      "date_label": "1877",
+      "era": "industrial",
+      "summary": "Thomas Edison recorded and played back sound on tinfoil.",
+      "novelty": "Sound could be stored and reproduced.",
+      "sources": [
+        {
+          "title": "National Park Service · Edison timeline",
+          "url": "https://www.nps.gov/edis/learn/education/upload/A-Time-Line-of-Edison-and-His-Era-508-November-2018.pdf#page=2",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "wireless-telegraphy",
+      "name": "Wireless telegraphy",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1895,
+      "date_label": "1895",
+      "era": "industrial",
+      "summary": "Marconi began experiments near Bologna in 1895 and demonstrated wireless signalling using radio waves.",
+      "novelty": "Coded messages could reach a receiver without a wire connecting the two stations.",
+      "sources": [
+        {
+          "title": "Marconi · Nobel lecture on wireless telegraphy",
+          "url": "https://www.nobelprize.org/uploads/2018/06/marconi-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "motion-pictures",
+      "name": "Projected motion pictures",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1895,
+      "date_label": "1895",
+      "era": "industrial",
+      "summary": "The Lumière brothers screened projected films for a Paris audience in 1895.",
+      "novelty": "Sequences of photographs could be projected as moving images for an audience.",
+      "sources": [
+        {
+          "title": "Library of Congress · Early French film",
+          "url": "https://guides.loc.gov/french-and-francophone-film/movements-and-genres/early-silent-film",
+          "kind": "institutional"
+        },
+        {
+          "title": "Library of Congress · Edison motion pictures",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "radio-broadcasting",
+      "name": "Radio broadcasting",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1920,
+      "date_label": "1920",
+      "era": "industrial",
+      "summary": "Station KDKA broadcast music and presidential election results from Pittsburgh in November 1920.",
+      "novelty": "One transmitter could reach a mass audience at once.",
+      "sources": [
+        {
+          "title": "Library of Congress · Early Westinghouse radio",
+          "url": "https://blogs.loc.gov/now-see-hear/2018/10/adventures-in-research-a-radio-drama-of-discovery/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "television",
+      "name": "Electronic television",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1927,
+      "date_label": "1927",
+      "era": "industrial",
+      "summary": "Philo Farnsworth built an electronic camera tube for transmitting a picture and filed a patent for his television system.",
+      "novelty": "Moving images could be scanned, transmitted, and displayed electronically.",
+      "sources": [
+        {
+          "title": "Smithsonian · Farnsworth image dissector",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_1288388",
+          "kind": "institutional"
+        },
+        {
+          "title": "Farnsworth · Television system patent",
+          "url": "https://patents.google.com/patent/US1773980A/en",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "communication-satellite",
+      "name": "Active satellite television relay",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962",
+      "era": "atomic-digital",
+      "summary": "Telstar 1 relayed live television across the Atlantic.",
+      "novelty": "An orbiting relay could connect continents.",
+      "sources": [
+        {
+          "title": "NASA · Telstar and global television",
+          "url": "https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ascii-network",
+      "name": "Network text interchange",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1969,
+      "date_label": "1969",
+      "era": "atomic-digital",
+      "summary": "Vint Cerf proposed the American Standard Code for Information Interchange for text on early computer networks.",
+      "novelty": "Machines with different internal character sets could agree on the letters in a message.",
+      "sources": [
+        {
+          "title": "RFC 20 · Text interchange",
+          "url": "https://www.rfc-editor.org/info/rfc20/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "packet-switching",
+      "name": "Packet switching",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1969,
+      "date_label": "1969",
+      "era": "atomic-digital",
+      "summary": "ARPANET put packet switching to work between different kinds of remote computers.",
+      "novelty": "Small chunks of data could share links and be reassembled at their destination.",
+      "sources": [
+        {
+          "title": "Computer History Museum · Networking and the Web",
+          "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fiber-optics",
+      "name": "Low-loss optical fiber",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1970,
+      "date_label": "1970",
+      "era": "atomic-digital",
+      "summary": "Corning demonstrated silica fiber with low enough light loss to make telecom links practical.",
+      "novelty": "Thin glass strands could carry pulses of light over long distances with few repeaters.",
+      "sources": [
+        {
+          "title": "Corning · Low-loss optical fibre",
+          "url": "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-basics.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "email",
+      "name": "Networked email",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1971,
+      "date_label": "1971",
+      "era": "atomic-digital",
+      "summary": "Ray Tomlinson sent messages between computers on ARPANET using the @ sign.",
+      "novelty": "Messages could be addressed to a person on any connected machine.",
+      "sources": [
+        {
+          "title": "Internet Hall of Fame · Ray Tomlinson",
+          "url": "https://www.internethalloffame.org/2022/07/19/meet-man-who-put-your-e-mail-0/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "led-display",
+      "name": "Pocket calculator LED display",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1972,
+      "date_label": "1972",
+      "era": "atomic-digital",
+      "summary": "Hewlett-Packard’s HP-35 used light-emitting diodes (LEDs) to show results on a pocket scientific calculator.",
+      "novelty": "An electronic instrument could display changing numbers without moving parts or a bulky tube.",
+      "sources": [
+        {
+          "title": "Hewlett-Packard · HP-35 calculator",
+          "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/museum/personalsystems/0023/index.html",
+          "kind": "primary"
+        },
+        {
+          "title": "Hewlett-Packard · Early diode displays",
+          "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/timeline/hist_60s.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "quantum-entanglement-distribution",
+      "name": "Distribution of entangled photons",
+      "domain": "information-comms",
+      "subdomain": "optical-communications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1972,
+      "date_label": "1972",
+      "era": "atomic-digital",
+      "summary": "Freedman and Clauser measured correlations between separated photons in 1972. A satellite experiment extended distribution to sites 1,200 kilometres apart in 2017.",
+      "novelty": "Two receivers could share a quantum state and compare measurements made at separate locations.",
+      "sources": [
+        {
+          "title": "Nobel Prize in Physics 2022 · Entangled photons",
+          "url": "https://www.nobelprize.org/uploads/2022/10/popular-physicsprize2022-2.pdf#page=5",
+          "kind": "institutional"
+        },
+        {
+          "title": "Satellite distribution of entanglement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28619937/",
+          "kind": "paper"
+        },
+        {
+          "title": "University of Science and Technology of China · Micius",
+          "url": "https://news.ustc.edu.cn/info/1056/63718.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mobile-phone",
+      "name": "Handheld mobile phone",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1973,
+      "date_label": "1973",
+      "era": "atomic-digital",
+      "summary": "Motorola’s Martin Cooper made a call on a handheld cellular phone prototype.",
+      "novelty": "A caller could use a cellular radio handset away from a vehicle or a fixed line.",
+      "sources": [
+        {
+          "title": "IEEE · History of cellular phones",
+          "url": "https://technav.ieee.org/topic/cellular-phones/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ethernet",
+      "name": "Ethernet",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1973,
+      "date_label": "1973",
+      "era": "atomic-digital",
+      "summary": "Robert Metcalfe described a local packet network for connecting computers at Xerox’s Palo Alto laboratory.",
+      "novelty": "Several computers could share one local communication medium without a central scheduler.",
+      "sources": [
+        {
+          "title": "Computer History Museum · Ethernet proposal",
+          "url": "https://www.computerhistory.org/tdih/may/22/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "public-key-crypto",
+      "name": "Public-key cryptography",
+      "domain": "information-comms",
+      "subdomain": "secure-communications",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1976,
+      "date_label": "1976",
+      "era": "atomic-digital",
+      "summary": "Diffie and Hellman published a method for key exchange over a public channel.",
+      "novelty": "Communicating parties could agree on a secret without first exchanging it privately.",
+      "sources": [
+        {
+          "title": "Diffie and Hellman · New directions in cryptography",
+          "url": "https://ee.stanford.edu/~hellman/publications/24.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "mail-transfer",
+      "name": "Simple Mail Transfer Protocol",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1982,
+      "date_label": "1982",
+      "era": "atomic-digital",
+      "summary": "The 1982 specification defined a common conversation for transferring mail between computers.",
+      "novelty": "Independently developed mail servers could relay messages for one another.",
+      "sources": [
+        {
+          "title": "RFC 821 · Simple Mail Transfer Protocol",
+          "url": "https://www.rfc-editor.org/info/rfc821/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "tcp-ip",
+      "name": "Internet protocol suite",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1983,
+      "date_label": "1983",
+      "era": "atomic-digital",
+      "summary": "The ARPANET switched to Transmission Control Protocol and Internet Protocol (TCP/IP) in January 1983.",
+      "novelty": "Networks with different equipment could exchange packets through a common internetworking layer.",
+      "sources": [
+        {
+          "title": "Internet Society · A brief history of the Internet",
+          "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "domain-name-system",
+      "name": "Domain Name System",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1983,
+      "date_label": "1983",
+      "era": "atomic-digital",
+      "summary": "Paul Mockapetris published the design of a distributed hierarchy for internet names.",
+      "novelty": "Organizations could maintain their own names without editing a central file on every host.",
+      "sources": [
+        {
+          "title": "RFC 882 · Domain names",
+          "url": "https://www.rfc-editor.org/info/rfc882/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "world-wide-web",
+      "name": "World Wide Web",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1990,
+      "date_label": "1990",
+      "era": "atomic-digital",
+      "summary": "Tim Berners-Lee had a browser and server running on a NeXT workstation at CERN by the end of 1990. Public access expanded in 1991.",
+      "novelty": "A document could link by address to other documents on independently operated servers.",
+      "sources": [
+        {
+          "title": "CERN · A short history of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "sms",
+      "name": "Cellular text messaging",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1992,
+      "date_label": "1992",
+      "era": "contemporary",
+      "summary": "Neil Papworth sent a Short Message Service (SMS) greeting to a mobile phone on Vodafone’s network.",
+      "novelty": "A short message could wait on a handset until the recipient was ready to read it.",
+      "sources": [
+        {
+          "title": "Vodafone · The first text message",
+          "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "ipv6",
+      "name": "Internet Protocol version 6",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1995,
+      "date_label": "1995",
+      "era": "contemporary",
+      "summary": "The 1995 specification defined a new internet layer with a much larger address space.",
+      "novelty": "Networks could assign globally unique addresses to vastly more devices.",
+      "sources": [
+        {
+          "title": "RFC 1883 · Internet Protocol version 6",
+          "url": "https://www.rfc-editor.org/info/rfc1883/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "wifi",
+      "name": "Wireless local networking",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1997,
+      "date_label": "1997",
+      "era": "contemporary",
+      "summary": "The Institute of Electrical and Electronics Engineers issued the original 802.11 wireless local network standard.",
+      "novelty": "Devices could join a local network without cables.",
+      "sources": [
+        {
+          "title": "IEEE 802.11-1997",
+          "url": "https://standards.ieee.org/ieee/802.11/1163/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "search-engine",
+      "name": "Link-ranked web search",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1998,
+      "date_label": "1998",
+      "era": "contemporary",
+      "summary": "Brin and Page described a search engine that ranked pages partly by the links pointing to them.",
+      "novelty": "The structure of links could inform the order of search results alongside matches to words on a page.",
+      "sources": [
+        {
+          "title": "Brin and Page · The anatomy of a web search engine",
+          "url": "https://web.stanford.edu/class/archive/cs/cs240/cs240.1036/readings/google.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "tls",
+      "name": "Transport Layer Security",
+      "domain": "information-comms",
+      "subdomain": "secure-communications",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1999,
+      "date_label": "1999",
+      "era": "contemporary",
+      "summary": "The first Transport Layer Security (TLS) specification standardized a successor to Secure Sockets Layer.",
+      "novelty": "Web traffic could be encrypted and servers authenticated.",
+      "sources": [
+        {
+          "title": "RFC 2246 · Transport Layer Security 1.0",
+          "url": "https://www.rfc-editor.org/info/rfc2246/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "digital-video-coding",
+      "name": "Advanced video coding",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2003,
+      "date_label": "2003",
+      "era": "contemporary",
+      "summary": "The International Telecommunication Union approved H.264, a shared format for compressed digital video.",
+      "novelty": "Different devices could exchange moving pictures while avoiding repeated descriptions of nearly identical frames.",
+      "sources": [
+        {
+          "title": "International Telecommunication Union · H.264",
+          "url": "https://www.itu.int/itu-t/recommendations/rec.aspx?id=6312",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "smartphone",
+      "name": "Multitouch web smartphone",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2007,
+      "date_label": "2007",
+      "era": "contemporary",
+      "summary": "Apple’s iPhone combined a multitouch interface, full web browser and cellular calling in a pocket device. Earlier phones already ran applications.",
+      "novelty": "People could navigate desktop websites with their fingers while away from a computer.",
+      "sources": [
+        {
+          "title": "Apple · iPhone introduction",
+          "url": "https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "kind": "primary"
+        },
+        {
+          "title": "Apple · Retail launch",
+          "url": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "delay-tolerant-networking",
+      "name": "Delay-tolerant networking",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2007,
+      "date_label": "2007",
+      "era": "contemporary",
+      "summary": "An experimental Bundle Protocol specification described how to relay data across intermittent links.",
+      "novelty": "A relay could hold a message until the next hop became available, even after a long gap.",
+      "sources": [
+        {
+          "title": "RFC 5050 · Bundle Protocol",
+          "url": "https://www.rfc-editor.org/info/rfc5050/",
+          "kind": "standard"
+        },
+        {
+          "title": "NASA · Delay-tolerant networking",
+          "url": "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "random-access-dna-storage",
+      "name": "Random-access DNA file storage",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 4,
+      "year": 2018,
+      "date_label": "2018",
+      "era": "contemporary",
+      "summary": "A study recovered selected files from an archive of more than 200 megabytes encoded in synthetic DNA.",
+      "novelty": "An archivist could retrieve one file without reading an entire molecular collection.",
+      "sources": [
+        {
+          "title": "Microsoft Research · Random access in DNA data storage",
+          "url": "https://www.microsoft.com/en-us/research/publication/random-access-in-large-scale-dna-data-storage/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "mobile-2030-framework",
+      "name": "Sixth-generation mobile network framework",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "standard",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2023,
+      "date_label": "2023",
+      "era": "contemporary",
+      "summary": "The International Telecommunication Union approved its IMT-2030 framework for the next generation of mobile systems.",
+      "novelty": "Standards groups gained common scenarios against which to compare candidate radio systems.",
+      "sources": [
+        {
+          "title": "International Telecommunication Union · IMT-2030",
+          "url": "https://www.itu.int/imt-2030/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "deep-space-laser-link",
+      "name": "Deep-space laser downlink",
+      "domain": "information-comms",
+      "subdomain": "optical-communications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2023,
+      "date_label": "2023",
+      "era": "contemporary",
+      "summary": "NASA’s optical communications experiment aboard Psyche began transmitting data from beyond the Moon in 2023.",
+      "novelty": "A narrow light beam could return high-rate data from an interplanetary spacecraft.",
+      "sources": [
+        {
+          "title": "Jet Propulsion Laboratory · Deep Space Optical Communications",
+          "url": "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "post-quantum-cryptography",
+      "name": "Post-quantum cryptography standards",
+      "domain": "information-comms",
+      "subdomain": "secure-communications",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2024,
+      "date_label": "2024",
+      "era": "contemporary",
+      "summary": "The US National Institute of Standards and Technology published three standards for post-quantum key establishment and digital signatures.",
+      "novelty": "Vendors could implement interoperable protections designed for a future with quantum computers.",
+      "sources": [
+        {
+          "title": "National Institute of Standards and Technology · Post-quantum standards",
+          "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+          "kind": "institutional"
+        },
+        {
+          "title": "Federal Information Processing Standard 203",
+          "url": "https://nvlpubs.nist.gov/nistpubs/fips/NIST.FIPS.203.pdf#page=4",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "post-quantum-internet",
+      "name": "Post-quantum web connections",
+      "domain": "information-comms",
+      "subdomain": "secure-communications",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2035,
+      "year_range": [
+        2030,
+        2045
+      ],
+      "date_label": "c. 2035 (2030–2045)",
+      "era": "near-frontier",
+      "summary": "Public websites would use standardized post-quantum protection for both key exchange and certificate authentication.",
+      "novelty": "Browsers could rely on the same level of protection for server identity and session establishment.",
+      "bottlenecks": [
+        "Upgrading certificate authorities and trust stores",
+        "Compatibility with deployed clients",
+        "Larger handshakes on constrained links"
+      ],
+      "targets": [
+        "≥ 99% of successful connections in a monthly sample of ≥ 1 million public web origins use standardized post-quantum key exchange and certificates"
+      ],
+      "sources": [
+        {
+          "title": "National Institute of Standards and Technology · Migration programme",
+          "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+          "kind": "institutional"
+        },
+        {
+          "title": "Internet-Draft · Certificate automation proposal",
+          "url": "https://datatracker.ietf.org/doc/html/draft-ar-acme-pqc-tlsjws-01",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "sixth-generation-mobile",
+      "name": "Commercial sixth-generation mobile service",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2035,
+      "year_range": [
+        2030,
+        2048
+      ],
+      "date_label": "c. 2035 (2030–2048)",
+      "era": "near-frontier",
+      "summary": "Independent operators would deliver high-rate mobile data to ordinary subscribers on standardized sixth-generation networks.",
+      "novelty": "Applications could rely on high sustained throughput while moving between cells.",
+      "bottlenecks": [
+        "Spectrum coordination",
+        "Handset power at high data rates",
+        "Dense coverage outside city centres"
+      ],
+      "targets": [
+        "≥ 3 national networks using approved IMT-2030 radios each achieve ≥ 1 Gbit/s median download across ≥ 10,000 independently sampled outdoor subscriber tests"
+      ],
+      "sources": [
+        {
+          "title": "International Telecommunication Union · IMT-2030 framework",
+          "url": "https://www.itu.int/imt-2030/",
+          "kind": "institutional"
+        },
+        {
+          "title": "International Telecommunication Union · Sixth-generation roadmap",
+          "url": "https://www.itu.int/hub/2026/12/imt-2030-framework-rapid-progress-towards-6g/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "microled-interconnect",
+      "name": "Low-power diode arrays for server links",
+      "domain": "information-comms",
+      "subdomain": "optical-communications",
+      "kind": "system",
+      "layer": "L2",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2036,
+      "year_range": [
+        2030,
+        2055
+      ],
+      "date_label": "c. 2036 (2030–2055)",
+      "era": "near-frontier",
+      "summary": "Arrays of microscopic light-emitting diodes would carry traffic between racks in large computing facilities.",
+      "novelty": "Operators could move more data within a fixed cooling and electricity budget.",
+      "bottlenecks": [
+        "Aligning thousands of optical channels",
+        "Driver and receiver power",
+        "Reliability under continuous load"
+      ],
+      "targets": [
+        "≥ 10,000 production links each deliver ≥ 1 Tbit/s across ≥ 10 m at ≤ 2 pJ per delivered bit including both endpoints for 12 months"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft · MicroLED links for data centres",
+          "url": "https://news.microsoft.com/source/features/innovation/using-inexpensive-microleds-microsoft-networking-innovation-aims-to-make-datacenters-more-efficient/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ipv6-majority-access",
+      "name": "Near-universal IPv6 access",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2036,
+      "year_range": [
+        2029,
+        2055
+      ],
+      "date_label": "c. 2036 (2029–2055)",
+      "era": "near-frontier",
+      "summary": "Internet Protocol version 6 would carry almost all measured end-user connections in every major region.",
+      "novelty": "Operators could plan services around a single widely reachable addressing system.",
+      "bottlenecks": [
+        "Older access equipment",
+        "Uneven deployment across providers",
+        "Compatibility costs for small networks"
+      ],
+      "targets": [
+        "≥ 95% of successful connections to dual-stack test sites use IPv6 in each of 5 regional registry areas for 12 consecutive months"
+      ],
+      "sources": [
+        {
+          "title": "Asia Pacific Network Information Centre · IPv6 deployment",
+          "url": "https://blog.apnic.net/2025/12/22/advancing-digital-connectivity-and-innovation-in-china/",
+          "kind": "institutional"
+        },
+        {
+          "title": "RFC 1883 · Internet Protocol version 6",
+          "url": "https://www.rfc-editor.org/info/rfc1883/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "cross-border-mobile-alerts",
+      "name": "Mobile warnings that reach roaming users",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2037,
+      "year_range": [
+        2030,
+        2057
+      ],
+      "date_label": "c. 2037 (2030–2057)",
+      "era": "near-frontier",
+      "summary": "Public warning systems would automatically reach residents and international visitors within an affected area.",
+      "novelty": "Travellers could receive a timely warning without registering with each local authority.",
+      "bottlenecks": [
+        "Roaming support across operators",
+        "Translation under time pressure",
+        "Independent tests of geographic targeting"
+      ],
+      "targets": [
+        "In public drills across ≥ 50 countries, ≥ 99% of sampled local and roaming handsets in the target area display a warning within 30 seconds"
+      ],
+      "sources": [
+        {
+          "title": "International Telecommunication Union · Public warning systems",
+          "url": "https://www.itu.int/dms_pub/itu-d/opb/gen/D-GEN-NETP-2026-PDF-E.pdf#page=22",
+          "kind": "institutional"
+        },
+        {
+          "title": "European Telecommunications Standards Institute · Emergency communications",
+          "url": "https://www.etsi.org/deliver/etsi_ts/102100_102199/102182/01.05.01_60/ts_102182v010501p.pdf#page=23",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "deep-space-optical-network",
+      "name": "Operational deep-space optical network",
+      "domain": "information-comms",
+      "subdomain": "optical-communications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2038,
+      "year_range": [
+        2031,
+        2055
+      ],
+      "date_label": "c. 2038 (2031–2055)",
+      "era": "near-frontier",
+      "summary": "A ground network would receive routine high-rate optical transmissions from spacecraft at interplanetary distances.",
+      "novelty": "Science missions could schedule large data returns through seasonal weather changes.",
+      "bottlenecks": [
+        "Cloud cover at receiving sites",
+        "Pointing accuracy as range increases",
+        "Coordinated scheduling across observatories"
+      ],
+      "targets": [
+        "Deliver ≥ 100 Mbit/s from ≥ 1 astronomical unit during ≥ 90% of scheduled time over 12 consecutive months"
+      ],
+      "sources": [
+        {
+          "title": "Jet Propulsion Laboratory · Deep Space Optical Communications",
+          "url": "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · Delay-tolerant networking",
+          "url": "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lunar-relay-network",
+      "name": "Interoperable lunar relay service",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2038,
+      "year_range": [
+        2031,
+        2058
+      ],
+      "date_label": "c. 2038 (2031–2058)",
+      "era": "near-frontier",
+      "summary": "Spacecraft from different operators would exchange routine messages through a common network serving the lunar far side.",
+      "novelty": "A lander could send data home when the Moon blocks its view of Earth.",
+      "bottlenecks": [
+        "Relay coverage behind the Moon",
+        "Common timing and service agreements",
+        "Testing equipment across mission teams"
+      ],
+      "targets": [
+        "≥ 3 independent lunar far-side missions each deliver ≥ 99% of test messages to Earth within 1 hour for 180 days using ≥ 2 relay providers"
+      ],
+      "sources": [
+        {
+          "title": "NASA · LunaNet standards",
+          "url": "https://www.nasa.gov/communicating-with-missions/lunanet/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · Delay-tolerant networking",
+          "url": "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "quantum-repeater-network",
+      "name": "Long-distance quantum repeater network",
+      "domain": "information-comms",
+      "subdomain": "optical-communications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 3,
+      "year": 2041,
+      "year_range": [
+        2032,
+        2065
+      ],
+      "date_label": "c. 2041 (2032–2065)",
+      "era": "near-frontier",
+      "summary": "Linked repeaters would maintain useful entanglement between distant endpoints through multiple intermediate stations.",
+      "novelty": "Users could share entangled pairs beyond the practical reach of one terrestrial optical span.",
+      "bottlenecks": [
+        "Loss at memory interfaces",
+        "Storage duration during coordination",
+        "Maintaining fidelity through repeated transfers"
+      ],
+      "targets": [
+        "Distribute entanglement over ≥ 1,000 km through ≥ 5 repeaters at ≥ 1 pair/s with fidelity ≥ 0.9 over 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Quantum Internet Alliance · Repeater programme",
+          "url": "https://quantuminternetalliance.org/2026/10/01/qia-enters-phase-to-build-full-stack-quantum-networks/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Metropolitan quantum memory network",
+          "url": "https://www.nature.com/articles/s41586-024-07308-0",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "dna-archival-storage",
+      "name": "Economical DNA archives",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2045,
+      "year_range": [
+        2034,
+        2080
+      ],
+      "date_label": "c. 2045 (2034–2080)",
+      "era": "near-frontier",
+      "summary": "An archive would write a terabyte per instrument per day and recover the original files without residual errors.",
+      "novelty": "Rarely accessed collections could be kept in dense, passive storage at a predictable writing cost.",
+      "bottlenecks": [
+        "Cost of writing new material",
+        "Throughput per instrument",
+        "Reliable retrieval as collections grow"
+      ],
+      "targets": [
+        "Write ≥ 1 TB of user data per day per instrument at ≤ $100 per TB in 2026 US dollars including consumables",
+        "Recover the full ≥ 1 TB test archive with 0 uncorrected errors in an independent readback"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft Research · Random-access DNA archive",
+          "url": "https://www.microsoft.com/en-us/research/publication/random-access-in-large-scale-dna-data-storage/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "universal-internet-access",
+      "name": "Near-universal internet use",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2048,
+      "year_range": [
+        2037,
+        2080
+      ],
+      "date_label": "c. 2048 (2037–2080)",
+      "era": "near-frontier",
+      "summary": "Affordable connections and accessible devices would extend regular internet use to almost everyone.",
+      "novelty": "Public services could reach isolated communities without relying on a nearby fixed terminal.",
+      "bottlenecks": [
+        "Cost relative to household incomes",
+        "Power and maintenance in remote settlements",
+        "Local language access and digital skills"
+      ],
+      "targets": [
+        "≥ 98% of people aged 15 and over in each inhabited continent report internet use within the prior 3 months in 2 consecutive annual surveys"
+      ],
+      "sources": [
+        {
+          "title": "International Telecommunication Union · Internet use estimates",
+          "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx",
+          "kind": "institutional"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "stone-tools",
+      "to": "figurative-art",
+      "type": "enables",
+      "note": "Grinding stone could reduce mineral pigments to a powder for painting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agriculture",
+      "to": "writing",
+      "type": "enables",
+      "note": "Early accounts in Mesopotamia used writing to track grain and other goods.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Metropolitan Museum of Art · Origins of writing",
+          "url": "https://www.metmuseum.org/it/essays/the-origins-of-writing",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "tally-marks",
+      "to": "writing",
+      "type": "enables",
+      "note": "Numerical marks supplied a way to record quantities beside signs for goods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "figurative-art",
+      "to": "writing",
+      "type": "enables",
+      "note": "Depicting recognizable objects supplied one way to give written signs a shared meaning.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "writing",
+      "to": "alphabet",
+      "type": "derives-from",
+      "note": "Alphabetic scripts repurposed familiar signs to stand for individual sounds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "writing",
+      "to": "paper",
+      "type": "enables",
+      "note": "A demand for portable writing surfaces was one use for early paper.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-tools",
+      "to": "paper",
+      "type": "enables",
+      "note": "Pounding plant fibres helped separate them for forming sheets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paper",
+      "to": "woodblock-printing",
+      "type": "enables",
+      "note": "Paper provided the sheets on which woodblocks reproduced pages.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "writing",
+      "to": "woodblock-printing",
+      "type": "enables",
+      "note": "Carvers could reproduce a whole written page on one block.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "woodblock-printing",
+      "to": "movable-type",
+      "type": "derives-from",
+      "note": "Reusable individual characters offered a different way to compose a printable surface.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Library of Congress · Printing in Asia",
+          "url": "https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "pottery",
+      "to": "movable-type",
+      "type": "enables",
+      "note": "Fired ceramic made individual characters durable enough for reuse.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paper",
+      "to": "printing-press",
+      "type": "enables",
+      "note": "Printers could make book-length runs on paper, as in most copies in the original Gutenberg Bible print run.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Library of Congress · Gutenberg Bible",
+          "url": "https://wwws.loc.gov/exhibits/bibles/interactives/gutenberg/index.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "bronze-casting",
+      "to": "printing-press",
+      "type": "enables",
+      "note": "Metal casting allowed printers to reproduce many matching pieces of type.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "movable-type",
+      "to": "printing-press",
+      "type": "requires",
+      "note": "Each page in this system is assembled from reusable sorts, irrespective of where the technique originated.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alphabet",
+      "to": "printing-press",
+      "type": "enables",
+      "note": "A small set of letters made movable type economical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printing-press",
+      "to": "scientific-journal",
+      "type": "enables",
+      "note": "Printing distributed matching copies to readers in different cities.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "scientific-journal",
+      "type": "enables",
+      "note": "Astronomical observation produced results to report.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "optical-telegraph",
+      "type": "enables",
+      "note": "Magnification let operators read the arm positions on distant towers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printing-press",
+      "to": "optical-telegraph",
+      "type": "enables",
+      "note": "Printed codebooks helped stations agree on the meaning of signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "photography",
+      "type": "enables",
+      "note": "Clear glass let lenses focus light onto the plate.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "photography",
+      "type": "enables",
+      "note": "Geometric optics guided the choice and placement of lenses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "telegraph",
+      "type": "enables",
+      "note": "Electrochemical power sources made it practical to drive current through a telegraph line.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alphabet",
+      "to": "telegraph",
+      "type": "enables",
+      "note": "Operators could encode a small character set as short signal patterns.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-telegraph",
+      "to": "telegraph",
+      "type": "enables",
+      "note": "Semaphore networks had established the value of paid long-distance message relays.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-locomotive",
+      "to": "telegraph",
+      "type": "enables",
+      "note": "Early electric telegraphs were installed along railways for signalling.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telegraph",
+      "to": "transatlantic-cable",
+      "type": "requires",
+      "note": "The cable extended telegraphy under the ocean.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steamship",
+      "to": "transatlantic-cable",
+      "type": "enables",
+      "note": "Ocean-going steamships could carry and lay long lengths of insulated wire.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "movable-type",
+      "to": "typewriter",
+      "type": "enables",
+      "note": "Separate raised characters offered a model for striking a single letter at a time.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "interchangeable-parts",
+      "to": "typewriter",
+      "type": "enables",
+      "note": "Repeated key actions could be made from standardized components.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paper",
+      "to": "typewriter",
+      "type": "enables",
+      "note": "A moving sheet received successive impressions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telegraph",
+      "to": "telephone",
+      "type": "enables",
+      "note": "Experiments aimed at improving telegraphy helped lead to Bell’s investigation of speech signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "telephone",
+      "type": "enables",
+      "note": "Early telephone transducers used changes in magnetism to convert sound and electrical signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telephone",
+      "to": "phonograph",
+      "type": "enables",
+      "note": "A diaphragm could turn changing air pressure into motion suitable for recording.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telegraph",
+      "to": "phonograph",
+      "type": "enables",
+      "note": "Edison’s work recording telegraph signals suggested a mechanical record for sound.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telegraph",
+      "to": "wireless-telegraphy",
+      "type": "derives-from",
+      "note": "Wireless telegraphy carried coded messages like a wired telegraph, using radio as the medium.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "wireless-telegraphy",
+      "type": "enables",
+      "note": "Electromagnetic theory explained how oscillating fields could travel through space.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photography",
+      "to": "motion-pictures",
+      "type": "requires",
+      "note": "Films are sequences of photographs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "phonograph",
+      "to": "motion-pictures",
+      "type": "enables",
+      "note": "Edison drew on recorded sound when describing his earlier work on recording movement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "radio-broadcasting",
+      "type": "derives-from",
+      "note": "Broadcast transmitters adapted radio signalling for continuous sound.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "radio-broadcasting",
+      "type": "enables",
+      "note": "Triodes amplified and generated broadcast signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radio-broadcasting",
+      "to": "television",
+      "type": "enables",
+      "note": "Radio practice supplied ways to transmit a changing electrical signal to many receivers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cathode-ray-tube",
+      "to": "television",
+      "type": "enables",
+      "note": "A swept electron beam could reconstruct brightness patterns on a screen.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "motion-pictures",
+      "to": "television",
+      "type": "enables",
+      "note": "Cinema had established the use of successive frames to convey motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "communication-satellite",
+      "type": "requires",
+      "note": "Telstar was a satellite carrying a relay.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · Telstar and global television",
+          "url": "https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "silicon-solar-cell",
+      "to": "communication-satellite",
+      "type": "enables",
+      "note": "Solar panels supplied power for the orbital electronics.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · Telstar and global television",
+          "url": "https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "television",
+      "to": "communication-satellite",
+      "type": "requires",
+      "note": "Live television was the signal relayed between continents.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · Telstar and global television",
+          "url": "https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "transistor",
+      "to": "communication-satellite",
+      "type": "enables",
+      "note": "Compact amplifiers fit within the satellite’s power budget.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "typewriter",
+      "to": "ascii-network",
+      "type": "enables",
+      "note": "Keys and carriage controls supplied familiar conventions for terminal text.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "time-sharing",
+      "to": "ascii-network",
+      "type": "enables",
+      "note": "Remote terminals created demand for consistent character handling.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "packet-switching",
+      "type": "enables",
+      "note": "Computers could divide data into packets, route them, and reassemble them.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Computer History Museum · Networking and the Web",
+          "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "time-sharing",
+      "to": "packet-switching",
+      "type": "enables",
+      "note": "Interactive shared computers motivated networks between them.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "information-theory",
+      "to": "packet-switching",
+      "type": "enables",
+      "note": "Information measured in bits gave designers a common unit for link capacity and traffic.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "fiber-optics",
+      "type": "requires",
+      "note": "Optical fibers are ultra-pure drawn glass.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "fiber-optics",
+      "type": "enables",
+      "note": "Semiconductor lasers became the light source for fiber links.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transatlantic-cable",
+      "to": "fiber-optics",
+      "type": "enables",
+      "note": "Undersea telegraph networks established routes and a market for higher-capacity ocean links.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telephone",
+      "to": "fiber-optics",
+      "type": "enables",
+      "note": "Demand for high-capacity telecommunications created a use for low-loss fiber.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "packet-switching",
+      "to": "email",
+      "type": "requires",
+      "note": "Intercomputer mail on the early network travelled in packets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "time-sharing",
+      "to": "email",
+      "type": "enables",
+      "note": "Mail between users on one time-shared machine came first.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ascii-network",
+      "to": "email",
+      "type": "enables",
+      "note": "A common character code kept addresses and messages legible across hosts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "led",
+      "to": "led-display",
+      "type": "requires",
+      "note": "The luminous segments are individual light-emitting diodes.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Hewlett-Packard · HP-35 calculator",
+          "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/museum/personalsystems/0023/index.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "led-display",
+      "type": "enables",
+      "note": "Small circuits drove multiple changing digits in a portable instrument.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "quantum-entanglement-distribution",
+      "type": "requires",
+      "note": "Quantum theory specifies how to distinguish the correlations from classical predictions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "quantum-entanglement-distribution",
+      "type": "enables",
+      "note": "Optical paths carry the two photons to separate detectors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telephone",
+      "to": "mobile-phone",
+      "type": "requires",
+      "note": "Mobile phones put the telephone on a radio link.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "mobile-phone",
+      "type": "enables",
+      "note": "Handheld phones depended on integrated electronics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radio-broadcasting",
+      "to": "mobile-phone",
+      "type": "enables",
+      "note": "Compact broadcast receivers helped establish portable radio electronics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "packet-switching",
+      "to": "ethernet",
+      "type": "derives-from",
+      "note": "Ethernet adapts packet exchange to a shared local link.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "ethernet",
+      "type": "enables",
+      "note": "Compact logic allowed each connected machine to have its own interface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "algebra",
+      "to": "public-key-crypto",
+      "type": "enables",
+      "note": "Algebra supplied the language for describing complementary public and private operations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "public-key-crypto",
+      "type": "enables",
+      "note": "Programmable machines made the arithmetic practical for communicating parties.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "packet-switching",
+      "to": "public-key-crypto",
+      "type": "enables",
+      "note": "Shared networks created demand for secure communication between unfamiliar parties.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "email",
+      "to": "mail-transfer",
+      "type": "derives-from",
+      "note": "The protocol standardized message handoff between existing mail systems.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ascii-network",
+      "to": "mail-transfer",
+      "type": "enables",
+      "note": "Text commands made the exchange independent of a host’s internal representation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "packet-switching",
+      "to": "tcp-ip",
+      "type": "requires",
+      "note": "The Internet Protocol carries packets across different underlying networks.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Internet Society · A brief history of the Internet",
+          "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "unix",
+      "to": "tcp-ip",
+      "type": "enables",
+      "note": "BSD Unix spread a widely used TCP/IP implementation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ethernet",
+      "to": "tcp-ip",
+      "type": "enables",
+      "note": "Local network segments needed a way to reach computers on other networks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tcp-ip",
+      "to": "domain-name-system",
+      "type": "enables",
+      "note": "Names let applications locate hosts even when network addresses changed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mail-transfer",
+      "to": "domain-name-system",
+      "type": "enables",
+      "note": "Mail delivery needed a distributed way to locate the servers responsible for a domain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tcp-ip",
+      "to": "world-wide-web",
+      "type": "requires",
+      "note": "CERN’s Web implemented document transfer on top of the internet’s transport protocols.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "personal-computer",
+      "to": "world-wide-web",
+      "type": "enables",
+      "note": "The NeXT workstation hosted both the original browser and the server.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "CERN · A short history of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "gui",
+      "to": "world-wide-web",
+      "type": "enables",
+      "note": "Windows and clickable links let readers navigate without typing commands.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "domain-name-system",
+      "to": "world-wide-web",
+      "type": "enables",
+      "note": "Host names give links a destination independent of the server’s numeric address.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fiber-optics",
+      "to": "world-wide-web",
+      "type": "enables",
+      "note": "Fiber increased the capacity of the networks that later carried Web traffic at scale.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mobile-phone",
+      "to": "sms",
+      "type": "requires",
+      "note": "The mobile network delivers text to a subscriber’s handset.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "email",
+      "to": "sms",
+      "type": "enables",
+      "note": "Addressed electronic messages familiarized users with asynchronous conversation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tcp-ip",
+      "to": "ipv6",
+      "type": "derives-from",
+      "note": "The new protocol retains packet forwarding while expanding addresses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "wifi",
+      "type": "enables",
+      "note": "Radio can carry digital signals across a room without wiring each desk.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ethernet",
+      "to": "wifi",
+      "type": "derives-from",
+      "note": "Wireless local networking retained familiar link-layer addressing and bridging conventions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tcp-ip",
+      "to": "wifi",
+      "type": "enables",
+      "note": "Existing applications could exchange internet packets over a wireless link.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "world-wide-web",
+      "to": "search-engine",
+      "type": "requires",
+      "note": "The ranking signal comes from hyperlinks between web documents.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Brin and Page · The anatomy of a web search engine",
+          "url": "https://web.stanford.edu/class/archive/cs/cs240/cs240.1036/readings/google.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "hard-disk",
+      "to": "search-engine",
+      "type": "enables",
+      "note": "Disk storage held page copies and indexes larger than working memory.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "tls",
+      "type": "enables",
+      "note": "Public keys let a browser verify a server’s identity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "world-wide-web",
+      "to": "tls",
+      "type": "enables",
+      "note": "Confidential web transactions drove demand for a common secure channel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tcp-ip",
+      "to": "tls",
+      "type": "enables",
+      "note": "A reliable ordered stream carries the secured records.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "television",
+      "to": "digital-video-coding",
+      "type": "enables",
+      "note": "Broadcast standards supplied picture formats and timing requirements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "information-theory",
+      "to": "digital-video-coding",
+      "type": "enables",
+      "note": "Coding theory guided trade-offs between data rate and distortion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microprocessor",
+      "to": "digital-video-coding",
+      "type": "enables",
+      "note": "Programmable processors let players decode compressed video in software.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mobile-phone",
+      "to": "smartphone",
+      "type": "requires",
+      "note": "Cellular calling is part of the integrated handset.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Apple · iPhone introduction",
+          "url": "https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "touchscreen",
+      "to": "smartphone",
+      "type": "requires",
+      "note": "The screen senses the finger gestures used to navigate pages.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Apple · iPhone introduction",
+          "url": "https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "wifi",
+      "to": "smartphone",
+      "type": "enables",
+      "note": "Local wireless service offered faster browsing near an access point.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Apple · iPhone introduction",
+          "url": "https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "world-wide-web",
+      "to": "smartphone",
+      "type": "requires",
+      "note": "The built-in browser retrieves linked pages from web servers.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Apple · iPhone introduction",
+          "url": "https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "lithium-ion-battery",
+      "to": "smartphone",
+      "type": "enables",
+      "note": "Rechargeable cells supplied portable power for the display and radios.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "flash-memory",
+      "to": "smartphone",
+      "type": "enables",
+      "note": "Solid-state storage kept applications and media on the handset.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "packet-switching",
+      "to": "delay-tolerant-networking",
+      "type": "derives-from",
+      "note": "Bundles extend store-and-forward communication across disconnected intervals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "communication-satellite",
+      "to": "delay-tolerant-networking",
+      "type": "enables",
+      "note": "Intermittent contacts with orbiting relays motivated delivery without a continuous path.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-synthesis",
+      "to": "random-access-dna-storage",
+      "type": "requires",
+      "note": "The archive stores its information in newly made DNA.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Microsoft Research · Random access in DNA data storage",
+          "url": "https://www.microsoft.com/en-us/research/publication/random-access-in-large-scale-dna-data-storage/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "random-access-dna-storage",
+      "type": "requires",
+      "note": "Reading the stored bases recovers the encoded file.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Microsoft Research · Random access in DNA data storage",
+          "url": "https://www.microsoft.com/en-us/research/publication/random-access-in-large-scale-dna-data-storage/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "mobile-phone",
+      "to": "mobile-2030-framework",
+      "type": "derives-from",
+      "note": "Earlier cellular systems supplied mobility and coverage requirements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "smartphone",
+      "to": "mobile-2030-framework",
+      "type": "enables",
+      "note": "Mobile video and interactive applications shaped the performance goals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "deep-space-laser-link",
+      "type": "requires",
+      "note": "The transmitter encodes data in laser light.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Jet Propulsion Laboratory · Deep Space Optical Communications",
+          "url": "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "communication-satellite",
+      "to": "deep-space-laser-link",
+      "type": "enables",
+      "note": "Space communications supplied acquisition and tracking practices.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "digital-video-coding",
+      "to": "deep-space-laser-link",
+      "type": "enables",
+      "note": "Compressed video provided a realistic payload for the deep-space demonstration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "error-correcting-codes",
+      "to": "deep-space-laser-link",
+      "type": "enables",
+      "note": "Redundant symbols let the receiver correct errors on a faint optical link.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "post-quantum-cryptography",
+      "type": "derives-from",
+      "note": "The standards preserve the public-key model for authentication and establishing secrets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-algorithm",
+      "to": "post-quantum-cryptography",
+      "type": "enables",
+      "note": "The prospect of large quantum computers prompted standards bodies to plan a migration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tls",
+      "to": "post-quantum-internet",
+      "type": "requires",
+      "note": "Browsers and servers negotiate protection through Transport Layer Security.",
+      "confidence": "projected"
+    },
+    {
+      "from": "post-quantum-cryptography",
+      "to": "post-quantum-internet",
+      "type": "requires",
+      "note": "Interoperability requires agreed formats for the new key exchange and signatures.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mobile-2030-framework",
+      "to": "sixth-generation-mobile",
+      "type": "requires",
+      "note": "Conformance to the international framework defines eligible networks.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mobile-phone",
+      "to": "sixth-generation-mobile",
+      "type": "requires",
+      "note": "Commercial service must work on portable cellular handsets.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fiber-optics",
+      "to": "sixth-generation-mobile",
+      "type": "enables",
+      "note": "High-capacity links connect busy cells to core networks.",
+      "confidence": "projected"
+    },
+    {
+      "from": "smartphone",
+      "to": "sixth-generation-mobile",
+      "type": "enables",
+      "note": "Modern handsets combine the radios, displays and applications for mobile data.",
+      "confidence": "projected"
+    },
+    {
+      "from": "led",
+      "to": "microled-interconnect",
+      "type": "requires",
+      "note": "Each optical channel uses a light-emitting diode.",
+      "confidence": "projected"
+    },
+    {
+      "from": "led-display",
+      "to": "microled-interconnect",
+      "type": "enables",
+      "note": "Addressing many emitters independently draws on display manufacturing experience.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fiber-optics",
+      "to": "microled-interconnect",
+      "type": "enables",
+      "note": "Guided light carries parallel signals between racks.",
+      "confidence": "projected"
+    },
+    {
+      "from": "cloud-computing",
+      "to": "microled-interconnect",
+      "type": "enables",
+      "note": "Large shared computing facilities supply sustained traffic for deployment.",
+      "confidence": "projected"
+    },
+    {
+      "from": "ipv6",
+      "to": "ipv6-majority-access",
+      "type": "requires",
+      "note": "End systems and access networks must exchange version 6 packets.",
+      "confidence": "projected"
+    },
+    {
+      "from": "world-wide-web",
+      "to": "ipv6-majority-access",
+      "type": "enables",
+      "note": "Browser measurements can reveal which protocol users actually reach.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mobile-phone",
+      "to": "cross-border-mobile-alerts",
+      "type": "requires",
+      "note": "Participating handsets receive and display the local warning.",
+      "confidence": "projected"
+    },
+    {
+      "from": "sms",
+      "to": "cross-border-mobile-alerts",
+      "type": "enables",
+      "note": "Existing text delivery can supplement cell broadcasting where needed.",
+      "confidence": "projected"
+    },
+    {
+      "from": "radio-broadcasting",
+      "to": "cross-border-mobile-alerts",
+      "type": "enables",
+      "note": "Sending one message to an entire coverage area avoids per-user queues.",
+      "confidence": "projected"
+    },
+    {
+      "from": "laser",
+      "to": "deep-space-optical-network",
+      "type": "requires",
+      "note": "The optical carrier must remain detectable at interplanetary distances.",
+      "confidence": "projected"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "deep-space-optical-network",
+      "type": "requires",
+      "note": "An orbiting spacecraft carries the remote optical terminal.",
+      "confidence": "projected"
+    },
+    {
+      "from": "deep-space-laser-link",
+      "to": "deep-space-optical-network",
+      "type": "derives-from",
+      "note": "The network scales a flight demonstration into recurring service.",
+      "confidence": "projected"
+    },
+    {
+      "from": "delay-tolerant-networking",
+      "to": "deep-space-optical-network",
+      "type": "enables",
+      "note": "Stored messages can survive gaps between ground contacts.",
+      "confidence": "projected"
+    },
+    {
+      "from": "communication-satellite",
+      "to": "lunar-relay-network",
+      "type": "requires",
+      "note": "Orbiting relays bridge the lack of direct visibility to Earth.",
+      "confidence": "projected"
+    },
+    {
+      "from": "delay-tolerant-networking",
+      "to": "lunar-relay-network",
+      "type": "enables",
+      "note": "Intermediate storage spans gaps between relay passes.",
+      "confidence": "projected"
+    },
+    {
+      "from": "domain-name-system",
+      "to": "lunar-relay-network",
+      "type": "enables",
+      "note": "Distributed naming provides a precedent for identifying services across operators.",
+      "confidence": "projected"
+    },
+    {
+      "from": "quantum-entanglement-distribution",
+      "to": "quantum-repeater-network",
+      "type": "requires",
+      "note": "Each segment must deliver entanglement to spatially separated receivers.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fiber-optics",
+      "to": "quantum-repeater-network",
+      "type": "enables",
+      "note": "Installed optical paths can carry photons between stations.",
+      "confidence": "projected"
+    },
+    {
+      "from": "dna-synthesis",
+      "to": "dna-archival-storage",
+      "type": "requires",
+      "note": "Physical writing requires new DNA.",
+      "confidence": "projected"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "dna-archival-storage",
+      "type": "requires",
+      "note": "Retrieval requires reading the stored molecular record.",
+      "confidence": "projected"
+    },
+    {
+      "from": "random-access-dna-storage",
+      "to": "dna-archival-storage",
+      "type": "enables",
+      "note": "Selective retrieval reduces the cost of checking individual archived files.",
+      "confidence": "projected"
+    },
+    {
+      "from": "tcp-ip",
+      "to": "universal-internet-access",
+      "type": "requires",
+      "note": "Participation requires access to the public internet.",
+      "confidence": "projected"
+    },
+    {
+      "from": "communication-satellite",
+      "to": "universal-internet-access",
+      "type": "enables",
+      "note": "Orbital links can connect communities beyond terrestrial backbones.",
+      "confidence": "projected"
+    },
+    {
+      "from": "smartphone",
+      "to": "universal-internet-access",
+      "type": "enables",
+      "note": "A pocket device can serve as a household’s first network terminal.",
+      "confidence": "projected"
+    },
+    {
+      "from": "wifi",
+      "to": "universal-internet-access",
+      "type": "enables",
+      "note": "Local access points can share one backhaul among many users.",
+      "confidence": "projected"
+    }
+  ]
+}

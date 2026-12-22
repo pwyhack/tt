@@ -1,0 +1,2560 @@
+{
+  "$schema": "../../schema/tree.schema.json",
+  "format": "treeof/domain@2",
+  "as_of": "2026-12-22",
+  "domain": {
+    "id": "energy-climate",
+    "label": "Energy & Climate",
+    "description": "Capturing, converting, storing and moving energy; managing the climate."
+  },
+  "roots": [
+    "controlled-fire"
+  ],
+  "nodes": [
+    {
+      "id": "controlled-fire",
+      "name": "Controlled fire use",
+      "domain": "energy-climate",
+      "subdomain": "combustion",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1000000,
+      "year_range": [
+        -1500000,
+        -780000
+      ],
+      "date_label": "c. 1 million years ago",
+      "era": "paleolithic",
+      "summary": "Burned bone and ash deep inside Wonderwerk Cave, South Africa preserve evidence of early fire use. The date marks use, not proof of lighting fire at will.",
+      "novelty": "Keeping a fire in a chosen place made heat and light available for recurring tasks.",
+      "sources": [
+        {
+          "title": "Berna et al. · In situ fire in Wonderwerk Cave",
+          "url": "https://doi.org/10.1073/pnas.1117620109",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "fire-making",
+      "name": "Making fire at will",
+      "domain": "energy-climate",
+      "subdomain": "combustion",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -400000,
+      "year_range": [
+        -420000,
+        -390000
+      ],
+      "date_label": "c. 400,000 years ago",
+      "era": "paleolithic",
+      "summary": "At Barnham, England, heated ground and flint tools were found with fragments of pyrite, a mineral that throws sparks when struck.",
+      "novelty": "People no longer had to find and guard a natural fire. They could light one where it was needed.",
+      "sources": [
+        {
+          "title": "Davis et al. · Earliest evidence of making fire",
+          "url": "https://doi.org/10.1038/s41586-025-09855-6",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "stone-lamp",
+      "name": "Fat-burning stone lamp",
+      "domain": "energy-climate",
+      "subdomain": "combustion",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -15500,
+      "year_range": [
+        -40000,
+        -15000
+      ],
+      "date_label": "c. 17,500 years ago",
+      "era": "paleolithic",
+      "summary": "Hollowed stones that burned animal fat with a wick lit deep caves in Ice Age France, including Lascaux. Simpler examples are older.",
+      "novelty": "A small, steady, portable light made it possible to work far from daylight or a hearth.",
+      "sources": [
+        {
+          "title": "de Beaune · Palaeolithic lamps and their specialization",
+          "url": "https://doi.org/10.1086/203565",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "coal-fuel",
+      "name": "Coal as fuel",
+      "domain": "energy-climate",
+      "subdomain": "combustion",
+      "kind": "process",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1600,
+      "year_range": [
+        -1900,
+        -1500
+      ],
+      "date_label": "c. 1600 BCE",
+      "era": "bronze-iron",
+      "summary": "People at Jirentaigoukou in Xinjiang, China, mined and burned coal systematically about 3,600 years ago.",
+      "novelty": "A dense fuel from the ground could replace wood where trees were scarce.",
+      "sources": [
+        {
+          "title": "Qiu et al. · Earliest systematic coal exploitation for fuel",
+          "url": "https://doi.org/10.1126/sciadv.adh0549",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "water-wheel",
+      "name": "Water wheel",
+      "domain": "energy-climate",
+      "subdomain": "mechanical-power",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -300,
+      "year_range": [
+        -300,
+        -100
+      ],
+      "date_label": "c. 3rd century BCE",
+      "era": "classical",
+      "summary": "Water-driven wheels for lifting water and grinding grain appear in the Hellenistic Mediterranean. The exact date is debated.",
+      "novelty": "Flowing water could do continuous mechanical work in place of muscle.",
+      "sources": [
+        {
+          "title": "Wilson · Machines, power and the ancient economy",
+          "url": "https://doi.org/10.2307/3184857",
+          "kind": "paper"
+        },
+        {
+          "title": "Wikipedia · Water wheel",
+          "url": "https://en.wikipedia.org/wiki/Water_wheel",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "water-powered-bellows",
+      "name": "Water-powered bellows",
+      "domain": "energy-climate",
+      "subdomain": "mechanical-power",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 31,
+      "date_label": "31 CE",
+      "era": "classical",
+      "summary": "Du Shi, an official in Han China, is credited with using water wheels to work the bellows of iron furnaces.",
+      "novelty": "Water power drove a machine with a back-and-forth stroke, giving furnaces a strong and tireless blast.",
+      "sources": [
+        {
+          "title": "Wikipedia · Du Shi",
+          "url": "https://en.wikipedia.org/wiki/Du_Shi",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "windmill",
+      "name": "Windmill",
+      "domain": "energy-climate",
+      "subdomain": "mechanical-power",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 900,
+      "year_range": [
+        644,
+        950
+      ],
+      "date_label": "9th century",
+      "era": "medieval",
+      "summary": "Vertical-axis windmills are recorded in Sistan, on the border of Iran and Afghanistan. Horizontal-axis post mills appeared in Europe in the 12th century.",
+      "novelty": "Wind could turn millstones and pumps in places without a usable river.",
+      "sources": [
+        {
+          "title": "Wikipedia · Panemone windmill",
+          "url": "https://en.wikipedia.org/wiki/Panemone_windmill",
+          "kind": "encyclopedia"
+        },
+        {
+          "title": "Wikipedia · Windmill",
+          "url": "https://en.wikipedia.org/wiki/Windmill",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "percussion-well-drilling",
+      "name": "Deep percussion drilling",
+      "domain": "energy-climate",
+      "subdomain": "combustion",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1035,
+      "year_range": [
+        1035,
+        1050
+      ],
+      "date_label": "by 1035",
+      "era": "medieval",
+      "summary": "Drillers in Sichuan, China, dropped a heavy bit on a cable to bore narrow wells for brine. The wells also yielded natural gas for boiling it.",
+      "novelty": "Fluids and gas deep underground could be reached through a narrow hole that no one had to dig.",
+      "sources": [
+        {
+          "title": "Wikipedia · Salt well",
+          "url": "https://en.wikipedia.org/wiki/Salt_well",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "steam-engine",
+      "name": "Steam engine",
+      "domain": "energy-climate",
+      "subdomain": "mechanical-power",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1712,
+      "date_label": "1712",
+      "era": "early-modern",
+      "summary": "Thomas Newcomen put a practical atmospheric engine to work pumping water from a mine.",
+      "novelty": "Heat from fuel could drive repetitive mechanical work at a fixed location.",
+      "sources": [
+        {
+          "title": "Science Museum · The Newcomen engine",
+          "url": "https://blog.sciencemuseum.org.uk/a-new-age/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "leyden-jar",
+      "name": "Leyden jar",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1745,
+      "year_range": [
+        1745,
+        1746
+      ],
+      "date_label": "1745–46",
+      "era": "early-modern",
+      "summary": "Ewald von Kleist in Pomerania and experimenters in Leiden found that a jar of water could store an electric charge.",
+      "novelty": "Electric charge could be stored, carried and released when wanted.",
+      "sources": [
+        {
+          "title": "Silva & Heering · Re-examining the early history of the Leiden jar",
+          "url": "https://doi.org/10.1177/0073275318768418",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "separate-condenser",
+      "name": "Separate condenser",
+      "domain": "energy-climate",
+      "subdomain": "mechanical-power",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1769,
+      "date_label": "1769",
+      "era": "industrial",
+      "summary": "James Watt patented a separate chamber for condensing steam.",
+      "novelty": "The working cylinder could stay hot between strokes, using less fuel per stroke.",
+      "sources": [
+        {
+          "title": "Science Museum · Watt’s separate condenser",
+          "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "voltaic-pile",
+      "name": "Voltaic pile",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1800,
+      "date_label": "1800",
+      "era": "industrial",
+      "summary": "Alessandro Volta described a stack of paired metal discs that delivered a sustained electric current.",
+      "novelty": "Experimenters could work with a source of steady current on demand.",
+      "sources": [
+        {
+          "title": "Volta · On the electricity excited by mere contact",
+          "url": "https://doi.org/10.1098/rstl.1800.0018",
+          "kind": "primary"
+        },
+        {
+          "title": "Science Museum Group · Voltaic pile",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co7214/voltaic-pile-given-to-faraday-1813-1827-replica",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "electric-motor",
+      "name": "Electric motor",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1821,
+      "date_label": "1821",
+      "era": "industrial",
+      "summary": "Michael Faraday demonstrated continuous rotation using a current and a magnet.",
+      "novelty": "Electric current could produce sustained mechanical motion.",
+      "sources": [
+        {
+          "title": "Science Museum · Faraday’s first electric motor",
+          "url": "https://blog.sciencemuseum.org.uk/a-small-revolution-michael-faraday-and-the-origins-of-the-electric-motor/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fuel-cell",
+      "name": "Fuel cell",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1839,
+      "year_range": [
+        1838,
+        1839
+      ],
+      "date_label": "1839",
+      "era": "industrial",
+      "summary": "William Grove showed that hydrogen and oxygen on platinum could produce a current. Christian Schönbein reported the effect at about the same time.",
+      "novelty": "Fuel could be turned into electricity without burning it or driving an engine.",
+      "sources": [
+        {
+          "title": "Grove · On voltaic series and the combination of gases by platinum",
+          "url": "https://doi.org/10.1080/14786443908649684",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "photovoltaic-effect",
+      "name": "Photovoltaic effect",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "technique",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1839,
+      "date_label": "1839",
+      "era": "industrial",
+      "summary": "Edmond Becquerel found that light falling on electrodes in a conducting solution increased the electric current.",
+      "novelty": "Light could be turned directly into electricity, with no heat engine in between.",
+      "sources": [
+        {
+          "title": "U.S. Department of Energy · The history of solar",
+          "url": "https://www1.eere.energy.gov/solar/pdfs/solar_timeline.pdf",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "refrigeration",
+      "name": "Mechanical refrigeration",
+      "domain": "energy-climate",
+      "subdomain": "mechanical-power",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1856,
+      "year_range": [
+        1851,
+        1856
+      ],
+      "date_label": "1850s",
+      "era": "industrial",
+      "summary": "James Harrison’s equipment in Australia brought mechanical refrigeration to commercial ice making.",
+      "novelty": "Machines could produce cold on demand, reducing dependence on harvested ice.",
+      "sources": [
+        {
+          "title": "Museums Victoria · James Harrison and mechanical refrigeration",
+          "url": "https://collections.museumsvictoria.com.au/articles/2101",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lead-acid-battery",
+      "name": "Lead–acid battery",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1859,
+      "date_label": "1859",
+      "era": "industrial",
+      "summary": "Gaston Planté built a cell of lead sheets in sulfuric acid that could be charged and discharged repeatedly.",
+      "novelty": "Electricity could be stored in chemicals and returned many times from the same cell.",
+      "sources": [
+        {
+          "title": "Kurzweil · Gaston Planté and the lead–acid battery",
+          "url": "https://doi.org/10.1016/j.jpowsour.2009.12.126",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "petroleum",
+      "name": "Commercial oil drilling",
+      "domain": "energy-climate",
+      "subdomain": "combustion",
+      "kind": "process",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1859,
+      "date_label": "1859",
+      "era": "industrial",
+      "summary": "Edwin Drake’s well in Titusville, Pennsylvania struck oil and began a commercial boom. Oil wells were also being sunk in other countries.",
+      "novelty": "Liquid fuel could be extracted at scale from underground reservoirs.",
+      "sources": [
+        {
+          "title": "American Chemical Society · Pennsylvania oil industry",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/pennsylvaniaoilindustry.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wikipedia · Drake Well",
+          "url": "https://en.wikipedia.org/wiki/Drake_Well",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "dynamo",
+      "name": "Self-excited dynamo",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1867,
+      "year_range": [
+        1866,
+        1867
+      ],
+      "date_label": "1867",
+      "era": "industrial",
+      "summary": "Charles Wheatstone, Werner von Siemens and others described dynamos that used their own output to energize their field magnets.",
+      "novelty": "Generators no longer needed permanent magnets or batteries, so they could be scaled up.",
+      "sources": [
+        {
+          "title": "Wheatstone · Augmentation of the power of a magnet",
+          "url": "https://doi.org/10.1098/rspl.1866.0083",
+          "kind": "primary"
+        },
+        {
+          "title": "Wikipedia · Dynamo",
+          "url": "https://en.wikipedia.org/wiki/Dynamo",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "incandescent-bulb",
+      "name": "Incandescent lamp",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1879,
+      "date_label": "1879",
+      "era": "industrial",
+      "summary": "Thomas Edison’s laboratory demonstrated a long-lasting carbon-filament lamp. Joseph Swan showed a similar lamp in Britain.",
+      "novelty": "Electricity could provide safe, practical indoor light, which created demand for distribution.",
+      "sources": [
+        {
+          "title": "Edison · US Patent 223,898, Electric lamp",
+          "url": "https://patents.google.com/patent/US223898A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "U.S. Department of Energy · The history of the light bulb",
+          "url": "https://www.energy.gov/articles/history-light-bulb",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "electric-grid",
+      "name": "Electric grid",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1882,
+      "date_label": "1882",
+      "era": "industrial",
+      "summary": "Pearl Street Station distributed electricity from a central plant to customers in lower Manhattan.",
+      "novelty": "An electrical utility could generate power centrally and sell it to separate buildings.",
+      "sources": [
+        {
+          "title": "Smithsonian · Pearl Street power station",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_712587",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "steam-turbine",
+      "name": "Steam turbine generator",
+      "domain": "energy-climate",
+      "subdomain": "mechanical-power",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1884,
+      "date_label": "1884",
+      "era": "industrial",
+      "summary": "Charles Parsons demonstrated a high-speed steam turbine coupled to a generator.",
+      "novelty": "Steam drove a continuously rotating shaft suitable for direct electricity generation.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Parsons’ steam turbine generator",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co51109/parsons-steam-turbine-generator-1884-engines-steam-engines-generators-turbines",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "power-transformer",
+      "name": "Power transformer",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1885,
+      "date_label": "1885",
+      "era": "industrial",
+      "summary": "Zipernowsky, Déri and Bláthy at Ganz in Budapest built closed-core transformers for alternating current.",
+      "novelty": "Voltage could be stepped up for efficient transmission and down for safe use.",
+      "sources": [
+        {
+          "title": "Zipernowsky, Déri & Bláthy · US Patent 352,105",
+          "url": "https://patents.google.com/patent/US352105A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Wikipedia · Transformer",
+          "url": "https://en.wikipedia.org/wiki/Transformer",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "alternating-current",
+      "name": "AC power system",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1886,
+      "date_label": "1886",
+      "era": "industrial",
+      "summary": "William Stanley demonstrated an alternating-current lighting system in Great Barrington, Massachusetts.",
+      "novelty": "Power could be sent economically over long distances, far from where it was generated.",
+      "sources": [
+        {
+          "title": "Stanley · US Patent 349,611, Induction coil",
+          "url": "https://patents.google.com/patent/US349611A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Wikipedia · Alternating current",
+          "url": "https://en.wikipedia.org/wiki/Alternating_current",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "wind-turbine",
+      "name": "Wind turbine",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1887,
+      "date_label": "1887",
+      "era": "industrial",
+      "summary": "James Blyth built an electricity-generating wind turbine in Marykirk, Scotland, and used it to charge batteries.",
+      "novelty": "Wind could generate electricity directly.",
+      "sources": [
+        {
+          "title": "Price · James Blyth, Britain’s first modern wind power pioneer",
+          "url": "https://doi.org/10.1260/030952405774354921",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "hydroelectric",
+      "name": "Hydroelectric power",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1895,
+      "year_range": [
+        1878,
+        1895
+      ],
+      "date_label": "1895",
+      "era": "industrial",
+      "summary": "The Adams power plant at Niagara Falls began supplying alternating current at scale. Smaller plants had run since about 1880.",
+      "novelty": "Falling water could supply a whole region’s electricity.",
+      "sources": [
+        {
+          "title": "U.S. Department of Energy · History of hydropower",
+          "url": "https://www.energy.gov/cmei/water/history-hydropower",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wikipedia · Hydroelectricity",
+          "url": "https://en.wikipedia.org/wiki/Hydroelectricity",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "greenhouse-warming-theory",
+      "name": "Greenhouse warming theory",
+      "domain": "energy-climate",
+      "subdomain": "carbon-management",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1896,
+      "date_label": "1896",
+      "era": "industrial",
+      "summary": "Svante Arrhenius calculated how changing atmospheric CO₂ would alter Earth’s temperature, building on measurements by Tyndall and Langley.",
+      "novelty": "The climate effect of burning fuel could be estimated in numbers.",
+      "sources": [
+        {
+          "title": "Arrhenius · On the influence of carbonic acid in the air",
+          "url": "https://doi.org/10.1080/14786449608620846",
+          "kind": "primary"
+        },
+        {
+          "title": "American Institute of Physics · The carbon dioxide greenhouse effect",
+          "url": "https://history.aip.org/climate/co2.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "geothermal-power",
+      "name": "Geothermal electricity",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1904,
+      "date_label": "1904",
+      "era": "industrial",
+      "summary": "Piero Ginori Conti lit several bulbs with a small steam-driven generator at Larderello, Italy. A commercial plant followed about a decade later.",
+      "novelty": "Heat from the Earth could make electricity day and night without fuel.",
+      "sources": [
+        {
+          "title": "Parri & Lazzeri · Larderello: 100 years of geothermal power",
+          "url": "https://doi.org/10.1016/B978-0-08-100337-4.00019-X",
+          "kind": "paper"
+        },
+        {
+          "title": "Wikipedia · Larderello",
+          "url": "https://en.wikipedia.org/wiki/Larderello",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "pumped-hydro-storage",
+      "name": "Pumped hydro storage",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1907,
+      "year_range": [
+        1890,
+        1909
+      ],
+      "date_label": "1907",
+      "era": "industrial",
+      "summary": "The Engeweiher plant near Schaffhausen, Switzerland, pumped water uphill to generate power later. Alpine use began in the 1890s.",
+      "novelty": "A power system could store large amounts of energy for hours and release it at peak demand.",
+      "sources": [
+        {
+          "title": "U.S. Department of Energy · Pumped storage hydropower",
+          "url": "https://www.energy.gov/cmei/water/pumped-storage-hydropower",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wikipedia · Pumped-storage hydroelectricity",
+          "url": "https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "nuclear-reactor",
+      "name": "Nuclear reactor",
+      "domain": "energy-climate",
+      "subdomain": "nuclear",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1942,
+      "date_label": "1942",
+      "era": "atomic-digital",
+      "summary": "Chicago Pile-1 achieved the first controlled, self-sustaining nuclear chain reaction.",
+      "novelty": "A fission chain reaction could be started, sustained and controlled.",
+      "sources": [
+        {
+          "title": "Fermi & Szilard · US Patent 2,708,656, Neutronic reactor",
+          "url": "https://patents.google.com/patent/US2708656A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "World Nuclear Association · Outline history of nuclear energy",
+          "url": "https://world-nuclear.org/information-library/current-and-future-generation/outline-history-of-nuclear-energy",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hydraulic-fracturing",
+      "name": "Hydraulic fracturing",
+      "domain": "energy-climate",
+      "subdomain": "combustion",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1947,
+      "year_range": [
+        1947,
+        1949
+      ],
+      "date_label": "1947",
+      "era": "atomic-digital",
+      "summary": "The first experimental treatment was pumped in the Hugoton gas field, Kansas. Commercial use began in 1949.",
+      "novelty": "Fluid under pressure could open paths through rock that would otherwise yield too little.",
+      "sources": [
+        {
+          "title": "Montgomery & Smith · Hydraulic fracturing: history of an enduring technology",
+          "url": "https://doi.org/10.2118/1210-0026-JPT",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "hvdc-transmission",
+      "name": "High-voltage DC transmission",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1954,
+      "date_label": "1954",
+      "era": "atomic-digital",
+      "summary": "A 98 km submarine cable began carrying 20 MW at 100 kV between the Swedish mainland and Gotland.",
+      "novelty": "Power could cross long cables, and link grids that do not run in step, with lower losses.",
+      "sources": [
+        {
+          "title": "IEEE · Gotland HVDC link from 1954 is awarded IEEE Milestone",
+          "url": "https://doi.org/10.1109/mpel.2017.2692920",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wikipedia · HVDC Gotland",
+          "url": "https://en.wikipedia.org/wiki/HVDC_Gotland",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "nuclear-power",
+      "name": "Nuclear power plant",
+      "domain": "energy-climate",
+      "subdomain": "nuclear",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1954,
+      "date_label": "1954",
+      "era": "atomic-digital",
+      "summary": "The Obninsk plant in the Soviet Union supplied electricity to a grid from a reactor.",
+      "novelty": "Reactor heat could drive turbines for grid electricity without burning fuel.",
+      "sources": [
+        {
+          "title": "World Nuclear Association · Outline history of nuclear energy",
+          "url": "https://world-nuclear.org/information-library/current-and-future-generation/outline-history-of-nuclear-energy",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "silicon-solar-cell",
+      "name": "Silicon solar cell",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1954,
+      "date_label": "1954",
+      "era": "atomic-digital",
+      "summary": "Bell Labs demonstrated a practical silicon photovoltaic cell with about 6% efficiency.",
+      "novelty": "A solid-state device turned sunlight into enough electricity to power equipment.",
+      "sources": [
+        {
+          "title": "Chapin, Fuller & Pearson · A new silicon p–n junction photocell",
+          "url": "https://doi.org/10.1063/1.1721711",
+          "kind": "primary"
+        },
+        {
+          "title": "U.S. Department of Energy · Photovoltaic history",
+          "url": "https://www.energy.gov/cmei/articles/display-smithsonian-shares-history-solar",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "led",
+      "name": "Light-emitting diode",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962",
+      "era": "atomic-digital",
+      "summary": "Nick Holonyak Jr. demonstrated a visible-light semiconductor diode at General Electric. Infrared diodes came first.",
+      "novelty": "A semiconductor junction could emit visible light directly.",
+      "sources": [
+        {
+          "title": "Holonyak & Bevacqua · Coherent (visible) light emission from Ga(AsP)",
+          "url": "https://doi.org/10.1063/1.1753706",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "tokamak",
+      "name": "Tokamak",
+      "domain": "energy-climate",
+      "subdomain": "nuclear",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1968,
+      "year_range": [
+        1958,
+        1969
+      ],
+      "date_label": "1968–69",
+      "era": "atomic-digital",
+      "summary": "Soviet researchers reported unusually hot plasma in the T-3 tokamak. British physicists confirmed it with laser measurements in 1969.",
+      "novelty": "A ring-shaped magnetic field could hold plasma at over ten million degrees.",
+      "sources": [
+        {
+          "title": "Peacock et al. · Electron temperature in tokamak T3",
+          "url": "https://doi.org/10.1038/224488a0",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "lithium-ion-battery",
+      "name": "Lithium-ion battery",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1991,
+      "date_label": "1991",
+      "era": "contemporary",
+      "summary": "Sony marketed a rechargeable cell that built on work by Whittingham, Goodenough and Yoshino.",
+      "novelty": "A rechargeable cell stored substantial electrical energy for its weight.",
+      "sources": [
+        {
+          "title": "U.S. Department of Energy · Commercial lithium-ion batteries",
+          "url": "https://www.energy.gov/science/articles/charging-development-lithium-ion-batteries",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "carbon-capture-storage",
+      "name": "Geological CO₂ storage",
+      "domain": "energy-climate",
+      "subdomain": "carbon-management",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1996,
+      "date_label": "1996",
+      "era": "contemporary",
+      "summary": "The Sleipner project off Norway began injecting about one million tonnes a year of separated CO₂ into a saline aquifer.",
+      "novelty": "CO₂ from an industrial source could be buried at scale and watched for leaks.",
+      "sources": [
+        {
+          "title": "Furre et al. · 20 years of monitoring CO₂ injection at Sleipner",
+          "url": "https://doi.org/10.1016/j.egypro.2017.03.1523",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "lfp-battery",
+      "name": "Lithium iron phosphate cathode",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1997,
+      "date_label": "1997",
+      "era": "contemporary",
+      "summary": "Padhi, Nanjundaswamy and Goodenough reported iron phosphate as a cathode for rechargeable lithium cells.",
+      "novelty": "Lithium batteries could be made without cobalt or nickel, with greater resistance to overheating.",
+      "sources": [
+        {
+          "title": "Padhi et al. · Phospho-olivines as positive-electrode materials",
+          "url": "https://doi.org/10.1149/1.1837571",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "perovskite-solar-cell",
+      "name": "Perovskite solar cell",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2009,
+      "date_label": "2009",
+      "era": "contemporary",
+      "summary": "Kojima and colleagues in Japan used lead halide perovskites as light absorbers in a solar cell of 3.8% efficiency.",
+      "novelty": "An efficient light absorber could be deposited from solution at low temperature.",
+      "sources": [
+        {
+          "title": "Kojima et al. · Organometal halide perovskites",
+          "url": "https://doi.org/10.1021/ja809598r",
+          "kind": "primary"
+        },
+        {
+          "title": "NLR · Best research-cell efficiency chart",
+          "url": "https://www.nlr.gov/pv/cell-efficiency",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "direct-air-capture",
+      "name": "Direct air capture",
+      "domain": "energy-climate",
+      "subdomain": "carbon-management",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2017,
+      "date_label": "2017",
+      "era": "contemporary",
+      "summary": "Climeworks opened a plant in Hinwil, Switzerland, that filtered CO₂ from outdoor air and sold it to a greenhouse. Much larger plants remain few.",
+      "novelty": "CO₂ could be collected anywhere, whatever its original source.",
+      "sources": [
+        {
+          "title": "McQueen et al. · A review of direct air capture",
+          "url": "https://doi.org/10.1088/2516-1083/abf1ce",
+          "kind": "paper"
+        },
+        {
+          "title": "Keith et al. · A process for capturing CO₂ from the atmosphere",
+          "url": "https://doi.org/10.1016/j.joule.2018.05.006",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "grid-battery-storage",
+      "name": "Grid-scale battery",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2017,
+      "date_label": "2017",
+      "era": "contemporary",
+      "summary": "The 100 MW / 129 MWh Hornsdale battery in South Australia began operating beside a wind farm.",
+      "novelty": "A battery could steady a power grid within a fraction of a second and shift hours of energy.",
+      "sources": [
+        {
+          "title": "Hornsdale Power Reserve",
+          "url": "https://hornsdalepowerreserve.com.au/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wikipedia · Hornsdale Power Reserve",
+          "url": "https://en.wikipedia.org/wiki/Hornsdale_Power_Reserve",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "fusion-ignition",
+      "name": "Laboratory fusion ignition",
+      "domain": "energy-climate",
+      "subdomain": "nuclear",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 4,
+      "year": 2022,
+      "date_label": "December 2022",
+      "era": "contemporary",
+      "summary": "A capsule at the U.S. National Ignition Facility released 3.15 MJ of fusion energy from 2.05 MJ of laser light. The whole facility used far more.",
+      "novelty": "A controlled fusion reaction released more energy than reached the target.",
+      "sources": [
+        {
+          "title": "Abu-Shawareb et al. · Target gain larger than unity",
+          "url": "https://doi.org/10.1103/PhysRevLett.132.065102",
+          "kind": "primary"
+        },
+        {
+          "title": "Lawrence Livermore National Laboratory · Fusion ignition",
+          "url": "https://www.llnl.gov/article/49306/lawrence-livermore-national-laboratory-achieves-fusion-ignition",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "enhanced-geothermal",
+      "name": "Enhanced geothermal system",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2023,
+      "date_label": "2023",
+      "era": "contemporary",
+      "summary": "Fervo Energy ran a 30-day test in Nevada using horizontal wells and staged fracturing to circulate water through hot, tight rock.",
+      "novelty": "Geothermal plants could make their own underground flow paths instead of needing a natural hot spring.",
+      "sources": [
+        {
+          "title": "Norbeck & Latimer · A first-of-a-kind enhanced geothermal system",
+          "url": "https://doi.org/10.31223/x52x0b",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "sodium-ion-battery",
+      "name": "Sodium-ion grid battery",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 8,
+      "year": 2023,
+      "date_label": "2023",
+      "era": "contemporary",
+      "summary": "A 5 MW / 10 MWh sodium-ion battery was connected to the grid in China. Research on sodium cells goes back to the 1970s.",
+      "novelty": "Batteries could use abundant sodium in place of lithium.",
+      "sources": [
+        {
+          "title": "Vaalma et al. · A cost and resource analysis of sodium-ion batteries",
+          "url": "https://doi.org/10.1038/natrevmats.2018.13",
+          "kind": "paper"
+        },
+        {
+          "title": "Wikipedia · Sodium-ion battery",
+          "url": "https://en.wikipedia.org/wiki/Sodium-ion_battery",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "tandem-solar-module",
+      "name": "Perovskite–silicon tandem module",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2031,
+      "year_range": [
+        2028,
+        2041
+      ],
+      "date_label": "c. 2031 (2028–2041)",
+      "era": "near-frontier",
+      "summary": "A panel that stacks a perovskite layer on silicon so each absorbs a different part of sunlight. Small cells have passed silicon’s limit, but durability is unproven.",
+      "novelty": "The same roof or field would yield roughly a third more power.",
+      "bottlenecks": [
+        "Perovskite layers degrade under heat, moisture and bias",
+        "Uniform coating is harder on full panels than on small cells",
+        "Accelerated tests do not yet predict 25 years outdoors",
+        "Lead must be contained if a panel breaks"
+      ],
+      "targets": [
+        "≥ 30% efficiency for a full-size commercial module",
+        "≤ 20% power loss over 25 years by accepted accelerated tests",
+        "≥ 10 GW shipped in 12 months"
+      ],
+      "sources": [
+        {
+          "title": "Liu et al. · Perovskite/silicon tandems with bilayer passivation",
+          "url": "https://doi.org/10.1038/s41586-024-07997-7",
+          "kind": "paper"
+        },
+        {
+          "title": "NLR · Best research-cell efficiency chart",
+          "url": "https://www.nlr.gov/pv/cell-efficiency",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "solid-state-ev-battery",
+      "name": "Solid-state vehicle battery",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2032,
+      "year_range": [
+        2028,
+        2043
+      ],
+      "date_label": "c. 2032 (2028–2043)",
+      "era": "near-frontier",
+      "summary": "A lithium battery with a solid electrolyte, often paired with a lithium-metal anode. Prototype cells work, but volume production has not been shown.",
+      "novelty": "Vehicles could go farther between charges with less flammable material on board.",
+      "bottlenecks": [
+        "Lithium metal can grow through or crack a solid electrolyte",
+        "Many cells need high clamping pressure to keep layers in contact",
+        "Sulfide electrolytes react with moist air and need dry factories"
+      ],
+      "targets": [
+        "≥ 400 Wh/kg at cell level",
+        "≥ 1,000 cycles to 80% capacity at ≤ 1 MPa stack pressure",
+        "≥ 10 GWh produced in 12 months"
+      ],
+      "sources": [
+        {
+          "title": "Lee et al. · All-solid-state lithium metal batteries",
+          "url": "https://doi.org/10.1038/s41560-020-0575-z",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "multi-day-iron-air-storage",
+      "name": "Multi-day iron–air storage",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2033,
+      "year_range": [
+        2029,
+        2045
+      ],
+      "date_label": "c. 2033 (2029–2045)",
+      "era": "near-frontier",
+      "summary": "Large batteries that store energy by rusting iron and reversing the reaction. They are designed to discharge for about 100 hours at low cost.",
+      "novelty": "A grid could ride through several windless, dark days without burning gas.",
+      "bottlenecks": [
+        "Round-trip efficiency is well below that of lithium-ion cells",
+        "Hydrogen forms at the iron electrode during charging",
+        "Power markets rarely pay for capacity that is used a few times a year"
+      ],
+      "targets": [
+        "≥ 10 GWh operating worldwide, in systems of ≥ 100 hours’ duration",
+        "≤ $20 per kWh of installed capacity (2026 USD)",
+        "≥ 40% round-trip efficiency after ≥ 1,000 cycles"
+      ],
+      "sources": [
+        {
+          "title": "McKerracher et al. · A review of the iron–air secondary battery",
+          "url": "https://doi.org/10.1002/cplu.201402238",
+          "kind": "paper"
+        },
+        {
+          "title": "Sepulveda et al. · The design space for long-duration energy storage",
+          "url": "https://doi.org/10.1038/s41560-021-00796-8",
+          "kind": "paper"
+        },
+        {
+          "title": "Wikipedia · Form Energy",
+          "url": "https://en.wikipedia.org/wiki/Form_Energy",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "superhot-rock-geothermal",
+      "name": "Superhot rock geothermal",
+      "domain": "energy-climate",
+      "subdomain": "renewables",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2039,
+      "year_range": [
+        2031,
+        2064
+      ],
+      "date_label": "c. 2039 (2031–2064)",
+      "era": "near-frontier",
+      "summary": "Electricity from engineered reservoirs in rock at about 400 °C or more, where water carries several times more energy per well than in ordinary fields.",
+      "novelty": "Steady clean power could be produced in many regions, given affordable deep drilling.",
+      "bottlenecks": [
+        "Drill bits, electronics and cement fail near 400 °C",
+        "Fractures in hot, ductile rock may close",
+        "Hot fluids corrode casings and deposit minerals",
+        "Injection can trigger earthquakes"
+      ],
+      "targets": [
+        "≥ 50 MWe net from one site for ≥ 12 months",
+        "Reservoir rock at ≥ 400 °C",
+        "≥ 20 MWe from a single production well"
+      ],
+      "sources": [
+        {
+          "title": "Reinsch et al. · Utilizing supercritical geothermal systems",
+          "url": "https://doi.org/10.1186/s40517-017-0075-y",
+          "kind": "paper"
+        },
+        {
+          "title": "PNNL · Newberry superhot rock demonstration project",
+          "url": "https://www.pnnl.gov/publications/newberry-shr-demonstration-project-bipartisan-infrastructure-law-enhanced-geothermal",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "low-cost-electrolytic-hydrogen",
+      "name": "Hydrogen at $1 per kilogram",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2041,
+      "year_range": [
+        2031,
+        2075
+      ],
+      "date_label": "c. 2041 (2031–2075)",
+      "era": "near-frontier",
+      "summary": "Low-carbon hydrogen from water at a cost that competes with hydrogen from natural gas. The U.S. set this price as a ten-year goal in 2021.",
+      "novelty": "Clean hydrogen could replace fossil feedstock in fertilizer, steel and fuels without subsidy.",
+      "bottlenecks": [
+        "Electricity makes up most of the cost of electrolytic hydrogen",
+        "Running only on spare solar or wind leaves costly equipment idle",
+        "Some cell designs depend on scarce iridium"
+      ],
+      "targets": [
+        "≤ $1.00 per kg levelized cost at the plant gate, unsubsidized (2026 USD)",
+        "≥ 100 MW plant operating for ≥ 12 months",
+        "≤ 1 kg CO₂ per kg of hydrogen"
+      ],
+      "sources": [
+        {
+          "title": "U.S. Department of Energy · Hydrogen Shot fact sheet",
+          "url": "https://www.energy.gov/sites/default/files/2021-06/factsheet-hydrogen-shot-introduction.pdf",
+          "kind": "institutional"
+        },
+        {
+          "title": "Hauch et al. · Solid oxide cell technology for electrolysis",
+          "url": "https://doi.org/10.1126/science.aba6118",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "factory-built-reactor",
+      "name": "Factory-built small reactor fleet",
+      "domain": "energy-climate",
+      "subdomain": "nuclear",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2043,
+      "year_range": [
+        2034,
+        2066
+      ],
+      "date_label": "c. 2043 (2034–2066)",
+      "era": "near-frontier",
+      "summary": "Fission plants of 300 MWe or less, made in repeated factory modules. A few first units run in China and Russia, but none has shown the savings of series production.",
+      "novelty": "Nuclear plants could be ordered as products with predictable cost and delivery.",
+      "bottlenecks": [
+        "Small units give up the cost advantage of size",
+        "Factories need many firm orders before prices fall",
+        "Each country licenses designs separately",
+        "Few plants make the higher-enriched fuel some designs need"
+      ],
+      "targets": [
+        "≥ 10 units of one design operating, each ≤ 300 MWe",
+        "≤ 36 months from first concrete to grid for the 10th unit",
+        "≤ $5,000 per kW overnight cost for the 10th unit (2026 USD)"
+      ],
+      "sources": [
+        {
+          "title": "Steigerwald et al. · Production costs of small modular reactors",
+          "url": "https://doi.org/10.1016/j.energy.2023.128204",
+          "kind": "paper"
+        },
+        {
+          "title": "U.S. Department of Energy · Advanced small modular reactors",
+          "url": "https://www.energy.gov/ne/advanced-small-modular-reactors-smrs",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fusion-grid-power",
+      "name": "Fusion power on the grid",
+      "domain": "energy-climate",
+      "subdomain": "nuclear",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 0,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2045,
+      "year_range": [
+        2034,
+        2080
+      ],
+      "date_label": "c. 2045 (2034–2080)",
+      "era": "near-frontier",
+      "summary": "A fusion plant that sends more electricity to a grid than it uses. Ignition has been reached in a laboratory, but no device has produced net electricity.",
+      "novelty": "Firm power could come from hydrogen isotopes, without a chain reaction or long-lived spent fuel.",
+      "bottlenecks": [
+        "No machine has bred and recovered its own tritium fuel",
+        "Fast neutrons damage the walls that face the plasma",
+        "Pulsed or unstable plasmas must run reliably for months",
+        "Plant-level power use exceeds output in every experiment so far"
+      ],
+      "targets": [
+        "≥ 50 MWe net delivered to a grid, averaged over ≥ 1,000 hours",
+        "≥ 1.0 tritium atoms bred and recovered per atom burned"
+      ],
+      "sources": [
+        {
+          "title": "Abu-Shawareb et al. · Target gain larger than unity",
+          "url": "https://doi.org/10.1103/PhysRevLett.132.065102",
+          "kind": "primary"
+        },
+        {
+          "title": "Creely et al. · Overview of the SPARC tokamak",
+          "url": "https://doi.org/10.1017/S0022377820001257",
+          "kind": "paper"
+        },
+        {
+          "title": "U.S. Department of Energy · Fusion Energy Sciences",
+          "url": "https://www.energy.gov/science/fes/fusion-energy-sciences",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "superconducting-transmission",
+      "name": "Long-distance superconducting line",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2047,
+      "year_range": [
+        2034,
+        2090
+      ],
+      "date_label": "c. 2047 (2034–2090)",
+      "era": "near-frontier",
+      "summary": "An underground cable that carries gigawatts with almost no resistance. City links of a kilometre or so have run, but none covers a long distance.",
+      "novelty": "A narrow trench could carry as much power as several overhead lines.",
+      "bottlenecks": [
+        "Tape costs too much per unit of current carried",
+        "Cooling stations are needed every few kilometres",
+        "Joints and vacuum insulation must last for decades"
+      ],
+      "targets": [
+        "≥ 100 km in one continuous link",
+        "≥ 1 GW carried, with ≤ 2% total loss including cooling",
+        "≥ 99% availability over ≥ 12 months"
+      ],
+      "sources": [
+        {
+          "title": "Stemmle et al. · AmpaCity superconducting cable in a city centre",
+          "url": "https://doi.org/10.1109/asemd.2013.6780785",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "gigaton-carbon-removal",
+      "name": "Gigaton-scale carbon removal",
+      "domain": "energy-climate",
+      "subdomain": "carbon-management",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 0,
+      "status": "forecast",
+      "trl": 3,
+      "year": 2065,
+      "year_range": [
+        2045,
+        2150
+      ],
+      "date_label": "c. 2065 (2045–2150)",
+      "era": "deep-frontier",
+      "summary": "Removing a billion tonnes of CO₂ from the air each year and storing it for a millennium. Today’s engineered removal is thousands of times smaller.",
+      "novelty": "Humanity could offset its hardest emissions and slowly lower atmospheric CO₂.",
+      "bottlenecks": [
+        "No large market pays for removal without a policy to require it",
+        "Capturing dilute CO₂ uses a great deal of energy",
+        "Storage sites must be surveyed, permitted and monitored on every continent",
+        "Current costs are several times the target"
+      ],
+      "targets": [
+        "≥ 1 Gt of CO₂ removed from air and stored in 12 months, net of process emissions",
+        "Storage expected to last ≥ 1,000 years, independently verified",
+        "≤ $100 per tonne on average (2026 USD)"
+      ],
+      "sources": [
+        {
+          "title": "Fuss et al. · Negative emissions: costs, potentials and side effects",
+          "url": "https://doi.org/10.1088/1748-9326/aabf9f",
+          "kind": "paper"
+        },
+        {
+          "title": "McQueen et al. · A review of direct air capture",
+          "url": "https://doi.org/10.1088/2516-1083/abf1ce",
+          "kind": "paper"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "controlled-fire",
+      "to": "fire-making",
+      "type": "derives-from",
+      "note": "People who already tended fire had reason to learn how to start one.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-flaking",
+      "to": "fire-making",
+      "type": "enables",
+      "note": "Striking stone on stone was a familiar act that could also throw sparks from pyrite.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "stone-lamp",
+      "type": "requires",
+      "note": "A lamp is a flame kept alive on a chosen fuel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fire-making",
+      "to": "stone-lamp",
+      "type": "enables",
+      "note": "A lamp is far more useful if it can be relit.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-tools",
+      "to": "stone-lamp",
+      "type": "enables",
+      "note": "Stone tools pecked and shaped the fuel hollow.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "coal-fuel",
+      "type": "requires",
+      "note": "Coal is harder to light than wood and burns well only in a tended fire.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wheel",
+      "to": "water-wheel",
+      "type": "derives-from",
+      "note": "It is a wheel on an axle, turned by water instead of carrying a load.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "irrigation",
+      "to": "water-wheel",
+      "type": "enables",
+      "note": "Moving water to fields had already produced channels and a need for lifting devices.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "water-powered-bellows",
+      "type": "requires",
+      "note": "A water wheel supplies the motion that works the bellows.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cast-iron",
+      "to": "water-powered-bellows",
+      "type": "enables",
+      "note": "Iron foundries needed more air than workers could easily pump by hand.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "windmill",
+      "type": "derives-from",
+      "note": "Millstones and shafts already used in water mills were adapted to wind.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sailing",
+      "to": "windmill",
+      "type": "enables",
+      "note": "Sails had shown how cloth or matting could catch the wind’s force.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cast-iron",
+      "to": "percussion-well-drilling",
+      "type": "enables",
+      "note": "Heavy iron bits could pound through rock again and again.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "percussion-well-drilling",
+      "type": "requires",
+      "note": "The bit must be harder and heavier than the rock it breaks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "steam-engine",
+      "type": "requires",
+      "note": "The Newcomen engine used combustion to heat water into steam.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum · The Newcomen engine",
+          "url": "https://blog.sciencemuseum.org.uk/a-new-age/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "ironworking",
+      "to": "steam-engine",
+      "type": "enables",
+      "note": "Ironworking made boilers, chains and structural parts possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coke-smelting",
+      "to": "steam-engine",
+      "type": "enables",
+      "note": "Cheaper cast iron later replaced brass in engine cylinders.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coal-fuel",
+      "to": "steam-engine",
+      "type": "enables",
+      "note": "Mines gave the engine its first job, and cheap coal on site fed its large appetite.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "leyden-jar",
+      "type": "requires",
+      "note": "The thin glass wall is the insulator that keeps the two charges apart.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "separate-condenser",
+      "type": "derives-from",
+      "note": "Watt’s improved condenser addressed heat loss in an existing engine design.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum · Watt’s separate condenser",
+          "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "zinc-distillation",
+      "to": "voltaic-pile",
+      "type": "requires",
+      "note": "Zinc discs formed one half of each pair and were consumed as current flowed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "copper-smelting",
+      "to": "voltaic-pile",
+      "type": "requires",
+      "note": "Copper or silver discs formed the other half of each pair.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "leyden-jar",
+      "to": "voltaic-pile",
+      "type": "enables",
+      "note": "Volta compared his pile to a Leyden jar that recharged itself, and used similar tests.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "electric-motor",
+      "type": "enables",
+      "note": "Faraday’s apparatus used a battery as its source of current.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum · Faraday’s first electric motor",
+          "url": "https://blog.sciencemuseum.org.uk/a-small-revolution-michael-faraday-and-the-origins-of-the-electric-motor/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "fuel-cell",
+      "type": "derives-from",
+      "note": "Grove ran electrolysis backwards, combining the two gases to give water and current.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "fuel-cell",
+      "type": "enables",
+      "note": "Battery research supplied the electrodes, electrolytes and ways to detect current.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "photovoltaic-effect",
+      "type": "requires",
+      "note": "The effect was seen in an electrochemical cell of the kind that descends from the pile.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "refrigeration",
+      "type": "enables",
+      "note": "Steam power could drive early industrial refrigeration compressors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "refrigeration",
+      "type": "enables",
+      "note": "Heat-engine theory explains how work can pump heat out of a cold space.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "lead-acid-battery",
+      "type": "derives-from",
+      "note": "It is an electrochemical cell whose reactions can be driven in reverse.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lead-chamber-process",
+      "to": "lead-acid-battery",
+      "type": "enables",
+      "note": "Industrial sulfuric acid supplied a cheap electrolyte.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "percussion-well-drilling",
+      "to": "petroleum",
+      "type": "enables",
+      "note": "Drake’s crew used cable-tool percussion, a method long known from brine wells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "distillation",
+      "to": "petroleum",
+      "type": "requires",
+      "note": "Crude oil was worth drilling for once it could be distilled into lamp oil.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-lamp",
+      "to": "petroleum",
+      "type": "enables",
+      "note": "Demand for lamp fuel gave the first wells their market.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "petroleum",
+      "type": "enables",
+      "note": "A steam engine raised and dropped the drilling tools.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "dynamo",
+      "type": "requires",
+      "note": "A dynamo generates current by moving conductors in a magnetic field.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-motor",
+      "to": "dynamo",
+      "type": "enables",
+      "note": "Motors and generators share the same coils, magnets and commutators.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dynamo",
+      "to": "incandescent-bulb",
+      "type": "enables",
+      "note": "Practical generators made electric lighting viable outside the laboratory.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "incandescent-bulb",
+      "type": "requires",
+      "note": "A blown glass bulb holds the vacuum that keeps the filament from burning.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "electric-grid",
+      "type": "enables",
+      "note": "Pearl Street used steam engines to drive its generators.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Smithsonian · Pearl Street power station",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_712587",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "dynamo",
+      "to": "electric-grid",
+      "type": "requires",
+      "note": "Pearl Street’s dynamos generated its current.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "incandescent-bulb",
+      "to": "electric-grid",
+      "type": "enables",
+      "note": "Lighting was the first mass use of central power.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "steam-turbine",
+      "type": "derives-from",
+      "note": "The turbine extracts work from steam with a rotor in place of a reciprocating piston.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum Group · Parsons’ steam turbine generator",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co51109/parsons-steam-turbine-generator-1884-engines-steam-engines-generators-turbines",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "steam-turbine",
+      "type": "requires",
+      "note": "The Parsons generator coupled steam-driven rotation to electromagnetic generation.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum Group · Parsons’ steam turbine generator",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co51109/parsons-steam-turbine-generator-1884-engines-steam-engines-generators-turbines",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "bessemer-steel",
+      "to": "steam-turbine",
+      "type": "enables",
+      "note": "Industrial steelmaking widened the supply of suitable metals for rotating machinery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "power-transformer",
+      "type": "requires",
+      "note": "Transformers work by mutual induction between two coils.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "power-transformer",
+      "to": "alternating-current",
+      "type": "requires",
+      "note": "AC systems step voltage up and down with transformers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-grid",
+      "to": "alternating-current",
+      "type": "derives-from",
+      "note": "It kept central generation and street distribution but changed the kind of current.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "porcelain",
+      "to": "alternating-current",
+      "type": "enables",
+      "note": "Porcelain insulators held high-voltage wires away from their supports.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "windmill",
+      "to": "wind-turbine",
+      "type": "derives-from",
+      "note": "Blyth adapted a sail-driven mill to turn a dynamo.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dynamo",
+      "to": "wind-turbine",
+      "type": "requires",
+      "note": "The turbine drove a generator.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lead-acid-battery",
+      "to": "wind-turbine",
+      "type": "enables",
+      "note": "Rechargeable cells stored the output for use when the wind dropped.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alternating-current",
+      "to": "hydroelectric",
+      "type": "enables",
+      "note": "AC carried Niagara’s power to distant customers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "hydroelectric",
+      "type": "derives-from",
+      "note": "Water turbines descend from water wheels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dynamo",
+      "to": "hydroelectric",
+      "type": "requires",
+      "note": "A generator converts the turbine’s rotation into current.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "greenhouse-warming-theory",
+      "type": "requires",
+      "note": "The calculation balances heat received by Earth against heat radiated away.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coal-fuel",
+      "to": "greenhouse-warming-theory",
+      "type": "enables",
+      "note": "Industrial coal burning raised the question of whether people could change the amount of CO₂.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dynamo",
+      "to": "geothermal-power",
+      "type": "requires",
+      "note": "Natural steam had to turn a generator to become electricity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "geothermal-power",
+      "type": "enables",
+      "note": "The first trial ran natural steam through a piston engine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hydroelectric",
+      "to": "pumped-hydro-storage",
+      "type": "derives-from",
+      "note": "It adds pumping to a hydro plant so the same water can be used again.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-grid",
+      "to": "pumped-hydro-storage",
+      "type": "requires",
+      "note": "It takes in surplus power from a network and gives it back.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-fission",
+      "to": "nuclear-reactor",
+      "type": "requires",
+      "note": "A reactor sustains a fission chain reaction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "petroleum",
+      "to": "hydraulic-fracturing",
+      "type": "requires",
+      "note": "The method treats deep wells drilled and cased by oilfield techniques.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alternating-current",
+      "to": "hvdc-transmission",
+      "type": "requires",
+      "note": "Converter stations connect the direct-current line to AC networks at each end.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "hvdc-transmission",
+      "type": "enables",
+      "note": "Grid control of electron flow informed the mercury-arc valves used as converters.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-reactor",
+      "to": "nuclear-power",
+      "type": "requires",
+      "note": "The plant’s heat comes from a controlled chain reaction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-turbine",
+      "to": "nuclear-power",
+      "type": "requires",
+      "note": "Reactor heat raises steam that drives a turbine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-grid",
+      "to": "nuclear-power",
+      "type": "enables",
+      "note": "Obninsk fed its output into a grid.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stainless-steel",
+      "to": "nuclear-power",
+      "type": "enables",
+      "note": "Corrosion-resistant steel suits the hot water and radiation inside a reactor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photovoltaic-effect",
+      "to": "silicon-solar-cell",
+      "type": "requires",
+      "note": "The cell makes practical use of a light-driven voltage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transistor",
+      "to": "silicon-solar-cell",
+      "type": "enables",
+      "note": "Silicon cells drew on the same new skill in making semiconductor junctions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "czochralski",
+      "to": "silicon-solar-cell",
+      "type": "enables",
+      "note": "Pulled crystals supplied silicon pure and regular enough for efficient cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transistor",
+      "to": "led",
+      "type": "enables",
+      "note": "LEDs came out of the same semiconductor junction research.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "periodic-table",
+      "to": "led",
+      "type": "enables",
+      "note": "Elements from groups on either side of silicon can be combined into light-emitting semiconductors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "tokamak",
+      "type": "requires",
+      "note": "A changing magnetic field drives the plasma current that helps confine it.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-fission",
+      "to": "tokamak",
+      "type": "enables",
+      "note": "Wartime nuclear science set up the laboratories and data that fusion research used.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "lithium-ion-battery",
+      "type": "derives-from",
+      "note": "Both drive current through paired electrochemical reactions, with very different materials.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lead-acid-battery",
+      "to": "lithium-ion-battery",
+      "type": "enables",
+      "note": "It established the rechargeable cell as a product and a design problem.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "polyethylene",
+      "to": "lithium-ion-battery",
+      "type": "enables",
+      "note": "Thin porous polyolefin films keep the electrodes apart while letting ions pass.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "petroleum",
+      "to": "carbon-capture-storage",
+      "type": "requires",
+      "note": "Injection wells and reservoir surveys come from the oil and gas industry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "greenhouse-warming-theory",
+      "to": "carbon-capture-storage",
+      "type": "enables",
+      "note": "Concern over warming, and a Norwegian carbon tax, gave a reason to bury the gas.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lithium-ion-battery",
+      "to": "lfp-battery",
+      "type": "derives-from",
+      "note": "It swaps the cathode in the established lithium-ion cell design.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photovoltaic-effect",
+      "to": "perovskite-solar-cell",
+      "type": "requires",
+      "note": "The cell separates charge created by absorbed light.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silicon-solar-cell",
+      "to": "perovskite-solar-cell",
+      "type": "enables",
+      "note": "Silicon set the methods for testing cells and the performance to beat.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "float-glass",
+      "to": "perovskite-solar-cell",
+      "type": "enables",
+      "note": "Flat coated glass serves as the transparent base and electrode.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "greenhouse-warming-theory",
+      "to": "direct-air-capture",
+      "type": "enables",
+      "note": "Knowing that added CO₂ warms the planet gives a reason to remove it.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "carbon-capture-storage",
+      "to": "direct-air-capture",
+      "type": "enables",
+      "note": "Industrial gas separation supplied sorbents and experience in handling CO₂.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lithium-ion-battery",
+      "to": "grid-battery-storage",
+      "type": "requires",
+      "note": "The installation is built from large numbers of lithium-ion cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-grid",
+      "to": "grid-battery-storage",
+      "type": "requires",
+      "note": "Its purpose is to absorb and supply power for a network.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pumped-hydro-storage",
+      "to": "grid-battery-storage",
+      "type": "enables",
+      "note": "Pumped hydro had shown what storage is worth to a grid.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wind-turbine",
+      "to": "grid-battery-storage",
+      "type": "enables",
+      "note": "Variable wind output created a need for fast balancing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "fusion-ignition",
+      "type": "requires",
+      "note": "The facility’s 192 laser beams heat and compress the fuel capsule.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "fusion-ignition",
+      "type": "enables",
+      "note": "Simulations guided the shape of the laser pulse and the target.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hydraulic-fracturing",
+      "to": "enhanced-geothermal",
+      "type": "requires",
+      "note": "Fractures between two wells create the surface that heats the water.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geothermal-power",
+      "to": "enhanced-geothermal",
+      "type": "requires",
+      "note": "The hot water feeds the same kind of power plant as a natural field.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lithium-ion-battery",
+      "to": "sodium-ion-battery",
+      "type": "derives-from",
+      "note": "It uses the same shuttling design and much of the same factory equipment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lfp-battery",
+      "to": "sodium-ion-battery",
+      "type": "enables",
+      "note": "Iron phosphate cathodes gave sodium chemists a model for cheap, stable frameworks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silicon-solar-cell",
+      "to": "tandem-solar-module",
+      "type": "requires",
+      "note": "Silicon forms the lower cell, which absorbs red and infrared light.",
+      "confidence": "projected"
+    },
+    {
+      "from": "perovskite-solar-cell",
+      "to": "tandem-solar-module",
+      "type": "requires",
+      "note": "Perovskite forms the upper cell, which absorbs blue and green light.",
+      "confidence": "projected"
+    },
+    {
+      "from": "float-glass",
+      "to": "tandem-solar-module",
+      "type": "enables",
+      "note": "Flat glass sheets protect the layers from water and air.",
+      "confidence": "projected"
+    },
+    {
+      "from": "lithium-ion-battery",
+      "to": "solid-state-ev-battery",
+      "type": "requires",
+      "note": "The cell keeps lithium-ion cathodes and shuttling chemistry while replacing the liquid electrolyte.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electric-vehicle",
+      "to": "solid-state-ev-battery",
+      "type": "enables",
+      "note": "Vehicle makers supply the demand, testing and much of the funding.",
+      "confidence": "projected"
+    },
+    {
+      "from": "autonomous-materials-lab",
+      "to": "solid-state-ev-battery",
+      "type": "requires",
+      "note": "The assumed ceramic route uses automated synthesis to screen dopants and interface coatings together for ion transport and stable cycling at low stack pressure.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "Berkeley Lab · Autonomous experimentation for accelerated materials discovery",
+          "url": "https://ceder.berkeley.edu/research-areas/autonomous-experimentation-for-accelerated-materials-discovery/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "electric-grid",
+      "to": "multi-day-iron-air-storage",
+      "type": "requires",
+      "note": "The target is defined by service to a power network.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fuel-cell",
+      "to": "multi-day-iron-air-storage",
+      "type": "enables",
+      "note": "Its air electrode, like that of a fuel cell, reacts oxygen at a catalyst.",
+      "confidence": "projected"
+    },
+    {
+      "from": "grid-battery-storage",
+      "to": "multi-day-iron-air-storage",
+      "type": "enables",
+      "note": "Earlier battery plants proved the converters, controls and contracts.",
+      "confidence": "projected"
+    },
+    {
+      "from": "direct-reduced-iron",
+      "to": "multi-day-iron-air-storage",
+      "type": "enables",
+      "note": "Porous iron made by direct reduction can serve as electrode material.",
+      "confidence": "projected"
+    },
+    {
+      "from": "enhanced-geothermal",
+      "to": "superhot-rock-geothermal",
+      "type": "requires",
+      "note": "It applies engineered fracture networks to much hotter rock.",
+      "confidence": "projected"
+    },
+    {
+      "from": "steam-turbine",
+      "to": "superhot-rock-geothermal",
+      "type": "requires",
+      "note": "Very hot steam must be expanded through a turbine to generate power.",
+      "confidence": "projected"
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "low-cost-electrolytic-hydrogen",
+      "type": "requires",
+      "note": "The hydrogen comes from splitting water with electricity.",
+      "confidence": "projected"
+    },
+    {
+      "from": "silicon-solar-cell",
+      "to": "low-cost-electrolytic-hydrogen",
+      "type": "enables",
+      "note": "Cheap solar power lowers the largest part of the cost.",
+      "confidence": "projected"
+    },
+    {
+      "from": "wind-turbine",
+      "to": "low-cost-electrolytic-hydrogen",
+      "type": "enables",
+      "note": "Wind power can keep electrolysers running for more hours of the year.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fuel-cell",
+      "to": "low-cost-electrolytic-hydrogen",
+      "type": "enables",
+      "note": "Membranes and catalysts developed for fuel cells also serve electrolysers.",
+      "confidence": "projected"
+    },
+    {
+      "from": "tandem-solar-module",
+      "to": "low-cost-electrolytic-hydrogen",
+      "type": "requires",
+      "note": "The site plan relies on durable tandem panels to supply the electrolyser from a fixed area while keeping land and mounting costs per kilogram within budget.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "US Department of Energy · Perovskite solar cells",
+          "url": "https://www.energy.gov/cmei/systems/perovskite-solar-cells",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "nuclear-power",
+      "to": "factory-built-reactor",
+      "type": "requires",
+      "note": "The plants use the same chain of reactor, steam and turbine at a smaller size.",
+      "confidence": "projected"
+    },
+    {
+      "from": "assembly-line",
+      "to": "factory-built-reactor",
+      "type": "enables",
+      "note": "Series production is the source of the savings being sought.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fusion-ignition",
+      "to": "fusion-grid-power",
+      "type": "requires",
+      "note": "A plant needs fuel that heats itself, a condition first shown in the laboratory by ignition.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electric-grid",
+      "to": "fusion-grid-power",
+      "type": "requires",
+      "note": "Completion is judged by net electricity delivered to a network.",
+      "confidence": "projected"
+    },
+    {
+      "from": "tokamak",
+      "to": "fusion-grid-power",
+      "type": "enables",
+      "note": "The tokamak is the most tested way to confine a plasma for long periods.",
+      "confidence": "projected"
+    },
+    {
+      "from": "high-temperature-superconductor",
+      "to": "fusion-grid-power",
+      "type": "enables",
+      "note": "Stronger magnets allow a smaller machine to reach the same performance.",
+      "confidence": "projected"
+    },
+    {
+      "from": "steam-turbine",
+      "to": "fusion-grid-power",
+      "type": "enables",
+      "note": "Most designs turn neutron heat into electricity through a steam cycle.",
+      "confidence": "projected"
+    },
+    {
+      "from": "high-temperature-superconductor",
+      "to": "superconducting-transmission",
+      "type": "requires",
+      "note": "Only these materials superconduct at temperatures that liquid nitrogen can maintain along a cable.",
+      "confidence": "projected"
+    },
+    {
+      "from": "hvdc-transmission",
+      "to": "superconducting-transmission",
+      "type": "requires",
+      "note": "A long link relies on converter stations to join it to AC grids.",
+      "confidence": "projected"
+    },
+    {
+      "from": "refrigeration",
+      "to": "superconducting-transmission",
+      "type": "enables",
+      "note": "The cable must be kept cold along its whole length.",
+      "confidence": "projected"
+    },
+    {
+      "from": "direct-air-capture",
+      "to": "gigaton-carbon-removal",
+      "type": "requires",
+      "note": "Machines that take CO₂ from ordinary air are the core method in this target.",
+      "confidence": "projected"
+    },
+    {
+      "from": "carbon-capture-storage",
+      "to": "gigaton-carbon-removal",
+      "type": "requires",
+      "note": "Durable removal needs proven burial at far larger scale.",
+      "confidence": "projected"
+    },
+    {
+      "from": "superhot-rock-geothermal",
+      "to": "gigaton-carbon-removal",
+      "type": "requires",
+      "note": "The geothermal hub design needs high output per well to power air contactors and supply residual heat for sorbent regeneration within the cost limit.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fusion-grid-power",
+      "to": "gigaton-carbon-removal",
+      "type": "enables",
+      "note": "Abundant firm power would ease the energy cost of capture.",
+      "confidence": "projected"
+    },
+    {
+      "from": "quantum-gravity-survey",
+      "to": "gigaton-carbon-removal",
+      "type": "requires",
+      "note": "The monitoring plan relies on repeated field surveys with quantum gravimeters to track changes in subsurface mass against the reported injections across storage sites.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "UK National Data Library · Quantum gravity sensing for carbon capture and storage",
+          "url": "https://www.data.gov.uk/dataset/edd7d2a6-a257-4f3a-a2b0-94ed1b830bd7/feasibility-study-into-quantum-technology-based-gravity-sensing-for-carbon-dioxide-capture-and-",
+          "kind": "institutional"
+        }
+      ]
+    }
+  ]
+}

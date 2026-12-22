@@ -1,0 +1,2707 @@
+{
+  "$schema": "../../schema/tree.schema.json",
+  "format": "treeof/domain@2",
+  "as_of": "2026-12-22",
+  "domain": {
+    "id": "mobility-aerospace",
+    "label": "Mobility & Aerospace",
+    "description": "Moving people, goods and instruments on land, on water, through the air and in space."
+  },
+  "roots": [],
+  "nodes": [
+    {
+      "id": "dugout-boat",
+      "name": "Dugout boat",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -7800,
+      "year_range": [
+        -8040,
+        -7510
+      ],
+      "date_label": "c. 7800 BCE",
+      "era": "neolithic",
+      "summary": "The Pesse canoe in the Netherlands preserves a hull made from a single hollowed trunk.",
+      "novelty": "A hollowed log could carry people and goods across water.",
+      "sources": [
+        {
+          "title": "Logboats | MaSS",
+          "url": "https://mass.cultureelerfgoed.nl/themes/log-boats",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "wheel",
+      "name": "Wheeled transport",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "system",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": -3500,
+      "year_range": [
+        -3650,
+        -3350
+      ],
+      "date_label": "c. 3500 BCE",
+      "era": "neolithic",
+      "summary": "Drawings on a Neolithic vessel from Bronocice, Poland show an early four-wheeled wagon.",
+      "novelty": "Rotating wheels supported loads and reduced the effort of moving them over suitable ground.",
+      "sources": [
+        {
+          "title": "Archaeological Museum of Kraków · Bronocice vase",
+          "url": "https://ma.krakow.pl/en/tour/vase-from-bronocice/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "sailing",
+      "name": "Sailing vessels",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -3100,
+      "year_range": [
+        -3500,
+        -3000
+      ],
+      "date_label": "c. 3100 BCE",
+      "era": "bronze-iron",
+      "summary": "Early Egyptian images preserve evidence of boats propelled by sails.",
+      "novelty": "Crews could harness wind for propulsion on rivers or at sea.",
+      "sources": [
+        {
+          "title": "Antiquity · Egypt’s earliest sailing ships",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/egypts-earliest-sailing-ships/28F7218895B44D2DC9BF36AECD5B3F79",
+          "kind": "paper"
+        },
+        {
+          "title": "Whitewright · Maritime technological change in the ancient Mediterranean",
+          "url": "https://www.academia.edu/562936/Maritime_Technological_Change_in_the_Ancient_World_The_invention_of_the_lateen_sail_Volume_One",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "horse-riding",
+      "name": "Horseback riding",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -2700,
+      "year_range": [
+        -3500,
+        -1500
+      ],
+      "date_label": "c. 2700 BCE",
+      "era": "bronze-iron",
+      "summary": "Wear on Yamnaya skeletons from the western Eurasian steppe is consistent with riding. Other activities could also explain these marks.",
+      "novelty": "A rider could direct an animal over ground too uneven for wheeled transport.",
+      "sources": [
+        {
+          "title": "The World’s First Horse Riders | University of Helsinki",
+          "url": "https://www.helsinki.fi/en/news/culture/worlds-first-horse-riders",
+          "kind": "institutional"
+        },
+        {
+          "title": "Scientists turn to human skeletons to explore origins of horseback riding | CU Boulder Today | University of Colorado Boulder",
+          "url": "https://www.colorado.edu/today/2024/09/20/scientists-turn-human-skeletons-explore-origins-horseback-riding",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "chariot",
+      "name": "Spoked-wheel chariot",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1950,
+      "year_range": [
+        -2100,
+        -1750
+      ],
+      "date_label": "c. 1950 BCE",
+      "era": "bronze-iron",
+      "summary": "Graves in the southern Urals preserve traces of light horse-drawn vehicles with spoked wheels.",
+      "novelty": "Spokes made wheels light enough for fast, horse-drawn vehicles.",
+      "sources": [
+        {
+          "title": "Chariots in the Eurasian Steppe: a Bayesian approach to the emergence of horse-drawn transport in the early second millennium BC",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/chariots-in-the-eurasian-steppe-a-bayesian-approach-to-the-emergence-of-horsedrawn-transport-in-the-early-second-millennium-bc/C4FDF8C5E7D1D20A28BEB7F6C50A9AF4",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "gunpowder-rocket",
+      "name": "Gunpowder rocket",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1232,
+      "year_range": [
+        1200,
+        1300
+      ],
+      "date_label": "c. 1232",
+      "era": "medieval",
+      "summary": "A historical account of the siege of Kaifeng in China describes fire arrows interpreted as early rockets.",
+      "novelty": "A vehicle could propel itself by expelling its own exhaust.",
+      "sources": [
+        {
+          "title": "Brief History of Rockets",
+          "url": "https://www.grc.nasa.gov/www/k-12/TRC/Rockets/history_of_rockets.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hot-air-balloon",
+      "name": "Hot-air balloon",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1783,
+      "date_label": "1783",
+      "era": "industrial",
+      "summary": "The Montgolfier brothers demonstrated balloon flight in France. Pilots flew freely over Paris later that year.",
+      "novelty": "People could rise into the air carried by lighter-than-air heated gas.",
+      "sources": [
+        {
+          "title": "The first hot air balloon flight | Château de Versailles",
+          "url": "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "steam-locomotive",
+      "name": "Steam locomotive",
+      "domain": "mobility-aerospace",
+      "subdomain": "rail",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1804,
+      "date_label": "1804",
+      "era": "industrial",
+      "summary": "Richard Trevithick’s Penydarren locomotive carried a load on rails under steam power.",
+      "novelty": "A compact engine could pull freight along a track using its own onboard power.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Richard Trevithick",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37704/richard-trevithick",
+          "kind": "institutional"
+        },
+        {
+          "title": "Trevithick’s Penydarren rail journey · Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/454107-first-steam-locomotive-to-run-on-rails",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "steamship",
+      "name": "Scheduled steam navigation",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1807,
+      "date_label": "1807",
+      "era": "industrial",
+      "summary": "Robert Fulton’s paddle steamer travelled from New York to Albany on the Hudson and began commercial service.",
+      "novelty": "A ship could maintain a schedule on routes where currents or headwinds delayed sailing vessels.",
+      "sources": [
+        {
+          "title": "Robert Fulton - ASME",
+          "url": "https://www.asme.org/topics-resources/content/robert-fulton",
+          "kind": "institutional"
+        },
+        {
+          "title": "The Genesis of the Steamboat - ASME",
+          "url": "https://www.asme.org/topics-resources/content/the-genesis-of-the-steamboat",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "four-stroke-engine",
+      "name": "Four-stroke engine",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1876,
+      "date_label": "1876",
+      "era": "industrial",
+      "summary": "Nikolaus Otto’s practical engine used four piston strokes to complete one combustion cycle.",
+      "novelty": "An engine could generate power by burning fuel inside its working cylinder with a controlled cycle.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Otto’s four-stroke engine",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8405692/replica-otto-four-stroke-engine",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "electric-railway",
+      "name": "Electric railway",
+      "domain": "mobility-aerospace",
+      "subdomain": "rail",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1879,
+      "date_label": "1879",
+      "era": "industrial",
+      "summary": "Werner von Siemens demonstrated a small electrically driven train at the Berlin industrial exhibition.",
+      "novelty": "Trains could draw energy from a stationary generator and carry only the traction equipment.",
+      "sources": [
+        {
+          "title": "Locomotives for sustainable mobility - Siemens Mobility Global",
+          "url": "https://www.mobility.siemens.com/global/en/portfolio/rolling-stock/locomotives.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "safety-bicycle",
+      "name": "Safety bicycle",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1885,
+      "date_label": "1885",
+      "era": "industrial",
+      "summary": "The Rover bicycle built in Coventry used chain drive to turn its rear wheel.",
+      "novelty": "Gearing allowed a low saddle and two similarly sized wheels while preserving distance travelled per pedal turn.",
+      "sources": [
+        {
+          "title": "Rover 'Safety' Bicycle, 1885",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "automobile",
+      "name": "Automobile",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1886,
+      "date_label": "1886",
+      "era": "industrial",
+      "summary": "Carl Benz applied for a patent on his gasoline-powered three-wheeler and drove it in public that year.",
+      "novelty": "An engine-driven road vehicle could carry people without animals or rails.",
+      "sources": [
+        {
+          "title": "Benz Patent Motor Car: The first automobile (1885–1886) | Mercedes-Benz Group > Company > Tradition > Company History",
+          "url": "https://group.mercedes-benz.com/company/tradition/company-history/1885-1886.html?r=dai",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "pneumatic-tire",
+      "name": "Pneumatic cycle tire",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1888,
+      "date_label": "1888",
+      "era": "industrial",
+      "summary": "A surviving Dunlop cycle tire has an air-filled casing fitted to a wheel rim.",
+      "novelty": "A cushion of air smoothed the ride and cut rolling resistance on rough roads.",
+      "sources": [
+        {
+          "title": "Pneumatic cycle tyre",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co25852/pneumatic-cycle-tyre-tyre",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "diesel-engine",
+      "name": "Diesel engine",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1897,
+      "date_label": "1897",
+      "era": "industrial",
+      "summary": "Rudolf Diesel demonstrated a working engine that ignited fuel with heat from compressed air.",
+      "novelty": "Compression ignition let engines convert more fuel energy into shaft work under sustained load.",
+      "sources": [
+        {
+          "title": "Konstruktion eines rationellen Wärmemotors - Deutsches Museum",
+          "url": "https://www.deutsches-museum.de/forschung/bibliothek/unsere-schaetze/technik/konstruktion-eines-rationellen-waermemotors",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "wing-testing",
+      "name": "Wind tunnel wing testing",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1901,
+      "date_label": "1901",
+      "era": "industrial",
+      "summary": "The Wright brothers measured lift and drag on model wings using balances in their Dayton wind tunnel.",
+      "novelty": "Designers could compare airfoil shapes under controlled conditions before risking a pilot.",
+      "sources": [
+        {
+          "title": "Wind Tunnel Models | Glenn Research Center | NASA",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/wind-tunnel-models/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "three-axis-glider",
+      "name": "Three-axis glider control",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1902,
+      "date_label": "1902",
+      "era": "industrial",
+      "summary": "The Wrights linked a movable rudder to wing warping on their glider and controlled pitch with a forward elevator.",
+      "novelty": "A pilot could coordinate bank and yaw to turn while controlling the nose angle.",
+      "sources": [
+        {
+          "title": "Aircraft Control - 1902 Glider | Glenn Research Center | NASA",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-control-1902-glider/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "powered-flight",
+      "name": "Powered flight",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1903,
+      "date_label": "1903",
+      "era": "industrial",
+      "summary": "The Wright Flyer sustained controlled powered flight with a pilot aboard at Kitty Hawk.",
+      "novelty": "A heavier-than-air craft could lift off under power and remain under pilot control.",
+      "sources": [
+        {
+          "title": "NASA · The Wright Flyer’s first powered flight",
+          "url": "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "liquid-fuel-rocket",
+      "name": "Liquid-propellant rocket",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1926,
+      "date_label": "1926",
+      "era": "industrial",
+      "summary": "Robert Goddard flew a rocket fed from tanks of liquid propellants at Auburn, Massachusetts.",
+      "novelty": "Separate tanks and a feed system let designers control how propellant reached a rocket engine.",
+      "sources": [
+        {
+          "title": "NASA · First flight of Goddard’s liquid-fuel rocket",
+          "url": "https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "turbojet",
+      "name": "Turbojet flight",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1939,
+      "date_label": "1939",
+      "era": "atomic-digital",
+      "summary": "The Heinkel He 178 flew with the turbojet developed by Hans von Ohain’s team.",
+      "novelty": "A gas turbine produced propulsive thrust directly through a fast-moving exhaust stream.",
+      "sources": [
+        {
+          "title": "ASME · The Heinkel He 178 and turbojet flight",
+          "url": "https://event.asme.org/Events/media/library/resources/turbo/GGTN-Dec2024-Jan2025.pdf#page=2",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "jet-airliner",
+      "name": "Jet airliner",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1952,
+      "date_label": "1952",
+      "era": "atomic-digital",
+      "summary": "The de Havilland Comet entered scheduled passenger service with British Overseas Airways Corporation.",
+      "novelty": "Airlines could carry passengers on regular routes at jet speeds above much of the weather.",
+      "sources": [
+        {
+          "title": "Royal Air Force Museum · Comet enters service",
+          "url": "https://www.rafmuseum.org.uk/our-collection/supporting-research/archive-exhibitions/comet-enters-service/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "shipping-container",
+      "name": "Intermodal container shipping",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1956,
+      "date_label": "1956",
+      "era": "atomic-digital",
+      "summary": "The converted tanker Ideal X carried detachable freight boxes from Newark to Houston.",
+      "novelty": "A sealed load could transfer between road chassis and ship without crews handling the contents at the dock.",
+      "sources": [
+        {
+          "title": "Rodrigue · The Geography of Transport Systems, Ideal X",
+          "url": "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "artificial-satellite",
+      "name": "Artificial satellite",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1957,
+      "date_label": "1957",
+      "era": "atomic-digital",
+      "summary": "Sputnik 1 entered Earth orbit and transmitted radio signals to receivers on the ground.",
+      "novelty": "A payload could repeatedly circle Earth and send observations or signals from above the atmosphere.",
+      "sources": [
+        {
+          "title": "NASA · Sputnik and the first artificial satellites",
+          "url": "https://www.nasa.gov/history/sputnik/chapter1.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "human-spaceflight",
+      "name": "Human spaceflight",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1961,
+      "date_label": "1961",
+      "era": "atomic-digital",
+      "summary": "Yuri Gagarin completed an orbit of Earth in Vostok 1 and returned alive.",
+      "novelty": "A person could travel to orbit and return.",
+      "sources": [
+        {
+          "title": "Yuri Gagarin: First Human in Space - NASA Science",
+          "url": "https://science.nasa.gov/resource/yuri-gagarin-first-human-in-space/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "high-speed-rail",
+      "name": "Dedicated high-speed passenger rail",
+      "domain": "mobility-aerospace",
+      "subdomain": "rail",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1964,
+      "date_label": "1964",
+      "era": "atomic-digital",
+      "summary": "Japan opened the Tokaido Shinkansen between Tokyo and Osaka.",
+      "novelty": "A dedicated line let fast electric trains run frequently between cities without slower freight traffic.",
+      "sources": [
+        {
+          "title": "About the Shinkansen | Central Japan Railway Company",
+          "url": "https://global.jr-central.co.jp/en/company/about_shinkansen/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "orbital-docking",
+      "name": "Orbital docking",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1966,
+      "date_label": "1966",
+      "era": "atomic-digital",
+      "summary": "The Gemini VIII crew approached and coupled their spacecraft to an Agena target in Earth orbit.",
+      "novelty": "Separately launched vehicles could form a single mechanical assembly in flight.",
+      "sources": [
+        {
+          "title": "March 16, 1966: Gemini's First Docking of Two Spacecraft in Earth Orbit - NASA",
+          "url": "https://www.nasa.gov/image-article/march-16-1966-geminis-first-docking-of-two-spacecraft-earth-orbit/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lunar-soft-landing",
+      "name": "Controlled lunar touchdown",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1966,
+      "date_label": "1966",
+      "era": "atomic-digital",
+      "summary": "Surveyor 1 used powered descent to touch down intact on the Moon and transmit images from the surface.",
+      "novelty": "A lander could deliver working instruments to a chosen region of another world.",
+      "sources": [
+        {
+          "title": "Surveyor 1 - NASA Science",
+          "url": "https://science.nasa.gov/mission/surveyor-1/",
+          "kind": "institutional"
+        },
+        {
+          "title": "55 Years Ago: Surveyor 1 Makes A Soft Landing on the Moon - NASA",
+          "url": "https://www.nasa.gov/history/55-years-ago-surveyor-1-makes-a-soft-landing-on-the-moon/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "moon-landing",
+      "name": "Crewed Moon landing",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1969,
+      "date_label": "1969",
+      "era": "atomic-digital",
+      "summary": "Apollo 11 landed two astronauts on the Moon and returned the crew to Earth.",
+      "novelty": "People could land on another world and return.",
+      "sources": [
+        {
+          "title": "Apollo 11 Mission Overview - NASA",
+          "url": "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Former Astronaut Edwin \"Buzz\" Aldrin - NASA",
+          "url": "https://www.nasa.gov/former-astronaut-edwin-buzz-aldrin/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "space-station",
+      "name": "Crewed space station",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1971,
+      "date_label": "1971",
+      "era": "atomic-digital",
+      "summary": "The Soviet Union launched Salyut 1. A visiting crew lived and worked aboard it during the same year.",
+      "novelty": "An orbital workspace could remain aloft between visits by separate transport craft.",
+      "sources": [
+        {
+          "title": "50 Years Ago: Launch of Salyut, the World’s First Space Station - NASA",
+          "url": "https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "satellite-navigation",
+      "name": "Global Positioning System",
+      "domain": "mobility-aerospace",
+      "subdomain": "navigation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1978,
+      "date_label": "1978",
+      "era": "atomic-digital",
+      "summary": "Launch of the first experimental Global Positioning System satellite began orbital tests of a network of precision radio clocks.",
+      "novelty": "A receiver could infer its location from the arrival times of synchronized satellite signals.",
+      "sources": [
+        {
+          "title": "GPS.gov · History of the GPS system",
+          "url": "https://archive.gps.gov/news/2009/COPUOS/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "space-shuttle",
+      "name": "Reusable crewed orbiter",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1981,
+      "date_label": "1981",
+      "era": "atomic-digital",
+      "summary": "Columbia reached orbit on mission STS-1 and returned to a runway. The same orbiter flew again later in the year.",
+      "novelty": "A winged spacecraft could return crews and payloads for another mission with the same vehicle.",
+      "sources": [
+        {
+          "title": "STS-1 - NASA",
+          "url": "https://www.nasa.gov/mission/sts-1/",
+          "kind": "institutional"
+        },
+        {
+          "title": "The Space Shuttle - NASA",
+          "url": "https://www.nasa.gov/reference/the-space-shuttle/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "orbital-repair",
+      "name": "Orbital telescope repair",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1993,
+      "date_label": "1993",
+      "era": "contemporary",
+      "summary": "A shuttle crew installed corrective optics and replacement hardware on the Hubble Space Telescope.",
+      "novelty": "An observatory could regain its intended performance without returning to Earth.",
+      "sources": [
+        {
+          "title": "NASA · Hubble Space Telescope servicing missions",
+          "url": "https://science.nasa.gov/wp-content/uploads/2023/04/hst-servicing-missions-fact-sheet.pdf#page=2",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mars-rover",
+      "name": "Mobile exploration of Mars",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1997,
+      "date_label": "1997",
+      "era": "contemporary",
+      "summary": "Sojourner rolled off the Mars Pathfinder lander and inspected nearby rocks.",
+      "novelty": "Earth-based teams could send instruments to several sites after a single landing.",
+      "sources": [
+        {
+          "title": "JPL Robotics: Mars Pathfinder Rover: Sojourner (1996)",
+          "url": "https://www-robotics.jpl.nasa.gov/what-we-do/flight-projects/pathfinder/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Mars Pathfinder - NASA Science",
+          "url": "https://science.nasa.gov/mission/mars-pathfinder/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ion-propulsion",
+      "name": "Primary ion propulsion in deep space",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1998,
+      "date_label": "1998",
+      "era": "contemporary",
+      "summary": "Deep Space 1 launched with an ion engine as its main propulsion system beyond Earth orbit.",
+      "novelty": "Long periods of low thrust could change an interplanetary trajectory with little propellant.",
+      "sources": [
+        {
+          "title": "Deep Space 1 - NASA Science",
+          "url": "https://science.nasa.gov/mission/deep-space-1/",
+          "kind": "institutional"
+        },
+        {
+          "title": "What is Electric propulsion?",
+          "url": "https://www.esa.int/ga/articles/what-is-electric-propulsion",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "autonomous-road-trial",
+      "name": "Driverless desert navigation",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2005,
+      "date_label": "2005",
+      "era": "contemporary",
+      "summary": "Stanford’s Stanley finished the Grand Challenge desert course without a driver.",
+      "novelty": "A vehicle could sense rough terrain and select a path at driving speed without a remote pilot.",
+      "sources": [
+        {
+          "title": "Grand Challenge | DARPA",
+          "url": "https://www.darpa.mil/about/innovation-timeline/grand-challenge",
+          "kind": "institutional"
+        },
+        {
+          "title": "Stanley: The robot that won the DARPA Grand Challenge",
+          "url": "https://robots.stanford.edu/papers/thrun.stanley05.pdf#page=4",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "electric-vehicle",
+      "name": "Mass-produced lithium-ion electric car",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2010,
+      "date_label": "2010",
+      "era": "contemporary",
+      "summary": "Nissan launched the Leaf, a battery-electric car with a lithium-ion pack and a permanent-magnet traction motor.",
+      "novelty": "A series-production passenger car could recharge from the grid and cover everyday trips entirely on stored electricity.",
+      "sources": [
+        {
+          "title": "Nissan · Lithium-ion batteries for electric vehicles",
+          "url": "https://www.nissan-global.com/EN/INNOVATION/TECHNOLOGY/ARCHIVE/LI_ION_EV/",
+          "kind": "primary"
+        },
+        {
+          "title": "Nissan · Rare earth elements in traction motors",
+          "url": "https://www.nissan-global.com/EN/SUSTAINABILITY/ENVIRONMENT/GREENPROGRAM/DEPENDENCY/RESOURCES/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "composite-airliner",
+      "name": "Carbon composite airliner",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2011,
+      "date_label": "2011",
+      "era": "contemporary",
+      "summary": "The Boeing 787 entered service with carbon fibre composites in its wings and fuselage.",
+      "novelty": "A large passenger aircraft could carry primary flight loads through lightweight laminated structures.",
+      "sources": [
+        {
+          "title": "Toray's History | History | About Us | TORAY",
+          "url": "https://www.toray.com/aboutus/history/his_1990_01.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "orbital-fluid-transfer",
+      "name": "Robotic fluid transfer in orbit",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2013,
+      "date_label": "2013",
+      "era": "contemporary",
+      "summary": "A robot on the International Space Station transferred fluid through satellite servicing hardware in a test.",
+      "novelty": "A remote operator could connect a fluid line to hardware designed for ground servicing.",
+      "sources": [
+        {
+          "title": "NASA'S Refueling Demonstration Proves Viability Of Satellite-Servicing Technologies - NASA",
+          "url": "https://www.nasa.gov/news-release/nasas-refueling-demonstration-proves-viability-of-satellite-servicing-technologies/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "reusable-rocket",
+      "name": "Recoverable orbital launch booster",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2015,
+      "date_label": "2015",
+      "era": "contemporary",
+      "summary": "A Falcon 9 first stage returned to an upright landing after launching satellites toward orbit.",
+      "novelty": "A booster could come back intact under engine power for inspection and reuse.",
+      "sources": [
+        {
+          "title": "APOD: 2015 December 28 - Falcon 9 First Stage Landing - NASA Science",
+          "url": "https://science.nasa.gov/image-article/apod-2015-december-28-falcon-9-first-stage-landing/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mars-oxygen",
+      "name": "Oxygen extraction on Mars",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2021,
+      "date_label": "2021",
+      "era": "contemporary",
+      "summary": "An experiment aboard the Perseverance rover made oxygen from carbon dioxide in the Martian atmosphere.",
+      "novelty": "A landed vehicle could make an expendable supply from local gas.",
+      "sources": [
+        {
+          "title": "NASA's Perseverance Mars Rover Extracts First Oxygen From Red Planet | NASA Jet Propulsion Laboratory (JPL)",
+          "url": "https://www.jpl.nasa.gov/news/nasas-perseverance-mars-rover-extracts-first-oxygen-from-red-planet/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "autonomous-ship-trial",
+      "name": "Autonomous coastal ship trial",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2022,
+      "date_label": "2022",
+      "era": "contemporary",
+      "summary": "A Japanese consortium tested an automated container ship between Tokyo Bay and Ise Bay with shoreside support.",
+      "novelty": "One control system could coordinate route planning, collision avoidance and port manoeuvres.",
+      "sources": [
+        {
+          "title": "NYK Group Companies Participate in Trial to Simulate the Actual Operation of Fully Autonomous Ship | NYK Line",
+          "url": "https://www.nyk.com/english/news/2022/20220303_02.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "orbital-product-return",
+      "name": "Return of products made in orbit",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2024,
+      "date_label": "2024",
+      "era": "contemporary",
+      "summary": "Varda’s uncrewed W-1 capsule returned to Earth after growing pharmaceutical crystals in orbit.",
+      "novelty": "A manufacturer could retrieve a processed batch without scheduling a crewed return flight.",
+      "sources": [
+        {
+          "title": "W-1 • Varda Space Industries",
+          "url": "https://www.varda.com/mission/w-1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "fully-reusable-heavy-launch",
+      "name": "Fully reusable heavy launch",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2029,
+      "year_range": [
+        2027,
+        2036
+      ],
+      "date_label": "c. 2029 (2027–2036)",
+      "era": "near-frontier",
+      "summary": "A two-stage launcher would deliver a heavy payload to orbit and fly both stages again within a week.",
+      "novelty": "A launch campaign could reuse the upper stage as well as the booster on a short turnaround.",
+      "bottlenecks": [
+        "Heat shield durability through repeated entries",
+        "Inspection and turnaround of both stages",
+        "Launch range availability"
+      ],
+      "targets": [
+        "Deliver ≥ 50 metric tonnes of payload to low Earth orbit",
+        "Re-fly both of the same stages to launch another orbital payload ≤ 7 days after the original liftoff"
+      ],
+      "sources": [
+        {
+          "title": "Federal Aviation Administration · Starship and Super Heavy at Kennedy Space Center",
+          "url": "https://www.faa.gov/space/stakeholder_engagement/spacex_starship_ksc/SpaceX-39A-EIS_Brochure_Final_pages.pdf#page=5",
+          "kind": "institutional"
+        },
+        {
+          "title": "APOD: 2015 December 28 - Falcon 9 First Stage Landing - NASA Science",
+          "url": "https://science.nasa.gov/image-article/apod-2015-december-28-falcon-9-first-stage-landing/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "autonomous-cargo-shipping",
+      "name": "Uncrewed international cargo shipping",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2036,
+      "year_range": [
+        2030,
+        2055
+      ],
+      "date_label": "c. 2036 (2030–2055)",
+      "era": "near-frontier",
+      "summary": "Container vessels would operate a scheduled international service with autonomous navigation and berthing.",
+      "novelty": "A carrier could dispatch cargo between ports without assigning a shipboard watch to each crossing.",
+      "bottlenecks": [
+        "Liability across jurisdictions",
+        "Detecting small vessels in heavy weather",
+        "Recovering machinery faults at sea"
+      ],
+      "targets": [
+        "≥ 100 international port-to-port voyages by ships carrying ≥ 500 loaded containers each with 0 crew aboard",
+        "≥ 99% of voyages completed berth to berth without remote steering and 0 collisions over the full series"
+      ],
+      "sources": [
+        {
+          "title": "NYK Group Companies Participate in Trial to Simulate the Actual Operation of Fully Autonomous Ship | NYK Line",
+          "url": "https://www.nyk.com/english/news/2022/20220303_02.html",
+          "kind": "primary"
+        },
+        {
+          "title": "FAQ - Autonomous shipping",
+          "url": "https://www.imo.org/en/mediacentre/hottopics/pages/autonomous-shipping.aspx",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "orbital-propellant-depot",
+      "name": "Orbital cryogenic propellant depot",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2036,
+      "year_range": [
+        2030,
+        2055
+      ],
+      "date_label": "c. 2036 (2030–2055)",
+      "era": "near-frontier",
+      "summary": "A storage vehicle would accept cold liquid propellant in orbit and supply it to several visiting spacecraft after an extended hold.",
+      "novelty": "Launches could deliver propellant ahead of the mission that consumes it.",
+      "bottlenecks": [
+        "Heat leaks during long storage",
+        "Measuring liquid inventory in free fall",
+        "Connecting tanks across repeated dockings"
+      ],
+      "targets": [
+        "Deliver ≥ 50 metric tonnes of cryogenic propellant to ≥ 2 visiting spacecraft in low Earth orbit after ≥ 90 days of storage",
+        "Total storage loss ≤ 3% of the initial inventory during those 90 days"
+      ],
+      "sources": [
+        {
+          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies  - NASA",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/?linkId=1059079935",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA'S Refueling Demonstration Proves Viability Of Satellite-Servicing Technologies - NASA",
+          "url": "https://www.nasa.gov/news-release/nasas-refueling-demonstration-proves-viability-of-satellite-servicing-technologies/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "unrestricted-driverless-car",
+      "name": "Driverless cars across countries",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2037,
+      "year_range": [
+        2030,
+        2055
+      ],
+      "date_label": "c. 2037 (2030–2055)",
+      "era": "near-frontier",
+      "summary": "Uncrewed driving would extend across national road systems, including rural roads and difficult weather beyond mapped city districts.",
+      "novelty": "The same system could carry passengers across unfamiliar jurisdictions without a local safety driver.",
+      "bottlenecks": [
+        "Rare road layouts and extreme weather",
+        "Comparable crash reporting in different countries",
+        "Local approval for unattended operation"
+      ],
+      "targets": [
+        "≥ 100 million driverless km in ≥ 10 countries including urban, rural and motorway trips with 0 onboard drivers and 0 remote steering interventions",
+        "Injury crashes per km ≤ 20% of matched human rate across those trips, adjusted for road class, time and weather"
+      ],
+      "sources": [
+        {
+          "title": "Safety Impact",
+          "url": "https://waymo.com/safety/impact/",
+          "kind": "primary"
+        },
+        {
+          "title": "Grand Challenge | DARPA",
+          "url": "https://www.darpa.mil/about/innovation-timeline/grand-challenge",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "driverless-high-speed-rail",
+      "name": "Driverless high-speed intercity rail",
+      "domain": "mobility-aerospace",
+      "subdomain": "rail",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2037,
+      "year_range": [
+        2031,
+        2052
+      ],
+      "date_label": "c. 2037 (2031–2052)",
+      "era": "near-frontier",
+      "summary": "Scheduled passenger trains would run at high speed between cities with no driver at the controls, including terminal approaches.",
+      "novelty": "A single automatic system could handle departures, line-speed running and station stops on a long route.",
+      "bottlenecks": [
+        "Detecting obstructions over long braking distances",
+        "Fallback during signalling failures",
+        "Approval for unattended departures"
+      ],
+      "targets": [
+        "≥ 1,000 scheduled passenger trips on a route ≥ 250 km long with peak speed ≥ 250 km/h and 0 onboard drivers",
+        "≥ 99.9% of those trips completed without remote driving"
+      ],
+      "sources": [
+        {
+          "title": "JR East · Driverless operation on the Joetsu Shinkansen",
+          "url": "https://www.jreast.co.jp/press/2026/20261208_ho01.pdf#page=4",
+          "kind": "primary"
+        },
+        {
+          "title": "About the Shinkansen | Central Japan Railway Company",
+          "url": "https://global.jr-central.co.jp/en/company/about_shinkansen/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "electric-cargo-tug",
+      "name": "Reusable electric lunar cargo tug",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2040,
+      "year_range": [
+        2032,
+        2065
+      ],
+      "date_label": "c. 2040 (2032–2065)",
+      "era": "near-frontier",
+      "summary": "A solar-electric vehicle would make repeated freight trips between Earth and lunar orbit, exchanging cargo at each end.",
+      "novelty": "Slow cargo could travel independently of a crew vehicle’s faster transfer schedule.",
+      "bottlenecks": [
+        "Thruster lifetime under sustained load",
+        "Radiation damage to large solar arrays",
+        "Autonomous cargo handoff"
+      ],
+      "targets": [
+        "Deliver ≥ 10 metric tonnes of freight per trip from low Earth orbit to lunar orbit on ≥ 3 round trips by the same tug within 5 years"
+      ],
+      "sources": [
+        {
+          "title": "What is Electric propulsion?",
+          "url": "https://www.esa.int/ga/articles/what-is-electric-propulsion",
+          "kind": "institutional"
+        },
+        {
+          "title": "Deep Space 1 - NASA Science",
+          "url": "https://science.nasa.gov/mission/deep-space-1/",
+          "kind": "institutional"
+        },
+        {
+          "title": "March 16, 1966: Gemini's First Docking of Two Spacecraft in Earth Orbit - NASA",
+          "url": "https://www.nasa.gov/image-article/march-16-1966-geminis-first-docking-of-two-spacecraft-earth-orbit/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "permanent-lunar-base",
+      "name": "Continuously occupied lunar base",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2042,
+      "year_range": [
+        2034,
+        2070
+      ],
+      "date_label": "c. 2042 (2034–2070)",
+      "era": "near-frontier",
+      "summary": "A surface outpost would support successive resident crews through an entire year on the Moon.",
+      "novelty": "Equipment could stay in continuous use through seasons and crew rotations.",
+      "bottlenecks": [
+        "Power during long periods of darkness",
+        "Radiation protection and dust exclusion",
+        "Resupply through missed launch windows"
+      ],
+      "targets": [
+        "≥ 4 people present on the lunar surface at the same base continuously for ≥ 365 days"
+      ],
+      "sources": [
+        {
+          "title": "Moon Base - NASA",
+          "url": "https://www.nasa.gov/reference/moonbase-about/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Moon Base Phases - NASA",
+          "url": "https://www.nasa.gov/moonbase-phases/",
+          "kind": "institutional"
+        },
+        {
+          "title": "50 Years Ago: Launch of Salyut, the World’s First Space Station - NASA",
+          "url": "https://www.nasa.gov/missions/station/50-years-ago-launch-of-salyut-the-worlds-first-space-station/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lunar-oxygen-production",
+      "name": "Lunar propellant oxygen production",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2044,
+      "year_range": [
+        2034,
+        2072
+      ],
+      "date_label": "c. 2044 (2034–2072)",
+      "era": "near-frontier",
+      "summary": "A lunar plant would extract oxygen from local soil and supply liquid oxidizer to visiting spacecraft.",
+      "novelty": "A lander could replenish a major fraction of its propellant mass at the destination.",
+      "bottlenecks": [
+        "Abrasive dust in excavation equipment",
+        "Power supply through darkness",
+        "Liquefaction and storage losses"
+      ],
+      "targets": [
+        "≥ 10 metric tonnes of liquid oxygen made from lunar soil on the Moon in 12 months at ≥ 99.5% purity",
+        "Transfer ≥ 1 metric tonne of that oxygen into a flight vehicle on the lunar surface"
+      ],
+      "sources": [
+        {
+          "title": "NASA Kennedy Breathes Life into Moon Soil Testing - NASA",
+          "url": "https://www.nasa.gov/centers-and-facilities/kennedy/nasa-kennedy-breathes-life-into-moon-soil-testing/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies  - NASA",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/?linkId=1059079935",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "crewed-mars-landing",
+      "name": "Crewed Mars landing and return",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 3,
+      "year": 2049,
+      "year_range": [
+        2037,
+        2090
+      ],
+      "date_label": "c. 2049 (2037–2090)",
+      "era": "near-frontier",
+      "summary": "A crew would land on Mars, live on the surface and travel safely back to Earth.",
+      "novelty": "Explorers could work directly at several sites and adjust a field campaign as observations arrive.",
+      "bottlenecks": [
+        "Landing crew-scale payloads in a thin atmosphere",
+        "Radiation exposure during transit",
+        "Proving the return vehicle before departure"
+      ],
+      "targets": [
+        "≥ 2 people return safely to Earth after each spending ≥ 30 days on the Martian surface during the same mission"
+      ],
+      "sources": [
+        {
+          "title": "NASA · Human Mars architecture study",
+          "url": "https://ntrs.nasa.gov/citations/20220002632",
+          "kind": "paper"
+        },
+        {
+          "title": "Humans to Mars - NASA",
+          "url": "https://www.nasa.gov/humans-in-space/humans-to-mars/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA's Perseverance Mars Rover Extracts First Oxygen From Red Planet | NASA Jet Propulsion Laboratory (JPL)",
+          "url": "https://www.jpl.nasa.gov/news/nasas-perseverance-mars-rover-extracts-first-oxygen-from-red-planet/",
+          "kind": "institutional"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "ground-edge-axe",
+      "to": "dugout-boat",
+      "type": "enables",
+      "note": "A sharpened stone axe could fell a trunk and remove wood from the hull interior.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-flaking",
+      "to": "dugout-boat",
+      "type": "enables",
+      "note": "Flakes could trim the rim and smooth cuts left by heavier tools.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "timber-joints",
+      "to": "wheel",
+      "type": "enables",
+      "note": "Fitted joints held the axle in place beneath a wagon bed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ground-edge-axe",
+      "to": "wheel",
+      "type": "enables",
+      "note": "Cutting stout sections from timber supplied blanks for solid wheels and axles.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "domestication",
+      "to": "wheel",
+      "type": "enables",
+      "note": "Trained animals could pull a loaded wagon over uneven ground.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dugout-boat",
+      "to": "sailing",
+      "type": "enables",
+      "note": "Buoyant hulls provided a platform to carry a mast and crew.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "loom",
+      "to": "sailing",
+      "type": "enables",
+      "note": "Broad woven panels catch wind and transmit its force to the rig.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "twisted-cord",
+      "to": "sailing",
+      "type": "enables",
+      "note": "Tensioned lines support the mast and let a crew change the sail angle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "domestication",
+      "to": "horse-riding",
+      "type": "enables",
+      "note": "Keeping animals under human care makes repeated training and handling possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "twisted-cord",
+      "to": "horse-riding",
+      "type": "enables",
+      "note": "Lines and halters help a rider control the animal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wheel",
+      "to": "chariot",
+      "type": "requires",
+      "note": "Wheels and axles carried the platform beneath the driver.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "horse-riding",
+      "to": "chariot",
+      "type": "enables",
+      "note": "Handling horses from the saddle could help train them to respond to reins.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "timber-joints",
+      "to": "chariot",
+      "type": "enables",
+      "note": "Fitted spokes transmit load between a wooden rim and its hub.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gunpowder",
+      "to": "gunpowder-rocket",
+      "type": "requires",
+      "note": "Combustion of the powder supplied the expanding gas that propelled the rocket.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Brief History of Rockets",
+          "url": "https://www.grc.nasa.gov/www/k-12/TRC/Rockets/history_of_rockets.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "controlled-fire",
+      "to": "hot-air-balloon",
+      "type": "requires",
+      "note": "A sustained heat source keeps air inside the envelope less dense than the surrounding air.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "loom",
+      "to": "hot-air-balloon",
+      "type": "enables",
+      "note": "Woven fabric formed a light envelope large enough to contain the heated air.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "eyed-needle",
+      "to": "hot-air-balloon",
+      "type": "enables",
+      "note": "Stitched seams joined narrow panels into a large envelope.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wheel",
+      "to": "steam-locomotive",
+      "type": "requires",
+      "note": "Guided wheels carry the engine and load along rails.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "steam-locomotive",
+      "type": "requires",
+      "note": "Trevithick adapted a high-pressure steam engine to move its own carriage.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum Group · Richard Trevithick",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37704/richard-trevithick",
+          "kind": "institutional"
+        },
+        {
+          "title": "Trevithick’s Penydarren rail journey · Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/454107-first-steam-locomotive-to-run-on-rails",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "from": "cylinder-boring",
+      "to": "steam-locomotive",
+      "type": "enables",
+      "note": "A close piston fit reduced leakage from a compact high-pressure cylinder.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "steamship",
+      "type": "requires",
+      "note": "The engine drove the paddle wheels that pushed the boat upstream.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Robert Fulton - ASME",
+          "url": "https://www.asme.org/topics-resources/content/robert-fulton",
+          "kind": "institutional"
+        },
+        {
+          "title": "The Genesis of the Steamboat - ASME",
+          "url": "https://www.asme.org/topics-resources/content/the-genesis-of-the-steamboat",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "separate-condenser",
+      "to": "steamship",
+      "type": "enables",
+      "note": "Watt’s separate condenser reduced the fuel needed for a sustained run.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sailing",
+      "to": "steamship",
+      "type": "enables",
+      "note": "Shipbuilders adapted hulls and steering gear already used for sailing vessels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pound-lock",
+      "to": "steamship",
+      "type": "enables",
+      "note": "Locks extended the routes available to paddle steamers beyond level stretches of river.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "four-stroke-engine",
+      "type": "enables",
+      "note": "Cylinders, pistons and cranks transferred readily to an engine burning fuel inside the cylinder.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cylinder-boring",
+      "to": "four-stroke-engine",
+      "type": "enables",
+      "note": "Closely fitted pistons held compression during the working cycle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-motor",
+      "to": "electric-railway",
+      "type": "requires",
+      "note": "Traction motors turn electrical power into torque at the wheels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wheel",
+      "to": "electric-railway",
+      "type": "requires",
+      "note": "Rail wheels guide the train and transmit pulling force to the track.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dynamo",
+      "to": "electric-railway",
+      "type": "enables",
+      "note": "A stationary generator could feed current to the moving locomotive.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-locomotive",
+      "to": "electric-railway",
+      "type": "enables",
+      "note": "Existing railway practice supplied coupled rolling stock and track designs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chariot",
+      "to": "safety-bicycle",
+      "type": "enables",
+      "note": "Spoked wheels keep rotating mass low, a principle later adapted to tensioned bicycle spokes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wheel",
+      "to": "safety-bicycle",
+      "type": "requires",
+      "note": "Two rolling wheels support and steer the rider.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "screw-cutting-lathe",
+      "to": "safety-bicycle",
+      "type": "enables",
+      "note": "Matched threaded fittings let builders adjust wheel bearings and secure components.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bessemer-steel",
+      "to": "safety-bicycle",
+      "type": "enables",
+      "note": "Cheap steel helped builders make slim frames and strong chains.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "four-stroke-engine",
+      "to": "automobile",
+      "type": "requires",
+      "note": "A single-cylinder four-stroke engine supplied power to the rear wheels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wheel",
+      "to": "automobile",
+      "type": "requires",
+      "note": "Road wheels support the chassis and transmit engine torque to the ground.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "petroleum",
+      "to": "automobile",
+      "type": "enables",
+      "note": "Refining supplied volatile liquid fuel that a small onboard tank could carry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-roads",
+      "to": "automobile",
+      "type": "enables",
+      "note": "Firm paved routes reduced rolling resistance and helped vehicles travel between settlements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vulcanized-rubber",
+      "to": "pneumatic-tire",
+      "type": "enables",
+      "note": "Elastic rubber kept air enclosed through repeated flexing under load.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "safety-bicycle",
+      "to": "pneumatic-tire",
+      "type": "enables",
+      "note": "Small wheels on popular chain-driven bicycles created demand for cushioning on rough roads.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "diesel-engine",
+      "type": "enables",
+      "note": "Heat-cycle analysis guided Diesel’s search for greater efficiency.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "four-stroke-engine",
+      "to": "diesel-engine",
+      "type": "derives-from",
+      "note": "The engine retains the intake, compression, power and exhaust sequence while changing ignition.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "petroleum",
+      "to": "diesel-engine",
+      "type": "enables",
+      "note": "Refineries supplied liquid fuel suitable for sustained high-load operation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "wing-testing",
+      "type": "enables",
+      "note": "Force balances convert measured loads into predictions of how a wing will behave.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "safety-bicycle",
+      "to": "wing-testing",
+      "type": "enables",
+      "note": "A cycle workshop provided light parts and the precision tools needed to construct sensitive balances.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wing-testing",
+      "to": "three-axis-glider",
+      "type": "enables",
+      "note": "Measured wing performance guided the choice of airfoil and span.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lockstitch-machine",
+      "to": "three-axis-glider",
+      "type": "enables",
+      "note": "Machine stitching joined fabric panels into a taut covering for the wings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hot-air-balloon",
+      "to": "three-axis-glider",
+      "type": "enables",
+      "note": "Experience making light fabric envelopes helped establish how to support large aerodynamic surfaces with little weight.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "four-stroke-engine",
+      "to": "powered-flight",
+      "type": "requires",
+      "note": "A lightweight piston engine drove both propellers on the Flyer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "three-axis-glider",
+      "to": "powered-flight",
+      "type": "requires",
+      "note": "The Flyer carried forward pitch, roll and yaw controls tested in gliding flight.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electrolytic-aluminum",
+      "to": "powered-flight",
+      "type": "enables",
+      "note": "An aluminium crankcase kept engine mass within the aircraft’s lift budget.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "safety-bicycle",
+      "to": "powered-flight",
+      "type": "enables",
+      "note": "Bicycle chains transferred torque from the central engine to the two propellers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gunpowder-rocket",
+      "to": "liquid-fuel-rocket",
+      "type": "derives-from",
+      "note": "The new motor retained reaction thrust while replacing the solid propellant charge.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "liquid-fuel-rocket",
+      "type": "enables",
+      "note": "Momentum conservation linked exhaust motion to thrust and vehicle acceleration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "powered-flight",
+      "to": "turbojet",
+      "type": "requires",
+      "note": "An airframe with aerodynamic controls allowed a pilot to fly under jet thrust.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-turbine",
+      "to": "turbojet",
+      "type": "enables",
+      "note": "Turbine design supplied methods for extracting shaft power from expanding gas.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "turbojet",
+      "type": "enables",
+      "note": "Engineers could balance compression work against the power available from a hot gas stream.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "turbojet",
+      "to": "jet-airliner",
+      "type": "requires",
+      "note": "The Comet used four turbojet engines for propulsion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electrolytic-aluminum",
+      "to": "jet-airliner",
+      "type": "enables",
+      "note": "Light alloy construction limited the weight of the pressurized cabin.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "jet-airliner",
+      "type": "enables",
+      "note": "Ground controllers could track fast traffic approaching airports.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steamship",
+      "to": "shipping-container",
+      "type": "enables",
+      "note": "Powered cargo ships could keep the sailing schedules needed to coordinate dockside transfers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "diesel-engine",
+      "to": "shipping-container",
+      "type": "enables",
+      "note": "Diesel tractors could haul loaded container chassis inland.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-locomotive",
+      "to": "shipping-container",
+      "type": "enables",
+      "note": "Railways provided a long-distance freight network for moving boxes between terminals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "interchangeable-parts",
+      "to": "shipping-container",
+      "type": "enables",
+      "note": "Standard attachment geometry lets a box fit multiple vehicles and lifting frames.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "liquid-fuel-rocket",
+      "to": "artificial-satellite",
+      "type": "requires",
+      "note": "Liquid-fuelled launch stages accelerated Sputnik to orbital speed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "artificial-satellite",
+      "type": "enables",
+      "note": "A small transmitter sent timed pulses that ground stations could detect.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "artificial-satellite",
+      "type": "enables",
+      "note": "Orbital calculations determined the velocity required to circle Earth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "human-spaceflight",
+      "type": "requires",
+      "note": "The crew capsule had to operate as an Earth satellite through the orbital phase.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "human-spaceflight",
+      "type": "enables",
+      "note": "Ground tracking helped crews predict where a returning capsule would descend.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-railway",
+      "to": "high-speed-rail",
+      "type": "requires",
+      "note": "Distributed electric traction accelerates the train and maintains speed on the dedicated line.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reinforced-concrete",
+      "to": "high-speed-rail",
+      "type": "enables",
+      "note": "Viaducts carry tracks across roads without level crossings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "power-transformer",
+      "to": "high-speed-rail",
+      "type": "enables",
+      "note": "Transformers reduce overhead line voltage for traction equipment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "orbital-docking",
+      "type": "requires",
+      "note": "Two vehicles must match orbits and relative velocity before contact.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "orbital-docking",
+      "type": "enables",
+      "note": "Range measurements help crews judge closing speed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "human-spaceflight",
+      "to": "orbital-docking",
+      "type": "enables",
+      "note": "Astronauts piloted the final approach and controlled the coupling.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "March 16, 1966: Gemini's First Docking of Two Spacecraft in Earth Orbit - NASA",
+          "url": "https://www.nasa.gov/image-article/march-16-1966-geminis-first-docking-of-two-spacecraft-earth-orbit/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "liquid-fuel-rocket",
+      "to": "lunar-soft-landing",
+      "type": "requires",
+      "note": "Throttleable descent engines slowed the lander where parachutes cannot work.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "lunar-soft-landing",
+      "type": "enables",
+      "note": "Altitude and velocity returns guided the final descent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "lunar-soft-landing",
+      "type": "enables",
+      "note": "Radio commands and telemetry tied the uncrewed vehicle to Earth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "human-spaceflight",
+      "to": "moon-landing",
+      "type": "requires",
+      "note": "Crew cabins had to sustain people through launch, orbital flight and reentry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "orbital-docking",
+      "to": "moon-landing",
+      "type": "requires",
+      "note": "The ascent stage rejoined the command module in lunar orbit for the return journey.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lunar-soft-landing",
+      "to": "moon-landing",
+      "type": "enables",
+      "note": "Surveyor showed how lunar soil supported a landed vehicle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "moon-landing",
+      "type": "enables",
+      "note": "Compact guidance computers helped the crew navigate and control descent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "human-spaceflight",
+      "to": "space-station",
+      "type": "requires",
+      "note": "Crews needed independent transport to orbit and back.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "orbital-docking",
+      "to": "space-station",
+      "type": "requires",
+      "note": "Visiting spacecraft had to couple to the station for crew transfer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silicon-solar-cell",
+      "to": "space-station",
+      "type": "enables",
+      "note": "Solar arrays supplied power over repeated orbits.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "satellite-navigation",
+      "type": "requires",
+      "note": "Transmitters in known orbits provide moving reference points for receivers.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "GPS.gov · History of the GPS system",
+          "url": "https://archive.gps.gov/news/2009/COPUOS/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "atomic-clock",
+      "to": "satellite-navigation",
+      "type": "requires",
+      "note": "Stable timing keeps errors in signal travel time small enough to measure distance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "general-relativity",
+      "to": "satellite-navigation",
+      "type": "enables",
+      "note": "Corrections account for satellite clocks running faster in Earth’s weaker gravity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "marine-chronometer",
+      "to": "satellite-navigation",
+      "type": "enables",
+      "note": "Navigation by time comparison established the practice of carrying a reference time across distances.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "satellite-navigation",
+      "type": "enables",
+      "note": "Broadcast time signals reach many moving receivers simultaneously.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "human-spaceflight",
+      "to": "space-shuttle",
+      "type": "requires",
+      "note": "The orbiter carried its crew through launch and reentry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "three-axis-glider",
+      "to": "space-shuttle",
+      "type": "enables",
+      "note": "Control surfaces guided the unpowered orbiter through the final approach.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "space-shuttle",
+      "type": "enables",
+      "note": "Onboard computers coordinated steering during very different phases of flight.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "space-manipulator",
+      "to": "orbital-repair",
+      "type": "requires",
+      "note": "A robotic arm captured the telescope and positioned it for access.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "orbital-repair",
+      "type": "requires",
+      "note": "The replacement optics corrected errors in the telescope’s image.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "interchangeable-parts",
+      "to": "orbital-repair",
+      "type": "enables",
+      "note": "Modules built to existing interfaces could be installed during a spacewalk.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wheel",
+      "to": "mars-rover",
+      "type": "requires",
+      "note": "Powered wheels moved the rover over uneven terrain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mobile-robot",
+      "to": "mars-rover",
+      "type": "enables",
+      "note": "Onboard obstacle detection let the rover respond between commands from Earth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silicon-solar-cell",
+      "to": "mars-rover",
+      "type": "enables",
+      "note": "Solar cells supplied electricity for the rover’s daytime operations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silicon-solar-cell",
+      "to": "ion-propulsion",
+      "type": "enables",
+      "note": "Early photovoltaic power systems established how to run spacecraft equipment from solar arrays.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "ion-propulsion",
+      "type": "enables",
+      "note": "Experience keeping spacecraft powered in vacuum helped engineers design for long burns.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automobile",
+      "to": "autonomous-road-trial",
+      "type": "requires",
+      "note": "The controller actuates a road vehicle’s steering, throttle and brakes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lidar",
+      "to": "autonomous-road-trial",
+      "type": "enables",
+      "note": "Laser ranges distinguish obstacles from traversable ground.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "satellite-navigation",
+      "to": "autonomous-road-trial",
+      "type": "enables",
+      "note": "Position fixes keep the vehicle inside the course corridor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mobile-robot",
+      "to": "autonomous-road-trial",
+      "type": "enables",
+      "note": "Local path planning translates obstacle readings into steering choices.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automobile",
+      "to": "electric-vehicle",
+      "type": "requires",
+      "note": "The chassis, steering and brakes carry over to an electric drivetrain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-motor",
+      "to": "electric-vehicle",
+      "type": "requires",
+      "note": "The traction motor converts battery power into torque.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lithium-ion-battery",
+      "to": "electric-vehicle",
+      "type": "requires",
+      "note": "Rechargeable lithium-ion cells store propulsion energy in the Leaf.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Nissan · Lithium-ion batteries for electric vehicles",
+          "url": "https://www.nissan-global.com/EN/INNOVATION/TECHNOLOGY/ARCHIVE/LI_ION_EV/",
+          "kind": "primary"
+        },
+        {
+          "title": "Nissan · Rare earth elements in traction motors",
+          "url": "https://www.nissan-global.com/EN/SUSTAINABILITY/ENVIRONMENT/GREENPROGRAM/DEPENDENCY/RESOURCES/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "rare-earth-magnet",
+      "to": "electric-vehicle",
+      "type": "enables",
+      "note": "Strong permanent magnets deliver high torque in a compact motor.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Nissan · Lithium-ion batteries for electric vehicles",
+          "url": "https://www.nissan-global.com/EN/INNOVATION/TECHNOLOGY/ARCHIVE/LI_ION_EV/",
+          "kind": "primary"
+        },
+        {
+          "title": "Nissan · Rare earth elements in traction motors",
+          "url": "https://www.nissan-global.com/EN/SUSTAINABILITY/ENVIRONMENT/GREENPROGRAM/DEPENDENCY/RESOURCES/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "pneumatic-tire",
+      "to": "electric-vehicle",
+      "type": "enables",
+      "note": "Low rolling resistance helps preserve battery range on uneven roads.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "assembly-line",
+      "to": "electric-vehicle",
+      "type": "enables",
+      "note": "A common production sequence let carmakers fit battery packs to successive vehicles.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "carbon-fiber",
+      "to": "composite-airliner",
+      "type": "requires",
+      "note": "Aligned carbon fibres carry tension in the airframe laminates.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Toray's History | History | About Us | TORAY",
+          "url": "https://www.toray.com/aboutus/history/his_1990_01.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "jet-airliner",
+      "to": "composite-airliner",
+      "type": "derives-from",
+      "note": "The design adapts a pressurized jet transport to a composite load-bearing shell.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "finite-element-method",
+      "to": "composite-airliner",
+      "type": "enables",
+      "note": "Numerical stress models help engineers orient layers around cutouts and joints.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "space-manipulator",
+      "to": "orbital-fluid-transfer",
+      "type": "requires",
+      "note": "A dexterous arm handled tools and positioned the connector.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "space-station",
+      "to": "orbital-fluid-transfer",
+      "type": "requires",
+      "note": "The station hosted the transfer equipment and provided power.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA'S Refueling Demonstration Proves Viability Of Satellite-Servicing Technologies - NASA",
+          "url": "https://www.nasa.gov/news-release/nasas-refueling-demonstration-proves-viability-of-satellite-servicing-technologies/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "orbital-repair",
+      "to": "orbital-fluid-transfer",
+      "type": "enables",
+      "note": "Experience replacing spacecraft hardware informed how to reach fittings behind protective covers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "liquid-fuel-rocket",
+      "to": "reusable-rocket",
+      "type": "requires",
+      "note": "Restartable engines arrest the returning stage’s descent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "satellite-navigation",
+      "to": "reusable-rocket",
+      "type": "enables",
+      "note": "Updated position estimates help steer the stage toward the landing site.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "space-shuttle",
+      "to": "reusable-rocket",
+      "type": "enables",
+      "note": "Repeated orbiter flights established ground operations for inspecting and reusing launch hardware.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mars-rover",
+      "to": "mars-oxygen",
+      "type": "requires",
+      "note": "The rover provided power, thermal management and communications for the experiment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "mars-oxygen",
+      "type": "enables",
+      "note": "Electrolytic gas separation provided a model for driving a chemical split with electricity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "shipping-container",
+      "to": "autonomous-ship-trial",
+      "type": "enables",
+      "note": "A scheduled container route gave engineers repeatable port approaches for testing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "autonomous-ship-trial",
+      "type": "enables",
+      "note": "Marine radar tracks traffic when visibility is poor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "satellite-navigation",
+      "to": "autonomous-ship-trial",
+      "type": "enables",
+      "note": "Repeated position fixes constrain the vessel to its planned channel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "orbital-product-return",
+      "type": "requires",
+      "note": "An orbiting platform gave the process an extended period of free fall.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "human-spaceflight",
+      "to": "orbital-product-return",
+      "type": "enables",
+      "note": "Capsule recovery methods developed for returning crews also protect fragile cargo.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reusable-rocket",
+      "to": "fully-reusable-heavy-launch",
+      "type": "requires",
+      "note": "The first stage must survive recovery and return to flight.",
+      "confidence": "projected"
+    },
+    {
+      "from": "space-shuttle",
+      "to": "fully-reusable-heavy-launch",
+      "type": "enables",
+      "note": "Orbiter refurbishment records show which thermal protection systems demand inspection.",
+      "confidence": "projected"
+    },
+    {
+      "from": "printed-engine-parts",
+      "to": "fully-reusable-heavy-launch",
+      "type": "enables",
+      "note": "Consolidating hot-section components can reduce joints subject to repeated thermal cycling.",
+      "confidence": "projected"
+    },
+    {
+      "from": "shipping-container",
+      "to": "autonomous-cargo-shipping",
+      "type": "requires",
+      "note": "Scheduled interchange depends on boxes that terminal equipment can handle without a shipboard cargo team.",
+      "confidence": "projected"
+    },
+    {
+      "from": "autonomous-ship-trial",
+      "to": "autonomous-cargo-shipping",
+      "type": "derives-from",
+      "note": "The navigation system extends coastal route trials to repeated international passages.",
+      "confidence": "projected"
+    },
+    {
+      "from": "satellite-navigation",
+      "to": "autonomous-cargo-shipping",
+      "type": "enables",
+      "note": "Independent position fixes help the vessel check its approach to a berth.",
+      "confidence": "projected"
+    },
+    {
+      "from": "radar",
+      "to": "autonomous-cargo-shipping",
+      "type": "enables",
+      "note": "Radar tracks moving targets outside the range of cameras.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orbital-fluid-transfer",
+      "to": "orbital-propellant-depot",
+      "type": "requires",
+      "note": "The depot needs a controlled fluid connection that works in free fall.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fully-reusable-heavy-launch",
+      "to": "orbital-propellant-depot",
+      "type": "requires",
+      "note": "The tanker plan reuses both stages weekly to fill the depot before early loads lose too much propellant to boil-off.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "NASA · Refueling analysis for Mars missions and Human Landing System",
+          "url": "https://www.nasa.gov/general/refueling-analysis-for-mars-missions-and-human-landing-system-featuring-dan-tiffin/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "refrigeration",
+      "to": "orbital-propellant-depot",
+      "type": "enables",
+      "note": "Active cooling offsets heat entering the tanks.",
+      "confidence": "projected"
+    },
+    {
+      "from": "automobile",
+      "to": "unrestricted-driverless-car",
+      "type": "requires",
+      "note": "A roadworthy passenger car supplies the steering, braking and crash protection systems.",
+      "confidence": "projected"
+    },
+    {
+      "from": "deep-learning",
+      "to": "unrestricted-driverless-car",
+      "type": "requires",
+      "note": "Trained perception models interpret changing road scenes in this system.",
+      "confidence": "projected"
+    },
+    {
+      "from": "lidar",
+      "to": "unrestricted-driverless-car",
+      "type": "enables",
+      "note": "Direct range readings help check the distance to obstacles.",
+      "confidence": "projected"
+    },
+    {
+      "from": "autonomous-road-trial",
+      "to": "unrestricted-driverless-car",
+      "type": "derives-from",
+      "note": "Road vehicles extend closed-course sensing and path planning to public traffic.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electric-vehicle",
+      "to": "unrestricted-driverless-car",
+      "type": "enables",
+      "note": "Electric drivetrains provide precise torque control at low speeds.",
+      "confidence": "projected"
+    },
+    {
+      "from": "high-speed-rail",
+      "to": "driverless-high-speed-rail",
+      "type": "requires",
+      "note": "The automatic controller operates trains on a dedicated high-speed corridor.",
+      "confidence": "projected"
+    },
+    {
+      "from": "radar",
+      "to": "driverless-high-speed-rail",
+      "type": "enables",
+      "note": "Long-range detection helps confirm that track ahead is clear.",
+      "confidence": "projected"
+    },
+    {
+      "from": "verified-kernel",
+      "to": "driverless-high-speed-rail",
+      "type": "enables",
+      "note": "A small verified control core can isolate braking logic from less critical software.",
+      "confidence": "projected"
+    },
+    {
+      "from": "ion-propulsion",
+      "to": "electric-cargo-tug",
+      "type": "requires",
+      "note": "Electric thrusters provide the long-duration acceleration for each transfer.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orbital-docking",
+      "to": "electric-cargo-tug",
+      "type": "requires",
+      "note": "A mechanical interface couples each new freight module to the tug.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orbital-assembly",
+      "to": "electric-cargo-tug",
+      "type": "enables",
+      "note": "In-space construction would allow solar arrays larger than the launch envelope.",
+      "confidence": "projected"
+    },
+    {
+      "from": "moon-landing",
+      "to": "permanent-lunar-base",
+      "type": "requires",
+      "note": "The base needs repeated safe delivery of people to the lunar surface.",
+      "confidence": "projected"
+    },
+    {
+      "from": "space-station",
+      "to": "permanent-lunar-base",
+      "type": "enables",
+      "note": "Long-duration orbital habitation informs air recycling and crew handovers.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orbital-propellant-depot",
+      "to": "permanent-lunar-base",
+      "type": "bottlenecks",
+      "note": "The resupply plan draws on stored cryogens in Earth orbit to dispatch successive cargo landers even when tanker launches slip.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "NASA · Refueling analysis for Mars missions and Human Landing System",
+          "url": "https://www.nasa.gov/general/refueling-analysis-for-mars-missions-and-human-landing-system-featuring-dan-tiffin/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "lunar-relay-network",
+      "to": "permanent-lunar-base",
+      "type": "requires",
+      "note": "The assumed polar site loses sight of Earth, so crews depend on independent relay operators to keep a communications path open during outages.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "NASA · Moon base systems",
+          "url": "https://www.nasa.gov/moonbase-systems/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "electric-cargo-tug",
+      "to": "permanent-lunar-base",
+      "type": "requires",
+      "note": "In the split cargo plan, a reusable electric tug prepositions heavy spares and stores in lunar orbit that the faster crew flights cannot carry.",
+      "confidence": "projected"
+    },
+    {
+      "from": "lunar-soft-landing",
+      "to": "lunar-oxygen-production",
+      "type": "requires",
+      "note": "Heavy processing equipment must reach the surface intact.",
+      "confidence": "projected"
+    },
+    {
+      "from": "refrigeration",
+      "to": "lunar-oxygen-production",
+      "type": "requires",
+      "note": "Product gas must be cooled and kept liquid until handoff.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mars-oxygen",
+      "to": "lunar-oxygen-production",
+      "type": "enables",
+      "note": "An off-world gas plant provides operating experience with remote start-up and monitoring.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electric-cargo-tug",
+      "to": "lunar-oxygen-production",
+      "type": "enables",
+      "note": "Regular deliveries could carry replacement machinery to lunar orbit.",
+      "confidence": "projected"
+    },
+    {
+      "from": "permanent-lunar-base",
+      "to": "lunar-oxygen-production",
+      "type": "requires",
+      "note": "The plant shares the outpost’s power and landing facilities and relies on resident crews to replace dust-worn seals throughout the production year.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "Matthews et al. · Lunar landing and launch facility",
+          "url": "https://ntrs.nasa.gov/citations/19930008240",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "mars-rover",
+      "to": "crewed-mars-landing",
+      "type": "enables",
+      "note": "Surface surveys help select traversable landing and exploration sites.",
+      "confidence": "projected"
+    },
+    {
+      "from": "mars-oxygen",
+      "to": "crewed-mars-landing",
+      "type": "enables",
+      "note": "Local oxygen production could reduce the mass of return supplies.",
+      "confidence": "projected"
+    },
+    {
+      "from": "permanent-lunar-base",
+      "to": "crewed-mars-landing",
+      "type": "enables",
+      "note": "A sustained lunar outpost could test maintenance procedures before a longer expedition.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orbital-propellant-depot",
+      "to": "crewed-mars-landing",
+      "type": "requires",
+      "note": "The expedition stocks a depot before the Mars departure window so it can fuel both the crew transport and the cargo stage in Earth orbit.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "NASA · Refueling analysis for Mars missions and Human Landing System",
+          "url": "https://www.nasa.gov/general/refueling-analysis-for-mars-missions-and-human-landing-system-featuring-dan-tiffin/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "orbital-assembly",
+      "to": "crewed-mars-landing",
+      "type": "requires",
+      "note": "The transfer vehicle in this design is too long to launch intact, so robots join its propulsion and habitat sections on a load-bearing truss before crew arrival.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "NASA · In-space servicing, assembly and manufacturing",
+          "url": "https://www.nasa.gov/isam/",
+          "kind": "institutional"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2545 @@
+{
+  "$schema": "../../schema/tree.schema.json",
+  "format": "treeof/domain@2",
+  "as_of": "2026-12-22",
+  "domain": {
+    "id": "materials-chemistry",
+    "label": "Materials & Chemistry",
+    "description": "Making and transforming matter."
+  },
+  "roots": [],
+  "nodes": [
+    {
+      "id": "birch-tar-adhesive",
+      "name": "Birch tar adhesive",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -200000,
+      "year_range": [
+        -300000,
+        -190000
+      ],
+      "date_label": "c. 200,000 years ago",
+      "era": "paleolithic",
+      "summary": "Stone flakes still coated in birch tar were found with elephant bones at Campitello Quarry, Italy. The date marks these tar-hafted tools.",
+      "novelty": "Heating bark with little air made a new substance: a waterproof glue that did not occur ready to use.",
+      "sources": [
+        {
+          "title": "Mazza et al. · Tar-hafted stone tools in a Mid-Pleistocene bed",
+          "url": "https://doi.org/10.1016/j.jas.2006.01.006",
+          "kind": "paper"
+        },
+        {
+          "title": "Kozowyk et al. · Palaeolithic dry distillation of birch bark",
+          "url": "https://doi.org/10.1038/s41598-017-08106-7",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "pottery",
+      "name": "Fired pottery",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": -18000,
+      "year_range": [
+        -18500,
+        -17000
+      ],
+      "date_label": "c. 20,000 years ago",
+      "era": "paleolithic",
+      "summary": "Early pottery fragments survive at Xianrendong Cave in Jiangxi, China. The date marks the oldest layers holding these sherds.",
+      "novelty": "Heating shaped clay produced a durable vessel that could hold liquids and withstand cooking heat.",
+      "sources": [
+        {
+          "title": "Wu et al. · Early pottery at 20,000 years ago in Xianrendong Cave",
+          "url": "https://doi.org/10.1126/science.1218643",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "lime-plaster",
+      "name": "Lime plaster",
+      "domain": "materials-chemistry",
+      "subdomain": "cement",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -10000,
+      "year_range": [
+        -10500,
+        -9750
+      ],
+      "date_label": "c. 12,000 years ago",
+      "era": "paleolithic",
+      "summary": "Natufian people at Nahal Ein Gev II, near the Sea of Galilee, covered burials with plaster made from burnt lime.",
+      "novelty": "Limestone could be burned, slaked and shaped, then left to harden back into stone.",
+      "sources": [
+        {
+          "title": "Friesem et al. · Lime plaster cover of the dead 12,000 years ago",
+          "url": "https://doi.org/10.1017/ehs.2019.9",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "copper-smelting",
+      "name": "Copper smelting",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": -5000,
+      "year_range": [
+        -5400,
+        -4600
+      ],
+      "date_label": "c. 5000 BCE",
+      "era": "neolithic",
+      "summary": "Slag at Belovode, Serbia documents early extraction of copper from ore. Smelting also arose in other regions, on dates still debated.",
+      "novelty": "Ore became a source of metal alongside naturally occurring pieces of copper.",
+      "sources": [
+        {
+          "title": "Radivojević et al. · On the origins of extractive metallurgy",
+          "url": "https://doi.org/10.1016/j.jas.2010.06.012",
+          "kind": "paper"
+        },
+        {
+          "title": "UCL · The rise of metallurgy in Eurasia",
+          "url": "https://www.ucl.ac.uk/social-historical-sciences/archaeology/research/research-directory/material-worlds/rise-metallurgy-eurasia",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lost-wax-casting",
+      "name": "Lost-wax casting",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -4000,
+      "year_range": [
+        -4500,
+        -3600
+      ],
+      "date_label": "c. 4000 BCE",
+      "era": "neolithic",
+      "summary": "A wheel-shaped copper amulet from Mehrgarh, in present-day Pakistan, is the earliest known object cast from a melted-out wax model.",
+      "novelty": "A shape modelled in soft wax could be reproduced in metal, including forms no reusable mould would release.",
+      "sources": [
+        {
+          "title": "Thoury et al. · The metallurgy of the earliest lost-wax cast object",
+          "url": "https://doi.org/10.1038/ncomms13356",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "tin-bronze",
+      "name": "Tin bronze alloying",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -3000,
+      "year_range": [
+        -4650,
+        -2500
+      ],
+      "date_label": "c. 3000 BCE",
+      "era": "bronze-iron",
+      "summary": "Metalworkers added tin to copper. Tin bronzes were common in southwest Asia by the third millennium BCE. Rarer Balkan examples are over a thousand years older.",
+      "novelty": "Mixing two soft metals gave one that was harder, melted at a lower temperature and cast more cleanly.",
+      "sources": [
+        {
+          "title": "Radivojević et al. · Tainted ores and the rise of tin bronzes",
+          "url": "https://doi.org/10.1017/s0003598x0004984x",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "bronze-casting",
+      "name": "Hollow bronze casting",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -2500,
+      "year_range": [
+        -2900,
+        -2350
+      ],
+      "date_label": "c. 2500 BCE",
+      "era": "bronze-iron",
+      "summary": "An Early Dynastic object from Mesopotamia documents hollow lost-wax casting.",
+      "novelty": "A wax model over an inner core let metalworkers cast large hollow shapes with far less metal.",
+      "sources": [
+        {
+          "title": "The Met and Iraq State Board of Antiquities · Ancient casting research",
+          "url": "https://www.metmuseum.org/zh/press-releases/iraq-collaboration-2025",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "glassmaking",
+      "name": "Glassmaking",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -2500,
+      "year_range": [
+        -2600,
+        -1500
+      ],
+      "date_label": "c. 2500 BCE",
+      "era": "bronze-iron",
+      "summary": "Glass beads, and later vessels, were made in Mesopotamia and Egypt by fusing silica with alkali. Regular production came about a thousand years later.",
+      "novelty": "Melting silica with a flux made a new material that could be coloured, cast and later made clear.",
+      "sources": [
+        {
+          "title": "Rehren & Freestone · Ancient glass: from kaleidoscope to crystal ball",
+          "url": "https://doi.org/10.1016/j.jas.2015.02.021",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "latex-rubber-processing",
+      "name": "Processed natural rubber",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1600,
+      "year_range": [
+        -1700,
+        -1500
+      ],
+      "date_label": "c. 1600 BCE",
+      "era": "bronze-iron",
+      "summary": "Mesoamerican people mixed latex with morning glory juice to make solid rubber. Rubber balls from El Manatí, Mexico, date to about 1600 BCE.",
+      "novelty": "A runny plant sap became an elastic solid whose bounce and toughness could be adjusted by the recipe.",
+      "sources": [
+        {
+          "title": "Hosler et al. · Rubber processing in ancient Mesoamerica",
+          "url": "https://doi.org/10.1126/science.284.5422.1988",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "ironworking",
+      "name": "Widespread ironworking",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1000,
+      "year_range": [
+        -1200,
+        -800
+      ],
+      "date_label": "c. 1000 BCE",
+      "era": "bronze-iron",
+      "summary": "Ironworking had become widespread across parts of the eastern Mediterranean by the early first millennium BCE. Smelting itself began earlier.",
+      "novelty": "Iron ores are far more common than copper and tin, so metal tools no longer depended on scarce ores.",
+      "sources": [
+        {
+          "title": "Erb-Satullo · Innovation and adoption of iron in the ancient Near East",
+          "url": "https://doi.org/10.1007/s10814-019-09129-6",
+          "kind": "paper"
+        },
+        {
+          "title": "The Met · Assyria to Iberia: Art and Culture in the Iron Age",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Assyria_to_Iberia_Art_and_Culture_in_the_Iron_Age.pdf",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "cast-iron",
+      "name": "Chinese cast iron",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -500,
+      "year_range": [
+        -800,
+        -400
+      ],
+      "date_label": "c. 5th century BCE",
+      "era": "classical",
+      "summary": "Founders in China melted iron and cast it into tools and vessels, more than 1,500 years before cast iron was common in Europe.",
+      "novelty": "Iron could be poured like bronze, so one mould could turn out many identical ploughshares and tools.",
+      "sources": [
+        {
+          "title": "Wagner · Iron and Steel in Ancient China: cast iron artifacts",
+          "url": "https://doi.org/10.1163/9789004484115_010",
+          "kind": "paper"
+        },
+        {
+          "title": "Wikipedia · Blast furnace",
+          "url": "https://en.wikipedia.org/wiki/Blast_furnace",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "crucible-steel",
+      "name": "Crucible steel (wootz)",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -300,
+      "year_range": [
+        -600,
+        300
+      ],
+      "date_label": "c. 300 BCE",
+      "era": "classical",
+      "summary": "Smiths in southern India sealed iron and carbon-bearing matter in clay crucibles to make high-carbon steel, later traded widely as wootz.",
+      "novelty": "Steel could be made as a uniform melted ingot instead of an uneven forged bloom.",
+      "sources": [
+        {
+          "title": "Srinivasan · Wootz crucible steel production site in South India",
+          "url": "https://doi.org/10.5334/pia.60",
+          "kind": "paper"
+        },
+        {
+          "title": "Ranganathan & Srinivasan · A tale of wootz steel",
+          "url": "https://doi.org/10.1007/bf02838885",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "roman-concrete",
+      "name": "Roman concrete",
+      "domain": "materials-chemistry",
+      "subdomain": "cement",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -200,
+      "year_range": [
+        -300,
+        -100
+      ],
+      "date_label": "2nd century BCE",
+      "era": "classical",
+      "summary": "Roman builders combined lime, volcanic ash and aggregate into a durable hydraulic concrete.",
+      "novelty": "A mixture that sets even under water could form harbours, vaults and other large single structures.",
+      "sources": [
+        {
+          "title": "Seymour et al. · Hot mixing and the durability of Roman concrete",
+          "url": "https://doi.org/10.1126/sciadv.add1602",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "glassblowing",
+      "name": "Glassblowing",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -50,
+      "year_range": [
+        -70,
+        -20
+      ],
+      "date_label": "c. 50 BCE",
+      "era": "classical",
+      "summary": "Workers on the eastern Mediterranean coast began inflating molten glass on a pipe in the middle of the 1st century BCE.",
+      "novelty": "A thin, clear, closed vessel could be made in minutes, so glass became an everyday material.",
+      "sources": [
+        {
+          "title": "Wikipedia · Glassblowing",
+          "url": "https://en.wikipedia.org/wiki/Glassblowing",
+          "kind": "encyclopedia"
+        },
+        {
+          "title": "Rehren & Freestone · Ancient glass: from kaleidoscope to crystal ball",
+          "url": "https://doi.org/10.1016/j.jas.2015.02.021",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "porcelain",
+      "name": "Porcelain",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 600,
+      "year_range": [
+        550,
+        650
+      ],
+      "date_label": "late 6th century",
+      "era": "medieval",
+      "summary": "Kilns in northern China, including Xing in Hebei, fired early white porcelain in the late sixth century.",
+      "novelty": "High firing fused selected clays into a hard, white body that did not absorb water.",
+      "sources": [
+        {
+          "title": "Zong et al. · Tracing the origin of Chinese early white porcelain",
+          "url": "https://doi.org/10.1111/arcm.12840",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "distillation",
+      "name": "Alembic distillation",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 850,
+      "year_range": [
+        200,
+        950
+      ],
+      "date_label": "c. 9th century",
+      "era": "medieval",
+      "summary": "Alchemists of the Islamic world described stills for perfumes, oils and other liquids, building on Hellenistic apparatus. The date marks this wider practical use.",
+      "novelty": "Liquids could be separated by boiling point and collected in purer form.",
+      "sources": [
+        {
+          "title": "Kockmann · History of distillation",
+          "url": "https://doi.org/10.1016/B978-0-12-386547-2.00001-6",
+          "kind": "paper"
+        },
+        {
+          "title": "Wikipedia · Alembic",
+          "url": "https://en.wikipedia.org/wiki/Alembic",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "gunpowder",
+      "name": "Gunpowder",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 850,
+      "year_range": [
+        800,
+        900
+      ],
+      "date_label": "9th century",
+      "era": "medieval",
+      "summary": "Chinese alchemists described mixtures of saltpetre, sulfur and charcoal that burned violently.",
+      "novelty": "A solid mixture carried its own oxidizer, releasing gas and heat rapidly without outside air.",
+      "sources": [
+        {
+          "title": "Wang · Needham and the origin of gunpowder in the Tang dynasty",
+          "url": "https://doi.org/10.3724/shns.2024.04.005",
+          "kind": "paper"
+        },
+        {
+          "title": "Wikipedia · Gunpowder",
+          "url": "https://en.wikipedia.org/wiki/Gunpowder",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "zinc-distillation",
+      "name": "Zinc distillation",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1200,
+      "year_range": [
+        900,
+        1400
+      ],
+      "date_label": "c. 12th century",
+      "era": "medieval",
+      "summary": "Smelters at Zawar, Rajasthan, made metallic zinc on a large scale by distilling it downward from batteries of clay retorts.",
+      "novelty": "A metal that boils away in an ordinary furnace could be condensed and collected.",
+      "sources": [
+        {
+          "title": "Craddock et al. · Zinc production in medieval India",
+          "url": "https://doi.org/10.1080/00438243.1983.9979899",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "mineral-acids",
+      "name": "Strong mineral acids",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1300,
+      "year_range": [
+        1200,
+        1350
+      ],
+      "date_label": "c. 1300",
+      "era": "medieval",
+      "summary": "European texts under the name of Geber describe nitric acid and aqua regia. Some historians find earlier references in Arabic sources.",
+      "novelty": "Chemists gained liquids strong enough to dissolve most metals, and even gold, at modest heat.",
+      "sources": [
+        {
+          "title": "Wikipedia · Nitric acid",
+          "url": "https://en.wikipedia.org/wiki/Nitric_acid",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "coke-smelting",
+      "name": "Coke iron smelting",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1709,
+      "date_label": "1709",
+      "era": "early-modern",
+      "summary": "Abraham Darby smelted iron at Coalbrookdale, England, using coke made from coal instead of charcoal.",
+      "novelty": "Iron production was no longer limited by the supply of wood for charcoal.",
+      "sources": [
+        {
+          "title": "Wikipedia · Abraham Darby I",
+          "url": "https://en.wikipedia.org/wiki/Abraham_Darby_I",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "lead-chamber-process",
+      "name": "Lead-chamber sulfuric acid",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1746,
+      "date_label": "1746",
+      "era": "early-modern",
+      "summary": "John Roebuck began making sulfuric acid in lead-lined chambers in Birmingham, England.",
+      "novelty": "Large, cheap chambers replaced fragile glass jars, making sulfuric acid a bulk product.",
+      "sources": [
+        {
+          "title": "Wikipedia · Lead chamber process",
+          "url": "https://en.wikipedia.org/wiki/Lead_chamber_process",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "oxygen-chemistry",
+      "name": "Oxygen theory of chemistry",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1789,
+      "date_label": "1789",
+      "era": "industrial",
+      "summary": "Lavoisier’s Traité élémentaire de chimie explained burning as combination with oxygen, stated conservation of mass and listed simple substances.",
+      "novelty": "Reactions could be checked by weight, so chemists could predict and account for every ingredient.",
+      "sources": [
+        {
+          "title": "American Chemical Society · The Chemical Revolution of Lavoisier",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/lavoisier.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "water-electrolysis",
+      "name": "Water electrolysis",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1800,
+      "date_label": "1800",
+      "era": "industrial",
+      "summary": "William Nicholson and Anthony Carlisle used a voltaic pile to split water into hydrogen and oxygen in London.",
+      "novelty": "Electricity could drive a chemical reaction, making hydrogen from water without any fuel.",
+      "sources": [
+        {
+          "title": "Trasatti · Water electrolysis: who first?",
+          "url": "https://doi.org/10.1016/S0022-0728(99)00364-2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "portland-cement",
+      "name": "Portland cement",
+      "domain": "materials-chemistry",
+      "subdomain": "cement",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1824,
+      "date_label": "1824",
+      "era": "industrial",
+      "summary": "Joseph Aspdin patented a hydraulic cement that he named after Portland stone.",
+      "novelty": "A manufactured binder set and hardened with water, supporting cast construction at scale.",
+      "sources": [
+        {
+          "title": "American Concrete Institute · Portland cement patent",
+          "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=671",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "vulcanized-rubber",
+      "name": "Vulcanized rubber",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1844,
+      "date_label": "1844",
+      "era": "industrial",
+      "summary": "Charles Goodyear patented heating natural rubber with sulfur.",
+      "novelty": "Cross-linking kept rubber elastic in heat and cold, where raw rubber melted or cracked.",
+      "sources": [
+        {
+          "title": "Goodyear · US Patent 3,633",
+          "url": "https://patents.google.com/patent/US3633A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Wikipedia · Vulcanization",
+          "url": "https://en.wikipedia.org/wiki/Vulcanization",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "bessemer-steel",
+      "name": "Bessemer steelmaking",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1856,
+      "date_label": "1856",
+      "era": "industrial",
+      "summary": "Henry Bessemer publicly described a converter that drove air through molten iron.",
+      "novelty": "Rapid oxidation could remove excess carbon and make bulk steel cheaper to produce.",
+      "sources": [
+        {
+          "title": "Science Museum · Henry Bessemer and steel",
+          "url": "https://blog.sciencemuseum.org.uk/onward-ever-sir-henry-bessemer-frs-19-1-1813-15-3-1898/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-dye",
+      "name": "Synthetic dye (mauveine)",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1856,
+      "date_label": "1856",
+      "era": "industrial",
+      "summary": "William Henry Perkin made a purple dye by accident from coal-tar chemicals in London, then built a factory to produce it.",
+      "novelty": "A colour could be manufactured from industrial waste, founding large-scale organic synthesis.",
+      "sources": [
+        {
+          "title": "Science History Institute · William Henry Perkin",
+          "url": "https://www.sciencehistory.org/education/scientific-biographies/william-henry-perkin/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "periodic-table",
+      "name": "Periodic law of the elements",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1869,
+      "date_label": "1869",
+      "era": "industrial",
+      "summary": "Dmitri Mendeleev arranged the known elements by atomic weight and recurring properties. Others, including Lothar Meyer, found related patterns.",
+      "novelty": "Chemists could predict the properties of missing elements and choose substitutes by group.",
+      "sources": [
+        {
+          "title": "Kaji · The origin of Mendeleev’s discovery of the periodic system",
+          "url": "https://doi.org/10.1093/oso/9780190668532.003.0015",
+          "kind": "paper"
+        },
+        {
+          "title": "Science History Institute · Meyer and Mendeleev",
+          "url": "https://www.sciencehistory.org/education/scientific-biographies/julius-lothar-meyer-and-dmitri-ivanovich-mendeleev/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "electrolytic-aluminum",
+      "name": "Electrolytic aluminum",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1886,
+      "date_label": "1886",
+      "era": "industrial",
+      "summary": "Charles Martin Hall and Paul Héroult independently developed an electrolytic route to aluminum.",
+      "novelty": "Electricity made it practical to separate aluminum from its oxide at industrial scale.",
+      "sources": [
+        {
+          "title": "American Chemical Society · Hall–Héroult process",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/aluminumprocess.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "electric-arc-furnace",
+      "name": "Electric arc steel furnace",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1900,
+      "date_label": "1900",
+      "era": "industrial",
+      "summary": "Paul Héroult put an electric arc furnace to work on steel at La Praz, France.",
+      "novelty": "Steel could be melted and refined with electricity, including from scrap, without burning fuel in the furnace.",
+      "sources": [
+        {
+          "title": "Héroult · US Patent 807,026",
+          "url": "https://patents.google.com/patent/US807026A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Wikipedia · Electric arc furnace",
+          "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "contact-process",
+      "name": "Contact process",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1901,
+      "year_range": [
+        1831,
+        1901
+      ],
+      "date_label": "1901",
+      "era": "industrial",
+      "summary": "Rudolf Knietsch of BASF published a working process for making sulfuric acid over a solid catalyst. The principle had been patented in 1831.",
+      "novelty": "Continuous catalysis gave concentrated acid, and showed how to run a clean catalytic plant at scale.",
+      "sources": [
+        {
+          "title": "Knietsch · Sulfuric acid by the contact process",
+          "url": "https://doi.org/10.1002/cber.190103403133",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "bakelite",
+      "name": "Bakelite",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1907,
+      "year_range": [
+        1907,
+        1909
+      ],
+      "date_label": "1907–09",
+      "era": "industrial",
+      "summary": "Leo Baekeland developed a moldable phenolic resin that hardened irreversibly.",
+      "novelty": "A fully synthetic material could be molded into rigid, heat-resistant electrical insulators.",
+      "sources": [
+        {
+          "title": "American Chemical Society · Leo Baekeland and Bakelite",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/bakelite.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "superconductivity",
+      "name": "Superconductivity",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1911,
+      "date_label": "1911",
+      "era": "industrial",
+      "summary": "Heike Kamerlingh Onnes found in Leiden that mercury’s electrical resistance vanishes a few degrees above absolute zero.",
+      "novelty": "A material could carry current with no measurable loss, provided it was kept cold enough.",
+      "sources": [
+        {
+          "title": "Nobel Prize · Heike Kamerlingh Onnes, facts",
+          "url": "https://www.nobelprize.org/prizes/physics/1913/onnes/facts/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "stainless-steel",
+      "name": "Stainless steel",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1913,
+      "year_range": [
+        1912,
+        1913
+      ],
+      "date_label": "1913",
+      "era": "industrial",
+      "summary": "Harry Brearley produced a corrosion-resistant chromium steel in Sheffield. Related alloys appeared in Germany at about the same time.",
+      "novelty": "Chromium formed a self-healing oxide film that protected steel from rust.",
+      "sources": [
+        {
+          "title": "Brearley · US Patent 1,197,256, Cutlery",
+          "url": "https://patents.google.com/patent/US1197256A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Wikipedia · Stainless steel",
+          "url": "https://en.wikipedia.org/wiki/Stainless_steel",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-ammonia",
+      "name": "Synthetic ammonia",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1913,
+      "date_label": "1913",
+      "era": "industrial",
+      "summary": "The Haber–Bosch process reached industrial operation at Oppau, Germany, producing ammonia from atmospheric nitrogen.",
+      "novelty": "Nitrogen fertilizer could be produced independently of scarce mined deposits and other natural sources.",
+      "sources": [
+        {
+          "title": "Carl Bosch · Nobel lecture on industrial high-pressure synthesis",
+          "url": "https://www.nobelprize.org/uploads/2018/06/bosch-lecture.pdf",
+          "kind": "primary"
+        },
+        {
+          "title": "Erisman et al. · How a century of ammonia synthesis changed the world",
+          "url": "https://doi.org/10.1038/ngeo325",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "polyethylene",
+      "name": "Polyethylene",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1933,
+      "date_label": "1933",
+      "era": "industrial",
+      "summary": "Chemists at ICI in England found a waxy solid after heating ethylene at high pressure.",
+      "novelty": "A cheap, inert, flexible plastic could be made from petrochemical feedstock.",
+      "sources": [
+        {
+          "title": "Jenkins · The discovery of polythene: a case history",
+          "url": "https://doi.org/10.1111/j.1949-8594.1968.tb15326.x",
+          "kind": "paper"
+        },
+        {
+          "title": "Wikipedia · Polyethylene",
+          "url": "https://en.wikipedia.org/wiki/Polyethylene",
+          "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "catalytic-cracking",
+      "name": "Catalytic cracking",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1937,
+      "date_label": "1937",
+      "era": "industrial",
+      "summary": "The first full-scale Houdry unit began operating at Marcus Hook, Pennsylvania, turning heavy oil into gasoline over a clay-based catalyst.",
+      "novelty": "More and better gasoline came from each barrel, and refineries became chemical plants.",
+      "sources": [
+        {
+          "title": "American Chemical Society · The Houdry process",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/houdry.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "direct-reduced-iron",
+      "name": "Direct reduced iron",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1957,
+      "year_range": [
+        1957,
+        1958
+      ],
+      "date_label": "1957",
+      "era": "atomic-digital",
+      "summary": "The HyL process began commercial operation in Monterrey, Mexico, reducing solid iron ore with gas made from natural gas.",
+      "novelty": "Iron could be made without coke, a blast furnace or melting the ore.",
+      "sources": [
+        {
+          "title": "Starratt · Sponge iron by the HyL process",
+          "url": "https://doi.org/10.1007/BF03397827",
+          "kind": "paper"
+        },
+        {
+          "title": "Company Histories · Hylsamex",
+          "url": "https://www.fundinguniverse.com/company-histories/hylsamex-s-a-de-c-v-history/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "carbon-fiber",
+      "name": "High-performance carbon fiber",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1958,
+      "year_range": [
+        1958,
+        1964
+      ],
+      "date_label": "1958",
+      "era": "atomic-digital",
+      "summary": "Roger Bacon grew graphite whiskers of very high strength at Union Carbide in Ohio. Commercial high-modulus fibers followed in the 1960s.",
+      "novelty": "Carbon in thread form offered greater stiffness than steel at a fraction of the weight.",
+      "sources": [
+        {
+          "title": "American Chemical Society · High performance carbon fibers",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/carbonfibers.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Bacon · Growth, structure and properties of graphite whiskers",
+          "url": "https://doi.org/10.1063/1.1735559",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "float-glass",
+      "name": "Float glass",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1959,
+      "date_label": "1959",
+      "era": "atomic-digital",
+      "summary": "Pilkington introduced floating molten glass on a bath of molten tin.",
+      "novelty": "Flat, distortion-free sheet glass could be produced continuously without grinding and polishing.",
+      "sources": [
+        {
+          "title": "Pilkington · Review lecture: the float glass process",
+          "url": "https://doi.org/10.1098/rspa.1969.0212",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "density-functional-theory",
+      "name": "Density functional theory",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1965,
+      "year_range": [
+        1964,
+        1965
+      ],
+      "date_label": "1964–65",
+      "era": "atomic-digital",
+      "summary": "Hohenberg, Kohn and Sham showed how to compute a material’s ground state from its electron density.",
+      "novelty": "Properties of a real solid could be estimated from its atoms before anyone made it.",
+      "sources": [
+        {
+          "title": "Kohn & Sham · Self-consistent equations",
+          "url": "https://doi.org/10.1103/PhysRev.140.A1133",
+          "kind": "primary"
+        },
+        {
+          "title": "Hohenberg & Kohn · Inhomogeneous electron gas",
+          "url": "https://doi.org/10.1103/physrev.136.b864",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "rare-earth-magnet",
+      "name": "Neodymium–iron–boron magnet",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1984,
+      "year_range": [
+        1982,
+        1984
+      ],
+      "date_label": "1984",
+      "era": "atomic-digital",
+      "summary": "Sagawa and colleagues at Sumitomo Special Metals reported a sintered neodymium–iron–boron magnet. General Motors developed one in parallel.",
+      "novelty": "A small permanent magnet could replace much larger ones in motors, drives and generators.",
+      "sources": [
+        {
+          "title": "Sagawa et al. · Permanent magnets on a base of Nd and Fe",
+          "url": "https://doi.org/10.1063/1.333572",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "high-temperature-superconductor",
+      "name": "High-temperature superconductor",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1986,
+      "date_label": "1986",
+      "era": "atomic-digital",
+      "summary": "Bednorz and Müller found superconductivity near 30 K in a copper oxide. Related compounds soon worked above liquid nitrogen’s boiling point.",
+      "novelty": "Superconductors no longer had to be metals cooled with liquid helium.",
+      "sources": [
+        {
+          "title": "Bednorz & Müller · Possible high-Tc superconductivity in Ba–La–Cu–O",
+          "url": "https://doi.org/10.1007/BF01303701",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "metal-organic-framework",
+      "name": "Metal–organic framework",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1999,
+      "year_range": [
+        1989,
+        1999
+      ],
+      "date_label": "1999",
+      "era": "contemporary",
+      "summary": "Omar Yaghi’s group reported MOF-5, a stable crystal of metal nodes and organic links with very large internal pores.",
+      "novelty": "Chemists could design the size and chemistry of pores in a crystal to hold chosen gases.",
+      "sources": [
+        {
+          "title": "Li et al. · An exceptionally stable, highly porous framework",
+          "url": "https://doi.org/10.1038/46248",
+          "kind": "primary"
+        },
+        {
+          "title": "Nobel Prize in Chemistry 2025",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2025/summary/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "metamaterial",
+      "name": "Negative-index metamaterial",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2000,
+      "date_label": "2000",
+      "era": "contemporary",
+      "summary": "Smith and colleagues built an array of metal rings and wires with negative permeability and permittivity at microwave frequencies.",
+      "novelty": "A material’s response to waves could be set by its structure instead of its chemistry.",
+      "sources": [
+        {
+          "title": "Smith et al. · Composite medium with negative permeability and permittivity",
+          "url": "https://doi.org/10.1103/physrevlett.84.4184",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "vitrimer",
+      "name": "Vitrimer",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2011,
+      "date_label": "2011",
+      "era": "contemporary",
+      "summary": "Ludwik Leibler’s group in Paris reported cross-linked networks that can be reshaped when hot because their bonds exchange.",
+      "novelty": "A permanently cross-linked plastic could be repaired, welded and remoulded.",
+      "sources": [
+        {
+          "title": "Montarnal et al. · Silica-like malleable materials",
+          "url": "https://doi.org/10.1126/science.1212648",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "hydride-superconductor",
+      "name": "High-pressure hydride superconductor",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 4,
+      "year": 2015,
+      "date_label": "2015",
+      "era": "contemporary",
+      "summary": "Drozdov and colleagues saw superconductivity at 203 K in compressed hydrogen sulfide. Lanthanum hydride reached about 250 K in 2019.",
+      "novelty": "Superconductivity appeared near everyday temperatures, though only at over a million atmospheres.",
+      "sources": [
+        {
+          "title": "Drozdov et al. · Superconductivity at 203 K in sulfur hydride",
+          "url": "https://doi.org/10.1038/nature14964",
+          "kind": "primary"
+        },
+        {
+          "title": "Drozdov et al. · Superconductivity at 250 K in lanthanum hydride",
+          "url": "https://doi.org/10.1038/s41586-019-1201-8",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "autonomous-materials-lab",
+      "name": "Autonomous materials laboratory",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2031,
+      "year_range": [
+        2028,
+        2041
+      ],
+      "date_label": "c. 2031 (2028–2041)",
+      "era": "near-frontier",
+      "summary": "A laboratory that chooses, makes and tests new inorganic compounds without manual synthesis. An early system reported 41 new products in 17 days, a claim later disputed.",
+      "novelty": "Materials discovery would run continuously, with experiments chosen by the last result.",
+      "bottlenecks": [
+        "Automated X-ray analysis can misread mixtures and known phases as new compounds",
+        "Powders are hard for robots to weigh, grind and recover reliably",
+        "Failed syntheses are rarely published, so models lack negative data"
+      ],
+      "targets": [
+        "≥ 100 previously unreported compounds made within 12 months with 0 manual synthesis steps",
+        "≥ 95% of claimed compounds confirmed by an independent laboratory"
+      ],
+      "sources": [
+        {
+          "title": "Szymanski et al. · An autonomous laboratory for inorganic materials",
+          "url": "https://doi.org/10.1038/s41586-023-06734-w",
+          "kind": "primary"
+        },
+        {
+          "title": "Leeman et al. · Challenges in autonomous synthesis",
+          "url": "https://doi.org/10.1103/prxenergy.3.011002",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "hydrogen-reduced-steel",
+      "name": "Hydrogen-reduced steel at scale",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2032,
+      "year_range": [
+        2028,
+        2043
+      ],
+      "date_label": "c. 2032 (2028–2043)",
+      "era": "near-frontier",
+      "summary": "Iron ore is reduced with hydrogen made using low-carbon electricity, then melted in an electric furnace. Pilots work, and a first large plant is being built in Sweden.",
+      "novelty": "Steelmaking’s largest source of CO₂ would be replaced by water vapour.",
+      "bottlenecks": [
+        "Low-carbon hydrogen costs more than coal or natural gas in most places",
+        "Each large plant needs hundreds of megawatts of firm clean electricity",
+        "High-grade ore pellets suited to shaft furnaces are limited",
+        "New plants need billions in capital before buyers commit to a premium"
+      ],
+      "targets": [
+        "≥ 1 Mt of crude steel in 12 months from one site using ≥ 90% hydrogen reductant by energy",
+        "≤ 0.4 t CO₂ per tonne of crude steel, counting purchased electricity"
+      ],
+      "sources": [
+        {
+          "title": "Vogl et al. · Hydrogen direct reduction for fossil-free steelmaking",
+          "url": "https://doi.org/10.1016/j.jclepro.2018.08.279",
+          "kind": "paper"
+        },
+        {
+          "title": "HYBRIT development",
+          "url": "https://www.hybritdevelopment.se/en/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Stegra",
+          "url": "https://stegra.com/en",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "low-carbon-cement",
+      "name": "Low-carbon cement at scale",
+      "domain": "materials-chemistry",
+      "subdomain": "cement",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2035,
+      "year_range": [
+        2029,
+        2050
+      ],
+      "date_label": "c. 2035 (2029–2050)",
+      "era": "near-frontier",
+      "summary": "A structural cement made with a small fraction of today’s emissions, through new chemistry, electrochemical lime or captured kiln CO₂.",
+      "novelty": "Concrete could be poured in bulk without the CO₂ released from limestone.",
+      "bottlenecks": [
+        "Most emissions come from the limestone itself, not only from the fuel",
+        "Building codes and long durability tests slow the adoption of new binders",
+        "Cement is cheap and heavy, so a green premium is hard to absorb"
+      ],
+      "targets": [
+        "≥ 1 Mt produced in 12 months by one company",
+        "≤ 100 kg CO₂ per tonne of cement from cradle to gate, with 0 offsets",
+        "28-day strength ≥ 42.5 MPa in standard mortar tests"
+      ],
+      "sources": [
+        {
+          "title": "Habert et al. · Decarbonization strategies in cement and concrete",
+          "url": "https://doi.org/10.1038/s43017-020-0093-3",
+          "kind": "paper"
+        },
+        {
+          "title": "Ellis et al. · Toward electrochemical synthesis of cement",
+          "url": "https://doi.org/10.1073/pnas.1821673116",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "recyclable-thermoset",
+      "name": "Recyclable thermoset at scale",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2037,
+      "year_range": [
+        2030,
+        2056
+      ],
+      "date_label": "c. 2037 (2030–2056)",
+      "era": "near-frontier",
+      "summary": "Cross-linked plastics and composites that can be taken apart or remoulded with little loss. Laboratory versions exist, but almost all thermosets are still landfilled or burned.",
+      "novelty": "Wind blades, aircraft parts and circuit boards could return to use as feedstock.",
+      "bottlenecks": [
+        "Exchangeable bonds can make a part creep under load or heat",
+        "New resins must match the price and certification of epoxies",
+        "Collection and sorting of old composites barely exists"
+      ],
+      "targets": [
+        "≥ 100,000 t sold in 12 months across the industry",
+        "≥ 90% of original strength after ≥ 3 full recycling cycles",
+        "≥ 90% of resin mass recovered for equal-value use"
+      ],
+      "sources": [
+        {
+          "title": "Shieh et al. · Cleavable comonomers enable recyclable thermosets",
+          "url": "https://doi.org/10.1038/s41586-020-2495-2",
+          "kind": "paper"
+        },
+        {
+          "title": "Montarnal et al. · Silica-like malleable materials",
+          "url": "https://doi.org/10.1126/science.1212648",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "programmable-metamaterial",
+      "name": "Programmable metamaterial",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2041,
+      "year_range": [
+        2031,
+        2070
+      ],
+      "date_label": "c. 2041 (2031–2070)",
+      "era": "near-frontier",
+      "summary": "A structured material whose stiffness, shape or wave response can be rewritten after it is made. Prototypes store a mechanical state in each cell.",
+      "novelty": "One part could switch among several mechanical or optical roles on command.",
+      "bottlenecks": [
+        "Wiring or addressing each cell does not scale well",
+        "Repeated switching wears hinges and thin beams",
+        "Few methods make fine three-dimensional cells over large areas"
+      ],
+      "targets": [
+        "≥ 1 million individually addressable cells in one part",
+        "≥ 10× reversible change in stiffness, held with 0 power",
+        "≥ 100,000 switching cycles with ≤ 10% drift"
+      ],
+      "sources": [
+        {
+          "title": "Chen et al. · Reprogrammable mechanical metamaterial with stable memory",
+          "url": "https://doi.org/10.1038/s41586-020-03123-5",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "low-pressure-hydrogen-storage",
+      "name": "Low-pressure solid hydrogen storage",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2042,
+      "year_range": [
+        2032,
+        2075
+      ],
+      "date_label": "c. 2042 (2032–2075)",
+      "era": "near-frontier",
+      "summary": "A porous solid that stores hydrogen near room temperature at low pressure. Today’s best frameworks need cryogenic cooling or high pressure to hold useful amounts.",
+      "novelty": "Hydrogen could be carried without 700-bar tanks or liquefaction.",
+      "bottlenecks": [
+        "Most porous solids bind hydrogen too weakly near room temperature",
+        "Packing powder into a tank loses much of its laboratory capacity",
+        "Many of the best sorbents are costly or degrade in moist air"
+      ],
+      "targets": [
+        "≥ 5.5% hydrogen by mass and ≥ 40 g/L usable, for the complete storage system",
+        "Operation at ≤ 10 bar and between −40 and 60 °C",
+        "≥ 90% of capacity kept after ≥ 1,500 cycles"
+      ],
+      "sources": [
+        {
+          "title": "Allendorf et al. · Strategies for solid-state hydrogen adsorbents",
+          "url": "https://doi.org/10.1039/C8EE01085D",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "electrochemical-ammonia",
+      "name": "Electrochemical ammonia synthesis",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 3,
+      "year": 2045,
+      "year_range": [
+        2033,
+        2085
+      ],
+      "date_label": "c. 2045 (2033–2085)",
+      "era": "near-frontier",
+      "summary": "Ammonia made directly from nitrogen and water or hydrogen in an electrochemical cell at mild conditions. Laboratory cells work but at low energy efficiency.",
+      "novelty": "Fertilizer could be made in small plants near farms, running on variable electricity.",
+      "bottlenecks": [
+        "Protons tend to form hydrogen instead of reducing nitrogen",
+        "Lithium-based cells waste energy because of their high voltage",
+        "Trace ammonia contamination has produced false positives"
+      ],
+      "targets": [
+        "≥ 1 t of ammonia per day from one plant for ≥ 1,000 hours",
+        "≤ 10 MWh of electricity per tonne of ammonia",
+        "≥ 90% of current going to ammonia"
+      ],
+      "sources": [
+        {
+          "title": "Suryanto et al. · Nitrogen reduction to ammonia with a proton shuttle",
+          "url": "https://doi.org/10.1126/science.abg2371",
+          "kind": "paper"
+        },
+        {
+          "title": "Fu et al. · Continuous-flow electrosynthesis of ammonia",
+          "url": "https://doi.org/10.1126/science.adf4403",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "ambient-superconductor",
+      "name": "Ambient-condition superconductor",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 0,
+      "status": "forecast",
+      "trl": 1,
+      "year": 2110,
+      "year_range": [
+        2045,
+        2300
+      ],
+      "date_label": "c. 2110 (2045–2300)",
+      "era": "deep-frontier",
+      "summary": "A material that superconducts at room temperature and normal pressure. Hydrides come close on temperature but need extreme pressure. Several bold claims have failed replication.",
+      "novelty": "Lossless wires and strong magnets would need no cooling plant.",
+      "bottlenecks": [
+        "No accepted theory predicts high-temperature superconductors in advance",
+        "Hydrides that work near room temperature need over 1 million atmospheres",
+        "Weak or impure samples can mimic part of the effect"
+      ],
+      "targets": [
+        "Zero resistance and Meissner effect at ≥ 293 K and ≤ 1 atm",
+        "Replication by ≥ 3 independent laboratories using their own samples"
+      ],
+      "sources": [
+        {
+          "title": "Boeri et al. · The 2021 room-temperature superconductivity roadmap",
+          "url": "https://doi.org/10.1088/1361-648X/ac2864",
+          "kind": "paper"
+        },
+        {
+          "title": "Drozdov et al. · Superconductivity at 250 K in lanthanum hydride",
+          "url": "https://doi.org/10.1038/s41586-019-1201-8",
+          "kind": "primary"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "controlled-fire",
+      "to": "birch-tar-adhesive",
+      "type": "requires",
+      "note": "Bark releases tar only when heated, which takes a fire that can be kept and managed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hafted-tools",
+      "to": "birch-tar-adhesive",
+      "type": "enables",
+      "note": "Fixing stone to a handle created a use for a strong, waterproof adhesive.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "pottery",
+      "type": "requires",
+      "note": "Clay vessels become ceramic through controlled heating.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Wu et al. · Early pottery at 20,000 years ago in Xianrendong Cave",
+          "url": "https://doi.org/10.1126/science.1218643",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "hearth-cooking",
+      "to": "pottery",
+      "type": "enables",
+      "note": "Cooking gave a daily use to a container that could sit in or beside the fire.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "lime-plaster",
+      "type": "requires",
+      "note": "Limestone has to be burned at sustained high heat before it can be slaked into plaster.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "copper-smelting",
+      "type": "requires",
+      "note": "Extracting metal from ore relied on sustained high temperatures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "copper-smelting",
+      "type": "enables",
+      "note": "Firing clay had already taught ways to make heat-resistant vessels and control a kiln’s air supply.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "copper-smelting",
+      "to": "lost-wax-casting",
+      "type": "enables",
+      "note": "Smelting widened the supply of copper that could be melted and poured.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "lost-wax-casting",
+      "type": "requires",
+      "note": "The wax model is encased in clay that must be fired into a mould.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "copper-smelting",
+      "to": "tin-bronze",
+      "type": "requires",
+      "note": "Copper from smelted ore makes up most of the alloy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lost-wax-casting",
+      "to": "bronze-casting",
+      "type": "requires",
+      "note": "Hollow casting adds an inner core to the lost-wax method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tin-bronze",
+      "to": "bronze-casting",
+      "type": "enables",
+      "note": "Tin lowers copper’s melting point and helps the metal fill thin sections of a mould.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "glassmaking",
+      "type": "enables",
+      "note": "Kilns and glazes had already shown how to fuse silica with alkali.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "glassmaking",
+      "type": "requires",
+      "note": "Silica and alkali fuse into glass only at high temperature.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-tools",
+      "to": "latex-rubber-processing",
+      "type": "enables",
+      "note": "Cutting tools could slit bark to collect latex and crush vines for their juice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "copper-smelting",
+      "to": "ironworking",
+      "type": "enables",
+      "note": "Eurasian metalworkers already knew how to reduce ore and handle high-temperature furnaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "ironworking",
+      "type": "requires",
+      "note": "Reducing iron ore and forging the bloom both need intense, sustained heat.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "cast-iron",
+      "type": "derives-from",
+      "note": "Casting iron took the smelting of ore further, to a carbon-rich metal that melts fully.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "cast-iron",
+      "type": "enables",
+      "note": "China’s bronze foundries had furnaces, moulds and skills that could be turned to iron.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "cast-iron",
+      "type": "enables",
+      "note": "High-temperature kiln work supplied refractory clays and practice in reaching great heat.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "crucible-steel",
+      "type": "requires",
+      "note": "Forged iron was the charge placed in the crucible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "crucible-steel",
+      "type": "requires",
+      "note": "The process depends on a sealed clay vessel that survives the melting of steel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lime-plaster",
+      "to": "roman-concrete",
+      "type": "requires",
+      "note": "Burnt lime is the binder that reacts with volcanic ash.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "glassblowing",
+      "type": "requires",
+      "note": "Blowing exploits the way molten glass stretches evenly as it cools.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "porcelain",
+      "type": "derives-from",
+      "note": "Porcelain is a ceramic made with purer clays and hotter kilns.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "distillation",
+      "type": "enables",
+      "note": "Blown glass gave stills clear, unreactive heads and receivers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "distillation",
+      "type": "enables",
+      "note": "Glazed and unglazed ceramic vessels served as still pots.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "distillation",
+      "type": "requires",
+      "note": "Steady, adjustable heat is needed to boil off one part of a liquid before another.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "gunpowder",
+      "type": "requires",
+      "note": "Charcoal, one of its three ingredients, is made by controlled burning of wood.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "zinc-distillation",
+      "type": "requires",
+      "note": "Sealed clay retorts keep air out so that zinc vapour condenses as metal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "copper-smelting",
+      "to": "zinc-distillation",
+      "type": "enables",
+      "note": "Long experience of reducing ores with charcoal carried over to zinc.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "distillation",
+      "to": "zinc-distillation",
+      "type": "derives-from",
+      "note": "The furnace condenses a vapour in a cooler vessel, as a still does.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "distillation",
+      "to": "mineral-acids",
+      "type": "requires",
+      "note": "The acids were made by heating salts and condensing the vapour in a still.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cast-iron",
+      "to": "coke-smelting",
+      "type": "derives-from",
+      "note": "Coke replaced charcoal in the blast furnace, which already produced liquid iron for casting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coal-fuel",
+      "to": "coke-smelting",
+      "type": "requires",
+      "note": "Coke is coal that has been baked to drive off tar, gas and some sulfur.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-powered-bellows",
+      "to": "coke-smelting",
+      "type": "enables",
+      "note": "Water-driven bellows supplied the blast needed to burn coke hot enough.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mineral-acids",
+      "to": "lead-chamber-process",
+      "type": "derives-from",
+      "note": "It enlarged an existing method of burning sulfur with saltpetre in glass vessels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mineral-acids",
+      "to": "oxygen-chemistry",
+      "type": "enables",
+      "note": "Reactions between acids and metals gave chemists gases to collect and weigh.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "oxygen-chemistry",
+      "type": "enables",
+      "note": "Sealed glass vessels let experimenters weigh everything that entered or left a reaction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "water-electrolysis",
+      "type": "bottlenecks",
+      "note": "The new pile supplied the steady current needed, and the experiment followed within weeks of news of it.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Trasatti · Water electrolysis: who first?",
+          "url": "https://doi.org/10.1016/S0022-0728(99)00364-2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "oxygen-chemistry",
+      "to": "water-electrolysis",
+      "type": "enables",
+      "note": "Lavoisier’s account of water as hydrogen and oxygen made sense of the two gases.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "portland-cement",
+      "type": "requires",
+      "note": "Cement making burns limestone and clay together to form new compounds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-concrete",
+      "to": "portland-cement",
+      "type": "enables",
+      "note": "Interest in hydraulic lime and Roman methods prompted the search for new cements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "latex-rubber-processing",
+      "to": "vulcanized-rubber",
+      "type": "requires",
+      "note": "The process starts from solid rubber obtained from tree latex.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "bessemer-steel",
+      "type": "requires",
+      "note": "The converter used molten iron as its feedstock.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum · Henry Bessemer and steel",
+          "url": "https://blog.sciencemuseum.org.uk/onward-ever-sir-henry-bessemer-frs-19-1-1813-15-3-1898/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "coke-smelting",
+      "to": "bessemer-steel",
+      "type": "enables",
+      "note": "Coke furnaces supplied abundant pig iron to convert.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "bessemer-steel",
+      "type": "enables",
+      "note": "Steam-powered blowing engines forced air through the melt.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coke-smelting",
+      "to": "synthetic-dye",
+      "type": "enables",
+      "note": "Coal coking left tar, the source of the aromatic compounds Perkin used.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lead-chamber-process",
+      "to": "synthetic-dye",
+      "type": "enables",
+      "note": "Cheap sulfuric acid was needed to prepare the intermediate chemicals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "oxygen-chemistry",
+      "to": "periodic-table",
+      "type": "requires",
+      "note": "The table sorts elements that the new chemistry had defined and learned to weigh.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "periodic-table",
+      "type": "enables",
+      "note": "Electrolysis had isolated reactive elements such as sodium and potassium.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "electrolytic-aluminum",
+      "type": "derives-from",
+      "note": "The process applies electrolysis to alumina dissolved in a molten salt.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dynamo",
+      "to": "electrolytic-aluminum",
+      "type": "enables",
+      "note": "Dynamos delivered the large, cheap currents that commercial smelting needed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electrolytic-aluminum",
+      "to": "electric-arc-furnace",
+      "type": "derives-from",
+      "note": "Héroult carried carbon electrodes and high-current practice over from his aluminum work.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dynamo",
+      "to": "electric-arc-furnace",
+      "type": "requires",
+      "note": "An arc that melts steel needs thousands of amperes from a generator.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bessemer-steel",
+      "to": "electric-arc-furnace",
+      "type": "enables",
+      "note": "Bulk steelmaking created both the market and the scrap for a remelting furnace.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lead-chamber-process",
+      "to": "contact-process",
+      "type": "derives-from",
+      "note": "It makes the same acid at higher strength by replacing the chambers with a catalyst.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-dye",
+      "to": "contact-process",
+      "type": "enables",
+      "note": "Dye makers needed highly concentrated acid, especially for synthetic indigo.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-grid",
+      "to": "bakelite",
+      "type": "enables",
+      "note": "Growing electrical infrastructure created demand for heat-resistant insulating materials.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "American Chemical Society · Leo Baekeland and Bakelite",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/bakelite.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "synthetic-dye",
+      "to": "bakelite",
+      "type": "enables",
+      "note": "The coal-tar industry supplied phenol and practical organic chemistry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vulcanized-rubber",
+      "to": "bakelite",
+      "type": "enables",
+      "note": "Hard rubber had shown the value of a mouldable solid set by cross-linking.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "superconductivity",
+      "type": "requires",
+      "note": "Cooling in stages had to reach liquid helium before the effect could appear.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "superconductivity",
+      "type": "enables",
+      "note": "The theory of gases and heat guided the route to liquefying helium.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bessemer-steel",
+      "to": "stainless-steel",
+      "type": "enables",
+      "note": "Bulk steelmaking built the industry in which alloy steels were tried.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-arc-furnace",
+      "to": "stainless-steel",
+      "type": "enables",
+      "note": "Electric furnaces allowed close control of carbon in high-chromium melts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crucible-steel",
+      "to": "stainless-steel",
+      "type": "enables",
+      "note": "Melting steel in crucibles gave alloy makers small, uniform batches.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "contact-process",
+      "to": "synthetic-ammonia",
+      "type": "enables",
+      "note": "BASF already had experience with catalyst poisoning and continuous gas reactions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "synthetic-ammonia",
+      "type": "requires",
+      "note": "Equilibrium theory showed what pressure and temperature would give a useful yield.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bessemer-steel",
+      "to": "synthetic-ammonia",
+      "type": "enables",
+      "note": "High-pressure reactors relied on heavy industrial steel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agriculture",
+      "to": "synthetic-ammonia",
+      "type": "enables",
+      "note": "Demand for fertilizer gave industrial ammonia production a major use.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bakelite",
+      "to": "polyethylene",
+      "type": "enables",
+      "note": "Bakelite had shown that fully synthetic polymers could be commercial materials.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "petroleum",
+      "to": "polyethylene",
+      "type": "enables",
+      "note": "Oil and gas became the main source of ethylene as production grew.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-ammonia",
+      "to": "polyethylene",
+      "type": "enables",
+      "note": "Ammonia synthesis had established industrial high-pressure equipment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "petroleum",
+      "to": "catalytic-cracking",
+      "type": "requires",
+      "note": "The process breaks up the heavy fractions of crude oil.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "contact-process",
+      "to": "catalytic-cracking",
+      "type": "enables",
+      "note": "Earlier catalytic plants had shown how to run and regenerate solid catalysts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "distillation",
+      "to": "catalytic-cracking",
+      "type": "enables",
+      "note": "Crude oil is first separated by boiling range to give the heavy feed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "direct-reduced-iron",
+      "type": "derives-from",
+      "note": "Like the ancient bloomery, it reduces ore to iron without melting it.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-arc-furnace",
+      "to": "direct-reduced-iron",
+      "type": "enables",
+      "note": "Arc furnaces could melt the solid sponge iron into steel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "petroleum",
+      "to": "direct-reduced-iron",
+      "type": "enables",
+      "note": "Oil and gas development supplied natural gas for making the reducing gas.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-arc-furnace",
+      "to": "carbon-fiber",
+      "type": "enables",
+      "note": "Bacon’s whiskers grew in a high-pressure carbon arc, a technique related to arc furnaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electrolytic-aluminum",
+      "to": "carbon-fiber",
+      "type": "enables",
+      "note": "Large-scale smelting had built an industry that knew how to make and handle graphite electrodes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "float-glass",
+      "type": "derives-from",
+      "note": "Float glass is a new way to form flat glass from the same basic melt.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "periodic-table",
+      "to": "density-functional-theory",
+      "type": "enables",
+      "note": "Its aim was to explain from physics the element patterns chemists had catalogued.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "density-functional-theory",
+      "type": "enables",
+      "note": "Computers made the repeated numerical solution of the equations practical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "periodic-table",
+      "to": "rare-earth-magnet",
+      "type": "enables",
+      "note": "Related rare earths were tried systematically in place of scarce samarium.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "rare-earth-magnet",
+      "type": "requires",
+      "note": "Iron supplies most of the magnet’s mass and magnetization.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "superconductivity",
+      "to": "high-temperature-superconductor",
+      "type": "requires",
+      "note": "The discovery extended a known state of matter to a new class of compounds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "high-temperature-superconductor",
+      "type": "derives-from",
+      "note": "The material is a ceramic, made by mixing powders and firing them.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "catalytic-cracking",
+      "to": "metal-organic-framework",
+      "type": "enables",
+      "note": "Refining had made porous solids industrially valuable and spurred the search for new ones.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-dye",
+      "to": "metal-organic-framework",
+      "type": "enables",
+      "note": "Organic synthesis supplies the rigid linking molecules.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "metamaterial",
+      "type": "requires",
+      "note": "The rings respond to a wave because its changing magnetic field drives currents in them.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photolithography",
+      "to": "metamaterial",
+      "type": "enables",
+      "note": "Circuit-board patterning made large arrays of small, repeated metal shapes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bakelite",
+      "to": "vitrimer",
+      "type": "derives-from",
+      "note": "Vitrimers keep the cross-linked structure of a thermoset but let its bonds rearrange.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "vitrimer",
+      "type": "enables",
+      "note": "Their gradual softening was modelled on the way hot silica glass can be worked.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "superconductivity",
+      "to": "hydride-superconductor",
+      "type": "requires",
+      "note": "It uses the conventional electron-pairing mechanism found in simple metals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "density-functional-theory",
+      "to": "hydride-superconductor",
+      "type": "enables",
+      "note": "Calculations had pointed to hydrogen-rich compounds under pressure as candidates.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "industrial-robot",
+      "to": "autonomous-materials-lab",
+      "type": "requires",
+      "note": "Robots must handle, heat and transfer samples without a person.",
+      "confidence": "projected"
+    },
+    {
+      "from": "deep-learning",
+      "to": "autonomous-materials-lab",
+      "type": "requires",
+      "note": "Learned models propose recipes and interpret measurements between runs.",
+      "confidence": "projected"
+    },
+    {
+      "from": "density-functional-theory",
+      "to": "autonomous-materials-lab",
+      "type": "enables",
+      "note": "Calculated stability narrows the list of compounds worth attempting.",
+      "confidence": "projected"
+    },
+    {
+      "from": "direct-reduced-iron",
+      "to": "hydrogen-reduced-steel",
+      "type": "requires",
+      "note": "The shaft furnace that reduces solid ore with gas is run on hydrogen.",
+      "confidence": "projected"
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "hydrogen-reduced-steel",
+      "type": "requires",
+      "note": "Low-carbon hydrogen for the furnace comes from splitting water.",
+      "confidence": "projected"
+    },
+    {
+      "from": "electric-arc-furnace",
+      "to": "hydrogen-reduced-steel",
+      "type": "requires",
+      "note": "Solid reduced iron must be melted and refined without a coal-fired furnace.",
+      "confidence": "projected"
+    },
+    {
+      "from": "portland-cement",
+      "to": "low-carbon-cement",
+      "type": "requires",
+      "note": "The new cement must match the performance, standards and mixing practice set by Portland cement.",
+      "confidence": "projected"
+    },
+    {
+      "from": "carbon-capture-storage",
+      "to": "low-carbon-cement",
+      "type": "enables",
+      "note": "Capture and burial is one route for dealing with CO₂ driven from limestone.",
+      "confidence": "projected"
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "low-carbon-cement",
+      "type": "enables",
+      "note": "Electrolysers can produce the acid and base used to make lime without a hot kiln.",
+      "confidence": "projected"
+    },
+    {
+      "from": "vitrimer",
+      "to": "recyclable-thermoset",
+      "type": "requires",
+      "note": "Exchangeable or cleavable cross-links are what make a set network reprocessable.",
+      "confidence": "projected"
+    },
+    {
+      "from": "carbon-fiber",
+      "to": "recyclable-thermoset",
+      "type": "enables",
+      "note": "Costly fibres trapped in resin give recyclers a reason to recover composites.",
+      "confidence": "projected"
+    },
+    {
+      "from": "metamaterial",
+      "to": "programmable-metamaterial",
+      "type": "requires",
+      "note": "It keeps the principle that repeated structure sets the bulk response, and makes that structure switchable.",
+      "confidence": "projected"
+    },
+    {
+      "from": "microprocessor",
+      "to": "programmable-metamaterial",
+      "type": "enables",
+      "note": "Embedded control can address cells and update their states.",
+      "confidence": "projected"
+    },
+    {
+      "from": "metal-organic-framework",
+      "to": "low-pressure-hydrogen-storage",
+      "type": "requires",
+      "note": "Tunable framework pores are the sorbent on which this target is defined.",
+      "confidence": "projected"
+    },
+    {
+      "from": "density-functional-theory",
+      "to": "low-pressure-hydrogen-storage",
+      "type": "enables",
+      "note": "Calculated binding energies help choose metal sites that hold hydrogen neither too weakly nor too tightly.",
+      "confidence": "projected"
+    },
+    {
+      "from": "autonomous-materials-lab",
+      "to": "low-pressure-hydrogen-storage",
+      "type": "requires",
+      "note": "The proposed sorbent search needs robots to synthesize and test successive framework variants against both hydrogen uptake and release at low pressure.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "NIST · Autonomous synthesis of metal-organic frameworks",
+          "url": "https://www.nist.gov/programs-projects/autonomous-synthesis-metal-organic-frameworks",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "electrochemical-ammonia",
+      "type": "requires",
+      "note": "Cells, membranes and electrodes that split water provide the protons and the reactor design.",
+      "confidence": "projected"
+    },
+    {
+      "from": "synthetic-ammonia",
+      "to": "electrochemical-ammonia",
+      "type": "derives-from",
+      "note": "It targets the same molecule as Haber–Bosch without its heat and pressure.",
+      "confidence": "projected"
+    },
+    {
+      "from": "low-cost-electrolytic-hydrogen",
+      "to": "electrochemical-ammonia",
+      "type": "enables",
+      "note": "Cheap hydrogen could feed designs that oxidize hydrogen at the anode.",
+      "confidence": "projected"
+    },
+    {
+      "from": "autonomous-materials-lab",
+      "to": "electrochemical-ammonia",
+      "type": "requires",
+      "note": "The catalyst programme depends on automated synthesis and testing of mixed-metal electrodes to isolate compositions that suppress competing hydrogen evolution.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "Berkeley Lab · Autonomous experimentation for accelerated materials discovery",
+          "url": "https://ceder.berkeley.edu/research-areas/autonomous-experimentation-for-accelerated-materials-discovery/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "quantum-chemistry-simulation",
+      "to": "electrochemical-ammonia",
+      "type": "requires",
+      "note": "The modelled catalyst search uses quantum energies of competing nitrogen and hydrogen intermediates to select active sites where classical calculations disagree.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "Reiher et al. · Elucidating reaction mechanisms on quantum computers",
+          "url": "https://doi.org/10.1073/pnas.1619152114",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "high-temperature-superconductor",
+      "to": "ambient-superconductor",
+      "type": "requires",
+      "note": "Copper oxides show that superconductivity can survive far above helium temperatures at normal pressure.",
+      "confidence": "projected"
+    },
+    {
+      "from": "hydride-superconductor",
+      "to": "ambient-superconductor",
+      "type": "enables",
+      "note": "Hydrides prove that pairing can persist near room temperature.",
+      "confidence": "projected"
+    },
+    {
+      "from": "density-functional-theory",
+      "to": "ambient-superconductor",
+      "type": "enables",
+      "note": "Computed structures guide the search through candidate compounds.",
+      "confidence": "projected"
+    },
+    {
+      "from": "autonomous-materials-lab",
+      "to": "ambient-superconductor",
+      "type": "requires",
+      "note": "The search uses robotic synthesis to map narrow composition and heat-treatment windows and reproduce promising phases before sending recipes to other labs.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "Berkeley Lab · Autonomous experimentation for accelerated materials discovery",
+          "url": "https://ceder.berkeley.edu/research-areas/autonomous-experimentation-for-accelerated-materials-discovery/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "quantum-chemistry-simulation",
+      "to": "ambient-superconductor",
+      "type": "requires",
+      "note": "The correlated-materials route needs validated quantum calculations to rank competing electronic states in candidate clusters before committing to synthesis.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "Quantum gates and architecture for the quantum simulation of the Fermi-Hubbard model",
+          "url": "https://arxiv.org/abs/1606.00208",
+          "kind": "paper"
+        }
+      ]
+    }
+  ]
+}
