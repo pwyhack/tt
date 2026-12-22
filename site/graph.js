@@ -9,6 +9,16 @@ export async function loadGraph() {
   return decode(await response.json())
 }
 
+// The compact tree omits inferred factor values. Only join the same edition.
+export async function loadFactorDefaults(g) {
+  const response = await fetch('/api/v1/forecasts.json')
+  if (!response.ok) throw Error('Forecast report unavailable')
+  const report = await response.json()
+  if (report.hash!==g.hash || report.version!==g.version) throw Error('Forecast edition mismatch')
+  return new Map(Object.values(report.data.forecasts)
+    .filter(row=>row.factor_source==='default').map(row=>[row.id,row.factors]))
+}
+
 export function decode(tree) {
   if (tree.format !== 'treeof/tree@2' || !tree.stats?.metrics || !tree.nodes?.length)
     throw Error('Expected a compiled treeof/tree@2 edition')
@@ -84,7 +94,11 @@ export function layer(n) {
   return 'L'+(kinds[n.kind] ?? 2)
 }
 
-export const defaults = {view:'tree', node:'', domain:'', tier:'1', era:'all', layer:'', sort:'leverage',
+export const loops = ['digital-instant','simulation-to-bench','hardware-fab','megaproject-regulatory']
+export const aiTiers = ['transformative','high','moderate','low']
+export const sorts = {years_saved:'Expected years saved',leverage:'Unlock leverage',immediate:'Immediate unlocks',
+  delta_p50:'Model vs editorial Δ',year:'Earliest P50',trl:'Highest TRL'}
+export const defaults = {view:'tree', node:'', domain:'', tier:'1', era:'all', layer:'', sort:'leverage', loop:'', ai:'',
   layout:'chronological', depth:'2', direction:'both', hub:''}
 export function readState(g) {
   const params = new URLSearchParams(location.search || location.hash.slice(1))
@@ -92,7 +106,8 @@ export function readState(g) {
   const choices = {
     view:['tree','frontier','domains','agents','about'], tier:['0','1','2'],
     era:['all','1760','1945','future'], layer:layers.map((_,i)=>'L'+i),
-    layout:['chronological','radial'], depth:['2','3','4'], direction:['both','up','down'], sort:['leverage','immediate','year','trl']
+    layout:['chronological','radial'], depth:['2','3','4'], direction:['both','up','down'],
+    loop:loops, ai:aiTiers, sort:Object.keys(sorts)
   }
   for (const [key, values] of Object.entries(choices)) {
     if (values.includes(params.get(key))) state[key] = params.get(key)

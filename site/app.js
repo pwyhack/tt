@@ -1,4 +1,4 @@
-import {loadGraph, readState, writeState, frontier, hard, statuses, year, layer, layers} from './graph.js'
+import {loadGraph, loadFactorDefaults, readState, writeState, frontier, hard, statuses, year, layer, layers, loops, aiTiers, sorts} from './graph.js'
 import {renderer} from './canvas.js'
 
 const $ = id => document.getElementById(id)
@@ -12,10 +12,15 @@ const list = items => '<ul>'+items.map(s=>'<li>'+s+'</li>').join('')+'</ul>'
 const link = source => /^https:\/\//i.test(source.url)
   ? '<a href="'+esc(source.url)+'" rel="noopener" target="_blank">'+esc(source.title)+'</a> <small>['+esc(source.kind)+']</small>'
   : esc(source.title)
-const svg = (w,h,content) => '<svg viewBox="0 0 '+w+' '+h+'" aria-hidden="true">'+content+'</svg>'
+const svg = (w,h,content) => '<svg viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-hidden="true">'+content+'</svg>'
 let g, state, plot, visible = [], trail = []
 const node = id => g.byId.get(id)
 const metric = id => g.metrics.get(id)
+const estimate = n => g.stats.forecasts?.[n.id]
+const delta = v => (v>0 ? '+' : '')+v+'y'
+const percent = p => p>0 && p<.005 ? '&lt;1%' : p<1 && p>=.995 ? '&gt;99%' : Math.round(p*100)+'%'
+const saved = v => v>0 && v<.05 ? '&lt;0.1' : '+'+v.toFixed(1)
+const upper = y => y===2300 ? '2300+' : y
 const nameLink = id => button(id,node(id).name)
 const domainName = n => g.domain.get(n.domain).label
 const openInputs = id => g.incoming.get(id).filter(e=>hard(e) && frontier(node(e.from))).map(e=>e.from)
@@ -129,7 +134,10 @@ function filters() {
   dropdown('layer','Layer',[['','All layers'],...layers.map((label,i)=>['L'+i,'L'+i+' '+label])],filter('layer'))
   dropdown('era','Era',[['all','All history'],['1760','Since 1760'],['1945','Since 1945'],['future','Frontier '+(g.now+1)+'+']],filter('era'))
   dropdown('direction','Direction',[['both','Lineage (Both)'],['down','Unlocks Only 360°'],['up','Prereqs Only 360°']],direction=>navigate({direction}))
-  dropdown('sort','Sort targets',[['leverage','Unlock leverage'],['immediate','Immediate unlocks'],['year','Earliest P50'],['trl','Highest TRL']],sort=>navigate({sort}))
+  const choices = values => values.map(v=>[v,v[0].toUpperCase()+v.slice(1)])
+  dropdown('loop','Feedback loop',[['','All loops'],...choices(loops)],loop=>navigate({loop}))
+  dropdown('ai','AI acceleration',[['','All AI tiers'],...choices(aiTiers)],ai=>navigate({ai}))
+  dropdown('sort','Sort targets',Object.entries(sorts),sort=>navigate({sort}))
 }
 
 function pathLinks(ids) {
@@ -144,6 +152,42 @@ function relations(edges, upstream) {
       (e.sources || []).map(link).join(' · ')
   }))
 }
+function comparison(n, f) {
+  const [lo,hi] = n.year_range || [n.year,n.year]
+  const start = Math.min(lo,f.model_p10), end = Math.max(hi,f.model_p90)
+  const x = y => start===end ? 140 : 4+Math.round(272*(y-start)/(end-start))
+  const track = (a,b,c,y) => '<path d="M'+x(a)+' '+y+'H'+x(c)+' M'+x(b)+' '+(y-7)+'v14"/>'
+  const chart = svg(280,40,'<path stroke="var(--hair)" d="M0 10H280 M0 30H280"/>'+
+    '<g stroke="var(--ink)" stroke-width="2">'+track(lo,n.year,hi,10)+'</g>'+
+    '<g stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 2">'+track(f.model_p10,f.model_p50,f.model_p90,30)+'</g>')
+  const binding = f.binding_prereq ? nameLink(f.binding_prereq)+' ('+percent(f.binding_prob)+')' : 'None'
+  const cell = (label,value) => '<div><dt>'+label+'</dt><dd>'+value+'</dd></div>'
+  const gain = f.years_saved>0
+  return '<section class="comparison"><h3>Quantitative Model vs. Editorial</h3>'+
+    '<p class="note">Ticks mark P50. Ranges span P10–P90.</p>'+
+    '<div class="windows"><span>Editorial: <b>'+n.year+'</b>'+(n.year_range ? ' ('+lo+'–'+upper(hi)+')' : '')+'</span>'+
+    chart+'<span>MC Model: <b>'+f.model_p50+'</b> ('+f.model_p10+'–'+upper(f.model_p90)+') · Δ '+delta(f.delta_p50)+'</span></div>'+
+    '<dl class="telemetry">'+cell('P(≤2035)',percent(f.p_by_2035))+cell('P(≤2050)',percent(f.p_by_2050))+
+    cell('Amdahl AI factor',f.amdahl_multiplier.toFixed(2)+'×')+
+    (gain ? cell('If solved today',saved(f.years_saved)+' frontier-yrs saved') : cell('Binding prereq',binding))+'</dl>'+
+    (gain && f.binding_prereq ? '<p>Binding prereq: '+binding+'</p>' : '')+
+    (n.forecast ? '' : '<p class="note">Simulation uses model defaults.</p>')+'</section>'
+}
+
+function factors(f) {
+  const row = (label,value) => '<div><dt>'+label+'</dt><dd>'+value+'</dd></div>'
+  const s = f.scifi_lineage
+  return '<h3>7-Factor Forecast (A–G)</h3><p>'+esc(f.rationale)+'</p><dl class="factors">'+
+    row('A · Prerequisites',esc(f.prereq_readiness))+
+    row('B · Feedback loop',esc(f.feedback_loop)+' · '+esc(f.cycle_time))+
+    row('C · Capital',esc(f.capital))+
+    row('D · AI acceleration',esc(f.ai_acceleration))+
+    row('F · Development',esc(f.development_signal))+
+    (f.rediscovery ? row('E · Prior art / Rediscovery',esc(f.rediscovery)) : '')+
+    (s ? row('G · Sci-Fi lineage <em>(provenance, not evidence)</em>',
+      '“<cite>'+esc(s.work)+'</cite>” ('+esc(s.author)+', '+year(s.year)+') — '+esc(s.note)) : '')+'</dl>'
+}
+
 function dossier(id) {
   const rail = $('inspector')
   rail.hidden = !id
@@ -152,8 +196,9 @@ function dossier(id) {
     return
   }
   const n = node(id), m = metric(id), open = frontier(n)
+  const model = (open || n.status==='demonstrated') && estimate(n)
   const [lo,hi] = n.year_range || []
-  const dates = open ? 'P10 '+lo+' · P50 '+n.year+' · P90 '+(hi===2300 ? '2300+' : hi)
+  const dates = open ? 'P10 '+lo+' · P50 '+n.year+' · P90 '+upper(hi)
     : lo!=null ? 'Dating range '+year(lo)+' – '+year(hi) : ''
   const inputs = openInputs(id)
   const root = g.path(id)
@@ -161,10 +206,13 @@ function dossier(id) {
   $('dossier').innerHTML = '<div class="folio"><span class="tag">'+layer(n)+'</span> '+esc(domainName(n))+'</div>'+
     '<h2 id="focus-name" tabindex="-1">'+esc(n.name)+'</h2>'+
     '<small>'+esc(n.kind)+' · '+tiers[n.tier]+' · '+esc(id)+'</small>'+
-    '<p>'+esc(n.date_label)+(dates ? '<br>'+dates : '')+'</p>'+
+    (open && model ? '' : '<p>'+esc(n.date_label)+(dates ? '<br>'+dates : '')+'</p>')+
     '<div class="readiness">'+esc(statuses[n.status])+progress(n.trl,9)+'TRL '+n.trl+'/9</div>'+
+    (model ? comparison(n,model) : '')+
     '<button class="inverse" data-layout="'+(radial?'chronological':'radial')+'">'+(radial?'Focus in DAG':'Center in Radial ◎')+'</button>'+
     '<h3>Summary</h3><p>'+esc(n.summary)+'</p>'+
+    (!open && n.rediscovery ? '<section class="rediscovery"><h3>Rediscovery / Latent Prior Art</h3><p>'+esc(n.rediscovery)+'</p></section>' : '')+
+    (n.forecast ? factors(n.forecast) : '')+
     (n.novelty ? '<h3>Novelty</h3><p>'+esc(n.novelty)+'</p>' : '')+
     (open ? '<div class="targets"><h3>Bottlenecks</h3>'+list(n.bottlenecks.map(esc))+
       '<h3>Numeric Completion Targets</h3>'+list(n.targets.map(esc))+'</div>'+
@@ -213,6 +261,17 @@ function tree() {
   canvas.innerHTML = radial && plot ? plot.radialNodes().map(n=>nameLink(n.id)).join(' ') : ''
   readout('')
 }
+function horizon(n) {
+  const [lo,hi] = n.year_range, f = estimate(n)
+  const x = v=>Math.round((v-g.now)/(2300-g.now)*138)+1
+  const bar = svg(140,12,'<path stroke="var(--rule)" d="M0 6H140"/><path stroke="var(--muted)" stroke-width="4" d="M'+x(lo)+' 6H'+x(hi)+'"/><path stroke="var(--ink)" stroke-width="2" d="M'+x(n.year)+' 0v12"/>')
+  return '<span class="horizon"><span class="window-label">Editorial </span>'+lo+' – <b>'+n.year+'</b> – '+upper(hi)+bar+
+    (f ? '<small>Model P50: '+f.model_p50+' (Δ '+delta(f.delta_p50)+' · P35 '+percent(f.p_by_2035)+')</small>' : '')+'</span>'
+}
+function impact(n) {
+  const f = estimate(n)
+  return f ? '<strong class="saved">'+saved(f.years_saved)+'y saved</strong>' : ''
+}
 function strip() {
   const ranked = g.nodes.filter(frontier).sort(byRank)
   $('strip-title').textContent = ranked.some(n=>metric(n.id).leverage) ? 'Top Frontier Bottlenecks' : ranked.length ? 'Frontier targets' : 'Historical landmarks'
@@ -220,26 +279,49 @@ function strip() {
   $('ledger').innerHTML = rows.slice(0,4).map((n,i)=>{
     const m = metric(n.id)
     return '<button data-id="'+esc(n.id)+'"><span class="kind"><span>0'+(i+1)+' · '+esc(domainName(n))+'</span><span>'+
-      (frontier(n) ? 'P50 ' : '')+year(n.year)+'</span></span><span class="name">'+esc(n.name)+'</span>'+
-      progress(n.trl,9)+'<small>TRL '+n.trl+' · '+m.leverage+' downstream goal'+(m.leverage===1?'':'s')+' · '+m.immediate+' immediate</small></button>'
+      (frontier(n) ? 'TRL '+n.trl : year(n.year))+'</span></span><span class="name">'+esc(n.name)+'</span>'+
+      (frontier(n) ? horizon(n) : progress(n.trl,9))+
+      '<span class="reading"><span>'+m.leverage+' leverage · '+m.immediate+' immediate</span>'+impact(n)+'</span></button>'
   }).join('')
 }
+let modelDefaults
+async function prepareFilters() {
+  modelDefaults = new Map()
+  if (!g.nodes.some(n=>frontier(n) && !n.forecast)) return
+  const note = $('factor-note')
+  note.textContent = 'Loading model defaults for filters…'
+  try {
+    modelDefaults = await loadFactorDefaults(g)
+    note.textContent = 'Loop and AI filters use model defaults for unrated goals.'
+  } catch {
+    note.textContent = 'Model defaults unavailable. Loop and AI filters cover only goals rated by editors.'
+  }
+  if (state.view==='frontier' && (state.loop || state.ai)) rankings()
+}
 function rankings() {
+  if (!modelDefaults) prepareFilters()
   menus.scope(state.domain)
-  menus.sort(state.sort)
-  const score = n => ({year:-n.year,trl:n.trl,immediate:metric(n.id).immediate,leverage:metric(n.id).leverage})[state.sort]
-  const rows = g.nodes.filter(n=>frontier(n) && (!state.domain || n.domain===state.domain))
-    .sort((a,b)=>score(b)-score(a) || byRank(a,b))
+  for (const key of ['loop','ai','sort']) menus[key](state[key])
+  const score = n => {
+    if (state.sort==='year') return -n.year
+    if (state.sort==='trl') return n.trl
+    if (state.sort==='years_saved') return estimate(n)?.years_saved ?? -1
+    if (state.sort==='delta_p50') return Math.abs(estimate(n)?.delta_p50 ?? 0)
+    return metric(n.id)[state.sort]
+  }
+  const rows = g.nodes.filter(n=>{
+    if (!frontier(n) || (state.domain && n.domain!==state.domain)) return false
+    const f = n.forecast || modelDefaults.get(n.id)
+    return (!state.loop || state.loop===f?.feedback_loop) && (!state.ai || state.ai===f?.ai_acceleration)
+  }).sort((a,b)=>score(b)-score(a) || byRank(a,b))
   $('total').textContent = ' · '+rows.length
-  const x = v=>Math.round((v-g.now)/(2300-g.now)*138)+1
   $('rankings').innerHTML = rows.map((n,i)=>{
-    const m = metric(n.id), [lo,hi] = n.year_range
-    const bar = svg(140,12,'<path stroke="var(--rule)" d="M0 6H140"/><path stroke="var(--muted)" stroke-width="4" d="M'+x(lo)+' 6H'+x(hi)+'"/><path stroke="var(--ink)" stroke-width="2" d="M'+x(n.year)+' 0v12"/>')
+    const m = metric(n.id)
     return '<tr data-id="'+esc(n.id)+'"><td>'+(i+1)+'</td><td>'+nameLink(n.id)+'<small>'+esc(n.targets[0])+'</small></td>'+
       '<td>'+esc(domainName(n))+'</td><td>'+esc(statuses[n.status])+' · '+n.trl+progress(n.trl,9)+'</td>'+
-      '<td>'+lo+' – <b>'+n.year+'</b> – '+hi+(hi===2300 ? '+' : '')+bar+'</td>'+
-      '<td>'+(openInputs(n.id).map(id=>esc(node(id).name)).join(', ') || 'None')+'</td><td>'+m.leverage+' / '+m.immediate+'</td></tr>'
-  }).join('') || '<tr><td colspan="7">No frontier goals in this domain.</td></tr>'
+      '<td>'+horizon(n)+'</td><td>'+(openInputs(n.id).map(id=>esc(node(id).name)).join(', ') || 'None')+'</td>'+
+      '<td>'+m.leverage+' / '+m.immediate+impact(n)+'</td></tr>'
+  }).join('') || '<tr class="empty"><td colspan="7">No frontier goals match these filters.</td></tr>'
 }
 function multiples() {
   $('multiples').innerHTML = g.domains.map((d,i)=>{
@@ -263,10 +345,12 @@ function multiples() {
 
 function commands() {
   const command = s=>'<div class="command"><code>'+esc(s)+'</code><button data-copy>Copy</button></div>'
-  $('requests').innerHTML = ['tree.json','llms.txt','api/v1/bottlenecks.json','api/v1/frontier.json','api/v1/domains.json','api/v1/stats.json']
+  $('requests').innerHTML = ['tree.json','llms.txt','api/v1/bottlenecks.json','api/v1/frontier.json','api/v1/forecasts.json','api/v1/domains.json','api/v1/stats.json']
     .map(path=>command('curl https://treeof.tech/'+path)).join('')
   const id = g?.byId.has('transistor') ? 'transistor' : g?.nodes.at(-1).id || 'transistor'
-  $('commands').innerHTML = ['tot check','tot unlocks '+id+' --hard --json','tot path '+(g?.path(id)[0] || 'stone-tools')+' '+id].map(command).join('')
+  const goal = g?.byId.has('fusion-grid-power') ? 'fusion-grid-power' : g?.nodes.find(frontier)?.id || '<id>'
+  $('commands').innerHTML = ['tot check','tot simulate --json','tot forecast '+goal+' --json',
+    'tot unlocks '+id+' --hard --json','tot path '+(g?.path(id)[0] || 'stone-tools')+' '+id].map(command).join('')
 }
 async function copy(b) {
   const code = b.previousElementSibling
@@ -430,6 +514,7 @@ async function start() {
     return
   }
   $('retry').hidden = true
+  if (g.stats.forecast_model) $('trial-count').textContent = g.stats.forecast_model.trials.toLocaleString('en-US')
   const date = new Date(g.as_of+'T00:00Z').toLocaleDateString('en-US',{month:'short',year:'numeric',timeZone:'UTC'})
   $('feed-status').innerHTML = 'Edition · '+esc(date)
   $('feed-status').disabled = false

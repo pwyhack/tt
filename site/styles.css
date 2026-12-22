@@ -114,6 +114,25 @@ input::placeholder{color:var(--muted)}
 #dossier small,.relation,.path,.readiness,#dossier .inverse{font-size:.89rem}
 .readiness{gap:.65rem;white-space:nowrap;margin:.55rem 0 .8rem}
 .readiness progress{flex:1;min-width:0}
+.comparison{margin-bottom:.85rem;font-size:.91rem}
+#dossier .comparison h3{margin-top:.75rem}
+.windows{margin:.55rem 0;line-height:1.2}
+.windows svg{display:block;width:100%;height:2.6rem}
+.windows span:last-child{color:var(--muted)}
+.telemetry,.factors{margin:.6rem 0 0;border-block:1px solid var(--rule)}
+.telemetry{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.telemetry>div{padding:.38rem .5rem .38rem 0}
+.telemetry>div:nth-child(even){border-left:1px solid var(--hair);padding-inline:.55rem 0}
+.telemetry>div:nth-child(n+3),.factors>div+div{border-top:1px solid var(--hair)}
+.telemetry dt,.factors dt{color:var(--muted);font-size:.85rem}
+.telemetry dd,.factors dd{margin:0}
+.telemetry>div:nth-child(-n+3) dd{font-size:1.14rem}
+.factors{font-size:.93rem}
+.factors>div{padding:.42rem 0}
+.factors>div:nth-child(-n+5){display:grid;grid-template-columns:43% minmax(0,1fr);gap:.5rem}
+.factors>div:nth-child(-n+5) dd{text-align:right}
+.rediscovery{margin-top:.9rem;padding:.65rem .75rem;border:1px solid var(--rule)}
+#dossier .rediscovery h3{border:0;padding:0;margin:0;font-size:1.04rem}
 .targets{border-left:1px solid;padding-left:.8rem;margin-top:1rem}
 #dossier .targets h3{border:0;padding:0;margin-top:.85rem}
 .relation{width:100%;text-decoration:none;display:block}
@@ -126,6 +145,11 @@ blockquote p{font-size:1.15rem;font-style:italic}
 .section>p,.prose p{max-width:72ch;margin:.45rem 0 .6rem}
 .section>h2,.section-bar h2,.prose h2{font-size:var(--head);line-height:1.12;margin-right:auto}
 .section-bar{gap:.55rem 1rem;flex-wrap:wrap;align-items:baseline;font-size:var(--small);margin-bottom:.6rem}
+.frontier-filters{display:flex;gap:.5rem 1.25rem;flex-wrap:wrap;max-width:100%;color:var(--muted)}
+.frontier-filters>div{min-width:0}
+.frontier-filters .dropdown{font-size:.94rem;color:var(--ink)}
+.frontier-filters .dropdown>button{max-width:16rem}
+#view-frontier .note{max-width:106ch}
 #strip-title{font-size:1.2rem}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.15rem max(14px,1.1vw)}
 .grid button{border-top:2px solid;padding-top:.28rem;text-decoration:none;display:flex;flex-direction:column;align-items:stretch;gap:.2rem;overflow-wrap:anywhere}
@@ -134,6 +158,15 @@ blockquote p{font-size:1.15rem;font-style:italic}
 .name{font-size:.98rem;line-height:1.18}
 .grid small{font-size:.78rem}
 .grid svg{display:block;margin-top:auto;width:100%}
+.horizon{display:block;font-size:.86rem}
+.window-label{color:var(--muted);font-size:.8rem}
+@media(min-width:861px){td .window-label{display:none}}
+.horizon svg{display:block;width:100%;height:12px;margin:.22rem 0}
+.horizon small{display:block;line-height:1.3}
+.saved{display:block;color:var(--ink);white-space:nowrap}
+#ledger .horizon{margin-top:auto;padding:.4rem 0 .24rem}
+#ledger .reading{border-top:1px solid var(--hair);padding-top:.32rem;flex-wrap:wrap;font-size:.81rem}
+#ledger .kind span:last-child{white-space:nowrap}
 progress{width:100%;height:5px;appearance:none;border:0;display:block;background:var(--track)}
 progress::-webkit-progress-bar{background:var(--track)}
 progress::-webkit-progress-value{background:var(--ink)}
@@ -150,7 +183,8 @@ td:nth-child(3),td:nth-child(6){width:14%}
 td:nth-child(4),td:nth-child(5){white-space:nowrap}
 td:last-child,th:last-child{text-align:right}
 td button{font-size:var(--text);line-height:1.12;text-decoration:none}
-tbody tr{cursor:pointer}
+tbody tr[data-id]{cursor:pointer}
+.empty td{text-align:left;padding:1rem 0}
 tbody tr:hover button{text-decoration:underline}
 td svg{width:100%;height:12px;display:block}
 td progress{margin-top:.3rem}
@@ -210,14 +244,16 @@ dialog .inverse{font-size:.83rem;margin-top:.45rem}
  .grid{gap:.75rem}
  table,tbody{display:block}
  thead{display:none}
- tr{display:grid;grid-template-columns:1.5rem 1fr 9rem;gap:.32rem .7rem;padding:.55rem 0;border-bottom:1px solid var(--rule)}
+ tr{display:grid;grid-template-columns:1.5rem 1fr 12rem;gap:.32rem .7rem;padding:.75rem 0;border-bottom:1px solid var(--rule)}
+ tr.empty{display:block}
  td,td:nth-child(n){border:none;padding:0;width:auto;grid-column:2}
  td:first-child{grid-area:1/1}
  td:nth-child(4){grid-area:2/3}
  td:nth-child(5){grid-area:3/3}
  td:nth-child(6)::before{content:'Waiting on · ';color:var(--muted)}
- td:last-child{grid-area:1/3}
- td:last-child::before{content:'Leverage / immediate';display:block;color:var(--muted)}
+ tr[data-id] td:last-child{grid-area:1/3}
+ tr[data-id] td:last-child::before{content:'Leverage / immediate';display:block;color:var(--muted)}
+ td .horizon{white-space:normal}
 }
 @media(max-width:780px){
 
@@ -227,7 +263,9 @@ dialog .inverse{font-size:.83rem;margin-top:.45rem}
  #inspector{width:100%;height:46%;border-left:0;border-top:1px solid;padding:.75rem .35rem 1.2rem}
  .grid,#multiples{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
  #radial-tools,#hero-caption,.depth,.zoom{gap:.55rem}
- #direction>button,#scope>button,#sort>button{max-width:42vw}
+ #direction>button{max-width:42vw}
+ .frontier-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:.25rem 1rem}
+ .frontier-filters .dropdown>button{max-width:100%;width:100%;border-bottom:1px solid var(--hair);padding-block:.4rem;white-space:normal;overflow-wrap:anywhere}
 }
 @media(max-width:540px){
  .mast h1{font-size:1.4rem}
@@ -245,7 +283,11 @@ dialog .inverse{font-size:.83rem;margin-top:.45rem}
  .kind,.reading{font-size:.69rem;flex-wrap:wrap}
  .section-bar{gap:.42rem}
  .section-bar h2{width:100%}
- tr{grid-template-columns:1.1rem 1fr 7.3rem;gap:.35rem}
+ #ledger{grid-template-columns:1fr}
+ tr{grid-template-columns:1.25rem minmax(0,1fr) minmax(0,1fr);gap:.45rem}
+ td:nth-child(2),td:nth-child(6){grid-column:2/-1}
+ td:nth-child(5){grid-area:4/2/5/-1;border-top:1px solid var(--hair);padding-top:.45rem}
+ tr[data-id] td:last-child{grid-area:5/2/6/-1;display:flex;align-items:baseline;gap:.35rem;flex-wrap:wrap}
+ td .saved{margin-left:auto}
  td button{font-size:.94rem}
- td:nth-child(5){font-size:.72rem}
 }

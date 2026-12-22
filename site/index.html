@@ -99,13 +99,19 @@
     </section>
     <section class="section" id="view-frontier" hidden>
       <div class="section-bar">
-        <h2>Frontier Targets <span id="total"></span></h2>
-        <div id="scope"></div><div id="sort"></div>
+        <h2>Frontier Targets <span id="total" aria-live="polite"></span></h2>
+        <div class="frontier-filters">
+          <div>Domain<div id="scope"></div></div>
+          <div>Feedback loop<div id="loop"></div></div>
+          <div>AI acceleration<div id="ai"></div></div>
+          <div>Sort by<div id="sort"></div></div>
+        </div>
       </div>
       <p>What would change if a project succeeded? Leverage counts every open goal downstream through hard prerequisites. Immediate unlocks need just this one remaining input.</p>
-      <p class="note">Horizon bars share a time scale from the review year to 2300. The tick marks the median. A late bound of 2300+ includes possible non-arrival.</p>
+      <p class="note">Editorial bars share a scale from the review year to 2300. The tick marks P50. A late bound of 2300+ allows for non-arrival. Δ shows how much earlier (−) or later (+) the model puts P50. Sorting by Δ puts the largest gaps first. P35 is the modeled chance of completion by 2035.</p>
+      <p class="note">Years saved sum the expected time gained across downstream goals if this target were met today. <span id="factor-note" role="status"></span></p>
       <table>
-        <thead><tr><th>Rank</th><th>Technology &amp; headline target</th><th>Domain</th><th>Status &amp; TRL</th><th>P10 – P50 – P90</th><th>Unresolved hard prerequisites</th><th>Leverage / Immediate</th></tr></thead>
+        <thead><tr><th>Rank</th><th>Technology &amp; headline target</th><th>Domain</th><th>Status &amp; TRL</th><th>P10 – P50 – P90</th><th>Unresolved hard prerequisites</th><th>Leverage / Immediate<br>Years saved</th></tr></thead>
         <tbody id="rankings"></tbody>
       </table>
     </section>
@@ -122,6 +128,7 @@
       <p>Read the <code>data</code> field in each v1 response. Match <code>version</code> and <code>hash</code> before combining reports. Cite the ID, review date and original sources.</p>
       <div id="requests"></div>
       <h3>From the repository</h3>
+      <p>Use <code>tot forecast &lt;id&gt; --json</code> for one open goal. The report’s <code>factor_source</code> distinguishes editorial judgments from model defaults.</p>
       <p>Run <code>tot</code> at the repository root. Substitute a node ID in <code>tot unlocks &lt;id&gt; --hard --json</code> or follow a route with <code>tot path &lt;from&gt; &lt;to&gt;</code>.</p>
       <div id="commands"></div>
       <h3>Propose a branch</h3>
@@ -137,6 +144,10 @@
       <h3>Forecasts that can be checked</h3>
       <p>Each open goal has a measurable finish line. P10, P50 and P90 are judgments about when the chance of completion reaches 10%, 50% and 90%. The median includes the chance of failure. A P90 of 2300 leaves room for later success or none at all.</p>
       <p>We compare similar projects, consider the slowest prerequisite and allow time for deployment. Keeping prior editions makes calibration possible. Over many predictions, roughly eight in ten completions should fall within their forecast windows.</p>
+      <h3>7-Factor Rubric (A–G)</h3>
+      <p>Editors weigh prerequisite readiness (A), the time to test an idea (B), available capital (C), AI acceleration (D), prior art (E) and signs of development (F). Science-fiction lineage (G) traces the idea’s origins and carries no weight in the estimate. Read the <a href="https://github.com/pwyhack/tt/blob/main/docs/forecasting.md">forecasting rubric</a>.</p>
+      <h3>How much time would a breakthrough save?</h3>
+      <p>Our <span id="trial-count">4,000</span>-trial Rust Monte Carlo simulation follows the directed acyclic graph (DAG) of hard prerequisites. Each trial samples project durations with shared global and domain effects. We replay the same trial with one goal solved today and add up the time gained by each distinct downstream goal. The average, <code>years_saved</code>, measures the benefit across the frontier. A project can unlock many others yet save little time if another prerequisite still sets the pace.</p>
       <h3>Credits</h3>
       <p>Co-authored by Patrick, Opus and Astra. The editorial design draws on <a href="https://simulation-index.org/">Simulation Index</a>. The <a href="https://github.com/pwyhack/tt">public repository</a> holds the evidence, editorial decisions and compiler.</p>
     </article>
