@@ -1,0 +1,556 @@
+use super::{cli, load::*, model::*, validate::*};
+use serde_json::{Value, json};
+use std::{
+    fs,
+    path::PathBuf,
+    sync::atomic::{AtomicUsize, Ordering},
+};
+
+const DATE: &str = "2026-12-22";
+fn source() -> Value {
+    json!({"title":"Lab report","url":"https://example.org/research","kind":"paper"})
+}
+fn node(id: &str, domain: &str, year: i32) -> Value {
+    let mut n = json!({"id":id,"name":format!("Capability {id}"),"domain":domain,"kind":"process","layer":"L2","tier":1,
+        "status":"achieved","trl":9,"year":year,"date_label":year.to_string(),"era":eras(2026).iter().find(|e|e.start<=year&&year<=e.end).unwrap().id,
+        "summary":"A milestone","novelty":"An improvement","sources":[source()]});
+    if year > 2026 {
+        n["status"] = json!("forecast");
+        n["trl"] = json!(2);
+        n["year_range"] = json!([year - 1, year + 2]);
+        n["bottlenecks"] = json!(["Yield"]);
+        n["targets"] = json!(["Yield over 50%"]);
+    }
+    n
+}
+fn edge(from: &str, to: &str) -> Value {
+    json!({"from":from,"to":to,"type":"requires","note":"Needs the previous process","confidence":"projected"})
+}
+fn domain(id: &str) -> Value {
+    json!({"format":"treeof/domain@2","$schema":"../../schema/tree.schema.json","as_of":DATE,
+        "domain":{"id":id,"label":id,"description":"Research area"},"nodes":[node(id,id,-10000)],"roots":[id],"edges":[]})
+}
+fn diamond() -> Value {
+    let mut f = domain(DOMAINS[0]);
+    f["roots"] = json!(["root"]);
+    f["nodes"] = json!([
+        node("root", DOMAINS[0], -10000),
+        node("bb", DOMAINS[0], 2030),
+        node("cc", DOMAINS[0], 2032),
+        node("dd", DOMAINS[0], 2032),
+        node("aa", DOMAINS[0], 2036)
+    ]);
+    f["edges"] = json!([
+        edge("root", "bb"),
+        edge("bb", "cc"),
+        edge("bb", "dd"),
+        edge("cc", "aa"),
+        edge("dd", "aa")
+    ]);
+    f
+}
+fn input(f: Value) -> Input {
+    Input {
+        files: vec![(
+            format!("data/domains/{}.json", DOMAINS[0]),
+            serde_json::from_value(f).unwrap(),
+        )],
+        ..Input::default()
+    }
+}
+fn diagnostics(input: &Input) -> Vec<Diagnostic> {
+    let mut d = Diagnostics::default();
+    validate(input, true, DATE, &mut d);
+    d.0
+}
+fn check_code(f: Value, code: &str) {
+    let d = diagnostics(&input(f));
+    assert!(
+        d.iter().any(|x| x.code == code),
+        "missing {code} in {}",
+        json!(d)
+    );
+}
+
+#[test]
+fn diamond_counts_distinct_paths_and_immediate_unlocks() {
+    for soft in [false, true] {
+        let mut f = diamond();
+        if soft {
+            f["edges"][2]["type"] = json!("enables");
+            f["edges"].as_array_mut().unwrap().push(edge("root", "dd"));
+        }
+        let inp = input(f);
+        let e = validate(&inp, true, DATE, &mut Diagnostics::default()).unwrap();
+        let g = &e.graph;
+        let b = e.metric(g.index["bb"]);
+        assert_eq!(b["leverage"], if soft { 2 } else { 3 });
+        assert_eq!(b["immediate"], if soft { 1 } else { 2 });
+        assert_eq!(e.metric(g.index["cc"])["immediate"], 0);
+        assert_eq!(e.metric(g.index["aa"])["depth"], 3);
+        assert_eq!(e.metric(g.index["aa"])["critical_parent"], "cc");
+        assert_eq!(e.metric(g.index["aa"])["unresolved"], 2);
+        assert_eq!(e.bottlenecks(Some(1))[0]["id"], "bb");
+        assert_eq!(
+            e.ids(&g.shortest(g.index["bb"], g.index["aa"], false).unwrap()),
+            ["bb", "cc", "aa"]
+        );
+        assert_eq!(
+            g.shortest(g.index["bb"], g.index["dd"], true).is_none(),
+            soft
+        );
+    }
+}
+
+#[test]
+fn cycle_reports_only_closed_loop_even_with_smaller_tail() {
+    let mut f = diamond();
+    for (from, to) in [("cc", "dd"), ("dd", "cc")] {
+        let mut e = edge(from, to);
+        e["type"] = json!("derives-from");
+        f["edges"].as_array_mut().unwrap().push(e);
+    }
+    let d = diagnostics(&input(f));
+    let cycle = d.iter().find(|x| x.code == "E07").unwrap();
+    assert_eq!(cycle.message, "cycle cc -> dd -> cc");
+    assert!(cycle.location.contains("#/nodes/"));
+}
+
+#[test]
+fn inversion_and_each_quantile_are_independently_diagnosed() {
+    for (path, value, label) in [
+        ("/nodes/2/year_range/0", 2028, "P10"),
+        ("/nodes/1/year", 2033, "P50"),
+        ("/nodes/1/year_range/1", 2035, "P90"),
+    ] {
+        let mut f = diamond();
+        f["nodes"][1]["year_range"] = json!([2029, 2034]);
+        *f.pointer_mut(path).unwrap() = json!(value);
+        let d = diagnostics(&input(f));
+        assert!(!d.iter().any(|x| x.code == "E09"));
+        assert!(
+            d.iter()
+                .any(|x| x.code == "E14" && x.message.contains(label))
+        );
+        assert_eq!(d.iter().any(|x| x.code == "E06"), label == "P50");
+    }
+}
+
+#[test]
+fn strict_deserialization_and_calendar() {
+    for (pointer, value) in [
+        ("/nodes/1/targets", Value::Null),
+        ("/nodes/0/layer", json!("L6")),
+        ("/nodes/0/layer", json!(2)),
+        ("/nodes/0/kind", json!("invalid")),
+        ("/edges/0/type", json!("depends")),
+        ("/nodes/1/year_range", json!([2030])),
+        ("/$schema", Value::Null),
+    ] {
+        let mut f = diamond();
+        *f.pointer_mut(pointer).unwrap() = value;
+        assert!(serde_json::from_value::<DomainFile>(f).is_err());
+    }
+    let mut f = diamond();
+    f["nodes"][0].as_object_mut().unwrap().remove("layer");
+    assert!(serde_json::from_value::<DomainFile>(f).is_err());
+    let mut f = diamond();
+    f["nodes"][0]["extra"] = json!(true);
+    assert!(serde_json::from_value::<DomainFile>(f).is_err());
+    assert!(
+        serde_json::from_str::<Domain>(r#"{"id":"ab","id":"cd","label":"ok","description":"ok"}"#)
+            .is_err()
+    );
+    for invalid in [
+        "2025-02-29",
+        "1900-02-29",
+        "2024-04-31",
+        "2000-00-00",
+        "2026-1-01",
+        "年年年x",
+    ] {
+        assert_eq!(date(invalid), None);
+    }
+    assert_eq!(date("2000-02-29"), Some(2000));
+}
+
+#[test]
+fn local_invariants_have_actionable_codes() {
+    for (pointer, value, code) in [
+        ("/nodes/1/targets/0", json!("High yield"), "E01"),
+        ("/nodes/1/targets/0", json!("5 grams"), "E01"),
+        ("/nodes/1/name", json!("é".repeat(61)), "E01"),
+        ("/nodes/1/summary", json!(" trailing "), "E01"),
+        (
+            "/nodes/0/sources/0/url",
+            json!("https://user@example.com"),
+            "E01",
+        ),
+        ("/nodes/0/sources/0/url", json!("http://example.com"), "E01"),
+        ("/nodes/0/sources/0/url", json!("https:///"), "E01"),
+        ("/nodes/1/trl", json!(4), "E01"),
+        ("/nodes/2/id", json!("bb"), "E02"),
+        ("/nodes/1/domain", json!(DOMAINS[1]), "E02"),
+        ("/roots/0", json!("no-such-root"), "E03"),
+        ("/edges/0/from", json!("bb"), "E04"),
+        ("/edges/1", edge("bb", "dd"), "E04"),
+        ("/nodes/0/era", json!("classical"), "E08"),
+        ("/nodes/1/year_range", json!([2031, 2035]), "E09"),
+        ("/nodes/1/year_range/0", json!(2026), "E10"),
+        ("/roots", json!([]), "E11"),
+        ("/edges/0/confidence", json!("documented"), "E12"),
+        ("/edges/0/type", json!("enables"), "E13"),
+        ("/edges/0/to", json!("root"), "E12"),
+        ("/edges/2/to", json!("root"), "E15"),
+    ] {
+        let mut f = diamond();
+        *f.pointer_mut(pointer).unwrap() = value;
+        check_code(f, code);
+    }
+    let mut f = diamond();
+    f["nodes"][0]["tier"] = json!(0);
+    f["nodes"][0]["sources"][0]["kind"] = json!("encyclopedia");
+    check_code(f, "E16");
+}
+
+#[test]
+fn cross_domain_ownership_partial_references_and_readiness() {
+    let mut f = diamond();
+    f["edges"][0]["from"] = json!(DOMAINS[1]);
+    let mut inp = input(f);
+    let d = diagnostics(&inp);
+    assert!(d.iter().any(|x| x.code == "I03"));
+    assert!(!d.iter().any(|x| x.code.starts_with('E')));
+    let mut strict = Diagnostics::default();
+    assert!(validate(&inp, false, DATE, &mut strict).is_none());
+    assert!(strict.0.iter().any(|x| x.code == "E03"));
+    inp.files.push((
+        format!("data/domains/{}.json", DOMAINS[1]),
+        serde_json::from_value(domain(DOMAINS[1])).unwrap(),
+    ));
+    let ed = validate(&inp, true, DATE, &mut Diagnostics::default()).unwrap();
+    let stats = ed.stats();
+    assert_eq!(stats["cross_domain_edges"][DOMAINS[1]][DOMAINS[0]], 1);
+    assert_eq!(stats["by_domain"][DOMAINS[0]]["readiness"], 0.25);
+    assert!(stats["by_domain"][DOMAINS[1]]["readiness"].is_null());
+    assert_eq!(stats["by_era"]["classical"]["velocity"]["years"], 999);
+    let e = inp.files[0].1.edges.remove(0);
+    inp.files[1].1.edges.push(e);
+    assert!(diagnostics(&inp).iter().any(|x| x.code == "E05"));
+}
+
+#[test]
+fn all_warnings_nonfatal() {
+    let mut f = diamond();
+    f["nodes"][0]["layer"] = json!("L3");
+    f["as_of"] = json!("2025-12-21");
+    f["nodes"][0]["sources"][0]["kind"] = json!("encyclopedia");
+    f["nodes"][4]["year_range"] = json!([2033, 2037]);
+    f["nodes"].as_array_mut().unwrap().extend([
+        node("end", DOMAINS[0], 2040),
+        node("unused", DOMAINS[0], -15000),
+    ]);
+    f["roots"].as_array_mut().unwrap().push(json!("unused"));
+    f["edges"]
+        .as_array_mut()
+        .unwrap()
+        .extend([edge("bb", "aa"), edge("aa", "end")]);
+    for i in [3, 4, 5] {
+        f["edges"][i]["type"] = json!("bottlenecks");
+    }
+    let d = diagnostics(&input(f));
+    assert!(!d.iter().any(|x| x.code.starts_with('E')), "{}", json!(d));
+    for i in 1..=9 {
+        assert!(
+            d.iter().any(|x| x.code == format!("W0{i}")),
+            "missing W0{i}"
+        );
+    }
+}
+
+#[test]
+fn closures_match_bfs_across_multiple_words() {
+    let mut f = domain(DOMAINS[0]);
+    for i in 0..130 {
+        let id = format!("n{i:03}");
+        f["nodes"]
+            .as_array_mut()
+            .unwrap()
+            .push(node(&id, DOMAINS[0], 2040));
+        let parent = if i == 0 {
+            DOMAINS[0].to_string()
+        } else {
+            format!("n{:03}", i - 1)
+        };
+        f["edges"].as_array_mut().unwrap().push(edge(&parent, &id));
+        if i >= 9 {
+            let mut e = edge(&format!("n{:03}", i - 9), &id);
+            e["type"] = json!("enables");
+            f["edges"].as_array_mut().unwrap().push(e);
+        }
+    }
+    let inp = input(f);
+    let ed = validate(&inp, true, DATE, &mut Diagnostics::default()).unwrap();
+    let g = &ed.graph;
+    for i in [0, 1, 60, 64, 126, 130] {
+        for j in 0..g.nodes.len() {
+            for hard in [true, false] {
+                let reachable = i != j && g.shortest(i, j, hard).is_some();
+                let a = &ed.analysis;
+                let (up, down) = if hard {
+                    (&a.ancestors.hard, &a.descendants.hard)
+                } else {
+                    (&a.ancestors.all, &a.descendants.all)
+                };
+                assert_eq!(up[j].has(i), reachable);
+                assert_eq!(down[i].has(j), reachable);
+            }
+        }
+    }
+}
+
+struct Fixture(PathBuf);
+impl Drop for Fixture {
+    fn drop(&mut self) {
+        let _ = fs::remove_dir_all(&self.0);
+    }
+}
+impl Fixture {
+    fn new(reverse: bool) -> Self {
+        static ID: AtomicUsize = AtomicUsize::new(0);
+        let path = std::env::temp_dir().join(format!(
+            "tot-{}-{}",
+            std::process::id(),
+            ID.fetch_add(1, Ordering::Relaxed)
+        ));
+        fs::create_dir(&path).unwrap();
+        let dir = path.join("data/domains");
+        fs::create_dir_all(&dir).unwrap();
+        let mut ids = DOMAINS;
+        if reverse {
+            ids.reverse();
+        }
+        for id in ids {
+            let f = if id == DOMAINS[0] {
+                diamond()
+            } else {
+                domain(id)
+            };
+            fs::write(dir.join(format!("{id}.json")), f.to_string()).unwrap();
+        }
+        fs::create_dir(path.join("schema")).unwrap();
+        fs::write(
+            path.join("schema/tree.schema.json"),
+            include_bytes!("../schema/tree.schema.json"),
+        )
+        .unwrap();
+        fs::write(path.join(QUOTES),json!({"format":"treeof/quotes@2","as_of":"2025-03-15","quotes":[
+            {"id":"lab-quote","text":"Useful words.","author":"A researcher","source":source(),"side":"left"}
+        ]}).to_string()).unwrap();
+        Self(path)
+    }
+    fn run(&self, args: &str, status: u8) -> Value {
+        let args = format!("{args} --json")
+            .split_whitespace()
+            .map(str::to_owned)
+            .collect::<Vec<_>>();
+        let (code, s) = cli::run(&self.0, &args);
+        assert_eq!(code, status, "{args:?} {s}");
+        let v: Value = serde_json::from_str(&s).unwrap();
+        assert!(v.is_object());
+        v
+    }
+}
+
+#[test]
+fn layer_counts_and_filters() {
+    let fx = Fixture::new(false);
+    assert_eq!(
+        fx.run("stats", 0)["data"]["totals"]["by_layer"],
+        json!({"L0":0,"L1":0,"L2":14,"L3":0,"L4":0,"L5":0})
+    );
+    assert_eq!(fx.run("query BB --layer L2", 0)["data"][0]["layer"], "L2");
+    assert_eq!(fx.run("query --layer L3 BB", 0)["data"], json!([]));
+    assert_eq!(
+        fx.run("frontier --domain materials-chemistry --layer L2", 0)["data"][0]["layer"],
+        "L2"
+    );
+    assert_eq!(fx.run("frontier --layer L1", 0)["data"], json!([]));
+}
+
+#[test]
+fn cli_json_and_exit_codes() {
+    let fx = Fixture::new(false);
+    assert_eq!(fx.run("check", 0)["errors"], 0);
+    assert_eq!(fx.run("stats", 0)["data"]["totals"]["nodes"], 14);
+    assert_eq!(fx.run("query BB", 0)["data"][0]["id"], "bb");
+    assert_eq!(fx.run("query absent", 0)["data"], json!([]));
+    assert_eq!(
+        fx.run("node aa", 0)["data"]["critical_path"]["ids"],
+        json!(["root", "bb", "cc", "aa"])
+    );
+    assert_eq!(
+        fx.run("prereqs aa --hard", 0)["data"]["nodes"]
+            .as_array()
+            .unwrap()
+            .len(),
+        4
+    );
+    assert_eq!(
+        fx.run("unlocks bb", 0)["data"]["immediate_ids"],
+        json!(["cc", "dd"])
+    );
+    assert_eq!(fx.run("path root root", 0)["data"]["ids"], json!(["root"]));
+    assert_eq!(
+        fx.run("path root aa --hard", 0)["data"]["edges"][1]["type"],
+        "requires"
+    );
+    assert_eq!(
+        fx.run("frontier --domain materials-chemistry", 0)["data"][0]["year"],
+        2030
+    );
+    assert_eq!(fx.run("bottlenecks --top 1", 0)["data"][0]["leverage"], 3);
+    for bad in [
+        "query",
+        "frontier --layer",
+        "frontier --layer L6",
+        "query aa --layer 1",
+        "query aa --layer L2 --layer L3",
+        "stats --layer L1",
+        "bottlenecks --top 0",
+        "stats --hard",
+        "check --stdout",
+        "path aa",
+        "build --partial",
+    ] {
+        fx.run(bad, 2);
+    }
+    for missing in ["path aa bb", "node xyz", "frontier --domain bogus"] {
+        fx.run(missing, 3);
+    }
+    fs::remove_file(fx.0.join(QUOTES)).unwrap();
+    assert_eq!(fx.run("build --stdout", 0)["quotes"], json!([]));
+    fs::write(fx.0.join("data/domains/energy-climate.json"), "{}").unwrap();
+    fx.run("build", 1);
+    assert!(!fx.0.join("site").exists());
+}
+
+#[test]
+fn hash_order_build_manifest_and_report_parity() {
+    let fx = Fixture::new(false);
+    let other = Fixture::new(true);
+    let tree = fx.run("build --stdout --pretty", 0);
+    assert!(!fx.0.join("site").exists());
+    assert_eq!(tree, other.run("build --stdout", 0));
+    assert_eq!(tree["as_of"], "2025-03-15");
+    assert_eq!(tree["eras"][9]["start"], 2026);
+    assert_eq!(tree["hash"].as_str().unwrap().len(), 71);
+    let manifest = fx.run("build", 0);
+    let path = fx.0.join("site/tree.json");
+    let bytes = fs::read(&path).unwrap();
+    assert_eq!(manifest["data"]["bytes"]["site/tree.json"], bytes.len());
+    assert_eq!(tree, serde_json::from_slice::<Value>(&bytes).unwrap());
+    assert!(!bytes.contains(&b'\n'));
+    for cmd in ["stats", "bottlenecks", "frontier"] {
+        let file = fs::read(fx.0.join(format!("site/api/v1/{cmd}.json"))).unwrap();
+        assert_eq!(
+            fx.run(cmd, 0),
+            serde_json::from_slice::<Value>(&file).unwrap()
+        );
+    }
+    fx.run("build", 0);
+    assert_eq!(fs::read(&path).unwrap(), bytes);
+    let q = fx.0.join(QUOTES);
+    fs::write(&q, format!("{} ", fs::read_to_string(&q).unwrap())).unwrap();
+    assert_ne!(tree["hash"], fx.run("build --stdout", 0)["hash"]);
+}
+
+#[test]
+fn json_records_and_unit_enums_have_one_wire_shape() {
+    let mut f = diamond();
+    f["domain"] = json!([DOMAINS[0], "Label", "Description"]);
+    assert!(decode::<DomainFile>(&serde_json::to_vec(&f).unwrap()).is_err());
+    let mut f = diamond();
+    f["nodes"][1]["kind"] = json!({"system":null});
+    assert!(decode::<DomainFile>(&serde_json::to_vec(&f).unwrap()).is_err());
+    let mut f = diamond();
+    f.as_object_mut().unwrap().remove("$schema");
+    f["quotes"] = json!([]);
+    assert!(decode::<DomainFile>(&serde_json::to_vec(&f).unwrap()).is_ok());
+}
+
+#[test]
+fn status_boundaries_and_missing_fields() {
+    for (status, first, last, index) in [
+        ("achieved", 9, 9, 0),
+        ("demonstrated", 4, 8, 0),
+        ("active-rd", 3, 7, 1),
+        ("forecast", 1, 3, 1),
+    ] {
+        for trl in 0..=10 {
+            let mut f = diamond();
+            f["nodes"][index]["status"] = json!(status);
+            f["nodes"][index]["trl"] = json!(trl);
+            assert_eq!(
+                diagnostics(&input(f)).iter().any(|x| x.code == "E01"),
+                !(first..=last).contains(&trl)
+            );
+        }
+    }
+    for field in ["targets", "bottlenecks", "year_range"] {
+        let mut f = diamond();
+        f["nodes"][1].as_object_mut().unwrap().remove(field);
+        check_code(f, "E01");
+    }
+    for field in ["targets", "bottlenecks"] {
+        let mut f = diamond();
+        f["nodes"][0][field] = f["nodes"][1][field].clone();
+        check_code(f, "E01");
+    }
+}
+
+#[test]
+fn staging_error_keeps_previous_graph_and_unrelated_assets() {
+    let fx = Fixture::new(false);
+    let site = fx.0.join("site");
+    fs::create_dir_all(site.join("api/v1/domains.json")).unwrap();
+    for name in ["tree.json", "index.html", "llms.txt"] {
+        fs::write(site.join(name), "previous").unwrap();
+    }
+    fx.run("build", 1);
+    for name in ["tree.json", "index.html", "llms.txt"] {
+        assert_eq!(fs::read_to_string(site.join(name)).unwrap(), "previous");
+    }
+    assert!(!site.join("api/v1/stats.json").exists());
+    assert_eq!(fs::read_dir(fx.0.join("target")).unwrap().count(), 0);
+}
+
+#[test]
+fn domain_readiness_uses_external_open_parents() {
+    let mut f = domain(DOMAINS[1]);
+    let mut late = node("late", DOMAINS[1], 2040);
+    late["status"] = json!("active-rd");
+    late["trl"] = json!(5);
+    f["nodes"]
+        .as_array_mut()
+        .unwrap()
+        .extend([node("early", DOMAINS[1], 2032), late]);
+    f["edges"] = json!([edge(DOMAINS[1], "early"), edge("bb", "late")]);
+    let mut inp = input(diamond());
+    inp.files.push((
+        format!("data/domains/{}.json", DOMAINS[1]),
+        serde_json::from_value(f).unwrap(),
+    ));
+    let e = validate(&inp, true, DATE, &mut Diagnostics::default()).unwrap();
+    let stats = e.domain_stats();
+    assert_eq!(stats[DOMAINS[1]]["readiness"], 0.5);
+    assert_eq!(stats[DOMAINS[1]]["median_frontier_trl"], 3.5);
+    assert_eq!(
+        e.frontier(Some(DOMAINS[1]), None)[1]["unresolved"],
+        json!(["bb"])
+    );
+    assert_eq!(
+        e.bottlenecks(Some(1))[0]["immediate_ids"],
+        json!(["cc", "dd", "late"])
+    );
+}
