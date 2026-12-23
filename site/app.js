@@ -502,9 +502,13 @@ document.addEventListener('keydown', e=>{
 })
 
 async function start() {
+  const loader = $('boot-loader')
+  if (loader) loader.hidden = false
+  $('notice').textContent = ''
   try {
     g = await loadGraph()
   } catch (err) {
+    if (loader) loader.hidden = true
     $('notice').innerHTML = esc(err.message)+'. Run <code>tot build</code> to publish the edition.'
     $('retry').hidden = false
     $('retry').onclick = start
@@ -513,6 +517,7 @@ async function start() {
     restore()
     return
   }
+  if (loader) loader.hidden = true
   $('retry').hidden = true
   if (g.stats.forecast_model) $('trial-count').textContent = g.stats.forecast_model.trials.toLocaleString('en-US')
   const date = new Date(g.as_of+'T00:00Z').toLocaleDateString('en-US',{month:'short',year:'numeric',timeZone:'UTC'})

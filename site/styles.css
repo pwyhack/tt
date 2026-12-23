@@ -79,6 +79,12 @@ input::placeholder{color:var(--muted)}
 #results small,td small{display:block;font-size:.8rem}
 #results button:is(:hover,:focus) small{color:var(--paper);opacity:.78}
 #notice:not(:empty){padding:.55rem 0;border-bottom:1px solid var(--rule)}
+#boot-loader{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.65rem;height:calc(100dvh - var(--header,103px));min-height:60dvh;color:var(--muted);font-size:var(--small);opacity:0;animation:boot-show .22s ease .12s forwards}
+.boot-glyph{color:var(--ink);opacity:.82}
+.boot-glyph circle:first-child{transform-origin:13px 13px;animation:boot-orbit 6s linear infinite}
+@keyframes boot-show{to{opacity:1}}
+@keyframes boot-orbit{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#boot-loader{opacity:1;animation:none}.boot-glyph circle:first-child{animation:none}}
 #overlay{display:flex;width:100%;height:calc(100dvh - var(--header,103px));min-height:74dvh;border-bottom:1px solid}
 .hero-center{display:flex;flex:1;min-width:0;flex-direction:column}
 #tree-stage{position:relative;flex:1;min-height:0}
