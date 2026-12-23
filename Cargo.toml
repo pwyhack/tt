@@ -2,6 +2,14 @@
 name = "tot"
 version = "2.6.0"
 edition = "2024"
+rust-version = "1.88"
+description = "Compiler and CLI for treeof.tech, a dated dependency graph of human technology"
+license = "MIT"
+repository = "https://github.com/pwyhack/tt"
+homepage = "https://treeof.tech"
+readme = "README.md"
+keywords = ["technology", "graph", "forecasting", "dag", "history"]
+categories = ["command-line-utilities"]
 publish = false
 
 [dependencies]

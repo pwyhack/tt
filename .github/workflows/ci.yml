@@ -25,21 +25,22 @@ jobs:
         run: cargo fmt --check
 
       - name: Clippy
-        run: cargo clippy --all-targets -- -D warnings
+        run: cargo clippy --locked --all-targets -- -D warnings
 
       - name: Rust unit tests
-        run: cargo test
+        run: cargo test --locked
 
       - name: Validate full technology DAG (E01-E16)
-        run: cargo run --release -- check
+        run: cargo run --locked --release -- check
 
-      - name: Verify deterministic build
+      - name: Verify deterministic build & clean site artifacts
         run: |
-          cargo run --release -- build
+          cargo run --locked --release -- build
           H1=$(sha256sum site/tree.json | awk '{print $1}')
-          cargo run --release -- build
+          cargo run --locked --release -- build
           H2=$(sha256sum site/tree.json | awk '{print $1}')
           test "$H1" = "$H2"
+          git diff --exit-code -- site
 
       - name: Check JS module syntax
         run: |
