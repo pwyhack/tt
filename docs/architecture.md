@@ -195,7 +195,7 @@ Set canonical home, description, OG title, URL, site and image alt text, plus a 
 
 ## Repository and release
 
-Target layout after the v1 migration, relative to `/Users/p/tt`. Only `site/` is public.
+Target layout relative to the repository root. Only `site/` is public.
 
 ```text
 Cargo.toml  Cargo.lock  README.md  LICENSE  .gitignore  wrangler.jsonc

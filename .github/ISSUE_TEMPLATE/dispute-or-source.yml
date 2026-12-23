@@ -1,0 +1,25 @@
+name: Dispute a date, edge, or forecast
+description: Challenge a historical date, missing/wrong dependency, or open-target forecast with evidence
+labels: ["review"]
+body:
+  - type: input
+    id: node_id
+    attributes:
+      label: Affected node ID(s)
+      placeholder: e.g. nuclear-fission or fusion-grid-power
+    validations:
+      required: true
+  - type: textarea
+    id: argument
+    attributes:
+      label: What should change and why?
+      description: Point to the specific claim, edge mechanism, or forecast assumption you are disputing.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting source(s)
+      description: Link the primary paper, archival record, benchmark, or engineering report.
+    validations:
+      required: true

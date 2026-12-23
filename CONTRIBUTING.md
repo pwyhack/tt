@@ -81,24 +81,20 @@ To revise a date without resolving the goal, give the evidence that changed your
 
 ## Upgrade a source
 
-This is the best first contribution. Nine milestones in edition 2.0.0 cite only an encyclopedia and trigger warning `W02`:
+This is the best first contribution. Edition 2.2.0 has **zero** `W02` encyclopedia-only milestone warnings, so the highest-leverage improvements now are:
 
-| Field | Milestones |
-| --- | --- |
-| Materials & Chemistry | `mineral-acids`, `lead-chamber-process`, `coke-smelting` |
-| Energy & Climate | `percussion-well-drilling`, `water-powered-bellows`, `windmill` |
-| Infrastructure & Mathematics | `masonry-arch`, `roman-roads` |
-| Computation & AI | `abacus` |
+1. **Upgrading `inferred` historical edges to `documented`** by attaching a primary paper, museum record, patent, or technical history showing the direct causal transfer.
+2. **Adding stronger primary sources** (patents, original papers, archival museum records) to milestones that currently cite only a secondary institutional overview.
 
-1. Run `cargo run -- node abacus` to see the date and claim being made.
-2. Find a museum record, paper, patent or institutional page that supports **that** claim, and read it.
-3. Add it to `sources` with a `title`, an `https` URL and the right `kind`: `primary`, `paper`, `institutional` or `standard`. A node may have up to five sources.
-4. If the better source disagrees with the date, correct the date or add a `year_range`, and say so in the pull request. Check that the edges still run forward in time.
-5. Run `cargo run -- check`. The `W02` warning for that node should be gone.
+Workflow:
 
-Do not relabel an encyclopedia to silence the warning. `cargo run -- check` always shows the current list.
+1. Run `cargo run -- node nuclear-fission` or `cargo run -- prereqs nuclear-fission` to inspect the claims and edge notes.
+2. Find a primary record, paper, patent or institutional source that directly supports **that** claim, and read it.
+3. Add it to `sources` with a `title`, an `https` URL and the right `kind`: `primary`, `paper`, `institutional` or `standard`. A node or edge may carry up to five sources.
+4. If the primary source disagrees with the date, correct the date or add a `year_range`, and say so in the pull request. Check that all edges still run forward in time (`E06`).
+5. Run `cargo run -- check`.
 
-Edges need sources too. Most historical edges are `inferred`. Finding a source that supports the relationship itself lets you change one to `documented`.
+Do not relabel an encyclopedia as `institutional` to bypass `W02`. `cargo run -- check` always shows the current warning list.
 
 ## What the pull request says
 

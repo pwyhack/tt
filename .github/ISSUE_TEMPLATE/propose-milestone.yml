@@ -1,0 +1,55 @@
+name: Propose a milestone or frontier target
+description: Suggest a missing historical breakthrough or a falsifiable open R&D target
+labels: ["data"]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: Proposed node ID (kebab-case)
+      placeholder: e.g. neutron-discovery or room-temperature-superconductor
+    validations:
+      required: true
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Applied-science domain
+      options:
+        - materials-chemistry
+        - energy-climate
+        - biology-medicine
+        - agriculture-ecology
+        - physics-instrumentation
+        - computation-ai
+        - information-comms
+        - manufacturing-robotics
+        - mobility-aerospace
+        - infrastructure-math
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Abstraction layer (see docs/levels.md)
+      options:
+        - L0 — Principles & Formalisms
+        - L1 — Substrates & Matter
+        - L2 — Primitives & Processes
+        - L3 — Instruments & Machines
+        - L4 — Systems & Infrastructure
+        - L5 — Horizons & Autonomous Loops
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Capability, date (or P10/P50/P90 window), and prerequisites
+      description: What could people reliably do that they could not do before? Which existing node IDs are its nearest prerequisites and unlocks?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary sources (HTTPS URLs)
+      description: Prefer original papers, patents, museum records, or standards over encyclopedias. For open targets, include measurable completion criteria.
+    validations:
+      required: true

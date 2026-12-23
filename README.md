@@ -8,7 +8,7 @@ The graph is plain JSON, checked by a Rust compiler and served as static files. 
 
 ## At a glance
 
-| Edition 2.2, reviewed through 2026-12-22 | |
+| Edition 2.2.0, reviewed through 2026-12-22 | |
 | --- | --- |
 | Milestones | 1,061 |
 | Dependencies | 2,669 (max DAG depth 41) |
