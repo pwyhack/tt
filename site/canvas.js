@@ -1,7 +1,8 @@
-import {radialView} from './radial.js'
-import {hard, frontier, statuses, year} from './graph.js'
+import {radialView} from './radial.js?v=2.6.1'
+import {hard, frontier, statuses, year} from './graph.js?v=2.6.1'
 
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v))
+const pixelRatio = () => Math.min(window.devicePixelRatio || 1, 2)
 const font = size => size + 'px "Times New Roman",Times,serif'
 function palette() {
   const s = getComputedStyle(document.documentElement)
@@ -36,7 +37,7 @@ export function timeline(now) {
 // pattern can be used on both the visible canvas and its backing layers.
 function stripes(c, color, pitch = 6, thickness = 1) {
   const tile = document.createElement('canvas')
-  tile.width = tile.height = Math.round(pitch*(window.devicePixelRatio || 1))
+  tile.width = tile.height = Math.round(pitch*pixelRatio())
   const ctx = tile.getContext('2d')
   const scale = tile.width/pitch
   ctx.scale(scale,scale)
@@ -79,7 +80,7 @@ function spatialGrid() {
 }
 
 const faces = [font(12),'bold '+font(12),font(14),'bold '+font(14)]
-const marginX = 280, marginY = 120
+const marginX = 180, marginY = 90
 export function renderer(canvas, tip, graph, events) {
   const screen = canvas.getContext('2d')
   if (!screen) return null
@@ -87,6 +88,7 @@ export function renderer(canvas, tip, graph, events) {
   const {position,ticks} = timeline(graph.now)
   const axis = 30
   const world = document.createElement('canvas'), baseCanvas = document.createElement('canvas')
+  const quickCanvas = document.createElement('canvas')
   let width, height, left, span, lane, lanes, nodes, state, laneIndex, dpr, rx, ry
   let zoom = 1, panX = 0, panY = 0, base = 0, frame, settle
   let hover = '', preview, selection, dirty = true, points, selected = '', grid, packed, baseValid = false
@@ -110,7 +112,7 @@ export function renderer(canvas, tip, graph, events) {
   const radial = radialView(screen,graph,request,spatialGrid,world)
   const circular = () => state?.layout==='radial'
   const screenX = t => left + 8 + (t-base)*span*zoom - panX
-  const yScale = () => lanes.length === 1 ? 1 : zoom ** .72
+  const yScale = () => lanes.length === 1 ? 1 : Math.min(3.8, zoom ** .55)
   const centerY = i => axis + (i+.5)*lane*yScale() - panY
   const snap = x => Math.round(x)+.5
 
@@ -182,7 +184,7 @@ export function renderer(canvas, tip, graph, events) {
     if (!state || !canvas.clientWidth || !canvas.clientHeight) return
     const rect = canvas.getBoundingClientRect()
     if (hover) leave()
-    const nextDpr = window.devicePixelRatio || 1
+    const nextDpr = pixelRatio()
     if (dpr!==nextDpr) {
       dpr = nextDpr
       redraw(true)
@@ -228,6 +230,7 @@ export function renderer(canvas, tip, graph, events) {
     if (circular()) {
       packed = selection = points = null
       baseCanvas.width = 0
+      quickCanvas.width = 0
       radial.update(next,visible,width,height)
     } else {
       radial.reset()
@@ -256,10 +259,13 @@ export function renderer(canvas, tip, graph, events) {
   function scale(factor, x = (width+left)/2, y = (height+axis)/2) {
     if (circular()) { leave(); return radial.scale(factor,x,y) }
     const old = zoom, before = yScale()
-    zoom = clamp(zoom*factor, 1, 96)
+    zoom = clamp(zoom*factor, 1, 24)
     if (zoom===old) return
     panX = (panX+x-left-8)*zoom/old - (x-left-8)
     panY = (panY+y-axis)*yScale()/before - (y-axis)
+    scheduleView()
+  }
+  function scheduleView() {
     bounds()
     leave()
     baseValid = false
@@ -268,7 +274,7 @@ export function renderer(canvas, tip, graph, events) {
       settle = 0
       baseValid = false
       request(viewChanged())
-    },90)
+    },65)
     request()
   }
   function cancelZoom() {
@@ -446,13 +452,7 @@ export function renderer(canvas, tip, graph, events) {
       const path = e.confidence==='projected' ? (strong ? dashed : projected) : (strong ? solid : soft)
       wire(path,a,b,strong && arrows)
     }
-    stroke(solid,pal.wireHard,.85)
-    if (arrows) {
-      c.fillStyle = pal.wireHard
-      c.fill(arrows)
-    }
-    projected.addPath(dashed)
-    return {soft,projected,dashed}
+    return {soft,projected,dashed,solid,arrows}
   }
   function compact(dots,ports) {
     const ticks = new Path2D()
@@ -551,15 +551,22 @@ export function renderer(canvas, tip, graph, events) {
   function needsPack() {
     if (dirty || !packed || (zoom>=3)!==(packed.zoom>=3)) return true
     const {sx,sy,dx,dy} = transform()
-    if (sx>1.8 || sx<1/1.8) return true
+    if (sx>1.38 || sx<1/1.38) return true
     // Allow extra space for displaced cards near the buffer edges.
     return (left-dx)/sx<left-marginX+96 || (width-dx)/sx>width+marginX-96 ||
       (axis-dy)/sy<axis-marginY+24 || (height-dy)/sy>height+marginY-24
   }
   function layerContext(layer) {
-    layer.width = Math.ceil((width-left+2*marginX)*rx)
-    layer.height = Math.ceil((height-axis+2*marginY)*ry)
+    const w = Math.ceil((width-left+2*marginX)*rx)
+    const h = Math.ceil((height-axis+2*marginY)*ry)
     const ctx = layer.getContext('2d')
+    if (layer.width===w && layer.height===h) {
+      ctx.resetTransform()
+      ctx.clearRect(0,0,w,h)
+    } else {
+      if (layer.width!==w) layer.width = w
+      if (layer.height!==h) layer.height = h
+    }
     ctx.setTransform(rx,0,0,ry,(marginX-left)*rx,(marginY-axis)*ry)
     ctx.textBaseline = 'middle'
     return ctx
@@ -569,25 +576,26 @@ export function renderer(canvas, tip, graph, events) {
     prepareLabels(cards)
     packed = {zoom,scale:yScale(),panX,panY}
     selection = null
-    c = layerContext(world)
-    const {soft,projected,dashed} = wires()
-    compact(dots,ports)
-    for (const p of cards) card(p,false)
-    // Share the expensive solid wires and card pass. Only the low-zoom
-    // gesture variant needs a copy without soft links.
-    if (zoom<3) {
-      packed.quick = document.createElement('canvas')
-      const ctx = layerContext(packed.quick)
-      ctx.save()
-      ctx.setTransform(1,0,0,1,0,0)
-      ctx.drawImage(world,0,0)
-      ctx.restore()
-      packed.dashed = dashed
-    }
-    c.globalCompositeOperation = 'destination-over'
+    const {soft,projected,dashed,solid,arrows} = wires()
+    const backgroundLayer = layerContext(world)
+    c = backgroundLayer
     stroke(soft,pal.wireSoft,.85)
     stroke(projected,pal.wireHard,.85,true)
-    c.globalCompositeOperation = 'source-over'
+    // At low zoom the gesture buffer doubles as the foreground of the full scene.
+    if (zoom<3) c = layerContext(quickCanvas)
+    else if (quickCanvas.width) quickCanvas.width = 0
+    stroke(dashed,pal.wireHard,.85,true)
+    stroke(solid,pal.wireHard,.85)
+    if (arrows) {
+      c.fillStyle = pal.wireHard
+      c.fill(arrows)
+    }
+    compact(dots,ports)
+    for (const p of cards) card(p,false)
+    if (zoom<3) {
+      backgroundLayer.resetTransform()
+      backgroundLayer.drawImage(quickCanvas,0,0)
+    }
     c = screen
     dirty = baseValid = false
     // Prime the hover composite off the interaction path when possible.
@@ -629,15 +637,7 @@ export function renderer(canvas, tip, graph, events) {
     if (withSelection && packed.zoom>=3) {
       blit(selectedLayer())
     } else {
-      const layer = settle && zoom<2.5 ? packed.quick : world
-      if (layer===packed.quick && packed.dashed) {
-        const target = c
-        c = layer.getContext('2d')
-        c.globalCompositeOperation = 'destination-over'
-        stroke(packed.dashed,pal.wireHard,.85,true)
-        packed.dashed = null
-        c = target
-      }
+      const layer = settle && zoom<2.5 ? quickCanvas : world
       if (dim) c.globalAlpha = .12
       blit(layer)
       if (withSelection) {
@@ -862,7 +862,14 @@ export function renderer(canvas, tip, graph, events) {
   canvas.addEventListener('wheel', e => {
     e.preventDefault()
     const {x,y} = coords(e)
-    scale(Math.exp(clamp(-e.deltaY*(e.ctrlKey ? .012 : .0025),-.6,.6)),x,y)
+    if (e.ctrlKey) {
+      scale(Math.exp(clamp(-e.deltaY*.008,-.35,.35)),x,y)
+    } else if (!circular() && zoom>1.02 && Math.abs(e.deltaX)>Math.abs(e.deltaY)) {
+      panX += e.deltaX
+      scheduleView()
+    } else {
+      scale(Math.exp(clamp(-e.deltaY*.0012,-.25,.25)),x,y)
+    }
   },{passive:false})
   return {update, fit, focus, scale, redraw, count:radial.count, radialNodes:radial.nodes}
 }

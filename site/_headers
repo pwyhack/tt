@@ -9,9 +9,9 @@
 /*.html
   Cache-Control: public, max-age=60, stale-while-revalidate=3600
 /*.js
-  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+  Cache-Control: public, max-age=60, must-revalidate
 /*.css
-  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+  Cache-Control: public, max-age=60, must-revalidate
 /*.png
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 /*.svg

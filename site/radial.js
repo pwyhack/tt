@@ -1,4 +1,4 @@
-import {frontier, hard, year} from './graph.js'
+import {frontier, hard, year} from './graph.js?v=2.6.1'
 
 const turn = Math.PI*2
 const polar = (r,a) => [r*Math.cos(a),r*Math.sin(a)]
@@ -109,11 +109,12 @@ export function radialView(screen,graph,request,spatialGrid,buffer) {
     settle = setTimeout(()=>{
       cache = null
       request()
-    },90)
+    },65)
     request()
   }
   function scale(factor,x=width/2,y=height/2) {
-    const next = Math.min(24,Math.max(.45,zoom*factor))
+    const next = Math.min(8,Math.max(.55,zoom*factor))
+    if (next===zoom) return
     pan((shiftX+width/2-x)*(next/zoom-1),(shiftY+height/2-y)*(next/zoom-1))
     zoom = next
   }
@@ -258,11 +259,11 @@ export function radialView(screen,graph,request,spatialGrid,buffer) {
     pal = palette
     if (motion) return paint(0,0,hover)
     const {a:rx,d:ry} = screen.getTransform()
-    const mx = 200, my = 120
+    const mx = 140, my = 90
     const x = width/2+shiftX, y = height/2+shiftY
     let scale = cache ? zoom/cache.zoom : 1
     let dx = cache ? x-cache.x*scale : 0, dy = cache ? y-cache.y*scale : 0
-    if (!cache || scale>1.8 || dx>mx*scale || dy>my*scale ||
+    if (!cache || scale>1.38 || scale<1/1.38 || dx>mx*scale || dy>my*scale ||
         dx+(width+mx)*scale<width || dy+(height+my)*scale<height) {
       buffer.width = Math.ceil((width+2*mx)*rx)
       buffer.height = Math.ceil((height+2*my)*ry)

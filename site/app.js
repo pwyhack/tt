@@ -1,5 +1,5 @@
-import {loadGraph, loadFactorDefaults, readState, writeState, frontier, hard, statuses, year, layer, layers, loops, aiTiers, sorts} from './graph.js'
-import {renderer} from './canvas.js'
+import {loadGraph, loadFactorDefaults, readState, writeState, frontier, hard, statuses, year, layer, layers, loops, aiTiers, sorts} from './graph.js?v=2.6.1'
+import {renderer} from './canvas.js?v=2.6.1'
 
 const $ = id => document.getElementById(id)
 const dialog = $('detail'), search = $('search'), canvas = $('dag-canvas')
