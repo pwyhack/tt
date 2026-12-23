@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/tree.schema.json",
   "format": "treeof/domain@2",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "domain": {
     "id": "manufacturing-robotics",
     "label": "Manufacturing & Robotics",
@@ -6254,6 +6254,77 @@
       ]
     },
     {
+      "id": "general-purpose-robot",
+      "name": "General-purpose robot",
+      "domain": "manufacturing-robotics",
+      "subdomain": "robotics",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2031,
+      "year_range": [
+        2028,
+        2042
+      ],
+      "date_label": "c. 2031 (2028–2042)",
+      "era": "near-frontier",
+      "summary": "In 2026 Figure 03 arrived at BMW, Boston Dynamics tested Atlas in factory logistics and reported 50 million boxes unloaded by its Stretch fleet. Vision-language-action models broaden the tasks robots can learn.",
+      "novelty": "A change in assignment could be expressed in ordinary instructions instead of a new control program.",
+      "bottlenecks": [
+        "Recovery after a failed grasp",
+        "Transfer to unseen tools",
+        "Joint wear during continuous work"
+      ],
+      "targets": [
+        "≥ 95% success on 1,000 independently assigned physical tasks withheld from training, without operator help",
+        "≥ 1,000 operating hours between failures on average over ≥ 10,000 fleet hours"
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "3–18 months; 10,000 fleet hours",
+        "capital": "well-funded",
+        "ai_acceleration": "high",
+        "development_signal": "commercial-race",
+        "rationale": "Industrial deployments strengthen hardware readiness. Figure reports 56% success on three chores across unseen homes, far below the target. Independent 1,000-task evaluation and fleet failure logs would move the median.",
+        "scifi_lineage": {
+          "work": "I, Robot",
+          "author": "Isaac Asimov",
+          "year": 1950,
+          "note": "The stories follow robots through varied assignments in homes, mines and space stations."
+        }
+      },
+      "sources": [
+        {
+          "title": "Figure · F.03 arrives at BMW",
+          "url": "https://www.figure.ai/news/f-03-at-bmw",
+          "kind": "primary"
+        },
+        {
+          "title": "Boston Dynamics · Atlas actions and agents for long-horizon work",
+          "url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
+          "kind": "primary"
+        },
+        {
+          "title": "Boston Dynamics · Stretch autonomous unloading milestone",
+          "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/",
+          "kind": "primary"
+        },
+        {
+          "title": "Google DeepMind · Gemini Robotics 2.5",
+          "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+          "kind": "primary"
+        },
+        {
+          "title": "Figure · Helix 2.5 zero-shot 30-home generalization",
+          "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "closed-loop-metal-printing",
       "name": "Self-correcting metal printing",
       "domain": "manufacturing-robotics",
@@ -6299,72 +6370,6 @@
         {
           "title": "GE Aviation reaches new milestones in advanced manufacturing for more fuel-efficient jet engines | GE Aerospace News",
           "url": "https://www.geaerospace.com/news/press-releases/other-news-information/ge-aviation-reaches-new-milestones-advanced-manufacturing",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "id": "general-purpose-robot",
-      "name": "General-purpose robot",
-      "domain": "manufacturing-robotics",
-      "subdomain": "robotics",
-      "kind": "system",
-      "layer": "L5",
-      "tier": 1,
-      "status": "active-rd",
-      "trl": 5,
-      "year": 2034,
-      "year_range": [
-        2029,
-        2052
-      ],
-      "date_label": "c. 2034 (2029–2052)",
-      "era": "near-frontier",
-      "summary": "One robot learns from varied demonstrations and works through unfamiliar physical jobs without task-specific programming.",
-      "novelty": "A change in assignment could be expressed in ordinary instructions instead of a new control program.",
-      "bottlenecks": [
-        "Recovery after a failed grasp",
-        "Transfer to unseen tools",
-        "Joint wear during continuous work"
-      ],
-      "targets": [
-        "≥ 95% success on 1,000 independently assigned physical tasks withheld from training, without operator help",
-        "≥ 1,000 operating hours between failures on average over ≥ 10,000 fleet hours"
-      ],
-      "forecast": {
-        "prereq_readiness": "partial",
-        "feedback_loop": "hardware-fab",
-        "cycle_time": "3–18 months; 10,000 fleet hours",
-        "capital": "well-funded",
-        "ai_acceleration": "high",
-        "development_signal": "commercial-race",
-        "rationale": "Figure reports 56% success on three chores in unfamiliar homes. The median allows for both broader skills and mechanical wear. Independent results on hundreds of withheld jobs with fleet failure logs would move it earlier.",
-        "scifi_lineage": {
-          "work": "I, Robot",
-          "author": "Isaac Asimov",
-          "year": 1950,
-          "note": "The stories follow robots through varied assignments in homes, mines and space stations."
-        }
-      },
-      "sources": [
-        {
-          "title": "RT-2: New model translates vision and language into action — Google DeepMind",
-          "url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/",
-          "kind": "primary"
-        },
-        {
-          "title": "AI & Robotics | Timeline of Computer History | Computer History Museum",
-          "url": "https://www.computerhistory.org/timeline/ai-robotics/",
-          "kind": "institutional"
-        },
-        {
-          "title": "Encyclopedia.com · I, Robot",
-          "url": "https://www.encyclopedia.com/arts/educational-magazines/i-robot",
-          "kind": "encyclopedia"
-        },
-        {
-          "title": "Figure · Helix 2.5 trials in 30 unfamiliar homes",
-          "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
           "kind": "primary"
         }
       ]
@@ -6652,6 +6657,52 @@
       ]
     },
     {
+      "id": "diamondoid-mechanosynthesis",
+      "name": "Diamondoid mechanosynthesis",
+      "domain": "manufacturing-robotics",
+      "subdomain": "nanofabrication",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 1,
+      "year": 2062,
+      "year_range": [
+        2040,
+        2140
+      ],
+      "date_label": "c. 2062 (2040–2140)",
+      "era": "deep-frontier",
+      "summary": "Positionally controlled covalent carbon bond placement would construct designed three-dimensional diamondoid nanostructures using scanning-probe tools in ultra-high vacuum.",
+      "novelty": "Individual chemical bonding operations could fabricate designed 3D diamond-based structures with atomic precision.",
+      "bottlenecks": [
+        "Selective repeatable bonding in three dimensions",
+        "Tip stability and control of unwanted reactions",
+        "Independent volumetric atom-site verification"
+      ],
+      "targets": [
+        "Fabricate ≥ 10 independently designed 3D diamondoid nanostructures of ≥ 1,000 carbon lattice sites each by positional covalent bond placement.",
+        "Independent atom-resolved structural verification finds 0 misplaced or missing lattice atoms in all 10 test structures."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "simulation-to-bench",
+        "cycle_time": "1–8 weeks per experimental batch",
+        "capital": "underfunded",
+        "ai_acceleration": "high",
+        "development_signal": "stealth-or-early",
+        "rationale": "Experimental repeatability of 3D covalent placement sets the median. A reproducible small 3D diamondoid with independently verified atom sites would move P10. Direct investment is uncertain.",
+        "rediscovery": "Computational work in 2008 analyzed positional diamond mechanosynthesis. Better scanning-probe control and defect metrology make its proposed chemistry more testable."
+      },
+      "sources": [
+        {
+          "title": "Freitas and Merkle · A minimal toolset for positional diamond mechanosynthesis (theoretical study)",
+          "url": "https://www.molecularassembler.com/Papers/MinToolset.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "atomically-precise-manufacturing",
       "name": "Atomically precise manufacturing",
       "domain": "manufacturing-robotics",
@@ -6685,7 +6736,7 @@
         "capital": "underfunded",
         "ai_acceleration": "moderate",
         "development_signal": "stealth-or-early",
-        "rationale": "Single-site control leaves no proven way to build and inspect a milligram. Independent defect counts that stay low as three-dimensional samples grow would justify an earlier median. Direct funding is unclear.",
+        "rationale": "Diamondoid mechanosynthesis is one possible route from atomic-site control to 3D structures. Independent defect counts as samples scale toward milligram mass would move the median. Direct funding is unclear.",
         "scifi_lineage": {
           "work": "Engines of Creation",
           "author": "K. Eric Drexler",
@@ -7054,6 +7105,13 @@
       "to": "atomically-precise-manufacturing",
       "type": "enables",
       "note": "Self-limiting growth could cover completed layers without disturbing them.",
+      "confidence": "projected"
+    },
+    {
+      "from": "diamondoid-mechanosynthesis",
+      "to": "atomically-precise-manufacturing",
+      "type": "enables",
+      "note": "Defect-free positional diamondoid synthesis would establish one material route toward larger atomically precise objects.",
       "confidence": "projected"
     },
     {
@@ -8077,6 +8135,27 @@
       "type": "enables",
       "note": "Hard diamond abrasive cuts brittle crystalline substrates with narrow kerfs.",
       "confidence": "inferred"
+    },
+    {
+      "from": "atomic-layer-deposition",
+      "to": "diamondoid-mechanosynthesis",
+      "type": "enables",
+      "note": "Controlled atomic-scale surface chemistry provides experience in sequential bond formation.",
+      "confidence": "projected"
+    },
+    {
+      "from": "closed-loop-metal-printing",
+      "to": "diamondoid-mechanosynthesis",
+      "type": "enables",
+      "note": "Closed-loop fabrication demonstrates methods for measuring and repairing deviations during a build.",
+      "confidence": "projected"
+    },
+    {
+      "from": "scanning-tunneling-microscope",
+      "to": "diamondoid-mechanosynthesis",
+      "type": "requires",
+      "note": "Scanning probes provide a platform for atom-scale positioning and measurement.",
+      "confidence": "projected"
     },
     {
       "from": "powder-bed-fusion",

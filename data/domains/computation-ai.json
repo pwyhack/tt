@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/tree.schema.json",
   "format": "treeof/domain@2",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "domain": {
     "id": "computation-ai",
     "label": "Computation & AI",
@@ -5908,15 +5908,15 @@
       "layer": "L5",
       "tier": 0,
       "status": "active-rd",
-      "trl": 5,
-      "year": 2030,
+      "trl": 6,
+      "year": 2028,
       "year_range": [
-        2028,
-        2045
+        2027,
+        2033
       ],
-      "date_label": "c. 2030 (2028–2045)",
+      "date_label": "c. 2028 (2027–2033)",
       "era": "near-frontier",
-      "summary": "An AI system that picks a question, runs the study and reports a finding that others can reproduce. By 2026 one had passed review at a conference workshop.",
+      "summary": "An AI system that picks a question, runs the study and reports a finding that others can reproduce. By late 2026 AI had helped prove the Riemann hypothesis and found over 10,000 serious software flaws, but people still chose the goals.",
       "novelty": "Research could proceed in fields where there are too few people to do it.",
       "bottlenecks": [
         "Agents drift or make unnoticed errors over long tasks",
@@ -5928,6 +5928,21 @@
         "≥ 80% of those findings independently replicated"
       ],
       "sources": [
+        {
+          "title": "Lean FRO and Mathlib Initiative · Lean verification of the Riemann Hypothesis",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+          "kind": "primary"
+        },
+        {
+          "title": "Anthropic · Project Glasswing: an initial update",
+          "url": "https://www.anthropic.com/research/glasswing-initial-update",
+          "kind": "primary"
+        },
+        {
+          "title": "Google DeepMind · AlphaGenome Atlas",
+          "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+          "kind": "primary"
+        },
         {
           "title": "Lu et al. · Towards end-to-end automation of AI research",
           "url": "https://arxiv.org/abs/2606.15497",
@@ -5952,7 +5967,7 @@
           "year": 2004,
           "note": "Research paper, not fiction: a robot that formed and tested its own hypotheses in yeast genetics."
         },
-        "rationale": "Peer review and independent replication set the median, not the speed of the agent. Ten replicated findings in digital fields would settle it. Laboratory work would take longer."
+        "rationale": "Peer review and independent replication set the median, not agent speed. The Riemann proof, Project Glasswing and AlphaGenome Atlas show scale under human direction. Ten replicated findings with logged human time would settle it."
       }
     },
     {
@@ -5964,15 +5979,15 @@
       "layer": "L2",
       "tier": 1,
       "status": "active-rd",
-      "trl": 5,
-      "year": 2032,
+      "trl": 6,
+      "year": 2030,
       "year_range": [
         2028,
-        2045
+        2038
       ],
-      "date_label": "c. 2032 (2028–2045)",
+      "date_label": "c. 2030 (2028–2038)",
       "era": "near-frontier",
-      "summary": "Software that turns a written specification into a finished, manufacturable processor. AI already helps with floorplans and code, under close human control.",
+      "summary": "Software that turns a written specification into a finished, manufacturable processor. In 2026 an agent took a 219-word brief to a tape-out-ready RISC-V core in 12 hours, but no chip was made.",
       "novelty": "A small team could order a custom chip much as it now orders a circuit board.",
       "bottlenecks": [
         "Checking a design takes more effort than creating it",
@@ -5984,6 +5999,16 @@
         "Power, speed and area within 10% of a design by an expert team"
       ],
       "sources": [
+        {
+          "title": "Verkor · Design Conductor: an agent builds a 1.5 GHz RISC-V CPU",
+          "url": "https://arxiv.org/abs/2603.08716",
+          "kind": "paper"
+        },
+        {
+          "title": "Gao · Rebuilding the chip design toolchain with LLM agents",
+          "url": "https://arxiv.org/abs/2612.17479",
+          "kind": "paper"
+        },
         {
           "title": "Mirhoseini et al. · A graph placement methodology for fast chip design",
           "url": "https://doi.org/10.1038/s41586-021-03544-w",
@@ -5997,7 +6022,7 @@
         "capital": "well-funded",
         "ai_acceleration": "high",
         "development_signal": "active-pilots",
-        "rationale": "First silicon sets the median: design runs in hours, but fabrication takes months. A mostly automatic processor working on its first run would move it earlier."
+        "rationale": "First silicon sets the median: design runs in hours, fabrication takes months. Agents finished a small core in 2026 but still struggle with large layouts. A mostly automatic processor working on its first run would move it earlier."
       }
     },
     {
@@ -6009,15 +6034,15 @@
       "layer": "L3",
       "tier": 0,
       "status": "active-rd",
-      "trl": 4,
-      "year": 2034,
+      "trl": 5,
+      "year": 2032,
       "year_range": [
         2029,
-        2050
+        2042
       ],
-      "date_label": "c. 2034 (2029–2050)",
+      "date_label": "c. 2032 (2029–2042)",
       "era": "near-frontier",
-      "summary": "A machine that corrects its own errors fast enough to run very long programs on many protected qubits.",
+      "summary": "A machine that corrects its own errors fast enough to run very long programs. In 2026 Quantinuum ran a universal fault-tolerant demonstration on 8 logical qubits with live decoding; larger counts from IBM (70) and Infleqtion (30) relied on error detection.",
       "novelty": "Quantum programs could run to the end, not just for a few thousand steps.",
       "bottlenecks": [
         "Each protected qubit needs tens to hundreds of physical ones",
@@ -6029,6 +6054,21 @@
         "Error ≤ 1 × 10⁻⁸ per logical operation"
       ],
       "sources": [
+        {
+          "title": "Brown et al. · Real-time decoding of quantum kirigami",
+          "url": "https://arxiv.org/abs/2612.02257",
+          "kind": "paper"
+        },
+        {
+          "title": "University of Chicago · IBM, UChicago demonstrate quantum advantage",
+          "url": "https://news.uchicago.edu/story/ibm-uchicago-demonstrate-quantum-advantage-outperforming-traditional-computers-quantum",
+          "kind": "institutional"
+        },
+        {
+          "title": "PostQuantum · Infleqtion 30 logical qubits rely on error detection",
+          "url": "https://postquantum.com/industry-news/infleqtion-30-logical-qubits/",
+          "kind": "institutional"
+        },
         {
           "title": "Bravyi et al. · High-threshold, low-overhead quantum memory",
           "url": "https://doi.org/10.1038/s41586-024-07107-7",
@@ -6053,7 +6093,66 @@
           "year": 1996,
           "note": "Theory paper, not fiction: showed how long quantum programs could survive imperfect parts."
         },
-        "rationale": "Scaling corrected qubits sets the median. IBM’s roadmap promises this size by 2029, but a roadmap is not delivery. Its intermediate machines arriving on time, or late, would move the date."
+        "rationale": "Scaling corrected qubits sets the median: 8 corrected qubits in 2026 against a target of 200. Live decoding removed one doubt. IBM’s 2029 roadmap machine arriving on time would move it earlier; a slip would move it later."
+      }
+    },
+    {
+      "id": "recursive-ai-rd-loop",
+      "name": "Self-improving AI research and hardware loop",
+      "domain": "computation-ai",
+      "subdomain": "machine-learning",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 0,
+      "status": "active-rd",
+      "trl": 3,
+      "year": 2032,
+      "year_range": [
+        2028,
+        2045
+      ],
+      "date_label": "c. 2032 (2028–2045)",
+      "era": "near-frontier",
+      "summary": "AI that chooses and runs its own research on algorithms and chips, each generation building a better next one inside fixed safety limits. In late 2026 AI speeds up the work, but people still supply most of the research judgment.",
+      "novelty": "Progress in AI would no longer be limited by the number of human researchers.",
+      "bottlenecks": [
+        "Research judgment and choice of goals still come from people",
+        "Training runs, chip fabrication and power set a floor on each cycle",
+        "Scalable oversight is unsolved: nobody can yet verify that a more capable successor keeps its limits",
+        "Gains on benchmarks may not carry over to whole systems"
+      ],
+      "targets": [
+        "≥ 10× less energy and compute cost for a fixed capability level, from algorithms and silicon combined",
+        "≥ 3 successive generations with ≤ 1% of research and design decisions made by people",
+        "0 breaches of pre-registered safety limits in audits by ≥ 2 outside teams"
+      ],
+      "sources": [
+        {
+          "title": "Forecasting Research Institute · How close is recursive self-improvement?",
+          "url": "https://forecastingresearch.org/research/recursive-self-improvement",
+          "kind": "institutional"
+        },
+        {
+          "title": "The Anthropic Institute · When AI builds itself",
+          "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+          "kind": "primary"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "days (algorithms); 3-12 months (chips)",
+        "capital": "megacap",
+        "ai_acceleration": "high",
+        "development_signal": "active-pilots",
+        "rediscovery": "Lenat’s Eurisko revised its own heuristics and was applied to chip design around 1980. General language models and large-scale computing now supply the breadth it lacked.",
+        "scifi_lineage": {
+          "work": "Speculations Concerning the First Ultraintelligent Machine",
+          "author": "I. J. Good",
+          "year": 1965,
+          "note": "Essay, not fiction: a machine that designs better machines would set off an “intelligence explosion”."
+        },
+        "rationale": "Chip fabrication and human research judgment set the median; algorithm work alone could move faster. An audited generation built with ≤ 1% human decisions would move it earlier. Failure to verify safety limits would move it later."
       }
     },
     {
@@ -6518,6 +6617,64 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "id": "human-whole-brain-emulation",
+      "name": "Working model of a whole human brain",
+      "domain": "computation-ai",
+      "subdomain": "machine-learning",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 0,
+      "status": "forecast",
+      "trl": 1,
+      "year": 2160,
+      "year_range": [
+        2085,
+        2300
+      ],
+      "date_label": "c. 2160 (2085–never)",
+      "era": "deep-frontier",
+      "summary": "A running model of one complete human brain that chooses its own actions and handles unrelated tasks as the person did. The largest human tissue mapped at synapse level so far is about one cubic millimetre.",
+      "novelty": "Human thought could be studied, and perhaps continued, outside a living body.",
+      "bottlenecks": [
+        "A human brain holds about 1,000 times more neurons than a mouse brain",
+        "Wiring maps do not record how strong or changeable each synapse is",
+        "Storing and running the model may need computing far more efficient than today’s",
+        "Consent, identity and legal status of an emulated person are unresolved"
+      ],
+      "targets": [
+        "≥ 95% of the neurons and synapses of 1 adult human brain mapped, checked by independent sampling",
+        "Error ≤ 1.25× the person’s own test–retest variation on ≥ 100 withheld, unrelated tasks",
+        "Activity matches ≥ 90% of recorded physiological measures at ≥ 1× real time"
+      ],
+      "sources": [
+        {
+          "title": "Zanichelli et al. · State of Brain Emulation Report 2025",
+          "url": "https://arxiv.org/abs/2510.15745",
+          "kind": "paper"
+        },
+        {
+          "title": "Sandberg and Bostrom · Whole Brain Emulation: A Roadmap",
+          "url": "https://gwern.net/doc/ai/scaling/hardware/2008-sandberg-wholebrainemulationroadmap.pdf",
+          "kind": "institutional"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "5-10 years per brain",
+        "capital": "underfunded",
+        "ai_acceleration": "high",
+        "development_signal": "stealth-or-early",
+        "scifi_lineage": {
+          "work": "Mind Children",
+          "author": "Hans Moravec",
+          "year": 1988,
+          "note": "Speculation in a science book: a human mind moved step by step into a machine."
+        },
+        "rationale": "Missing synaptic physiology sets the median, and a mouse-scale model must come first. A mouse model that predicts behaviour from its map would move it much earlier. It may never work."
+      }
     }
   ],
   "edges": [
@@ -6869,13 +7026,6 @@
       "to": "autonomous-research-agent",
       "type": "enables",
       "note": "Iterative tool use offers a mechanism for running experiments and incorporating external results.",
-      "confidence": "projected"
-    },
-    {
-      "from": "autonomous-materials-lab",
-      "to": "autonomous-research-agent",
-      "type": "enables",
-      "note": "Robotic laboratories would let agents test ideas on physical samples.",
       "confidence": "projected"
     },
     {
@@ -9052,6 +9202,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "near-landauer-logic",
+      "to": "human-whole-brain-emulation",
+      "type": "requires",
+      "note": "The assumed design simulates every synapse in real time, which needs logic far more efficient than today’s.",
+      "confidence": "projected"
+    },
+    {
+      "from": "whole-brain-connectome-emulation",
+      "to": "human-whole-brain-emulation",
+      "type": "requires",
+      "note": "A mouse-scale model must first show that a mapped brain can be made to behave like the original.",
+      "confidence": "projected"
+    },
+    {
       "from": "electromagnetic-relay",
       "to": "ibm-multiplying-punch",
       "type": "enables",
@@ -10562,6 +10726,20 @@
       "type": "enables",
       "note": "Recurrent neural architectures motivate studying how gradients propagate along repeated state transitions.",
       "confidence": "inferred"
+    },
+    {
+      "from": "autonomous-chip-design",
+      "to": "recursive-ai-rd-loop",
+      "type": "requires",
+      "note": "The hardware half of the loop needs processors designed with almost no engineer time.",
+      "confidence": "projected"
+    },
+    {
+      "from": "autonomous-research-agent",
+      "to": "recursive-ai-rd-loop",
+      "type": "requires",
+      "note": "The loop needs agents that choose, run and check their own experiments.",
+      "confidence": "projected"
     },
     {
       "from": "appel-ray-casting",

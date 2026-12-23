@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/tree.schema.json",
   "format": "treeof/domain@2",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "domain": {
     "id": "agriculture-ecology",
     "label": "Agriculture & Ecology",
@@ -6535,6 +6535,107 @@
       ]
     },
     {
+      "id": "synthetic-metabolic-biomanufacturing",
+      "name": "Synthetic metabolic food biomanufacturing",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-production",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2046,
+      "year_range": [
+        2035,
+        2080
+      ],
+      "date_label": "c. 2046 (2035–2080)",
+      "era": "near-frontier",
+      "summary": "An integrated gas-fermentation and cell-free synthesis industry would turn carbon dioxide, hydrogen and clean electricity into dietary proteins, fats and starches without agricultural land.",
+      "novelty": "A scalable food supply could be manufactured from inorganic carbon and clean energy in any region.",
+      "bottlenecks": [
+        "Gas transfer and energy costs at industrial scale",
+        "High-yield pathways for fats and starch",
+        "Food-grade recovery, nutrition and unsubsidized economics"
+      ],
+      "targets": [
+        "Produce ≥ 10,000 metric tonnes of food-grade proteins, fats and starches combined at one integrated site in 12 months from CO₂, H₂ and clean electricity.",
+        "Provide all 9 essential amino acids and both essential dietary fatty acids, with each macronutrient class contributing ≥ 10% of edible output by dry mass.",
+        "Verify ≤ $2/kg levelized unsubsidized cost of combined dry edible output (2026 USD), with 0 crop-derived carbon feedstock."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 12 months production",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Gas fermentation makes protein at commercial scale, and lab starch synthesis exists. Energy, edible fat output and audited cost at integrated plant scale set the median. A profitable multi-product pilot would move it earlier."
+      },
+      "sources": [
+        {
+          "title": "Solar Foods · Factory 01 reaches productivity targets",
+          "url": "https://solarfoods.com/solar-foods-factory-01-has-reached-its-productivity-targets/",
+          "kind": "primary"
+        },
+        {
+          "title": "Chinese Academy of Sciences · Synthesis of starch from carbon dioxide",
+          "url": "https://english.cas.cn/newsroom/mutimedia_news/202109/t20210927_284274.shtml",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "functional-de-extinction-rewilding",
+      "name": "Functional de-extinction and rewilding",
+      "domain": "agriculture-ecology",
+      "subdomain": "ecology",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 3,
+      "year": 2048,
+      "year_range": [
+        2035,
+        2085
+      ],
+      "date_label": "c. 2048 (2035–2085)",
+      "era": "near-frontier",
+      "summary": "Conservation programs would establish genome-edited proxies for extinct keystone species across degraded steppe, tundra or reef habitats and independently demonstrate restored ecological function.",
+      "novelty": "Restoring ecological roles lost with extinct species could improve ecosystem resilience and carbon retention.",
+      "bottlenecks": [
+        "Viable proxy populations and long-generation breeding",
+        "Habitat suitability, ecological risk and animal welfare",
+        "Independent attribution of biodiversity and net carbon gains"
+      ],
+      "targets": [
+        "Establish self-reproducing populations of multiplex genome-edited keystone proxies across ≥ 10,000 km² of degraded steppe, tundra or reef for ≥ 5 years.",
+        "After 5 years, independent matched-control surveys verify ≥ 10% higher native species richness and ≥ 10% higher net ecosystem carbon storage than baseline and non-release controls."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–10 years; 5-year field monitoring",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "Proxy animal traits have early laboratory evidence. Safe population establishment, reproduction and independent ecosystem measurements set the median. Positive controlled field trials would move P50. Direct funding is uncertain."
+      },
+      "sources": [
+        {
+          "title": "IUCN · Guiding principles on creating proxies of extinct species for conservation benefit",
+          "url": "https://portals.iucn.org/library/node/46248",
+          "kind": "institutional"
+        },
+        {
+          "title": "Colossal · Gene-edited mouse proxy research",
+          "url": "https://colossal.com/how-colossal-biosciences-used-gene-edited-mice-to-validate-its-woolly-mammoth-revival-strategy/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "nitrogen-fixing-cereal",
       "name": "Cereal supported by nitrogen fixation",
       "domain": "agriculture-ecology",
@@ -8372,6 +8473,20 @@
       "type": "requires",
       "note": "Frozen semen is useful for breeding only when insemination with collected semen is practicable.",
       "confidence": "inferred"
+    },
+    {
+      "from": "crispr",
+      "to": "functional-de-extinction-rewilding",
+      "type": "requires",
+      "note": "Multiplex genome editing provides the molecular capability to create proxies with selected extinct-species traits.",
+      "confidence": "projected"
+    },
+    {
+      "from": "multi-organ-gene-editing",
+      "to": "functional-de-extinction-rewilding",
+      "type": "enables",
+      "note": "Experience validating edits affecting different tissues informs assessment of whole-organism proxy traits.",
+      "confidence": "projected"
     },
     {
       "from": "bt-insect-resistant-crops",
@@ -11331,6 +11446,20 @@
       "type": "enables",
       "note": "Coppice rotations supplied a practical example of harvest balanced with regrowth.",
       "confidence": "inferred"
+    },
+    {
+      "from": "low-cost-electrolytic-hydrogen",
+      "to": "synthetic-metabolic-biomanufacturing",
+      "type": "requires",
+      "note": "Low-cost clean hydrogen supplies reducing power to keep gas-fed food production economically competitive.",
+      "confidence": "projected"
+    },
+    {
+      "from": "precision-fermented-dairy",
+      "to": "synthetic-metabolic-biomanufacturing",
+      "type": "requires",
+      "note": "Food-grade fermentation, product purification and qualification are foundations for synthetic dietary ingredients.",
+      "confidence": "projected"
     },
     {
       "from": "chemical-isomerism",

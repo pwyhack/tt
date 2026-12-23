@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/tree.schema.json",
   "format": "treeof/domain@2",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "domain": {
     "id": "infrastructure-math",
     "label": "Infrastructure & Mathematics",
@@ -6237,6 +6237,49 @@
       ]
     },
     {
+      "id": "riemann-hypothesis-formal-proof",
+      "name": "Formal proof of the Riemann hypothesis",
+      "domain": "infrastructure-math",
+      "subdomain": "mathematics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2026,
+      "date_label": "Nov 2026",
+      "era": "contemporary",
+      "summary": "Levent Alpöge and Claude released a Lean 4 proof, also covering Dirichlet L-functions (GRH). The Lean FRO and Mathlib Initiative certified the RH proof; independent kernels accepted all five theorems. A refereed human-readable account is pending.",
+      "novelty": "A problem open since 1859 was settled by a proof that machines checked before people had fully read it.",
+      "sources": [
+        {
+          "title": "Lean FRO and Mathlib Initiative · Lean verification of the Riemann Hypothesis",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+          "kind": "primary"
+        },
+        {
+          "title": "Sutherland · Verification files for the Lean proof of RH",
+          "url": "https://math.mit.edu/~drew/grh/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Rubinstein · Alpöge/Claude proof of the Generalized Riemann Hypothesis",
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Banks · The Alpöge–Claude proof of the Riemann hypothesis",
+          "url": "https://arxiv.org/abs/2612.09198",
+          "kind": "paper"
+        },
+        {
+          "title": "Takamatsu et al. · Three versions of a 17-million-line Lean proof",
+          "url": "https://arxiv.org/abs/2611.38669",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "ai-open-conjecture-proofs",
       "name": "AI proof of major conjectures",
       "domain": "infrastructure-math",
@@ -6245,19 +6288,19 @@
       "layer": "L2",
       "tier": 1,
       "status": "active-rd",
-      "trl": 5,
-      "year": 2031,
+      "trl": 7,
+      "year": 2028,
       "year_range": [
-        2028,
-        2046
+        2027,
+        2033
       ],
-      "date_label": "c. 2031 (2028–2046)",
+      "date_label": "c. 2028 (2027–2033)",
       "era": "near-frontier",
-      "summary": "AI systems that settle well-known open problems largely on their own. In 2026 an agent resolved 9 of 353 open Erdős problems with formal proofs.",
+      "summary": "AI systems that settle well-known open problems largely on their own. In November 2026 Claude and Levent Alpöge proved the Riemann hypothesis in Lean. What remains is doing this routinely, with almost no human mathematical input.",
       "novelty": "Long-standing questions could be settled as a matter of computation and choice.",
       "bottlenecks": [
-        "Success so far is mostly on problems few people had studied closely",
-        "Deep problems may need new concepts, not longer searches",
+        "Human guidance behind the 2026 proofs has not been measured against a one-hour limit",
+        "One landmark proof is not yet a routine: ten separate conjectures are needed",
         "Formal versions may differ from what the author meant"
       ],
       "targets": [
@@ -6266,6 +6309,16 @@
         "100% of the proofs machine-checked"
       ],
       "sources": [
+        {
+          "title": "Lean FRO and Mathlib Initiative · Lean verification of the Riemann Hypothesis",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+          "kind": "primary"
+        },
+        {
+          "title": "Rubinstein · Alpöge/Claude proof of the Generalized Riemann Hypothesis",
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+          "kind": "institutional"
+        },
         {
           "title": "AI-aided formal proof search on open problems (2026 preprint)",
           "url": "https://arxiv.org/abs/2605.22763",
@@ -6284,7 +6337,7 @@
         "capital": "niche",
         "ai_acceleration": "transformative",
         "development_signal": "active-pilots",
-        "rationale": "Famous problems set the median: success so far is on less-studied ones. One well-known conjecture settled with ≤ 1 hour of human help would move it earlier. Its two parents also limit it."
+        "rationale": "Autonomy sets the median: the Riemann proof shows depth, but its human input is not measured against the ≤ 1 hour bar. Several famous problems settled with logged human time would move it earlier; proofs that fail expert reading would move it later."
       }
     },
     {
@@ -6296,15 +6349,15 @@
       "layer": "L2",
       "tier": 1,
       "status": "active-rd",
-      "trl": 5,
-      "year": 2031,
+      "trl": 7,
+      "year": 2029,
       "year_range": [
-        2028,
-        2043
+        2027,
+        2034
       ],
-      "date_label": "c. 2031 (2028–2043)",
+      "date_label": "c. 2029 (2027–2034)",
       "era": "near-frontier",
-      "summary": "Automatic translation of published mathematics into proofs a computer can check. Hand-built libraries cover only a small part of current research.",
+      "summary": "Automatic translation of published mathematics into proofs a computer can check. In November 2026 a 17-million-line Lean proof of the Riemann hypothesis was rewritten in about 0.48 million lines within a week.",
       "novelty": "Results could be trusted, searched and reused without rechecking them by hand.",
       "bottlenecks": [
         "A checked proof can still prove the wrong statement",
@@ -6316,6 +6369,16 @@
         "≥ 99% of audited statements faithful to the original"
       ],
       "sources": [
+        {
+          "title": "Takamatsu et al. · Three versions of a 17-million-line Lean proof",
+          "url": "https://arxiv.org/abs/2611.38669",
+          "kind": "paper"
+        },
+        {
+          "title": "Bastounis, Circelli and Hansen · Navier-Stokes lost in translation",
+          "url": "https://arxiv.org/abs/2610.08144",
+          "kind": "paper"
+        },
         {
           "title": "Wu et al. · Autoformalization with large language models",
           "url": "https://arxiv.org/abs/2205.12615",
@@ -6340,7 +6403,71 @@
           "year": 1994,
           "note": "A manifesto: one computer system holding all important mathematics, checked by machine."
         },
-        "rationale": "Faithful translation of statements sets the median: 20 papers in 2026 is far from 100,000. A cheap, reliable test that a formal statement says what the author meant would move it earlier."
+        "rationale": "Faithful statements set the median, not proof volume. The Riemann rewrite shows scale, but an audit found that a Lean Navier–Stokes proof did not match its written version. A cheap fidelity test would move it earlier."
+      }
+    },
+    {
+      "id": "autonomous-grand-unification-proof",
+      "name": "AI proofs of the remaining Millennium problems",
+      "domain": "infrastructure-math",
+      "subdomain": "mathematics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "active-rd",
+      "trl": 3,
+      "year": 2035,
+      "year_range": [
+        2029,
+        2055
+      ],
+      "date_label": "c. 2035 (2029–2055)",
+      "era": "near-frontier",
+      "summary": "AI-found, human-readable proofs settling Yang–Mills, Navier–Stokes and P versus NP. Navier–Stokes blow-up proofs were claimed in 2026 but not refereed; the Yang–Mills mass gap and P versus NP remain open.",
+      "novelty": "The hardest questions in mathematics would come with explanations people can learn from, not only certificates.",
+      "bottlenecks": [
+        "P versus NP has no accepted route to a proof, and known barriers rule out the usual methods",
+        "A checked formal proof may not match the written argument",
+        "Referees need years to absorb very long machine-found proofs",
+        "Yang–Mills first needs a rigorous construction of the quantum theory"
+      ],
+      "targets": [
+        "3 of 3 settled: Yang–Mills existence and mass gap, Navier–Stokes regularity or blow-up, and P versus NP",
+        "100% of the proofs accepted by ≥ 2 independent formal kernels",
+        "≥ 1 human-readable account of each proof published in a refereed mathematics journal"
+      ],
+      "sources": [
+        {
+          "title": "Clay Mathematics Institute · The Millennium Prize Problems",
+          "url": "https://www.claymath.org/millennium-problems/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Bastounis, Circelli and Hansen · Navier-Stokes lost in translation",
+          "url": "https://arxiv.org/abs/2610.08144",
+          "kind": "paper"
+        },
+        {
+          "title": "Lean FRO and Mathlib Initiative · Lean verification of the Riemann Hypothesis",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+          "kind": "primary"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "digital-instant",
+        "cycle_time": "hours-weeks to search; years to referee",
+        "capital": "niche",
+        "ai_acceleration": "transformative",
+        "development_signal": "active-pilots",
+        "rediscovery": "Hilbert wanted all mathematics put on a formal, checkable footing. Proof checkers and language models now supply the machinery his programme lacked.",
+        "scifi_lineage": {
+          "work": "Mathematical Problems",
+          "author": "David Hilbert",
+          "year": 1900,
+          "note": "Address, not fiction: 23 problems for the new century, including the Riemann hypothesis."
+        },
+        "rationale": "P versus NP sets the median and the long tail: nobody has a credible route. The Riemann proof makes a 2029 P10 defensible. A refereed Navier–Stokes proof or a mass-gap construction would move it earlier; no progress on P versus NP, much later."
       }
     },
     {
@@ -6849,20 +6976,6 @@
       "confidence": "inferred"
     },
     {
-      "from": "autoformalized-mathematics",
-      "to": "ai-open-conjecture-proofs",
-      "type": "requires",
-      "note": "With only an hour of human input, the prover must retrieve machine-checked lemmas from the literature instead of asking mathematicians to formalize each dependency.",
-      "confidence": "projected",
-      "sources": [
-        {
-          "title": "Google DeepMind · AlphaProof and formal problem translation",
-          "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
       "from": "autonomous-research-agent",
       "to": "ai-open-conjecture-proofs",
       "type": "requires",
@@ -6881,6 +6994,13 @@
       "to": "ai-open-conjecture-proofs",
       "type": "enables",
       "note": "Pairing learned proof search with a formal checker solved olympiad problems, the approach now aimed at open conjectures.",
+      "confidence": "projected"
+    },
+    {
+      "from": "riemann-hypothesis-formal-proof",
+      "to": "ai-open-conjecture-proofs",
+      "type": "enables",
+      "note": "A machine-checked proof of a famous conjecture shows that the method reaches deep problems.",
       "confidence": "projected"
     },
     {
@@ -7101,6 +7221,13 @@
       "from": "thermodynamics"
     },
     {
+      "from": "ai-open-conjecture-proofs",
+      "to": "autoformalized-mathematics",
+      "type": "enables",
+      "note": "Provers that settle deep conjectures could fill the steps that published papers leave out.",
+      "confidence": "projected"
+    },
+    {
       "to": "autoformalized-mathematics",
       "type": "enables",
       "note": "Dependent types express formal mathematical assertions as machine-checkable proof obligations.",
@@ -7119,6 +7246,13 @@
       "to": "autoformalized-mathematics",
       "type": "requires",
       "note": "The proof assistant checks every translated step.",
+      "confidence": "projected"
+    },
+    {
+      "from": "riemann-hypothesis-formal-proof",
+      "to": "autoformalized-mathematics",
+      "type": "enables",
+      "note": "The proof and its short rewrite show that language models can write and restructure very large formal developments.",
       "confidence": "projected"
     },
     {
@@ -7176,6 +7310,34 @@
       "type": "enables",
       "note": "Distributed overhead piping preceded individually actuated heads.",
       "confidence": "inferred"
+    },
+    {
+      "from": "ai-open-conjecture-proofs",
+      "to": "autonomous-grand-unification-proof",
+      "type": "requires",
+      "note": "The hardest named problems call for provers that already settle major conjectures with little human help.",
+      "confidence": "projected"
+    },
+    {
+      "from": "autoformalized-mathematics",
+      "to": "autonomous-grand-unification-proof",
+      "type": "requires",
+      "note": "Matching each readable account to its checked proof needs reliable translation between prose and formal mathematics.",
+      "confidence": "projected"
+    },
+    {
+      "from": "navier-stokes-viscous-flow",
+      "to": "autonomous-grand-unification-proof",
+      "type": "requires",
+      "note": "One of the three problems asks whether smooth solutions of these equations can break down.",
+      "confidence": "projected"
+    },
+    {
+      "from": "np-completeness",
+      "to": "autonomous-grand-unification-proof",
+      "type": "requires",
+      "note": "P versus NP asks whether NP-complete problems can be solved in polynomial time.",
+      "confidence": "projected"
     },
     {
       "to": "axiomatic-set-theory",
@@ -10539,6 +10701,62 @@
       "type": "enables",
       "note": "The plastics industry supplied knowledge of thin polymer films.",
       "confidence": "inferred"
+    },
+    {
+      "from": "complex-numbers",
+      "to": "riemann-hypothesis-formal-proof",
+      "type": "requires",
+      "note": "The hypothesis says that the non-obvious zeros of the zeta function are complex numbers with real part 1/2.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Clay Mathematics Institute · The Millennium Prize Problems",
+          "url": "https://www.claymath.org/millennium-problems/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "dependent-type-theory",
+      "to": "riemann-hypothesis-formal-proof",
+      "type": "enables",
+      "note": "Lean expresses each theorem as a type and its proof as a term that a small kernel can check.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "riemann-hypothesis-formal-proof",
+      "type": "enables",
+      "note": "The proof works with theta functions, whose transformation laws come from Fourier methods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "large-language-model",
+      "to": "riemann-hypothesis-formal-proof",
+      "type": "requires",
+      "note": "Alpöge found the proof working with Anthropic’s Claude.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Rubinstein · Alpöge/Claude proof of the Generalized Riemann Hypothesis",
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "proof-assistant",
+      "to": "riemann-hypothesis-formal-proof",
+      "type": "requires",
+      "note": "The proof was released as a Lean library and accepted by Lean’s kernel and several independent checkers.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Lean FRO and Mathlib Initiative · Lean verification of the Riemann Hypothesis",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+          "kind": "primary"
+        }
+      ]
     },
     {
       "from": "gauss-intrinsic-curvature",

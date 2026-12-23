@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/tree.schema.json",
   "format": "treeof/domain@2",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "domain": {
     "id": "physics-instrumentation",
     "label": "Physics & Instrumentation",
@@ -6435,6 +6435,59 @@
       }
     },
     {
+      "id": "black-hole-horizon-interferometry",
+      "name": "Space telescope array for black hole horizons",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 4,
+      "year": 2044,
+      "year_range": [
+        2035,
+        2068
+      ],
+      "date_label": "c. 2044 (2035–2068)",
+      "era": "near-frontier",
+      "summary": "Radio telescopes in space, linked with others on the ground, that resolve the thin ring of light around a black hole. The proposed Black Hole Explorer passed prototype subsystem tests, but no space agency has been confirmed as funding a launch.",
+      "novelty": "Einstein’s theory and the source of black hole jets could be tested where gravity is strongest.",
+      "bottlenecks": [
+        "Dishes must stay accurate to tens of micrometres in orbit",
+        "Clocks and receivers must keep phase at submillimetre wavelengths",
+        "Each spacecraft must send down enormous volumes of raw data",
+        "No mission of this kind has a confirmed launch"
+      ],
+      "targets": [
+        "≤ 6 microarcsecond resolution from ≥ 2 spacecraft observing together at ≤ 1.3 mm",
+        "Photon ring diameter measured to ≤ 1% for ≥ 2 black holes, giving spin to ≤ 10%",
+        "Jet power compared with spin-energy extraction (Blandford–Znajek) to ≤ 30% in ≥ 1 source"
+      ],
+      "sources": [
+        {
+          "title": "Johnson et al. · The Black Hole Explorer: motivation and vision",
+          "url": "https://arxiv.org/abs/2406.12917",
+          "kind": "paper"
+        },
+        {
+          "title": "MIT Haystack · Black Hole Explorer teams test subsystem prototypes",
+          "url": "https://www.haystack.mit.edu/news/bhex-test-001/",
+          "kind": "institutional"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-15 years",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rediscovery": "Japan’s HALCA (1997) and Russia’s RadioAstron (2011) proved radio interferometry from orbit at longer wavelengths. Cooled submillimetre receivers and laser downlinks now extend it.",
+        "rationale": "Mission selection sets the median: one small mission could fly in the early 2030s, but the target needs two spacecraft. Agency selection of a first mission would move it earlier; a rejected proposal would move it later."
+      }
+    },
+    {
       "id": "single-molecule-x-ray-imaging",
       "name": "Single-molecule X-ray imaging",
       "domain": "physics-instrumentation",
@@ -7061,6 +7114,34 @@
       "type": "enables",
       "note": "Fabricated long sealed lead conduits permitted the experimental column of water and evacuated headspace.",
       "confidence": "inferred"
+    },
+    {
+      "from": "deep-space-optical-network",
+      "to": "black-hole-horizon-interferometry",
+      "type": "requires",
+      "note": "Distant spacecraft must return raw radio data at rates that only routine laser links can carry.",
+      "confidence": "projected"
+    },
+    {
+      "from": "event-horizon-telescope",
+      "to": "black-hole-horizon-interferometry",
+      "type": "requires",
+      "note": "The array extends the ground network that first imaged a black hole’s shadow.",
+      "confidence": "projected"
+    },
+    {
+      "from": "space-gravitational-wave-observatory",
+      "to": "black-hole-horizon-interferometry",
+      "type": "enables",
+      "note": "Precise ranging between spacecraft would help longer baselines, though a first array can fly without it.",
+      "confidence": "projected"
+    },
+    {
+      "from": "starship-full-stack-catch",
+      "to": "black-hole-horizon-interferometry",
+      "type": "enables",
+      "note": "Full-stack reusable heavy launch cuts the cost of deploying large sub-millimeter VLBI antennas into high Earth and cislunar orbits.",
+      "confidence": "projected"
     },
     {
       "from": "atomic-nucleus",

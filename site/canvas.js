@@ -11,7 +11,7 @@ function palette() {
     rule: g('--rule','#bbb'), hatch: g('--hatch','#eee'), grid: g('--grid-line','#ededed'),
     lane: g('--lane-line','#d8d8d8'), axis: g('--axis','#aaa'), tick: g('--tick','#777'),
     wireHard: g('--wire-hard','rgba(0,0,0,0.14)'), wireSoft: g('--wire-soft','rgba(0,0,0,0.07)'),
-    soft: g('--soft-link','#888')
+    ring: g('--ring','#e2e2e2'), soft: g('--soft-link','#888')
   }
 }
 
@@ -32,40 +32,173 @@ export function timeline(now) {
   return {position, ticks}
 }
 
+// Repeat a seamless diagonal tile at the device resolution. The same
+// pattern can be used on both the visible canvas and its backing layers.
+function stripes(c, color, pitch = 6, thickness = 1) {
+  const tile = document.createElement('canvas')
+  tile.width = tile.height = Math.round(pitch*(window.devicePixelRatio || 1))
+  const ctx = tile.getContext('2d')
+  const scale = tile.width/pitch
+  ctx.scale(scale,scale)
+  ctx.lineWidth = thickness
+  ctx.strokeStyle = color
+  for (let i=0;i<=2*pitch;i+=pitch) {
+    ctx.moveTo(i+pitch,-pitch)
+    ctx.lineTo(i-2*pitch,2*pitch)
+  }
+  ctx.stroke()
+  const pattern = c.createPattern(tile,'repeat')
+  pattern.setTransform(new DOMMatrix().scale(1/scale))
+  return pattern
+}
+
+// Index every cell touched by a target, including its touch padding.
+// The same grid works for radial label collisions and pointer lookups.
+function spatialGrid() {
+  const cells = new Map()
+  const key = (i,j) => j*65536+i
+  const cell = v => Math.floor(v/64)
+  function insert(p, pad=0) {
+    const w = Math.max(pad,p.w/2), h = Math.max(pad,p.h/2)
+    for (let j=cell(p.y-h);j<=cell(p.y+h);j++) for (let i=cell(p.x-w);i<=cell(p.x+w);i++) {
+      const k = key(i,j)
+      let list = cells.get(k)
+      if (!list) cells.set(k,list=[])
+      list.push(p)
+    }
+  }
+  function overlaps(a,b,w,h,n) {
+    for (let j=cell(b-h/2-2);j<=cell(b+h/2+2);j++) for (let i=cell(a-w/2-2);i<=cell(a+w/2+2);i++) {
+      const list = cells.get(key(i,j))
+      if (list) for (const p of list)
+        if (p.n!==n && Math.abs(a-p.x)<(w+p.w)/2+2 && Math.abs(b-p.y)<(h+p.h)/2+2) return true
+    }
+    return false
+  }
+  return {insert,overlaps,at:(x,y)=>cells.get(key(cell(x),cell(y))) || []}
+}
+
+const faces = [font(12),'bold '+font(12),font(14),'bold '+font(14)]
+const marginX = 280, marginY = 120
 export function renderer(canvas, tip, graph, events) {
-  const c = canvas.getContext('2d')
-  if (!c) return null
-  const {position, ticks} = timeline(graph.now)
+  const screen = canvas.getContext('2d')
+  if (!screen) return null
+  let c = screen
+  const {position,ticks} = timeline(graph.now)
   const axis = 30
-  let width, height, left, span, lane, lanes, nodes, state
-  let zoom = 1, panX = 0, panY = 0, base = 0, frame, boxes = []
-  let hover = '', trace, dirty = true, points, selected = ''
+  const world = document.createElement('canvas'), baseCanvas = document.createElement('canvas')
+  let width, height, left, span, lane, lanes, nodes, state, laneIndex, dpr, rx, ry
+  let zoom = 1, panX = 0, panY = 0, base = 0, frame, settle
+  let hover = '', preview, selection, dirty = true, points, selected = '', grid, packed, baseValid = false
   const request = (layout = false) => {
     dirty ||= layout
     frame ||= requestAnimationFrame(draw)
   }
-  const radial = radialView(c,graph,request)
+  let pal
+  function redraw(theme = false) {
+    if (theme || !pal) {
+      pal = palette()
+      pal.stripes = stripes(screen,pal.hatch)
+      pal.darkStripes = stripes(screen,pal.ink)
+      pal.lightStripes = stripes(screen,pal.paper)
+      pal.halo = stripes(screen,pal.axis,4,.8)
+      dirty = true
+      baseValid = false
+    }
+    request()
+  }
+  const radial = radialView(screen,graph,request,spatialGrid,world)
   const circular = () => state?.layout==='radial'
   const screenX = t => left + 8 + (t-base)*span*zoom - panX
   const yScale = () => lanes.length === 1 ? 1 : zoom ** .72
   const centerY = i => axis + (i+.5)*lane*yScale() - panY
   const snap = x => Math.round(x)+.5
+
+  // Keep font metrics independent of filters, zoom and the backing store.
+  const metrics = new Map(), truncated = new Map()
+  for (const n of graph.nodes) {
+    n._t = position(n.year)
+    n._tLo = n.year_range ? position(n.year_range[0]) : n._t
+    n._tHi = n.year_range ? position(n.year_range[1]) : n._t
+    metrics.set(n.id,{widths:[],prefixes:[],meta:(frontier(n) ? 'P50 ' : '')+year(n.year)+' · TRL '+n.trl})
+  }
+  // Cache the advance of each adjacent pair, including kerning. A
+  // narrow viewport can then choose a prefix without measuring text.
+  for (const [i,face] of faces.entries()) {
+    c.font = face
+    const advances = new Map()
+    const widthOf = text=>{
+      if (!advances.has(text)) advances.set(text,c.measureText(text).width)
+      return advances.get(text)
+    }
+    for (const n of graph.nodes) {
+      const m = metrics.get(n.id)
+      m.widths.push(c.measureText(n.name).width)
+      if ((i%2===1)!==(n.tier===0)) continue
+      const widths = []
+      let width = 0
+      for (let j=0;j<n.name.length;j++) {
+        const ch = n.name[j]
+        width += j ? widthOf(n.name[j-1]+ch)-widthOf(n.name[j-1]) : widthOf(ch)
+        widths.push(width+widthOf(ch+'…')-widthOf(ch))
+        if (width>164) break
+      }
+      m.prefixes[i] = widths
+    }
+  }
+  c.font = font(12)
+  const priority = [graph.now+1,1760,1945,2050,-4000000,2300,1450,1991,-3300]
+  const labels = [...new Set([...priority,...ticks.map(t=>t[0])])].map(date=>{
+    const [,t,label=year(date)] = ticks.find(r=>r[0]===date)
+    return {date,t,label,half:c.measureText(label).width/2}
+  })
+
+  // Only labels that actually won a card slot need an ellipsis. Cache
+  // by face and whole-pixel text budget, including narrow mobile views.
+  function prepareLabels(cards) {
+    for (const p of cards) {
+      const {n,w,h} = p
+      const face = (h>20 ? 2 : 0)+(n.tier===0 ? 1 : 0)
+      const max = Math.floor(w-18)
+      p.face = faces[face]
+      p.text = n.name
+      if (metrics.get(n.id).widths[face]<=max) continue
+      const key = n.id+'/'+face+'/'+max
+      if (!truncated.has(key)) {
+        const widths = metrics.get(n.id).prefixes[face]
+        const length = widths.findIndex(width=>width>max)
+        truncated.set(key,n.name.slice(0,length<0 ? widths.length : length)+'…')
+      }
+      p.text = truncated.get(key)
+    }
+  }
+
   function bounds() {
     const pad = Math.min(120,(zoom-1)*60)
     panX = clamp(panX, -pad, (width-left-16)*(zoom-1) + pad)
     panY = clamp(panY, 0, (height-axis)*(yScale()-1))
   }
   function resize() {
-    if (!state || !canvas.clientWidth) return
+    if (!state || !canvas.clientWidth || !canvas.clientHeight) return
     const rect = canvas.getBoundingClientRect()
-    const dpr = window.devicePixelRatio || 1
+    if (hover) leave()
+    const nextDpr = window.devicePixelRatio || 1
+    if (dpr!==nextDpr) {
+      dpr = nextDpr
+      redraw(true)
+    }
+    cancelZoom()
+    baseValid = false
+    grid = null
     const previous = span, oldHeight = height
     width = canvas.clientWidth
     height = canvas.clientHeight
     left = width < 450 ? 61 : 86
     canvas.width = Math.round(rect.width*dpr)
     canvas.height = Math.round(rect.height*dpr)
-    c.setTransform(canvas.width/width,0,0,canvas.height/height,0,0)
+    rx = canvas.width/width
+    ry = canvas.height/height
+    screen.setTransform(rx,0,0,ry,0,0)
     if (circular()) {
       radial.resize(width,height)
       request()
@@ -85,13 +218,16 @@ export function renderer(canvas, tip, graph, events) {
     const reset = !state || ['layout','domain','tier','era','layer'].some(k=>state[k]!==next[k])
     state = next
     selected = next.node
-    nodes = visible
+    nodes = [...visible].sort((a,b)=>(b.id===selected)-(a.id===selected) || a.tier-b.tier)
     lanes = graph.domains.filter(d => !next.domain || d.id === next.domain)
+    laneIndex = new Map(lanes.map((d,i)=>[d.id,i]))
     base = next.era === 'all' ? 0 : position(next.era === 'future' ? graph.now+1 : +next.era)
     if (reset) span = 0
     resize()
     leave()
     if (circular()) {
+      packed = selection = points = null
+      baseCanvas.width = 0
       radial.update(next,visible,width,height)
     } else {
       radial.reset()
@@ -100,6 +236,7 @@ export function renderer(canvas, tip, graph, events) {
   }
   function fit() {
     if (circular()) return radial.fit()
+    cancelZoom()
     zoom = 1
     panX = panY = 0
     leave()
@@ -108,9 +245,10 @@ export function renderer(canvas, tip, graph, events) {
   function focus(id) {
     const n = graph.byId.get(id)
     if (!n || circular()) return fit()
+    cancelZoom()
     zoom = Math.max(zoom, 4)
-    panX = (position(n.year)-base)*span*zoom - (width-left-16)/2
-    panY = (lanes.findIndex(d => d.id === n.domain)+.5)*lane*yScale() - (height-axis)/2
+    panX = (n._t-base)*span*zoom - (width-left-16)/2
+    panY = ((laneIndex.get(n.domain) ?? -1)+.5)*lane*yScale() - (height-axis)/2
     bounds()
     leave()
     request(true)
@@ -119,11 +257,23 @@ export function renderer(canvas, tip, graph, events) {
     if (circular()) { leave(); return radial.scale(factor,x,y) }
     const old = zoom, before = yScale()
     zoom = clamp(zoom*factor, 1, 96)
+    if (zoom===old) return
     panX = (panX+x-left-8)*zoom/old - (x-left-8)
     panY = (panY+y-axis)*yScale()/before - (y-axis)
     bounds()
     leave()
-    request(true)
+    baseValid = false
+    cancelZoom()
+    settle = setTimeout(()=>{
+      settle = 0
+      baseValid = false
+      request(viewChanged())
+    },90)
+    request()
+  }
+  function cancelZoom() {
+    clearTimeout(settle)
+    settle = 0
   }
   function line(x,y,a,b,color,thickness=1) {
     c.beginPath()
@@ -133,33 +283,26 @@ export function renderer(canvas, tip, graph, events) {
     c.lineWidth = thickness
     c.stroke()
   }
-  function hatch(x,y,w,h,color) {
+  function hatch(x,y,w,h,pattern) {
     c.save()
-    c.beginPath()
-    c.rect(x,y,w,h)
-    c.clip()
-    for (let i=x; i<x+w+h; i+=6) line(i,y,i-h,y+h,color)
+    c.translate(x,y)
+    c.fillStyle = pattern
+    c.fillRect(0,0,w,h)
     c.restore()
   }
-  let pal = palette()
   function background() {
     c.fillStyle = pal.paper
     c.fillRect(0,0,width,height)
     const boundary = snap(screenX(.77))
-    if (boundary < width) hatch(Math.max(left,boundary),axis,width-Math.max(left,boundary),height-axis,pal.hatch)
+    if (boundary < width) hatch(Math.max(left,boundary),axis,width-Math.max(left,boundary),height-axis,pal.stripes)
     c.font = font(12)
     c.textBaseline = 'middle'
     c.textAlign = 'center'
     const used = []
-    // Give the present and the main scale breaks first choice of label space.
-    const priority = [graph.now+1,1760,1945,2050,-4000000,2300,1450,1991,-3300]
-    const ordered = [...new Set([...priority,...ticks.map(t=>t[0])])]
-    for (const date of ordered) {
-      const [,t,label = year(date)] = ticks.find(r => r[0] === date)
+    for (const {date,t,label,half} of labels) {
       const x = snap(screenX(t))
       if (x < left || x > width) continue
       const now = date === graph.now+1
-      const half = c.measureText(label).width/2
       const mid = clamp(x,left+half+2,width-half-2)
       if (used.some(([a,b]) => mid+half+6 > a && mid-half-6 < b)) continue
       used.push([mid-half,mid+half])
@@ -189,96 +332,162 @@ export function renderer(canvas, tip, graph, events) {
     line(left-.5,axis,left-.5,height,pal.rule)
   }
 
-  // Pack cards first in tier order. An exact year remains the anchor for
-  // every compact mark. The placement is stable across hover redraws.
+  // Pack in a fixed coordinate system with an overscan border. Each
+  // lane indexes every 64px column touched by a box, across short rows.
   function layout() {
-    const detailed = zoom >= 3 || lanes.length === 1
+    const detailed = zoom>=3 || lanes.length===1
     const band = lane*yScale()
-    const rows = lanes.map(() => [])
-    const placed = new Map()
-    const order = [...nodes].sort((a,b) => (b.id === selected)-(a.id === selected) || a.tier-b.tier)
-    for (const n of order) {
-      const i = lanes.findIndex(d => d.id === n.domain)
-      const center = centerY(i)
-      const anchor = screenX(position(n.year))
-      c.font = (n.tier===0 ? 'bold ' : '')+font(detailed ? 14 : 12)
-      const labelWidth = Math.ceil(c.measureText(n.name).width)
-      const full = detailed || n.id === selected || n.tier < 2
-      const space = frontier(n) ? screenX(1)-screenX(.77) : screenX(.77)-screenX(base)
-      const max = Math.min(space,detailed ? 182 : Math.min(158, (width-left)*.34))
-      const sizes = full && max>=46 ? [Math.min(max,labelWidth+21), 9] : [9]
-      for (const w of sizes) {
-        const h = w === 9 ? 9 : detailed ? 38 : 19
-        const first = frontier(n) ? screenX(.77)+w/2+3 : screenX(base)+w/2-5
-        const last = frontier(n) ? screenX(1)-w/2+5 : screenX(.77)-w/2-3
-        if (last < first) continue
+    const rows = lanes.map(()=>new Map())
+    const start = screenX(base), now = screenX(.77), end = screenX(1)
+    const cap = detailed ? 182 : Math.min(158,(width-left)*.34)
+    const cards = [], dots = [], ports = []
+    points = new Map()
+    grid = spatialGrid()
+    for (const n of nodes) {
+      const i = laneIndex.get(n.domain)
+      const center = centerY(i), anchor = screenX(n._t)
+      const row = rows[i], open = frontier(n)
+      const max = Math.min(cap,open ? end-now : now-start)
+      const full = max>=46 && (detailed || n.id===selected || n.tier<2)
+      const face = (detailed ? 2 : 0)+(n.tier===0 ? 1 : 0)
+      const wide = full ? Math.min(max,Math.ceil(metrics.get(n.id).widths[face])+21) : 9
+      // Include one more card width in collision checks so a displaced
+      // card just outside the bitmap still reserves its row.
+      if (anchor<left-marginX-cap || anchor>width+marginX+cap ||
+          center+band/2<axis-marginY || center-band/2>height+marginY) {
+        // Preserve long wires crossing the window even if neither end
+        // needs packing. Unpacked anchors are never pointer targets.
+        points.set(n.id,{n,x:anchor,y:center,w:wide,h:0,remote:true})
+        continue
+      }
+      let box
+      for (let w=wide;w>=9;w=w===9 ? 0 : 9) {
+        const h = w===9 ? 9 : detailed ? 38 : 19
+        const first = open ? now+w/2+3 : start+w/2-5
+        const last = open ? end-w/2+5 : now-w/2-3
+        if (last<first) continue
         const ideal = clamp(anchor,first,last)
         const steps = Math.max(1,Math.floor((band-3)/(h+2)))
-        let box
-        // Try nearby free columns before reducing a milestone to a point.
         const offsets = w===9 ? [0,-12,12,-24,24,-36,36,-48,48] : [0,-w*.32,w*.32]
-        search: for (const offset of offsets) for (let j=0; j<steps; j++) {
+        search: for (const offset of offsets) {
           const x = clamp(ideal+offset,first,last)
-          const slot = (j%2 ? 1 : -1) * (Math.floor((j+steps%2)/2) + (steps%2 ? 0 : .5))
-          const y = center+slot*(h+2)
-          if (rows[i].some(p=>Math.abs(p.x-x)<(p.w+w)/2+3 && Math.abs(p.y-y)<(p.h+h)/2+1)) continue
-          box = {n,x,y,w,h,anchor}
-          break search
+          const lo = Math.floor((x-w/2-3)/64), hi = Math.floor((x+w/2+3)/64)
+          slots: for (let j=0;j<steps;j++) {
+            const slot = (j%2 ? 1 : -1)*(Math.floor((j+steps%2)/2)+(steps%2 ? 0 : .5))
+            const y = center+slot*(h+2)
+            for (let k=lo;k<=hi;k++) {
+              const column = row.get(k)
+              if (column) for (const p of column)
+                if (Math.abs(p.x-x)<(p.w+w)/2+3 && Math.abs(p.y-y)<(p.h+h)/2+1) continue slots
+            }
+            box = {n,x,y,w,h}
+            for (let k=Math.floor((x-w/2)/64);k<=Math.floor((x+w/2)/64);k++) {
+              let column = row.get(k)
+              if (!column) row.set(k,column=[])
+              column.push(box)
+            }
+            break search
+          }
         }
-        if (!box) continue
-        rows[i].push(box)
-        placed.set(n.id,box)
-        break
+        if (box) break
       }
-      // Retain a port for the trace even inside an unresolved cluster.
-      if (!placed.has(n.id)) placed.set(n.id,{n,x:anchor,y:center+band/2-2,w:4,h:4,anchor,port:true})
+      if (!box) box = {n,x:anchor,y:center+band/2-2,w:4,h:4,port:true}
+      points.set(n.id,box)
+      if (box.x+box.w/2<left-marginX || box.x-box.w/2>width+marginX ||
+          box.y+box.h/2<axis-marginY || box.y-box.h/2>height+marginY) {
+        box.remote = true
+        continue
+      }
+      grid.insert(box,7)
+      if (box.port) ports.push(box)
+      else if (box.w<=9) dots.push(box)
+      else cards.push(box)
     }
-    return placed
+    return {cards,dots,ports}
   }
-  function wire(e, active) {
-    const a = points.get(e.from), b = points.get(e.to)
-    if (!a || !b || Math.max(a.x,b.x)<left-100 || Math.min(a.x,b.x)>width+100) return
-    const upstream = trace?.up.all.links.has(e)
-    const lit = upstream || trace?.down.all.links.has(e)
-    if (!!lit !== active) return
-    const solid = hard(e)
-    if (!lit && (a.port || b.port)) return
-    if (!active && zoom < 3 && lanes.length > 1 && !solid && (a.w<=9 || b.w<=9)) return
-    const color = lit ? pal.ink : solid ? pal.wireHard : pal.wireSoft
+
+  function wire(path,a,b,arrows) {
     const from = a.x+a.w/2, to = b.x-b.w/2
-    const tight = to-from < 14
-    c.beginPath()
-    c.moveTo(from,a.y)
-    if (tight) {
+    path.moveTo(from,a.y)
+    if (to-from<14) {
       const middle = (a.y+b.y)/2
-      c.bezierCurveTo(from+15,a.y,from+15,middle,(from+to)/2,middle)
-      c.bezierCurveTo(to-15,middle,to-15,b.y,to,b.y)
+      path.bezierCurveTo(from+15,a.y,from+15,middle,(from+to)/2,middle)
+      path.bezierCurveTo(to-15,middle,to-15,b.y,to,b.y)
     } else {
       const mid = (from+to)/2
-      c.bezierCurveTo(mid,a.y,mid,b.y,to,b.y)
+      path.bezierCurveTo(mid,a.y,mid,b.y,to,b.y)
     }
-    c.lineWidth = lit ? solid ? 2 : 1.4 : .85
+    if (arrows) {
+      arrows.moveTo(to,b.y)
+      arrows.lineTo(to-6,b.y-3)
+      arrows.lineTo(to-6,b.y+3)
+      arrows.closePath()
+    }
+  }
+  function stroke(path,color,thickness,dashed=false) {
+    c.lineWidth = thickness
     c.strokeStyle = color
-    if (lit ? !solid : e.confidence === 'projected') c.setLineDash([4,3])
-    c.stroke()
-    c.setLineDash([])
-    if (lit || (zoom >= 3 && solid)) {
-      c.fillStyle = color
-      c.beginPath()
-      c.moveTo(to,b.y)
-      c.lineTo(to-6,b.y-3)
-      c.lineTo(to-6,b.y+3)
-      c.fill()
+    if (dashed) c.setLineDash([4,3])
+    c.stroke(path)
+    if (dashed) c.setLineDash([])
+  }
+  function outside(a,b,x,y) {
+    return Math.max(a.x+a.w/2,b.x)+16<left-x || Math.min(a.x,b.x-b.w/2)-16>width+x ||
+      Math.max(a.y,b.y)+4<axis-y || Math.min(a.y,b.y)-4>height+y
+  }
+  function wires() {
+    const solid = new Path2D(), soft = new Path2D(), projected = new Path2D()
+    const dashed = new Path2D(), arrows = zoom>=3 ? new Path2D() : null
+    for (const e of graph.edges) {
+      const a = points.get(e.from), b = points.get(e.to)
+      if (!a || !b || a.port || b.port || outside(a,b,marginX,marginY)) continue
+      const strong = hard(e)
+      if (!strong && zoom<3 && lanes.length>1 && (a.w<=9 || b.w<=9)) continue
+      const path = e.confidence==='projected' ? (strong ? dashed : projected) : (strong ? solid : soft)
+      wire(path,a,b,strong && arrows)
     }
+    stroke(solid,pal.wireHard,.85)
+    if (arrows) {
+      c.fillStyle = pal.wireHard
+      c.fill(arrows)
+    }
+    projected.addPath(dashed)
+    return {soft,projected,dashed}
+  }
+  function compact(dots,ports) {
+    const ticks = new Path2D()
+    for (const p of ports) ticks.rect(Math.round(p.x),Math.round(p.y)-2,1,4)
+    c.fillStyle = pal.soft
+    c.fill(ticks)
+    const paths = new Map(), halves = new Path2D()
+    for (const {n,x,y} of dots) {
+      let path = paths.get(n.status)
+      if (!path) paths.set(n.status,path=new Path2D())
+      if (n.status==='forecast') {
+        path.moveTo(x,y-4); path.lineTo(x+4,y); path.lineTo(x,y+4); path.lineTo(x-4,y); path.closePath()
+      } else {
+        path.moveTo(x+2.25,y)
+        path.arc(x,y,2.25,0,2*Math.PI)
+        if (n.status==='demonstrated') {
+          halves.moveTo(x,y+2.25)
+          halves.arc(x,y,2.25,Math.PI/2,Math.PI*1.5)
+        }
+      }
+    }
+    for (const [status,path] of paths) {
+      c.fillStyle = status==='achieved' ? pal.ink : pal.paper
+      c.fill(path)
+      stroke(path,pal.ink,1)
+    }
+    c.fillStyle = pal.ink
+    c.fill(halves)
   }
   function card(p, active) {
     const {n,w,h} = p
     const x = snap(p.x-w/2), y = snap(p.y-h/2)
-    if (x+w<left || x>width || y+h<axis || y>height) return
     if (p.port && !active) {
-      c.fillStyle = trace ? pal.ink : pal.soft
-      c.fillRect(Math.round(p.x),Math.round(p.y)-2,trace ? 2 : 1,4)
-      boxes.push(p)
+      c.fillStyle = pal.ink
+      c.fillRect(Math.round(p.x),Math.round(p.y)-2,2,4)
       return
     }
     const open = frontier(n), forecast = n.status === 'forecast'
@@ -287,7 +496,7 @@ export function renderer(canvas, tip, graph, events) {
     const pen = active ? pal.paper : color
     if (w > 9) {
       if (open && h>20 && active) {
-        const [lo,hi] = n.year_range.map(v => screenX(position(v)))
+        const lo = packedX(n._tLo), hi = packedX(n._tHi)
         line(lo,y-1,hi,y-1,pal.tick)
       }
       c.fillStyle = paper
@@ -297,20 +506,14 @@ export function renderer(canvas, tip, graph, events) {
       if (open) c.setLineDash(forecast ? [1,2] : [4,2])
       if (h>20 || active) c.strokeRect(x,y,w,h)
       c.setLineDash([])
-      if (forecast && h>20) hatch(x,y,w,4,pen)
+      if (forecast && h>20) hatch(x,y,w,4,active ? pal.lightStripes : pal.darkStripes)
       else if (n.tier === 0 && h>20) line(x,y+.5,x+w,y+.5,color,2)
       c.fillStyle = pen
-      c.font = (n.tier===0 ? 'bold ' : '')+font(h>20 ? 14 : 12)
-      let text = n.name
-      if (c.measureText(text).width > w-18) {
-        while (text && c.measureText(text+'…').width > w-18) text = text.slice(0,-1)
-        text += '…'
-      }
-      c.fillText(text,x+14,y+(h>20 ? 13 : 10))
+      c.font = p.face
+      c.fillText(p.text,x+14,y+(h>20 ? 13 : 10))
       if (h>20) {
         c.font = font(10)
-        const meta = (open ? 'P50 ' : '')+year(n.year)+' · TRL '+n.trl
-        c.fillText(meta,x+6,y+28,w-11)
+        c.fillText(metrics.get(n.id).meta,x+6,y+28,w-11)
       }
     }
     const px = w>9 ? x+7 : p.x, py = h>20 ? y+13 : p.y
@@ -331,57 +534,210 @@ export function renderer(canvas, tip, graph, events) {
       c.fill()
     }
     if (active && w<=9) c.strokeRect(px-6,py-6,12,12)
-    boxes.push(p)
   }
-  function draw() {
-    frame = 0
-    if (!width || !state) return
-    pal = palette()
-    if (circular()) { boxes = radial.draw(hover); return }
-    const id = hover || selected
-    if (trace?.id !== id) trace = id ? {id,up:graph.chain(id,true),down:graph.chain(id,false)} : null
-    if (dirty) points = layout()
-    dirty = false
-    boxes = []
-    background()
-    c.save()
+
+  // Packed screen space -> live screen space. The inverse is also the
+  // hit-test transform, so dragging does not rebuild the spatial grid.
+  const packedX = t => left+8+(t-base)*span*packed.zoom-packed.panX
+  function transform() {
+    const sx = zoom/packed.zoom, sy = yScale()/packed.scale
+    const dx = left+8-panX-(left+8-packed.panX)*sx
+    const dy = axis-panY-(axis-packed.panY)*sy
+    return {sx,sy,dx,dy}
+  }
+  function viewChanged() {
+    return !packed || packed.zoom!==zoom || packed.panX!==panX || packed.panY!==panY
+  }
+  function needsPack() {
+    if (dirty || !packed || (zoom>=3)!==(packed.zoom>=3)) return true
+    const {sx,sy,dx,dy} = transform()
+    if (sx>1.8 || sx<1/1.8) return true
+    // Allow extra space for displaced cards near the buffer edges.
+    return (left-dx)/sx<left-marginX+96 || (width-dx)/sx>width+marginX-96 ||
+      (axis-dy)/sy<axis-marginY+24 || (height-dy)/sy>height+marginY-24
+  }
+  function layerContext(layer) {
+    layer.width = Math.ceil((width-left+2*marginX)*rx)
+    layer.height = Math.ceil((height-axis+2*marginY)*ry)
+    const ctx = layer.getContext('2d')
+    ctx.setTransform(rx,0,0,ry,(marginX-left)*rx,(marginY-axis)*ry)
+    ctx.textBaseline = 'middle'
+    return ctx
+  }
+  function pack() {
+    const {cards,dots,ports} = layout()
+    prepareLabels(cards)
+    packed = {zoom,scale:yScale(),panX,panY}
+    selection = null
+    c = layerContext(world)
+    const {soft,projected,dashed} = wires()
+    compact(dots,ports)
+    for (const p of cards) card(p,false)
+    // Share the expensive solid wires and card pass. Only the low-zoom
+    // gesture variant needs a copy without soft links.
+    if (zoom<3) {
+      packed.quick = document.createElement('canvas')
+      const ctx = layerContext(packed.quick)
+      ctx.save()
+      ctx.setTransform(1,0,0,1,0,0)
+      ctx.drawImage(world,0,0)
+      ctx.restore()
+      packed.dashed = dashed
+    }
+    c.globalCompositeOperation = 'destination-over'
+    stroke(soft,pal.wireSoft,.85)
+    stroke(projected,pal.wireHard,.85,true)
+    c.globalCompositeOperation = 'source-over'
+    c = screen
+    dirty = baseValid = false
+    // Prime the hover composite off the interaction path when possible.
+    window.requestIdleCallback?.(primeBase)
+  }
+  function primeBase() {
+    if (!circular() && !baseValid && !dirty && !settle && !viewChanged()) cacheBase()
+  }
+  function clip() {
     c.beginPath()
     c.rect(left,axis,width-left,height-axis)
     c.clip()
-    c.globalAlpha = id ? .14 : 1
-    for (const edge of graph.edges) wire(edge,false)
-    c.globalAlpha = 1
-    if (id) {
-      // Include filtered intermediate steps in the trace when they fall
-      // inside the current time axis and domain lanes.
-      const compact = []
-      for (const branch of [trace.up,trace.down]) for (const related of branch.all.ids) {
-        if (points.has(related)) continue
-        const n = graph.byId.get(related)
-        const i = lanes.findIndex(d=>d.id===n.domain)
-        if (i<0 || position(n.year)<base) continue
-        points.set(related,{n,x:screenX(position(n.year)),y:centerY(i),w:5,h:5})
-        compact.push(related)
+  }
+  function selectedLayer() {
+    if (!selection) {
+      selection = document.createElement('canvas')
+      c = layerContext(selection)
+      // Detailed views always include soft wires, so the dimmed world
+      // can be composited with the trace once for the whole gesture.
+      if (packed.zoom>=3) {
+        c.globalAlpha = .12
+        blit(world)
+        c.globalAlpha = 1
       }
-      for (const edge of graph.edges) wire(edge,true)
-      for (const related of compact) {
-        card(points.get(related),false)
-        points.delete(related)
+      paintTrace(selected,false)
+      c = screen
+    }
+    return selection
+  }
+  function blit(layer) {
+    c.drawImage(layer,left-marginX,axis-marginY,world.width/rx,world.height/ry)
+  }
+  function scene(dim,withSelection=false) {
+    background()
+    c.save()
+    clip()
+    const {sx,sy,dx,dy} = transform()
+    c.transform(sx,0,0,sy,dx,dy)
+    if (withSelection && packed.zoom>=3) {
+      blit(selectedLayer())
+    } else {
+      const layer = settle && zoom<2.5 ? packed.quick : world
+      if (layer===packed.quick && packed.dashed) {
+        const target = c
+        c = layer.getContext('2d')
+        c.globalCompositeOperation = 'destination-over'
+        stroke(packed.dashed,pal.wireHard,.85,true)
+        packed.dashed = null
+        c = target
+      }
+      if (dim) c.globalAlpha = .12
+      blit(layer)
+      if (withSelection) {
+        c.globalAlpha = 1
+        blit(selectedLayer())
       }
     }
-    for (const p of points.values()) {
-      if (p.n.id === id) continue
-      c.globalAlpha = !id || trace.up.all.ids.has(p.n.id) || trace.down.all.ids.has(p.n.id) ? 1 : .12
-      card(p,false)
-    }
-    c.globalAlpha = 1
-    if (points.has(id)) card(points.get(id),true)
+    c.restore()
     if (!nodes.length) {
       c.fillStyle = pal.ink
       c.font = font(14)
       c.fillText('No milestones in this selection.',left+10,axis+24)
     }
+  }
+  function paintTrace(id,immediate) {
+    const related = new Map()
+    const arrows = new Path2D()
+    let solid = new Path2D(), soft = new Path2D(), count = 0
+    // Thousands of intersecting, dashed curves in one highlighted
+    // stroke can cost more to rasterize than bounded groups.
+    function flush() {
+      stroke(solid,pal.ink,2)
+      stroke(soft,pal.ink,1.4,true)
+    }
+    function get(key) {
+      if (key===id) return points.get(id)
+      if (related.has(key)) return related.get(key)
+      const n = graph.byId.get(key), i = laneIndex.get(n.domain)
+      if (i===undefined || n._t<base) return
+      // Filtered intermediates still participate in the trace.
+      const p = points.get(key) || {n,x:packedX(n._t),y:axis+(i+.5)*lane*packed.scale-packed.panY,w:5,h:5}
+      related.set(key,p)
+      return p
+    }
+    for (const up of [true,false]) {
+      const edges = immediate ? (up ? graph.incoming : graph.outgoing).get(id) : graph.walk(id,up,false).links
+      for (const e of edges) {
+        const a = get(e.from), b = get(e.to)
+        if (!a || !b || outside(a,b,marginX,marginY)) continue
+        wire(hard(e) ? solid : soft,a,b,arrows)
+        if (++count===32) {
+          flush()
+          solid = new Path2D()
+          soft = new Path2D()
+          count = 0
+        }
+      }
+    }
+    if (count) flush()
+    c.fillStyle = pal.ink
+    c.fill(arrows)
+    const dots = []
+    for (const p of related.values()) {
+      if (p.remote || p.x+p.w/2<left-marginX || p.x-p.w/2>width+marginX ||
+          p.y+p.h/2<axis-marginY || p.y-p.h/2>height+marginY) continue
+      if (p.w<=9 && !p.port) dots.push(p)
+      else card(p,false)
+    }
+    compact(dots,[])
+    if (points.has(id) && !points.get(id).remote) card(points.get(id),true)
+  }
+  function highlight(id) {
+    c.save()
+    clip()
+    const {sx,sy,dx,dy} = transform()
+    c.transform(sx,0,0,sy,dx,dy)
+    c.textBaseline = 'middle'
+    c.textAlign = 'left'
+    paintTrace(id,!!preview)
     c.restore()
+  }
+  function draw() {
+    frame = 0
+    if (!width || !state) return
+    if (circular()) {
+      grid = radial.draw(hover,pal)
+      return
+    }
+    if (needsPack()) pack()
+    const id = hover || selected
+    if (!id || id===selected) {
+      scene(!!id,!!id)
+      return
+    }
+    // Keep the veil in the cached composite. This leaves the grid and
+    // axes at full contrast and avoids re-blending every mark on hover.
+    if (!baseValid) cacheBase()
+    c.setTransform(1,0,0,1,0,0)
+    c.drawImage(baseCanvas,0,0)
+    c.setTransform(rx,0,0,ry,0,0)
+    highlight(id)
+  }
+  function cacheBase() {
+    baseCanvas.width = canvas.width
+    baseCanvas.height = canvas.height
+    c = baseCanvas.getContext('2d')
+    c.setTransform(rx,0,0,ry,0,0)
+    scene(true)
+    c = screen
+    baseValid = true
   }
 
   function coords(e) {
@@ -390,10 +746,20 @@ export function renderer(canvas, tip, graph, events) {
   }
   function hit({x,y}) {
     if (!circular() && (x<left || y<axis)) return
+    if (!grid) return
+    if (!circular()) {
+      const {sx,sy,dx,dy} = transform()
+      x = (x-dx)/sx
+      y = (y-dy)/sy
+    }
+    if (circular() && grid.scale) {
+      x = (x-grid.dx)/grid.scale
+      y = (y-grid.dy)/grid.scale
+    }
     // Dense rings can have intersecting touch targets. Prefer a direct
     // hit over padding, then the nearest mark over paint order.
     let best, score = Infinity
-    for (const p of boxes) {
+    for (const p of grid.at(x,y)) {
       const dx = Math.abs(p.x-x), dy = Math.abs(p.y-y)
       if (dx>Math.max(7,p.w/2) || dy>Math.max(7,p.h/2)) continue
       const distance = Math.hypot(dx,dy)+(dx>p.w/2 || dy>p.h/2 ? 1000 : 0)
@@ -405,25 +771,42 @@ export function renderer(canvas, tip, graph, events) {
     return best
   }
   function leave() {
+    clearTimeout(preview)
+    preview = 0
     if (hover) events.hover('')
     hover = ''
     tip.hidden = true
     canvas.style.cursor = ''
     request()
   }
+  let tipWidth, tipHeight
   function over(pos) {
     const n = hit(pos)
     if (!n) return hover && leave()
     if (hover !== n.id) {
       hover = n.id
+      clearTimeout(preview)
+      preview = 0
+      // A single early milestone can reach almost every edge. Show
+      // its neighbors immediately while crossing dense clusters and
+      // expand the full chain once the pointer stays on that mark.
+      const m = graph.metrics.get(hover)
+      if (!circular() && hover!==selected && m.ancestors+m.descendants>100) {
+        preview = setTimeout(()=>{
+          preview = 0
+          request()
+        },45)
+      }
       canvas.style.cursor = 'pointer'
       events.hover(hover)
       tip.textContent = [n.name, n.date_label, statuses[n.status], 'TRL '+n.trl,graph.metrics.get(n.id).hard_descendants+' hard reach'].join(' · ')
       tip.hidden = false
+      tipWidth = tip.offsetWidth
+      tipHeight = tip.offsetHeight
       request()
     }
-    tip.style.left = Math.max(0,Math.min(pos.x+12,width-tip.offsetWidth))+'px'
-    tip.style.top = (pos.y > height-70 ? pos.y-tip.offsetHeight-14 : pos.y+14)+'px'
+    tip.style.left = Math.max(0,Math.min(pos.x+12,width-tipWidth))+'px'
+    tip.style.top = (pos.y > height-70 ? pos.y-tipHeight-14 : pos.y+14)+'px'
   }
   const pointers = new Map()
   let start, last, moved, multi, pressed, initialX, initialY
@@ -454,11 +837,15 @@ export function renderer(canvas, tip, graph, events) {
       panX -= pos.x-old.x
       panY -= pos.y-old.y
       bounds()
-      request(true)
+      baseValid = false
+      request()
     }
   })
-  canvas.addEventListener('pointerup', e=>pointers.delete(e.pointerId))
-  canvas.addEventListener('pointercancel', e=>pointers.delete(e.pointerId))
+  function release(e) {
+    if (pointers.delete(e.pointerId) && !pointers.size && moved && !circular() && !settle) request(viewChanged())
+  }
+  canvas.addEventListener('pointerup',release)
+  canvas.addEventListener('pointercancel', release)
   canvas.addEventListener('click', e => {
     // Pointer capture may report a transient move and then return to
     // the press point. Distinguish a tap by its final displacement.
@@ -470,12 +857,12 @@ export function renderer(canvas, tip, graph, events) {
     }
     events.select(pressed?.id || '')
   })
-  canvas.addEventListener('lostpointercapture',e=>pointers.delete(e.pointerId))
+  canvas.addEventListener('lostpointercapture',release)
   canvas.addEventListener('pointerleave', leave)
   canvas.addEventListener('wheel', e => {
     e.preventDefault()
     const {x,y} = coords(e)
     scale(Math.exp(clamp(-e.deltaY*(e.ctrlKey ? .012 : .0025),-.6,.6)),x,y)
   },{passive:false})
-  return {update, fit, focus, scale, redraw:()=>request(false), count:radial.count, radialNodes:radial.nodes}
+  return {update, fit, focus, scale, redraw, count:radial.count, radialNodes:radial.nodes}
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/tree.schema.json",
   "format": "treeof/domain@2",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "domain": {
     "id": "biology-medicine",
     "label": "Biology & Medicine",
@@ -5850,15 +5850,15 @@
       "layer": "L3",
       "tier": 2,
       "status": "active-rd",
-      "trl": 5,
-      "year": 2035,
+      "trl": 6,
+      "year": 2031,
       "year_range": [
-        2029,
-        2052
+        2028,
+        2038
       ],
-      "date_label": "c. 2035 (2029–2052)",
+      "date_label": "c. 2031 (2028–2038)",
       "era": "near-frontier",
-      "summary": "A person unable to speak would use an implanted speech decoder at home without a technician.",
+      "summary": "In June 2026 UC Davis reported an ALS participant independently using an implanted speech BCI at home over nearly two years. The milestone extends sustained independent speech decoding to 50 users at the target speed and accuracy.",
       "novelty": "Conversation could resume outside scheduled research visits.",
       "bottlenecks": [
         "Signal drift between sessions",
@@ -5875,13 +5875,98 @@
         "capital": "niche",
         "ai_acceleration": "moderate",
         "development_signal": "active-pilots",
-        "rationale": "A decoder can work during a visit and still drift between visits. Six months of independent home use by dozens of speakers at the target error rate would bring the median forward."
+        "rationale": "One user averaged 56 words/minute over 3,800 hours and exceeded 99% word accuracy in controlled testing. Scaling independent home operation to 50 users at the target speed and error rate sets the median."
       },
       "sources": [
+        {
+          "title": "UC Davis Health · Independent and accurate implanted BCI communication",
+          "url": "https://health.ucdavis.edu/internal-medicine/news/headlines/brain-computer-interface-enables-independent-accurate-communication-for-man-living-with-als/2026/06",
+          "kind": "institutional"
+        },
+        {
+          "title": "Neuralink · FDA approval to launch LINK pivotal study",
+          "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+          "kind": "primary"
+        },
+        {
+          "title": "Paradromics · Four years of stable neural recording in animals",
+          "url": "https://paradromics.com/news/paradromics-demonstrates-four-years-of-stable-neural-recording-in-major-brain-computer-interface-durability-milestone/",
+          "kind": "primary"
+        },
         {
           "title": "Stanford · Speech decoding study",
           "url": "https://web.stanford.edu/class/engr110/2026/pdf/04b-Willett.pdf#page=20",
           "kind": "institutional"
+        },
+        {
+          "title": "National Institutes of Health · Restoring communication",
+          "url": "https://newsinhealth.nih.gov/2026/10/restoring-communication",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "chronic-high-bandwidth-bci",
+      "name": "Long-lived high-channel brain interface",
+      "domain": "biology-medicine",
+      "subdomain": "neurotechnology",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2036,
+      "year_range": [
+        2032,
+        2048
+      ],
+      "date_label": "c. 2036 (2032–2048)",
+      "era": "near-frontier",
+      "summary": "In 2026 Neuralink reported robotic thread insertion through intact dura and FDA clearance for a pivotal ALS trial. Paradromics reported stable recordings beyond four years in sheep. The target requires chronic high-channel counts in humans.",
+      "novelty": "People with paralysis could rely on a stable communication interface between clinic visits.",
+      "bottlenecks": [
+        "Long-term signal loss at electrodes",
+        "Heat and power limits",
+        "Five-year clinical retention"
+      ],
+      "targets": [
+        "≥ 10,000 channels per participant record usable neural signals at every monthly check for ≥ 5 years in ≥ 100 people"
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–4 years; 5-year follow-up",
+        "capital": "well-funded",
+        "ai_acceleration": "low",
+        "development_signal": "active-pilots",
+        "rationale": "Less invasive implantation and animal durability reduce surgical and material risks. P10 needs 100 people with 10,000 usable channels each by 2027 and 5 years of follow-up. Human channel retention data would move the median.",
+        "scifi_lineage": {
+          "work": "Neuromancer",
+          "author": "William Gibson",
+          "year": 1984,
+          "note": "Gibson’s characters experience simulated worlds through direct neural connections."
+        }
+      },
+      "sources": [
+        {
+          "title": "Neurofounders · First transdural Neuralink implant",
+          "url": "https://www.neurofounders.co/articles/neuralink-completes-first-transdural-implant",
+          "kind": "primary"
+        },
+        {
+          "title": "Neuralink · FDA approval to launch LINK pivotal study",
+          "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+          "kind": "primary"
+        },
+        {
+          "title": "Paradromics · Four years of stable neural recording in animals",
+          "url": "https://paradromics.com/news/paradromics-demonstrates-four-years-of-stable-neural-recording-in-major-brain-computer-interface-durability-milestone/",
+          "kind": "primary"
+        },
+        {
+          "title": "Kennedy and Bakay · Direct neural communication",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9665587/",
+          "kind": "paper"
         },
         {
           "title": "National Institutes of Health · Restoring communication",
@@ -6143,67 +6228,53 @@
       ]
     },
     {
-      "id": "chronic-high-bandwidth-bci",
-      "name": "Long-lived high-channel brain interface",
+      "id": "epigenetic-age-reversal",
+      "name": "Partial epigenetic age-reversal therapy",
       "domain": "biology-medicine",
-      "subdomain": "neurotechnology",
-      "kind": "system",
-      "layer": "L3",
+      "subdomain": "gene-therapy",
+      "kind": "material",
+      "layer": "L1",
       "tier": 1,
       "status": "active-rd",
-      "trl": 5,
-      "year": 2043,
+      "trl": 4,
+      "year": 2042,
       "year_range": [
-        2035,
-        2062
+        2033,
+        2068
       ],
-      "date_label": "c. 2043 (2035–2062)",
+      "date_label": "c. 2042 (2033–2068)",
       "era": "near-frontier",
-      "summary": "An implanted brain–computer interface would maintain thousands of usable recording channels for years.",
-      "novelty": "People with paralysis could rely on a stable communication interface between clinic visits.",
+      "summary": "An in-vivo partial epigenetic reprogramming therapy would restore younger methylation patterns and measurable function across multiple human tissues. A first-in-human optic neuropathy trial began in 2026.",
+      "novelty": "Regenerative therapy could restore function in aged organs by modifying cell state while preserving cell identity.",
       "bottlenecks": [
-        "Long-term signal loss at electrodes",
-        "Heat and power limits",
-        "Five-year clinical retention"
+        "Measuring biological age independently of tissue composition",
+        "Maintaining cell identity and avoiding tumors",
+        "Delivery and durable function across multiple organs"
       ],
       "targets": [
-        "≥ 10,000 channels per participant record usable neural signals at every monthly check for ≥ 5 years in ≥ 100 people"
+        "In a controlled human trial of ≥ 100 treated participants, reduce prespecified methylation age by ≥ 15% in each of ≥ 3 distinct tissues versus baseline and control at 12 months.",
+        "Improve prespecified organ-specific functional endpoints by ≥ 10% versus matched controls in ≥ 2 organs at 12 months.",
+        "Observe 0 excess treatment-associated tumors versus controls during ≥ 5 years of follow-up."
       ],
       "forecast": {
         "prereq_readiness": "partial",
         "feedback_loop": "megaproject-regulatory",
-        "cycle_time": "2–4 years; 5-year follow-up",
-        "capital": "well-funded",
-        "ai_acceleration": "low",
+        "cycle_time": "3–6 years; 5-year safety follow-up",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
         "development_signal": "active-pilots",
-        "rationale": "A 2035 result needs 100 people recording on 10,000 channels each by 2030. The median allows for redesign after signal loss. Monthly channel retention from the first qualifying implants would narrow the range.",
-        "scifi_lineage": {
-          "work": "Neuromancer",
-          "author": "William Gibson",
-          "year": 1984,
-          "note": "Gibson’s characters experience simulated worlds through direct neural connections."
-        }
+        "rationale": "Human delivery to multiple tissues and long cancer follow-up set the median. Controlled organ function gains with preserved cell identity in two tissues would move P50. Dedicated funding is uncertain."
       },
       "sources": [
         {
-          "title": "Kennedy and Bakay · Direct neural communication",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/9665587/",
-          "kind": "paper"
-        },
-        {
-          "title": "National Institutes of Health · Restoring communication",
-          "url": "https://newsinhealth.nih.gov/2026/10/restoring-communication",
-          "kind": "institutional"
-        },
-        {
-          "title": "EBSCO · Neuromancer by William Gibson",
-          "url": "https://www.ebsco.com/research-starters/literature-and-writing/neuromancer-william-gibson/",
-          "kind": "encyclopedia"
-        },
-        {
-          "title": "Neuralink · Clinical programme updates",
-          "url": "https://neuralink.com/updates/company/",
+          "title": "Life Biosciences · First-in-human phase 1 ER-100 data",
+          "url": "https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/",
           "kind": "primary"
+        },
+        {
+          "title": "Nature Biotechnology · FDA go-ahead to test cellular rejuvenation therapy",
+          "url": "https://www.nature.com/articles/s41587-026-03037-z",
+          "kind": "paper"
         }
       ]
     },
@@ -6469,6 +6540,118 @@
         {
           "title": "Szostak, Bartel and Luisi · Synthesizing life",
           "url": "https://ntrs.nasa.gov/citations/20040112556",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "complete-ectogenesis",
+      "name": "Complete mammalian ectogenesis",
+      "domain": "biology-medicine",
+      "subdomain": "reproduction",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2062,
+      "year_range": [
+        2040,
+        2140
+      ],
+      "date_label": "c. 2062 (2040–2140)",
+      "era": "deep-frontier",
+      "summary": "An artificial uterine and placental system would sustain a mammalian embryo from implantation through a complete pregnancy to healthy live birth, including normal postnatal neurological development.",
+      "novelty": "Gestation could proceed outside the body throughout embryonic and fetal development.",
+      "bottlenecks": [
+        "Implantation and placental development without a living uterus",
+        "Long-duration oxygenation, nutrition and endocrine support",
+        "Animal welfare, neurodevelopment and regulatory validation"
+      ],
+      "targets": [
+        "In ≥ 10 large mammals, sustain gestation from embryo implantation to term live birth entirely outside a maternal body, with 0 days of in-body gestation after implantation.",
+        "At ≥ 12 months of postnatal follow-up, ≥ 90% of the cohort meets prespecified age-matched normal growth and neurodevelopmental criteria."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–8 years; 12 months follow-up",
+        "capital": "underfunded",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "Early implantation and placentation are missing, while later fetal support has animal evidence. Reproducible continuous development across those stages would advance the window. Direct funding is uncertain."
+      },
+      "sources": [
+        {
+          "title": "Partridge et al. · Extra-uterine support of premature lambs",
+          "url": "https://reproductivetech.stanford.edu/papers/artwomb.pdf",
+          "kind": "paper"
+        },
+        {
+          "title": "Aguilera-Castrejon et al. · Ex utero mouse embryogenesis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33731940/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "full-dive-neural-simulation",
+      "name": "Full-dive neural simulation",
+      "domain": "biology-medicine",
+      "subdomain": "neurotechnology",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2075,
+      "year_range": [
+        2050,
+        2200
+      ],
+      "date_label": "c. 2075 (2050–2200)",
+      "era": "deep-frontier",
+      "summary": "A bidirectional neural interface would write coherent visual, auditory and tactile virtual scenes into cortex while reading intended movement to control the simulated body.",
+      "novelty": "People could explore and act in a shared class of simulated environments through direct neural sensation and motor intent.",
+      "bottlenecks": [
+        "High-dimensional stable cortical sensory representations",
+        "Long-lived recording and stimulation interfaces",
+        "Cross-modal timing, calibration and safety"
+      ],
+      "targets": [
+        "In ≥ 10 consenting adults, directly evoke visual, auditory and somatosensory perception via cortical stimulation with 0 display, speaker or physical touch inputs.",
+        "Users identify ≥ 90% of independently generated multimodal scene events and perform ≥ 90% of 100 novel navigation and manipulation tasks using decoded motor intent.",
+        "Sustain continuous bidirectional sessions ≥ 60 minutes with median intent-to-scene response latency ≤ 100 ms."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–8 years per implant trial",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "Percept fidelity across cortical modalities is the missing core. Independent blind scene recognition and autonomous movement in a rendered environment would move P10. Long clinical qualification constrains the median.",
+        "scifi_lineage": {
+          "work": "Neuromancer",
+          "author": "William Gibson",
+          "year": 1984,
+          "note": "The novel envisioned simulated environments experienced via neural interfaces."
+        }
+      },
+      "sources": [
+        {
+          "title": "Human Brain Mapping · Intracortical tactile feedback in bidirectional BCIs",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/hbm.70118",
+          "kind": "paper"
+        },
+        {
+          "title": "UC Davis Health · Independent and accurate implanted BCI communication",
+          "url": "https://health.ucdavis.edu/internal-medicine/news/headlines/brain-computer-interface-enables-independent-accurate-communication-for-man-living-with-als/2026/06",
+          "kind": "institutional"
+        },
+        {
+          "title": "Beauchamp et al. · Dynamic stimulation of visual cortex produces form vision",
+          "url": "https://oww-files-public.sfo3.cdn.digitaloceanspaces.com/8/84/Beauchamp_et_al_Cell_2020.pdf",
           "kind": "paper"
         }
       ]
@@ -7575,6 +7758,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "bioengineered-kidney",
+      "to": "complete-ectogenesis",
+      "type": "enables",
+      "note": "Long-lived perfused engineered organs can inform support of a developing placenta.",
+      "confidence": "projected"
+    },
+    {
+      "from": "cardiopulmonary-bypass",
+      "to": "complete-ectogenesis",
+      "type": "requires",
+      "note": "Extracorporeal circulatory support provides the foundational capability for artificial placental exchange.",
+      "confidence": "projected"
+    },
+    {
+      "from": "in-vitro-fertilization",
+      "to": "complete-ectogenesis",
+      "type": "requires",
+      "note": "Embryos produced and managed outside the body allow gestation to begin in an artificial environment.",
+      "confidence": "projected"
+    },
+    {
       "from": "hickling-electronic-potentiostat",
       "to": "continuous-glucose-monitor",
       "type": "enables",
@@ -8266,6 +8470,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "induced-pluripotent-stem-cell",
+      "to": "epigenetic-age-reversal",
+      "type": "requires",
+      "note": "Cellular reprogramming establishes the biological mechanism from which partial reprogramming therapies develop.",
+      "confidence": "projected"
+    },
+    {
+      "from": "multi-organ-gene-editing",
+      "to": "epigenetic-age-reversal",
+      "type": "enables",
+      "note": "Experience delivering genetic therapies to different organs would inform safe multi-tissue delivery.",
+      "confidence": "projected"
+    },
+    {
       "from": "beck-internal-cardiac-defibrillation",
       "to": "external-cardiac-defibrillation",
       "type": "enables",
@@ -8383,6 +8601,27 @@
       "type": "enables",
       "note": "Reproducible synthetic labelled oligonucleotides furnished sequencing primers.",
       "confidence": "inferred"
+    },
+    {
+      "from": "chronic-high-bandwidth-bci",
+      "to": "full-dive-neural-simulation",
+      "type": "requires",
+      "note": "Stable high-channel-count recordings enable motor-intent decoding and calibration of sensory feedback.",
+      "confidence": "projected"
+    },
+    {
+      "from": "predictive-virtual-cell",
+      "to": "full-dive-neural-simulation",
+      "type": "enables",
+      "note": "Predicting cellular responses can inform biocompatibility and long-term interface design.",
+      "confidence": "projected"
+    },
+    {
+      "from": "real-time-neural-speech-prosthesis",
+      "to": "full-dive-neural-simulation",
+      "type": "enables",
+      "note": "Neural decoding of attempted speech provides transferable methods for natural interaction.",
+      "confidence": "projected"
     },
     {
       "from": "hippocratic-case-observation",

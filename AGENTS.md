@@ -95,7 +95,7 @@ An edge lives in the file of its **target's** domain. The code rejects unknown f
 
 "Open" means `active-rd` or `forecast`. "Past" means `achieved` or `demonstrated`.
 
-Edition 2.5.0 has 0 errors, 0 `W02` encyclopedia warnings, 0 `W04` redundant hard edges, 0 `W08` domain-size warnings, and 95 known non-fatal warnings (`59 W01`, `11 W03`, `25 W09`). Fix every error. Add no warning without explaining it in the pull request. **A passing check does not mean the content is true:** the compiler never opens a source.
+Edition 2.6.0 has 0 errors, 0 `W02` encyclopedia warnings, 0 `W04` redundant hard edges, 0 `W08` domain-size warnings, and 94 known non-fatal warnings (`59 W01`, `10 W03`, `25 W09`). Fix every error. Add no warning without explaining it in the pull request. **A passing check does not mean the content is true:** the compiler never opens a source.
 
 ## 4. Choosing a layer
 

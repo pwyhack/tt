@@ -50,29 +50,29 @@ export function pedigree(graph, visible, state) {
   return {points,links}
 }
 
-export function radialView(c,graph,request) {
+export function radialView(screen,graph,request,spatialGrid,buffer) {
+  let c = screen, cache, settle
   let scene, width, height, step, depth, shiftX, shiftY, zoom, motion, pal
-  function theme() {
-    const s = getComputedStyle(document.documentElement)
-    const g = (k, d) => s.getPropertyValue(k).trim() || d
-    return {
-      paper: g('--paper','#fff'), ink: g('--ink','#000'), muted: g('--muted','#555'),
-      ring: g('--ring','#e2e2e2'), soft: g('--soft-link','#888'), halo: g('--axis','#aaa')
-    }
-  }
   function resize(w,h) {
+    cache = null
     width = w
     height = h
     step = Math.max(12,Math.min(w-56,h-126)/(2*depth))
   }
   function fit() {
+    cache = null
+    clearTimeout(settle)
     shiftX = shiftY = 0
     zoom = 1
     motion = null
     request()
   }
   function update(state,visible,w,h) {
-    const origin = scene?.points.get(state.hub)
+    const point = scene?.points.get(state.hub)
+    const origin = point && cache ? {
+      x:width/2+shiftX+(point.x-cache.x)*zoom/cache.zoom,
+      y:height/2+shiftY+(point.y-cache.y)*zoom/cache.zoom
+    } : point
     const changed = scene?.points.keys().next().value !== state.hub
     const old = scene
     depth = +state.depth
@@ -80,6 +80,20 @@ export function radialView(c,graph,request) {
     if (!changed && old && old.key===key(state)) return
     scene = pedigree(graph,visible,state)
     scene.key = key(state)
+    scene.list = [...scene.points.values()]
+    for (const p of scene.list) prepare(p)
+    // Paths in ring units are independent of the pan, zoom and hub animation.
+    scene.hard = new Path2D()
+    scene.soft = new Path2D()
+    for (const {from,to,edge} of scene.links) {
+      const path = hard(edge) ? scene.hard : scene.soft
+      const a = from.ring ? from.angle : to.angle, b = to.angle
+      const mid = from.ring+.5
+      path.moveTo(...polar(from.ring,a))
+      path.lineTo(...polar(mid,a))
+      if (a!==b) path.arc(0,0,mid,a,b,Math.sin(b-a)<0)
+      path.lineTo(...polar(to.ring,b))
+    }
     fit()
     if (changed && Number.isFinite(origin?.x) && !matchMedia('(prefers-reduced-motion: reduce)').matches)
       motion = {x:origin.x-width/2,y:origin.y-height/2,start:performance.now()}
@@ -91,6 +105,11 @@ export function radialView(c,graph,request) {
     motion = null
     shiftX += x
     shiftY += y
+    clearTimeout(settle)
+    settle = setTimeout(()=>{
+      cache = null
+      request()
+    },90)
     request()
   }
   function scale(factor,x=width/2,y=height/2) {
@@ -104,16 +123,10 @@ export function radialView(c,graph,request) {
   }
   function halo(p) {
     c.save()
-    circle(p.x,p.y,p.size+5)
-    c.clip()
-    c.strokeStyle = pal.halo
-    c.lineWidth = .8
-    c.beginPath()
-    for (let i=-36;i<=36;i+=4) {
-      c.moveTo(p.x+i-18,p.y+18)
-      c.lineTo(p.x+i+18,p.y-18)
-    }
-    c.stroke()
+    c.translate(p.x,p.y)
+    circle(0,0,p.size+5)
+    c.fillStyle = pal.halo
+    c.fill()
     c.restore()
   }
   function mark(p,hot) {
@@ -147,8 +160,10 @@ export function radialView(c,graph,request) {
       c.fill()
     }
   }
-  function label(p,occupied,boxes) {
-    const {x,y,n,size} = p
+  function prepare(p) {
+    const {n} = p
+    p.cos = Math.cos(p.angle)
+    p.sin = Math.sin(p.angle)
     const face = (p.ring ? '14' : 'bold 17')+'px "Times New Roman",Times,serif'
     c.font = face
     const lines = ['']
@@ -160,16 +175,21 @@ export function radialView(c,graph,request) {
     const date = (frontier(n) ? 'P50 ' : '')+year(n.year)
     const w = Math.ceil(Math.max(...lines.concat(date).map(l=>c.measureText(l).width)))+8
     const h = 16*lines.length+18
-    const gap = size+6, dx = Math.cos(p.angle)<0 ? -1 : 1, dy = Math.sin(p.angle)<0 ? -1 : 1
+    const dx = p.cos<0 ? -1 : 1, dy = p.sin<0 ? -1 : 1
     const sides = [[dx,0],[-dx,0]], ends = [[0,dy],[0,-dy]]
-    const positions = !p.ring || Math.abs(Math.cos(p.angle))>.55 ? [...sides,...ends] : [...ends,...sides]
+    const positions = !p.ring || Math.abs(p.cos)>.55 ? [...sides,...ends] : [...ends,...sides]
+    p.label = {w,h,face,lines,date,positions}
+  }
+  function label(p,grid) {
+    const {x,y,n,size} = p
+    const {w,h,face,lines,date,positions} = p.label
+    const gap = size+6
     for (const [sx,sy] of positions) {
       const a = x+sx*(gap+w/2), b = y+sy*(gap+h/2)
       if (a-w/2<2 || a+w/2>width-2 || b-h/2<2 || b+h/2>height-2) continue
-      if (occupied.some(q=>q.n!==n && Math.abs(a-q.x)<(w+q.w)/2+2 && Math.abs(b-q.y)<(h+q.h)/2+2)) continue
-      const box = {x:a,y:b,w,h,n}
-      occupied.push(box)
-      boxes.push(box)
+      if (grid.overlaps(a,b,w,h,n)) continue
+      grid.insert({x:a,y:b,w,h,n},7)
+      c.font = face
       c.fillStyle = pal.paper
       c.fillRect(a-w/2,b-h/2,w,h)
       c.fillStyle = pal.ink
@@ -180,12 +200,11 @@ export function radialView(c,graph,request) {
       break
     }
   }
-  function draw(hover) {
-    pal = theme()
-    const boxes = []
+  function paint(mx,my,hover) {
+    const grid = spatialGrid()
     c.save()
     c.fillStyle = pal.paper
-    c.fillRect(0,0,width,height)
+    c.fillRect(-mx,-my,width+2*mx,height+2*my)
     c.textBaseline = 'middle'
     c.textAlign = 'center'
     const t = motion ? Math.max(0,1-(performance.now()-motion.start)/280)**3 : 0
@@ -200,33 +219,28 @@ export function radialView(c,graph,request) {
     }
     c.save()
     c.translate(x,y)
-    for (const {from,to,edge} of scene.links) {
-      const a = from.ring ? from.angle : to.angle, b = to.angle
-      const mid = unit*(from.ring+.5)
-      c.beginPath()
-      c.moveTo(...polar(unit*from.ring,a))
-      c.lineTo(...polar(mid,a))
-      if (a!==b) c.arc(0,0,mid,a,b,Math.sin(b-a)<0)
-      c.lineTo(...polar(unit*to.ring,b))
-      c.strokeStyle = hard(edge) ? pal.ink : pal.soft
-      c.lineWidth = hard(edge) ? 1.4 : 1.1
-      c.setLineDash(hard(edge) ? [] : [4,3])
-      c.stroke()
-    }
+    c.scale(unit,unit)
+    c.strokeStyle = pal.soft
+    c.lineWidth = 1.1/unit
+    c.setLineDash([4/unit,3/unit])
+    c.stroke(scene.soft)
+    c.strokeStyle = pal.ink
+    c.lineWidth = 1.4/unit
+    c.setLineDash([])
+    c.stroke(scene.hard)
     c.restore()
-    const points = [...scene.points.values()]
+    const points = scene.list
     for (const p of points) {
-      const [dx,dy] = polar(unit*p.ring,p.angle)
-      p.x = x+dx
-      p.y = y+dy
+      p.x = x+unit*p.ring*p.cos
+      p.y = y+unit*p.ring*p.sin
       p.size = p.ring ? Math.max(1,Math.min(6-p.n.tier,p.spacing*unit*.32)) : 9
+      if (p.x < -mx-16 || p.x>width+mx+16 || p.y < -my-16 || p.y>height+my+16) continue
       c.globalAlpha = p.ring ? 1-t : 1
       mark(p,p.n.id===hover)
-      boxes.push({n:p.n,x:p.x,y:p.y,w:2*p.size+8,h:2*p.size+8})
+      grid.insert({n:p.n,x:p.x,y:p.y,w:2*p.size+8,h:2*p.size+8},7)
     }
-    const occupied = [...boxes]
     c.globalAlpha = 1-t
-    for (const p of points) label(p,occupied,boxes)
+    for (const p of points) label(p,grid)
     if (points.length<2) {
       c.fillStyle = pal.muted
       c.font = '14px Times'
@@ -235,7 +249,41 @@ export function radialView(c,graph,request) {
     if (t) request()
     else motion = null
     c.restore()
-    return boxes
+    return grid
   }
-  return {resize,update,draw,scale,pan,fit,count:()=>scene.points.size,nodes:()=>[...scene.points.values()].map(p=>p.n),reset:()=>{scene=null}}
+  // Render in a padded window once. Track the inverse transform for
+  // labels and marks until the gesture settles and labels are reflowed.
+  function draw(hover,palette) {
+    if (pal!==palette) cache = null
+    pal = palette
+    if (motion) return paint(0,0,hover)
+    const {a:rx,d:ry} = screen.getTransform()
+    const mx = 200, my = 120
+    const x = width/2+shiftX, y = height/2+shiftY
+    let scale = cache ? zoom/cache.zoom : 1
+    let dx = cache ? x-cache.x*scale : 0, dy = cache ? y-cache.y*scale : 0
+    if (!cache || scale>1.8 || dx>mx*scale || dy>my*scale ||
+        dx+(width+mx)*scale<width || dy+(height+my)*scale<height) {
+      buffer.width = Math.ceil((width+2*mx)*rx)
+      buffer.height = Math.ceil((height+2*my)*ry)
+      c = buffer.getContext('2d')
+      c.setTransform(rx,0,0,ry,mx*rx,my*ry)
+      cache = {x,y,zoom,grid:paint(mx,my)}
+      c = screen
+      scale = 1
+      dx = dy = 0
+    }
+    c.save()
+    c.transform(scale,0,0,scale,dx,dy)
+    c.drawImage(buffer,-mx,-my,buffer.width/rx,buffer.height/ry)
+    const hot = scene.points.get(hover)
+    if (hot) mark(hot,true)
+    c.restore()
+    return {at:cache.grid.at,scale,dx,dy}
+  }
+  function reset() {
+    clearTimeout(settle)
+    scene = cache = motion = null
+  }
+  return {resize,update,draw,scale,pan,fit,count:()=>scene.points.size,nodes:()=>[...scene.points.values()].map(p=>p.n),reset}
 }

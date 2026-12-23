@@ -13,7 +13,7 @@ const link = source => /^https:\/\//i.test(source.url)
   ? '<a href="'+esc(source.url)+'" rel="noopener" target="_blank">'+esc(source.title)+'</a> <small>['+esc(source.kind)+']</small>'
   : esc(source.title)
 const svg = (w,h,content) => '<svg viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="none" aria-hidden="true">'+content+'</svg>'
-let g, state, plot, visible = [], trail = []
+let g, state, plot, visible = [], trail = [], frontierCount = 0
 const node = id => g.byId.get(id)
 const metric = id => g.metrics.get(id)
 const estimate = n => g.stats.forecasts?.[n.id]
@@ -232,12 +232,13 @@ function matchesEra(n) {
 }
 function readout(id) {
   $('counts').textContent = id ? node(id).name+' · '+node(id).date_label :
-    (state.layout==='radial' ? (plot?.count() || 0)+' in view' : visible.length+' milestones · '+visible.filter(frontier).length+' frontier targets')
+    (state.layout==='radial' ? (plot?.count() || 0)+' in view' : visible.length+' milestones · '+frontierCount+' frontier targets')
 }
 function tree() {
   const radial = state.layout==='radial'
   visible = g.chronological.filter(n => (!state.domain || n.domain===state.domain) && n.tier<=+state.tier &&
     (!state.layer || layer(n)===state.layer) && matchesEra(n))
+  frontierCount = visible.filter(frontier).length
   for (const key of ['domain','tier','layer','era','direction']) menus[key](state[key])
   for (const key of ['layout','depth']) for (const b of document.querySelectorAll('[data-'+key+']'))
     b.setAttribute('aria-pressed',b.dataset[key]===state[key])
@@ -552,8 +553,7 @@ function initTheme() {
       if (save) localStorage.setItem('tot-theme', mode)
     }
     btn.textContent = labels[mode]
-    if (plot?.redraw) plot.redraw()
-    else if (plot && g) plot.update(state, visible())
+    plot?.redraw(true)
   }
   btn.onclick = () => apply(modes[(modes.indexOf(mode)+1)%modes.length], true)
   const mq = matchMedia('(prefers-color-scheme: dark)')

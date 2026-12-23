@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/tree.schema.json",
   "format": "treeof/domain@2",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "domain": {
     "id": "mobility-aerospace",
     "label": "Mobility & Aerospace",
@@ -6178,6 +6178,34 @@
       ]
     },
     {
+      "id": "starship-full-stack-catch",
+      "name": "Starship full-stack tower recovery",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 0,
+      "status": "demonstrated",
+      "trl": 8,
+      "year": 2026,
+      "date_label": "Dec 2026",
+      "era": "contemporary",
+      "summary": "On 21–22 December 2026, Starship Flight 16 caught Super Heavy Booster 23 and, after deploying 24 Starlink V3 satellites in orbit and flying for 22.5 hours, Ship 43 with the Pad 2 tower arms at Starbase.",
+      "novelty": "For the first time both stages of a rocket that reached orbit were recovered from the same mission.",
+      "sources": [
+        {
+          "title": "Space.com · First full recovery of an orbital rocket on Flight 16",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+          "kind": "primary"
+        },
+        {
+          "title": "The Space Road · Starship Flight 16 recap",
+          "url": "https://thespaceroad.com/articles/starship-flight-16-recap/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "fully-reusable-heavy-launch",
       "name": "Fully reusable heavy launch",
       "domain": "mobility-aerospace",
@@ -6187,19 +6215,19 @@
       "tier": 1,
       "status": "active-rd",
       "trl": 7,
-      "year": 2029,
+      "year": 2028,
       "year_range": [
         2027,
-        2036
+        2031
       ],
-      "date_label": "c. 2029 (2027–2036)",
+      "date_label": "c. 2028 (2027–2031)",
       "era": "near-frontier",
-      "summary": "A two-stage launcher would deliver a heavy payload to orbit and fly both stages again within a week.",
+      "summary": "Flight 16 recovered both Starship stages on 21–22 December 2026 after an orbital payload deployment. Qualification now hinges on flying the same stages again within seven days while meeting the heavy-payload threshold.",
       "novelty": "A launch campaign could reuse the upper stage as well as the booster on a short turnaround.",
       "bottlenecks": [
-        "Heat shield durability through repeated entries",
-        "Inspection and turnaround of both stages",
-        "Launch range availability"
+        "Inspection and refurbishment within the seven-day reflight window",
+        "Repeated thermal protection and engine durability",
+        "Verified 50-tonne payload and launch readiness"
       ],
       "targets": [
         "Deliver ≥ 50 metric tonnes of payload to low Earth orbit",
@@ -6207,14 +6235,24 @@
       ],
       "forecast": {
         "prereq_readiness": "assembled",
-        "feedback_loop": "megaproject-regulatory",
-        "cycle_time": "2–5 years; weeks between test flights",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "3–12 months per reflight cycle",
         "capital": "well-funded",
         "ai_acceleration": "moderate",
         "development_signal": "active-pilots",
-        "rationale": "Recovery leaves the heat shield and engines to qualify for another launch. Reflight of the same upper stage with a public refurbishment timetable would change the median most."
+        "rationale": "Flight 16 proves full recovery. The median is driven by inspection, heat shield and engine turnaround. Verified ≥ 50 t payload and reflight of both serial-numbered stages within 7 days would meet the unchanged target."
       },
       "sources": [
+        {
+          "title": "Space.com · First full recovery of an orbital rocket on Flight 16",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+          "kind": "primary"
+        },
+        {
+          "title": "The Space Road · Starship Flight 16 recap",
+          "url": "https://thespaceroad.com/articles/starship-flight-16-recap/",
+          "kind": "primary"
+        },
         {
           "title": "Federal Aviation Administration · Starship and Super Heavy at Kennedy Space Center",
           "url": "https://www.faa.gov/space/stakeholder_engagement/spacex_starship_ksc/SpaceX-39A-EIS_Brochure_Final_pages.pdf#page=5",
@@ -6223,6 +6261,137 @@
         {
           "title": "APOD: 2015 December 28 - Falcon 9 First Stage Landing - NASA Science",
           "url": "https://science.nasa.gov/image-article/apod-2015-december-28-falcon-9-first-stage-landing/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "orbital-propellant-depot",
+      "name": "Orbital cryogenic propellant depot",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 6,
+      "year": 2031,
+      "year_range": [
+        2028,
+        2038
+      ],
+      "date_label": "c. 2031 (2028–2038)",
+      "era": "near-frontier",
+      "summary": "LOXSAT launched on 23 December 2026 to test cryogenic storage and transfer in orbit, following Starship's full-stage recovery. The milestone requires a depot that stores and dispenses cryogenic propellant to multiple visiting spacecraft.",
+      "novelty": "Launches could deliver propellant ahead of the mission that consumes it.",
+      "bottlenecks": [
+        "Heat leaks during long storage",
+        "Measuring liquid inventory in free fall",
+        "Connecting tanks across repeated dockings"
+      ],
+      "targets": [
+        "Deliver ≥ 50 metric tonnes of cryogenic propellant to ≥ 2 visiting spacecraft in low Earth orbit after ≥ 90 days of storage",
+        "Total storage loss ≤ 3% of the initial inventory during those 90 days"
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–6 years; 90 days in storage",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "rationale": "Full-stage recovery reduces launch logistics risk and LOXSAT brings storage and tank transfer tests into orbit. A measured 90-day inventory with low losses and delivery to a second visiting spacecraft would advance the median."
+      },
+      "sources": [
+        {
+          "title": "NASA · LOXSAT launches to advance cryogenic technologies in space",
+          "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Space.com · First full recovery of an orbital rocket on Flight 16",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+          "kind": "primary"
+        },
+        {
+          "title": "NASA · Cryogenic fuel technology demonstration",
+          "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies  - NASA",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/?linkId=1059079935",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA'S Refueling Demonstration Proves Viability Of Satellite-Servicing Technologies - NASA",
+          "url": "https://www.nasa.gov/news-release/nasas-refueling-demonstration-proves-viability-of-satellite-servicing-technologies/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "unrestricted-driverless-car",
+      "name": "Driverless cars across countries",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2033,
+      "year_range": [
+        2029,
+        2044
+      ],
+      "date_label": "c. 2033 (2029–2044)",
+      "era": "near-frontier",
+      "summary": "Waymo reported commercial driverless service in 15 US cities and a fleet exceeding 7,000 vehicles in December 2026. The milestone extends unattended driving to national road networks, including rural roads and difficult weather.",
+      "novelty": "The same system could carry passengers across unfamiliar jurisdictions without a local safety driver.",
+      "bottlenecks": [
+        "Rare road layouts and extreme weather",
+        "Comparable crash reporting in different countries",
+        "Local approval for unattended operation"
+      ],
+      "targets": [
+        "≥ 100 million driverless km in ≥ 10 countries including urban, rural and motorway trips with 0 onboard drivers and 0 remote steering interventions",
+        "Injury crashes per km ≤ 20% of matched human rate across those trips, adjusted for road class, time and weather"
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "2–5 years; 100 million km",
+        "capital": "megacap",
+        "ai_acceleration": "high",
+        "development_signal": "commercial-race",
+        "rationale": "Multi-city deployment and measured safety improve confidence in scale. Rural routes, severe weather and approvals across 10 countries dominate the remaining clock. Matched injury statistics with all remote steering counted would move the median.",
+        "scifi_lineage": {
+          "work": "Magic Motorways",
+          "author": "Norman Bel Geddes",
+          "year": 1940,
+          "note": "Bel Geddes pictured highways controlling cars automatically to reduce driver error."
+        }
+      },
+      "sources": [
+        {
+          "title": "Waymo · 2026 year in review",
+          "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+          "kind": "primary"
+        },
+        {
+          "title": "Safety Impact",
+          "url": "https://waymo.com/safety/impact/",
+          "kind": "primary"
+        },
+        {
+          "title": "Grand Challenge | DARPA",
+          "url": "https://www.darpa.mil/about/innovation-timeline/grand-challenge",
+          "kind": "institutional"
+        },
+        {
+          "title": "Federal Highway Administration · Don’t Blame the Future",
+          "url": "https://highways.dot.gov/highway-history/general-highway-history/rambler/dont-blame-future",
           "kind": "institutional"
         }
       ]
@@ -6278,56 +6447,6 @@
       ]
     },
     {
-      "id": "orbital-propellant-depot",
-      "name": "Orbital cryogenic propellant depot",
-      "domain": "mobility-aerospace",
-      "subdomain": "spacecraft",
-      "kind": "system",
-      "layer": "L4",
-      "tier": 1,
-      "status": "active-rd",
-      "trl": 5,
-      "year": 2036,
-      "year_range": [
-        2030,
-        2055
-      ],
-      "date_label": "c. 2036 (2030–2055)",
-      "era": "near-frontier",
-      "summary": "A storage vehicle would accept cold liquid propellant in orbit and supply it to several visiting spacecraft after an extended hold.",
-      "novelty": "Launches could deliver propellant ahead of the mission that consumes it.",
-      "bottlenecks": [
-        "Heat leaks during long storage",
-        "Measuring liquid inventory in free fall",
-        "Connecting tanks across repeated dockings"
-      ],
-      "targets": [
-        "Deliver ≥ 50 metric tonnes of cryogenic propellant to ≥ 2 visiting spacecraft in low Earth orbit after ≥ 90 days of storage",
-        "Total storage loss ≤ 3% of the initial inventory during those 90 days"
-      ],
-      "forecast": {
-        "prereq_readiness": "partial",
-        "feedback_loop": "megaproject-regulatory",
-        "cycle_time": "2–6 years; 90 days in storage",
-        "capital": "well-funded",
-        "ai_acceleration": "moderate",
-        "development_signal": "active-pilots",
-        "rationale": "Launch cadence determines how quickly a depot can fill. A measured inventory after 90 days followed by transfer to a second customer would reduce uncertainty about losses and repeat use."
-      },
-      "sources": [
-        {
-          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies  - NASA",
-          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/?linkId=1059079935",
-          "kind": "institutional"
-        },
-        {
-          "title": "NASA'S Refueling Demonstration Proves Viability Of Satellite-Servicing Technologies - NASA",
-          "url": "https://www.nasa.gov/news-release/nasas-refueling-demonstration-proves-viability-of-satellite-servicing-technologies/",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
       "id": "driverless-high-speed-rail",
       "name": "Driverless high-speed intercity rail",
       "domain": "mobility-aerospace",
@@ -6373,67 +6492,6 @@
         {
           "title": "About the Shinkansen | Central Japan Railway Company",
           "url": "https://global.jr-central.co.jp/en/company/about_shinkansen/",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
-      "id": "unrestricted-driverless-car",
-      "name": "Driverless cars across countries",
-      "domain": "mobility-aerospace",
-      "subdomain": "land",
-      "kind": "system",
-      "layer": "L3",
-      "tier": 1,
-      "status": "active-rd",
-      "trl": 7,
-      "year": 2037,
-      "year_range": [
-        2030,
-        2055
-      ],
-      "date_label": "c. 2037 (2030–2055)",
-      "era": "near-frontier",
-      "summary": "Uncrewed driving would extend across national road systems, including rural roads and difficult weather beyond mapped city districts.",
-      "novelty": "The same system could carry passengers across unfamiliar jurisdictions without a local safety driver.",
-      "bottlenecks": [
-        "Rare road layouts and extreme weather",
-        "Comparable crash reporting in different countries",
-        "Local approval for unattended operation"
-      ],
-      "targets": [
-        "≥ 100 million driverless km in ≥ 10 countries including urban, rural and motorway trips with 0 onboard drivers and 0 remote steering interventions",
-        "Injury crashes per km ≤ 20% of matched human rate across those trips, adjusted for road class, time and weather"
-      ],
-      "forecast": {
-        "prereq_readiness": "partial",
-        "feedback_loop": "megaproject-regulatory",
-        "cycle_time": "2–5 years; 100 million km",
-        "capital": "megacap",
-        "ai_acceleration": "high",
-        "development_signal": "commercial-race",
-        "rationale": "Training improves faster than geographical coverage. Matched injury rates on rural roads and motorways in several countries, with all remote interventions counted, would bring the median forward.",
-        "scifi_lineage": {
-          "work": "Magic Motorways",
-          "author": "Norman Bel Geddes",
-          "year": 1940,
-          "note": "Bel Geddes pictured highways controlling cars automatically to reduce driver error."
-        }
-      },
-      "sources": [
-        {
-          "title": "Safety Impact",
-          "url": "https://waymo.com/safety/impact/",
-          "kind": "primary"
-        },
-        {
-          "title": "Grand Challenge | DARPA",
-          "url": "https://www.darpa.mil/about/innovation-timeline/grand-challenge",
-          "kind": "institutional"
-        },
-        {
-          "title": "Federal Highway Administration · Don’t Blame the Future",
-          "url": "https://highways.dot.gov/highway-history/general-highway-history/rambler/dont-blame-future",
           "kind": "institutional"
         }
       ]
@@ -6839,6 +6897,108 @@
       ]
     },
     {
+      "id": "martian-permanent-settlement",
+      "name": "Self-expanding Martian settlement",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2085,
+      "year_range": [
+        2055,
+        2200
+      ],
+      "date_label": "c. 2085 (2055–2200)",
+      "era": "deep-frontier",
+      "summary": "A permanent settlement on Mars would expand its habitable infrastructure while supplying most of its water, oxygen, propellant and construction material from local resources.",
+      "novelty": "People could sustain and enlarge a community on another planet with greatly reduced material imports.",
+      "bottlenecks": [
+        "Sustained life support and repair under Martian conditions",
+        "Reliable mining, refining and construction on Mars",
+        "Transport, power and medical resilience"
+      ],
+      "targets": [
+        "Maintain ≥ 100 residents on Mars for ≥ 24 continuous months.",
+        "For the same 24 months produce locally ≥ 90% by mass of each of water, oxygen, propellant and structural building material consumed.",
+        "Increase usable pressurized residential and work space by ≥ 10% during the 24 months using locally produced structural mass."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5–15 years; 24 months of residence",
+        "capital": "niche",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "Crew-scale transport and sustained local manufacturing set the median. A Mars outpost supplying its own consumables over a full year and growing usable floor area would move the estimates earlier. Settlement spending is uncertain."
+      },
+      "sources": [
+        {
+          "title": "NASA · MOXIE completes its Mars oxygen production mission",
+          "url": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · In-situ resource utilization",
+          "url": "https://www.nasa.gov/overview-in-situ-resource-utilization/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "orbital-tether-launch",
+      "name": "Orbital tether launch",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2085,
+      "year_range": [
+        2052,
+        2220
+      ],
+      "date_label": "c. 2085 (2052–2220)",
+      "era": "deep-frontier",
+      "summary": "A momentum-exchange skyhook or equatorial tether would deliver payloads from Earth to stable orbit, using nonchemical transport to any tether rendezvous and no chemical rocket stages.",
+      "novelty": "Reusable space infrastructure could supply payloads with orbital momentum directly.",
+      "bottlenecks": [
+        "Tether strength, fatigue and orbital debris survival",
+        "Precision capture and release of moving payloads",
+        "Momentum replenishment at sustained throughput"
+      ],
+      "targets": [
+        "Deliver ≥ 100 metric tonnes of payload from suborbital trajectories into stable Earth orbit in 12 months using a reusable tether.",
+        "Use 0 chemical rocket stages for the full Earth-to-orbit delivery, including any launch to the tether, and keep each payload in stable orbit ≥ 24 hours."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5–15 years; 12 months of transfers",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "Full-scale survivable tethers and repeated capture set the median. Independently tracked transfer from a suborbital trajectory plus repeat reboost would move P10. Direct funding is uncertain.",
+        "rediscovery": "NASA studied electrodynamically reboosted momentum-exchange tethers in the 2000s. Reusable heavy lift and robotic orbital assembly would make flight-scale structures easier to deploy."
+      },
+      "sources": [
+        {
+          "title": "NASA · Reusable propellantless MXER tether transportation concept",
+          "url": "https://ntrs.nasa.gov/citations/20060005548",
+          "kind": "paper"
+        },
+        {
+          "title": "US SBIR · Momentum-exchange/electrodynamic-reboost tether facilities",
+          "url": "https://www.sbir.gov/awards/48597",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "lunar-electromagnetic-mass-driver",
       "name": "Lunar electromagnetic freight launcher",
       "domain": "mobility-aerospace",
@@ -6991,6 +7151,52 @@
         {
           "title": "Parkin · The Breakthrough Starshot System Model",
           "url": "https://arxiv.org/abs/1805.01306",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "antimatter-catalyzed-propulsion",
+      "name": "Antimatter-catalyzed space propulsion",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 1,
+      "year": 2160,
+      "year_range": [
+        2090,
+        2300
+      ],
+      "date_label": "c. 2160 (2090–2300)",
+      "era": "deep-frontier",
+      "summary": "An uncrewed deep-space propulsion stage would use trapped antiprotons to catalyze energetic reactions for sustained high-specific-impulse propulsion.",
+      "novelty": "Antimatter-assisted propulsion could reduce transit time for outer-planet scientific missions.",
+      "bottlenecks": [
+        "Long-duration antimatter confinement at spacecraft scale",
+        "Integrated propulsion performance and mass",
+        "Flight qualification and safety"
+      ],
+      "targets": [
+        "In a spaceflight test, independently verify sustained propulsion with measured vacuum specific impulse ≥ 10,000 s for ≥ 1 cumulative hour.",
+        "Demonstrate ≥ 1 uncrewed outer-planet trajectory with independently measured propulsion performance attributable to the antimatter-catalyzed stage."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "8–15 years per flight qualification",
+        "capital": "underfunded",
+        "ai_acceleration": "low",
+        "development_signal": "stealth-or-early",
+        "rationale": "Reliable confinement and flightworthy energy conversion are unresolved. Verification of integrated propulsion in space would shift P50. Direct spending is unknown and the late tail includes infeasibility.",
+        "rediscovery": "Antimatter-assisted interplanetary propulsion was studied in the 1990s. Particle confinement and fusion research remain relevant to assessing the concept."
+      },
+      "sources": [
+        {
+          "title": "NASA NTRS · Antiproton catalyzed microfission/fusion propulsion (concept)",
+          "url": "https://ntrs.nasa.gov/citations/19950002761",
           "kind": "paper"
         }
       ]
@@ -7150,6 +7356,20 @@
       "type": "enables",
       "note": "Electronic switching and amplification enabled timed metering circuitry.",
       "confidence": "inferred"
+    },
+    {
+      "from": "fusion-propulsion-stage",
+      "to": "antimatter-catalyzed-propulsion",
+      "type": "requires",
+      "note": "Flight-proven fusion propulsion provides the baseline for the proposed antimatter-assisted stage.",
+      "confidence": "projected"
+    },
+    {
+      "from": "muon-collider",
+      "to": "antimatter-catalyzed-propulsion",
+      "type": "enables",
+      "note": "High-energy particle handling and diagnostics develop relevant expertise for exotic particle systems.",
+      "confidence": "projected"
     },
     {
       "from": "cooled-steerable-rocket-engine",
@@ -9020,13 +9240,6 @@
       "confidence": "projected"
     },
     {
-      "from": "reusable-rocket",
-      "to": "fully-reusable-heavy-launch",
-      "type": "requires",
-      "note": "The first stage must survive recovery and return to flight.",
-      "confidence": "projected"
-    },
-    {
       "from": "space-shuttle",
       "to": "fully-reusable-heavy-launch",
       "type": "enables",
@@ -9038,6 +9251,13 @@
       "to": "fully-reusable-heavy-launch",
       "type": "enables",
       "note": "Tough stainless steel could let a reusable stage’s tank walls withstand repeated cycles of cryogenic loading and atmospheric heating.",
+      "confidence": "projected"
+    },
+    {
+      "from": "starship-full-stack-catch",
+      "to": "fully-reusable-heavy-launch",
+      "type": "requires",
+      "note": "Recovering both stages intact is the prerequisite to flying those same stages again within a week.",
       "confidence": "projected"
     },
     {
@@ -10306,6 +10526,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "closed-ecological-life-support",
+      "to": "martian-permanent-settlement",
+      "type": "requires",
+      "note": "Closed-loop habitat operation supports residents during long periods between supply opportunities.",
+      "confidence": "projected"
+    },
+    {
+      "from": "crewed-mars-landing",
+      "to": "martian-permanent-settlement",
+      "type": "requires",
+      "note": "Landing and sustaining a crew on Mars provides the demonstrated route to settlement.",
+      "confidence": "projected"
+    },
+    {
+      "from": "lunar-oxygen-production",
+      "to": "martian-permanent-settlement",
+      "type": "enables",
+      "note": "Operating extraterrestrial oxygen extraction and liquefaction builds experience in local resource industries.",
+      "confidence": "projected"
+    },
+    {
       "from": "automotive-carburetion",
       "to": "mechanical-gasoline-injection",
       "type": "enables",
@@ -10913,6 +11154,41 @@
       "type": "requires",
       "note": "The replacement optics corrected errors in the telescope’s image.",
       "confidence": "inferred"
+    },
+    {
+      "from": "carbon-fiber",
+      "to": "orbital-tether-launch",
+      "type": "enables",
+      "note": "High specific-strength fibers provide a starting point for lightweight tension structures.",
+      "confidence": "projected"
+    },
+    {
+      "from": "carbon-nanotubes",
+      "to": "orbital-tether-launch",
+      "type": "enables",
+      "note": "Nanotube materials offer a potential route toward stronger lightweight tether strands.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fully-reusable-heavy-launch",
+      "to": "orbital-tether-launch",
+      "type": "enables",
+      "note": "Heavy reusable launch lowers the cost of placing the tether infrastructure and replacement hardware.",
+      "confidence": "projected"
+    },
+    {
+      "from": "macroscopic-cnt-structural-cable",
+      "to": "orbital-tether-launch",
+      "type": "requires",
+      "note": "Orbital momentum-exchange tethers need kilometer-scale cables retaining >20 GPa specific tensile strength.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orbital-assembly",
+      "to": "orbital-tether-launch",
+      "type": "requires",
+      "note": "The proposed facility needs large load-bearing orbital structures assembled from launched components.",
+      "confidence": "projected"
     },
     {
       "from": "electric-motor",
@@ -11912,6 +12188,27 @@
       "to": "standard-gauge-railway",
       "type": "enables",
       "note": "Locomotive railway operation created demand for compatible track dimensions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "full-flow-methalox-engine",
+      "to": "starship-full-stack-catch",
+      "type": "requires",
+      "note": "Raptor engines propelled both stages to staging and enabled their powered return.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reusable-ceramic-thermal-tiles",
+      "to": "starship-full-stack-catch",
+      "type": "requires",
+      "note": "Reusable thermal protection permits the upper stage to survive orbital reentry for capture.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reusable-rocket",
+      "to": "starship-full-stack-catch",
+      "type": "requires",
+      "note": "Propulsive recovery of a first stage established the flight capability developed further for Super Heavy.",
       "confidence": "inferred"
     },
     {

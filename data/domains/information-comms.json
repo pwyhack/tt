@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/tree.schema.json",
   "format": "treeof/domain@2",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "domain": {
     "id": "information-comms",
     "label": "Information & Communications",
@@ -6343,6 +6343,62 @@
       ]
     },
     {
+      "id": "room-temp-quantum-memory",
+      "name": "Room-temperature spin-photon quantum memory",
+      "domain": "information-comms",
+      "subdomain": "quantum",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 3,
+      "year": 2039,
+      "year_range": [
+        2031,
+        2060
+      ],
+      "date_label": "c. 2039 (2031–2060)",
+      "era": "near-frontier",
+      "summary": "A solid-state spin-photon memory would store and retrieve photonic qubits at room temperature with high fidelity and second-scale coherence for quantum networks.",
+      "novelty": "Quantum network nodes could buffer photonic states without cryogenic memory cooling.",
+      "bottlenecks": [
+        "Coherent spin-photon coupling at ambient temperature",
+        "Optical noise and storage-retrieval losses",
+        "Repeatable fabrication and network integration"
+      ],
+      "targets": [
+        "At ≥ 290 K, demonstrate solid-state spin-photon memory with measured coherence time ≥ 1 s.",
+        "Retrieve arbitrary photonic qubit states after ≥ 1 s with mean storage-retrieval fidelity ≥ 90% over ≥ 1,000 trials and report unconditional retrieval efficiency ≥ 50%."
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "simulation-to-bench",
+        "cycle_time": "1–12 weeks per device batch",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "Second-scale room-temperature spin storage exists. The unresolved combination is efficient optical input/output and fidelity after storage. Independent ambient-temperature photonic state retrieval above the target would move P50.",
+        "rediscovery": "Diamond nuclear-spin memories demonstrated second-scale room-temperature storage in 2012. Photonic integration and improved host materials provide routes toward networked devices."
+      },
+      "sources": [
+        {
+          "title": "Maurer et al. · Room-temperature quantum bit memory exceeding one second",
+          "url": "https://authors.library.caltech.edu/records/k2m0q-zn671",
+          "kind": "paper"
+        },
+        {
+          "title": "Max Planck Institute · Quantum storage system with long-term memory",
+          "url": "https://www.mpq.mpg.de/4859870/12_06_14",
+          "kind": "institutional"
+        },
+        {
+          "title": "Room-temperature high-speed nuclear-spin quantum memory in diamond",
+          "url": "https://arxiv.org/abs/1210.8278",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "quantum-repeater-network",
       "name": "Long-distance quantum repeater network",
       "domain": "information-comms",
@@ -6598,6 +6654,57 @@
           "title": "Samsung Advanced Institute of Technology · Interview on slim-panel holographic displays",
           "url": "https://news.samsung.com/global/interview-samsung-researchers-open-a-new-chapter-for-holographic-displays",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "brain-to-brain-interface",
+      "name": "High-bitrate brain-to-brain communication",
+      "domain": "information-comms",
+      "subdomain": "neurocommunication",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 1,
+      "year": 2095,
+      "year_range": [
+        2060,
+        2260
+      ],
+      "date_label": "c. 2095 (2060–2260)",
+      "era": "deep-frontier",
+      "summary": "A bidirectional neural link would encode and transmit structured visual and semantic information between consenting humans directly through brain interfaces.",
+      "novelty": "People could send structured perceptions and ideas across a communication channel without producing speech or gestures.",
+      "bottlenecks": [
+        "Reliable neural representations of visual and semantic content",
+        "Safe high-bandwidth stimulation in the receiving brain",
+        "Privacy, consent and independently verified information rates"
+      ],
+      "targets": [
+        "Transfer ≥ 100 net information bits/s in each direction between 2 consenting human participants for ≥ 10 minutes, measured on independently randomized visual and semantic messages.",
+        "Recipients reconstruct ≥ 90% of held-out message content using neural stimulation alone, with 0 acoustic, visual display or motor communication channels."
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3–8 years per human interface trial",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rationale": "Rich percept generation and independent information-rate measurement set the window. Existing human experiments transmitted simple choices. A verified neural-only link carrying novel multi-bit messages would narrow P10.",
+        "rediscovery": "Human brain-to-brain experiments in 2014 and BrainNet in 2018 transmitted simple messages through non-invasive interfaces. Higher bandwidth implants may enable more complex content."
+      },
+      "sources": [
+        {
+          "title": "Grau et al. · Direct brain-to-brain interface in humans",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0111332",
+          "kind": "paper"
+        },
+        {
+          "title": "Jiang et al. · BrainNet multi-person direct collaboration",
+          "url": "https://arxiv.org/abs/1809.08632",
+          "kind": "paper"
         }
       ]
     }
@@ -7127,6 +7234,20 @@
       "type": "enables",
       "note": "Raised books established the tactile reading practice that Braille improved.",
       "confidence": "inferred"
+    },
+    {
+      "from": "chronic-high-bandwidth-bci",
+      "to": "brain-to-brain-interface",
+      "type": "enables",
+      "note": "Long-lived high-channel-count implants support sustained operation at each endpoint.",
+      "confidence": "projected"
+    },
+    {
+      "from": "full-dive-neural-simulation",
+      "to": "brain-to-brain-interface",
+      "type": "requires",
+      "note": "Direct multimodal cortical writing and reading supply the interface needed to transfer rich states.",
+      "confidence": "projected"
     },
     {
       "from": "latin-alphabet",
@@ -11026,6 +11147,20 @@
       "type": "enables",
       "note": "Mechanically prepared uniform pulp fed continuous sheet formation.",
       "confidence": "inferred"
+    },
+    {
+      "from": "diamond-quantum-sensor",
+      "to": "room-temp-quantum-memory",
+      "type": "requires",
+      "note": "Room-temperature control of diamond defect spins provides the solid-state memory platform.",
+      "confidence": "projected"
+    },
+    {
+      "from": "quantum-entanglement-distribution",
+      "to": "room-temp-quantum-memory",
+      "type": "enables",
+      "note": "Photonic entanglement experiments provide network-state interfaces and memory benchmarking methods.",
+      "confidence": "projected"
     },
     {
       "from": "bellaso-keyword-cipher",

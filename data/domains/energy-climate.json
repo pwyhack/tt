@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/tree.schema.json",
   "format": "treeof/domain@2",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "domain": {
     "id": "energy-climate",
     "label": "Energy & Climate",
@@ -6133,6 +6133,67 @@
       ]
     },
     {
+      "id": "solid-state-ev-battery",
+      "name": "Solid-state vehicle battery",
+      "domain": "energy-climate",
+      "subdomain": "storage",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "active-rd",
+      "trl": 7,
+      "year": 2030,
+      "year_range": [
+        2028,
+        2036
+      ],
+      "date_label": "c. 2030 (2028–2036)",
+      "era": "near-frontier",
+      "summary": "A lithium battery with a solid electrolyte, often paired with a lithium-metal anode. BYD’s 2 GWh pilot line was running in 2026, with cells aimed at 400 Wh/kg and first cars due in 2027. Volume production is unproven.",
+      "novelty": "Vehicles could go farther between charges with less flammable material on board.",
+      "bottlenecks": [
+        "Lithium metal can grow through or crack a solid electrolyte",
+        "Many cells need high clamping pressure to keep layers in contact",
+        "Sulfide electrolytes react with moist air and need dry factories"
+      ],
+      "targets": [
+        "≥ 400 Wh/kg at cell level",
+        "≥ 1,000 cycles to 80% capacity at ≤ 1 MPa stack pressure",
+        "≥ 10 GWh produced in 12 months"
+      ],
+      "sources": [
+        {
+          "title": "ChinaEVHome · BYD sets 2027 debut for solid-state battery vehicle",
+          "url": "https://chinaevhome.com/2026/09/14/byd-sets-2027-debut-for-first-vehicle-with-in-house-solid-state-battery/",
+          "kind": "institutional"
+        },
+        {
+          "title": "CarNewsChina · Chery 400 Wh/kg solid-state technology and pilot line",
+          "url": "https://carnewschina.com/2026/10/20/chery-pairs-12c-liquid-battery-cells-with-400-wh-kg-solid-state-technology/",
+          "kind": "institutional"
+        },
+        {
+          "title": "CarNewsChina · Solid electrolyte cycles at 5 MPa",
+          "url": "https://carnewschina.com/2026/01/14/chinese-researchers-achieve-solid-state-battery-breakthrough-lowering-pressure-from-hundreds-of-megapascals-to-5-mpa/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Lee et al. · All-solid-state lithium metal batteries",
+          "url": "https://doi.org/10.1038/s41560-020-0575-z",
+          "kind": "paper"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "hardware-fab",
+        "cycle_time": "6-24 months",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "commercial-race",
+        "rationale": "Yield and cycling at low pressure set the median, then output must reach 10 GWh a year. Pilot lines run, but 400 Wh/kg is a company figure and lab cells still need about 5 MPa. Independent data for 1,000 cycles at ≤ 1 MPa would move it earlier."
+      }
+    },
+    {
       "id": "tandem-solar-module",
       "name": "Perovskite–silicon tandem module",
       "domain": "energy-climate",
@@ -6149,7 +6210,7 @@
       ],
       "date_label": "c. 2031 (2028–2041)",
       "era": "near-frontier",
-      "summary": "A panel that stacks a perovskite layer on silicon so each absorbs a different part of sunlight. Small cells have passed silicon’s limit, but durability is unproven.",
+      "summary": "A panel that stacks a perovskite layer on silicon so each absorbs a different part of sunlight. By late 2026 cells had reached 35.5% and a 907 W module 29.2%, but 25-year durability is unproven.",
       "novelty": "The same roof or field would yield roughly a third more power.",
       "bottlenecks": [
         "Perovskite layers degrade under heat, moisture and bias",
@@ -6163,6 +6224,11 @@
         "≥ 10 GW shipped in 12 months"
       ],
       "sources": [
+        {
+          "title": "GreentechLead · Perovskite solar cells 2026: LONGi 35.5%, Trina 907 W",
+          "url": "https://greentechlead.com/solar/perovskite-solar-cells-2026-longi-hits-35-5-efficiency-trina-reaches-907w-as-manufacturers-expand-commercial-projects-56408",
+          "kind": "institutional"
+        },
         {
           "title": "Liu et al. · Perovskite/silicon tandems with bilayer passivation",
           "url": "https://doi.org/10.1038/s41586-024-07997-7",
@@ -6181,53 +6247,7 @@
         "capital": "well-funded",
         "ai_acceleration": "moderate",
         "development_signal": "commercial-race",
-        "rationale": "Proving durability at full module size sets the median; efficiency records are ahead of it. Accepted 25-year accelerated tests on a commercial panel would move it earlier."
-      }
-    },
-    {
-      "id": "solid-state-ev-battery",
-      "name": "Solid-state vehicle battery",
-      "domain": "energy-climate",
-      "subdomain": "storage",
-      "kind": "device",
-      "layer": "L2",
-      "tier": 1,
-      "status": "active-rd",
-      "trl": 6,
-      "year": 2032,
-      "year_range": [
-        2028,
-        2043
-      ],
-      "date_label": "c. 2032 (2028–2043)",
-      "era": "near-frontier",
-      "summary": "A lithium battery with a solid electrolyte, often paired with a lithium-metal anode. Prototype cells work, but volume production has not been shown.",
-      "novelty": "Vehicles could go farther between charges with less flammable material on board.",
-      "bottlenecks": [
-        "Lithium metal can grow through or crack a solid electrolyte",
-        "Many cells need high clamping pressure to keep layers in contact",
-        "Sulfide electrolytes react with moist air and need dry factories"
-      ],
-      "targets": [
-        "≥ 400 Wh/kg at cell level",
-        "≥ 1,000 cycles to 80% capacity at ≤ 1 MPa stack pressure",
-        "≥ 10 GWh produced in 12 months"
-      ],
-      "sources": [
-        {
-          "title": "Lee et al. · All-solid-state lithium metal batteries",
-          "url": "https://doi.org/10.1038/s41560-020-0575-z",
-          "kind": "paper"
-        }
-      ],
-      "forecast": {
-        "prereq_readiness": "partial",
-        "feedback_loop": "hardware-fab",
-        "cycle_time": "6-24 months",
-        "capital": "well-funded",
-        "ai_acceleration": "moderate",
-        "development_signal": "active-pilots",
-        "rationale": "Yield and cycling at low pressure set the median, then a factory must reach 10 GWh a year. Independent data for 1,000 cycles at ≤ 1 MPa would move it earlier. Vehicle demonstrations do not."
+        "rationale": "Proving durability at full module size sets the median: a 29.2% module in 2026 is already close to the 30% target. Accepted 25-year accelerated tests on a commercial panel would move it earlier."
       }
     },
     {
@@ -6337,6 +6357,78 @@
         "ai_acceleration": "low",
         "development_signal": "active-pilots",
         "rationale": "Cycle proof sets the median: 1,000 full 100-hour discharges take over 11 years. A validated shorter test or shallower cycles would move it earlier; large orders alone do not."
+      }
+    },
+    {
+      "id": "fusion-grid-power",
+      "name": "Fusion power on the grid",
+      "domain": "energy-climate",
+      "subdomain": "nuclear",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 0,
+      "status": "active-rd",
+      "trl": 5,
+      "year": 2038,
+      "year_range": [
+        2032,
+        2060
+      ],
+      "date_label": "c. 2038 (2032–2060)",
+      "era": "near-frontier",
+      "summary": "A fusion plant that sends more electricity to a grid than it uses. No device has yet produced net electricity. SPARC, a net-gain test machine, was about 80% built in 2026, when its developer’s funding reached $4 billion.",
+      "novelty": "Firm power could come from hydrogen isotopes, without a chain reaction or long-lived spent fuel.",
+      "bottlenecks": [
+        "No machine has bred and recovered its own tritium fuel",
+        "Fast neutrons damage the walls that face the plasma",
+        "Pulsed or unstable plasmas must run reliably for months",
+        "Plant-level power use exceeds output in every experiment so far"
+      ],
+      "targets": [
+        "≥ 50 MWe net delivered to a grid, averaged over ≥ 1,000 hours",
+        "≥ 1.0 tritium atoms bred and recovered per atom burned"
+      ],
+      "sources": [
+        {
+          "title": "Utility Dive · Commonwealth Fusion Systems raises $1B, SPARC 80% complete",
+          "url": "https://www.utilitydive.com/news/what-a-billion-dollar-funding-means-for-commonwealth-fusion-systems-and-its/828515/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Nuclear News Network · SPARC project status",
+          "url": "https://www.nuclearnewsnetwork.com/industry-trackers/fusion-energy-companies/cfs-sparc",
+          "kind": "institutional"
+        },
+        {
+          "title": "Abu-Shawareb et al. · Target gain larger than unity",
+          "url": "https://doi.org/10.1103/PhysRevLett.132.065102",
+          "kind": "primary"
+        },
+        {
+          "title": "Creely et al. · Overview of the SPARC tokamak",
+          "url": "https://doi.org/10.1017/S0022377820001257",
+          "kind": "paper"
+        },
+        {
+          "title": "U.S. Department of Energy · Fusion Energy Sciences",
+          "url": "https://www.energy.gov/science/fes/fusion-energy-sciences",
+          "kind": "institutional"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-15 years",
+        "capital": "well-funded",
+        "ai_acceleration": "moderate",
+        "development_signal": "active-pilots",
+        "scifi_lineage": {
+          "work": "The Internal Constitution of the Stars",
+          "author": "Arthur S. Eddington",
+          "year": 1926,
+          "note": "Speculation in a science book: we sometimes dream that man will learn to release the energy that powers stars."
+        },
+        "rationale": "Tritium recovery sets the median: no plant has bred its own fuel. SPARC at about 80% and $4B raised support an earlier window, but a missed net-gain test in 2027 would push it back. A working breeding blanket would move P50 earlier."
       }
     },
     {
@@ -6507,68 +6599,6 @@
       }
     },
     {
-      "id": "fusion-grid-power",
-      "name": "Fusion power on the grid",
-      "domain": "energy-climate",
-      "subdomain": "nuclear",
-      "kind": "system",
-      "layer": "L5",
-      "tier": 0,
-      "status": "active-rd",
-      "trl": 4,
-      "year": 2045,
-      "year_range": [
-        2034,
-        2080
-      ],
-      "date_label": "c. 2045 (2034–2080)",
-      "era": "near-frontier",
-      "summary": "A fusion plant that sends more electricity to a grid than it uses. Ignition has been reached in a laboratory, but no device has produced net electricity.",
-      "novelty": "Firm power could come from hydrogen isotopes, without a chain reaction or long-lived spent fuel.",
-      "bottlenecks": [
-        "No machine has bred and recovered its own tritium fuel",
-        "Fast neutrons damage the walls that face the plasma",
-        "Pulsed or unstable plasmas must run reliably for months",
-        "Plant-level power use exceeds output in every experiment so far"
-      ],
-      "targets": [
-        "≥ 50 MWe net delivered to a grid, averaged over ≥ 1,000 hours",
-        "≥ 1.0 tritium atoms bred and recovered per atom burned"
-      ],
-      "sources": [
-        {
-          "title": "Abu-Shawareb et al. · Target gain larger than unity",
-          "url": "https://doi.org/10.1103/PhysRevLett.132.065102",
-          "kind": "primary"
-        },
-        {
-          "title": "Creely et al. · Overview of the SPARC tokamak",
-          "url": "https://doi.org/10.1017/S0022377820001257",
-          "kind": "paper"
-        },
-        {
-          "title": "U.S. Department of Energy · Fusion Energy Sciences",
-          "url": "https://www.energy.gov/science/fes/fusion-energy-sciences",
-          "kind": "institutional"
-        }
-      ],
-      "forecast": {
-        "prereq_readiness": "missing-core",
-        "feedback_loop": "megaproject-regulatory",
-        "cycle_time": "5-15 years",
-        "capital": "well-funded",
-        "ai_acceleration": "moderate",
-        "development_signal": "active-pilots",
-        "scifi_lineage": {
-          "work": "The Internal Constitution of the Stars",
-          "author": "Arthur S. Eddington",
-          "year": 1926,
-          "note": "Speculation in a science book: we sometimes dream that man will learn to release the energy that powers stars."
-        },
-        "rationale": "Tritium recovery sets the median: no plant has bred its own fuel. Net energy gain in SPARC, expected in 2027, would move P10; a working breeding blanket would move P50."
-      }
-    },
-    {
       "id": "superconducting-transmission",
       "name": "Long-distance superconducting line",
       "domain": "energy-climate",
@@ -6665,6 +6695,59 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "id": "planetary-energy-abundance",
+      "name": "Abundant zero-carbon energy worldwide",
+      "domain": "energy-climate",
+      "subdomain": "electricity",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 0,
+      "status": "forecast",
+      "trl": 3,
+      "year": 2058,
+      "year_range": [
+        2042,
+        2110
+      ],
+      "date_label": "c. 2058 (2042–2110)",
+      "era": "deep-frontier",
+      "summary": "Zero-carbon sources supplying the whole world with at least 100 TW, about five times all energy used in 2025, at very low cost. In 2025 fossil fuels still provided 86% of a 600 EJ total.",
+      "novelty": "Energy would stop limiting clean water, recycling, carbon removal and industry in any country.",
+      "bottlenecks": [
+        "Factories, mines and grids must grow for decades without a break",
+        "Firm sources must fall in cost as far as solar has",
+        "Demand must grow about fivefold for the supply to be built",
+        "Land, permits and transmission lag behind generation"
+      ],
+      "targets": [
+        "≥ 100 TW of zero-carbon primary power worldwide, averaged over 12 months",
+        "≤ $15 per MWh average wholesale cost in 2026 US dollars",
+        "≥ 95% of world primary energy from zero-carbon sources"
+      ],
+      "sources": [
+        {
+          "title": "DieselNet · Energy Institute releases 2026 Statistical Review of World Energy",
+          "url": "https://dieselnet.com/news/2026/07energyreview.php",
+          "kind": "institutional"
+        },
+        {
+          "title": "Down To Earth · Global energy demand rises 1.7% in 2025",
+          "url": "https://www.downtoearth.org.in/energy/global-energy-demand-rises-17-per-cent-in-2025-as-clean-power-hits-milestone-asia-remains-emissions-hotspot",
+          "kind": "institutional"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "partial",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "3-10 years per plant or line",
+        "capital": "megacap",
+        "ai_acceleration": "moderate",
+        "development_signal": "commercial-race",
+        "rediscovery": "Lewis Strauss predicted electricity “too cheap to meter” in 1954, but plants proved costly. Mass-produced solar panels have since shown that energy can get cheaper with scale.",
+        "rationale": "Build rate sets the median: supply was about 19 TW in 2025 and mostly fossil. Zero-carbon output doubling every five years, not six, would move it earlier. Weak demand growth would move it later, even with cheap supply."
+      }
     },
     {
       "id": "direct-ocean-carbon-capture",
@@ -6782,6 +6865,58 @@
       }
     },
     {
+      "id": "aneutronic-p-b11-fusion",
+      "name": "Proton–boron fusion power plant",
+      "domain": "energy-climate",
+      "subdomain": "fusion",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 2,
+      "year": 2068,
+      "year_range": [
+        2045,
+        2200
+      ],
+      "date_label": "c. 2068 (2045–2200)",
+      "era": "deep-frontier",
+      "summary": "A power station that fuses hydrogen with boron-11 and turns the charged products directly into electricity, with very few neutrons. The reaction was first measured in a magnetically confined plasma in 2023, far below break-even.",
+      "novelty": "Fusion plants would need no tritium and leave little radioactive material behind.",
+      "bottlenecks": [
+        "The reaction needs far higher temperatures than deuterium–tritium and yields less power",
+        "A hot plasma can radiate X-rays faster than the fuel releases energy",
+        "Direct conversion of alpha particles has not been shown at plant scale"
+      ],
+      "targets": [
+        "≥ 50 MWe net delivered to a grid, averaged over ≥ 1,000 hours, from proton–boron-11 fuel",
+        "≤ 1% of fusion energy released as neutrons",
+        "≥ 50% of charged-particle energy converted directly to electricity"
+      ],
+      "sources": [
+        {
+          "title": "Magee et al. · First measurements of p11B fusion in a magnetically confined plasma",
+          "url": "https://www.nature.com/articles/s41467-023-36655-1",
+          "kind": "primary"
+        },
+        {
+          "title": "Physics World · Proton–boron fusion passes scientific milestone",
+          "url": "https://physicsworld.com/a/proton-boron-fusion-passes-scientific-milestone/",
+          "kind": "institutional"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "5-15 years",
+        "capital": "niche",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "rediscovery": "Direct conversion of escaping plasma was tested on a mirror machine around 1981 and then shelved with mirror research. Better magnets and plasma control have revived interest.",
+        "rationale": "Net gain sets the median: no accepted design makes this fuel outrun its X-ray losses. A measured gain above 0.1 with proton–boron fuel would move it earlier. It may never beat ordinary fusion on cost."
+      }
+    },
+    {
       "id": "space-based-solar-power",
       "name": "Space-based solar power",
       "domain": "energy-climate",
@@ -6837,6 +6972,64 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "id": "dyson-swarm-precursor",
+      "name": "Self-built solar collector swarm around the Sun",
+      "domain": "energy-climate",
+      "subdomain": "solar",
+      "kind": "system",
+      "layer": "L5",
+      "tier": 1,
+      "status": "forecast",
+      "trl": 1,
+      "year": 2190,
+      "year_range": [
+        2100,
+        2300
+      ],
+      "date_label": "c. 2190 (2100–never)",
+      "era": "deep-frontier",
+      "summary": "Self-directing solar collectors in orbit around the Sun, built from off-world material and beaming power to users in the inner solar system. No part of the chain, from mining to beaming, has run at scale in space.",
+      "novelty": "Energy supply could grow beyond what any planet can collect or cool.",
+      "bottlenecks": [
+        "Off-world factories must first copy themselves with few imported parts",
+        "Beams must stay on target across millions of kilometres",
+        "No customer beyond Earth needs gigawatts today",
+        "Thousands of collectors must avoid collisions for decades without repair crews"
+      ],
+      "targets": [
+        "≥ 10 GW continuous beamed power received, averaged over ≥ 12 months",
+        "≥ 90% of collector mass made from off-world feedstock",
+        "≥ 1,000 collectors in solar orbit, built and steered with 0 crew on site"
+      ],
+      "sources": [
+        {
+          "title": "Smith · Viability of a Dyson Swarm as a Form of Dyson Sphere",
+          "url": "https://arxiv.org/abs/2109.11443",
+          "kind": "paper"
+        },
+        {
+          "title": "Space.com · How to build a Dyson swarm",
+          "url": "https://www.space.com/38031-how-to-build-a-dyson-swarm.html",
+          "kind": "institutional"
+        }
+      ],
+      "forecast": {
+        "prereq_readiness": "missing-core",
+        "feedback_loop": "megaproject-regulatory",
+        "cycle_time": "10-30 years",
+        "capital": "underfunded",
+        "ai_acceleration": "moderate",
+        "development_signal": "stealth-or-early",
+        "scifi_lineage": {
+          "work": "Star Maker",
+          "author": "Olaf Stapledon",
+          "year": 1937,
+          "note": "A novel in which whole solar systems are wrapped in “light-traps” that gather their stars’ energy."
+        },
+        "rationale": "Self-copying industry off Earth sets the median; without it the mass cannot be launched. A lunar factory that copies itself would move it earlier. Cheap energy on Earth could remove the reason to build it."
+      }
     }
   ],
   "edges": [
@@ -6937,6 +7130,20 @@
       "type": "enables",
       "note": "Industrial gas purification for ammonia provides CO₂ removal experience.",
       "confidence": "inferred"
+    },
+    {
+      "from": "fusion-grid-power",
+      "to": "aneutronic-p-b11-fusion",
+      "type": "requires",
+      "note": "The assumed programme builds on operating deuterium–tritium plants for confinement, heat exhaust and grid operation.",
+      "confidence": "projected"
+    },
+    {
+      "from": "plasma-accelerator-light-source",
+      "to": "aneutronic-p-b11-fusion",
+      "type": "enables",
+      "note": "Steady high-power lasers developed for plasma accelerators would help laser-driven proton–boron designs.",
+      "confidence": "projected"
     },
     {
       "from": "chimney-draft-flue",
@@ -7707,6 +7914,27 @@
       "type": "enables",
       "note": "Early magnetos established the rotating-field generator and commutator before self-excitation.",
       "confidence": "inferred"
+    },
+    {
+      "from": "asteroid-metal-refining",
+      "to": "dyson-swarm-precursor",
+      "type": "requires",
+      "note": "The assumed feedstock includes structural metal refined in space, not launched from a planet.",
+      "confidence": "projected"
+    },
+    {
+      "from": "self-replicating-lunar-foundry",
+      "to": "dyson-swarm-precursor",
+      "type": "requires",
+      "note": "Collectors in these numbers need factories that make more factories from local material.",
+      "confidence": "projected"
+    },
+    {
+      "from": "space-based-solar-power",
+      "to": "dyson-swarm-precursor",
+      "type": "requires",
+      "note": "Beaming power from orbit to a receiver must work near Earth before it is stretched across the inner solar system.",
+      "confidence": "projected"
     },
     {
       "from": "helmholtz-electrical-double-layer",
@@ -10271,6 +10499,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "commercial-enhanced-geothermal",
+      "to": "planetary-energy-abundance",
+      "type": "requires",
+      "note": "The assumed mix uses engineered geothermal fields for steady power in most regions.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fusion-grid-power",
+      "to": "planetary-energy-abundance",
+      "type": "requires",
+      "note": "The assumed mix uses fusion for firm power where sun, wind and hot rock are poor.",
+      "confidence": "projected"
+    },
+    {
+      "from": "tandem-solar-module",
+      "to": "planetary-energy-abundance",
+      "type": "requires",
+      "note": "Higher-yield panels supply the largest share within limits on land, glass and mounting cost.",
+      "confidence": "projected"
+    },
+    {
       "from": "electrolytic-aluminum",
       "to": "pollak-aluminum-electrolytic-capacitor",
       "type": "enables",
@@ -10854,8 +11103,8 @@
     {
       "from": "autonomous-materials-lab",
       "to": "solid-state-ev-battery",
-      "type": "requires",
-      "note": "The assumed ceramic route uses automated synthesis to screen dopants and interface coatings together for ion transport and stable cycling at low stack pressure.",
+      "type": "enables",
+      "note": "Automated synthesis can screen dopants and interface coatings faster, though 2026 pilot lines were built without it.",
       "confidence": "projected",
       "sources": [
         {

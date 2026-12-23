@@ -77,7 +77,7 @@ export function decode(tree) {
     }
     return results.sort((a,b) => a.score - b.score).map(r => r.n)
   }
-  return {...tree, byId, domain, incoming, outgoing, metrics, chain, path, search,
+  return {...tree, byId, domain, incoming, outgoing, metrics, walk, chain, path, search,
     now:Number(tree.as_of.slice(0,4)), chronological:[...nodes].sort((a,b) => a.year - b.year)}
 }
 
