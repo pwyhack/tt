@@ -75,7 +75,7 @@ fn check_code(f: Value, code: &str) {
 
 #[test]
 fn domain_size_warning_has_inclusive_bounds() {
-    for count in [84, 85, 140, 141] {
+    for count in [129, 130, 220, 221] {
         let mut f = domain(DOMAINS[0]);
         for i in 1..count {
             let id = format!("item-{i}");
@@ -88,7 +88,7 @@ fn domain_size_warning_has_inclusive_bounds() {
         let warnings = diagnostics(&input(f));
         assert_eq!(
             warnings.iter().any(|d| d.code == "W08"),
-            count == 84 || count == 141,
+            count == 129 || count == 221,
             "{count} nodes"
         );
     }

@@ -420,11 +420,11 @@ pub fn validate<'a>(
             "expected trimmed domain label (1–40) and description (1–200)",
         );
         d.shape(path, !f.nodes.is_empty(), "domain has no nodes");
-        if !(85..=140).contains(&f.nodes.len()) {
+        if !(130..=220).contains(&f.nodes.len()) {
             d.add(
                 path,
                 "W08",
-                format!("{} nodes outside 85–140", f.nodes.len()),
+                format!("{} nodes outside 130–220", f.nodes.len()),
             );
         }
         if let Some(quotes) = &f.quotes {
