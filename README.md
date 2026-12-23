@@ -132,7 +132,6 @@ cargo run -- build     # regenerate the published files
 | [`docs/levels.md`](docs/levels.md) | How to assign L0–L5 |
 | [`docs/forecasting.md`](docs/forecasting.md) | The 7-factor forecasting rubric (A–G) and quantitative calibration rules |
 | [`docs/architecture.md`](docs/architecture.md) | How the compiler, Monte Carlo engine, data files and site were designed |
-| [`docs/launch-strategy.md`](docs/launch-strategy.md) | X.com and Hacker News launch timing and distribution playbook |
 | [`AGENTS.md`](AGENTS.md) | The playbook for AI agents |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to add a branch, settle a forecast or improve a source |
 
