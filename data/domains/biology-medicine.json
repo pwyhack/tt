@@ -373,6 +373,33 @@
       ]
     },
     {
+      "id": "paracelsus-laudanum",
+      "name": "Paracelsian chemical medicinal preparations",
+      "domain": "biology-medicine",
+      "subdomain": "pharmacology",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1535,
+      "date_label": "c. 1535",
+      "era": "early-modern",
+      "summary": "Paracelsus promoted chemically prepared medicines including a preparation he named laudanum during the 1530s. The date represents that period; its original formulation is uncertain.",
+      "novelty": "Medicinal substances became objects of chemical preparation and systematic pharmaceutical practice.",
+      "sources": [
+        {
+          "title": "The Exhibition Texts: Laudanum before 1540",
+          "url": "https://www.bdmuseum.nl/en/the-exhibition-texts-in-english/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1530,
+        1539
+      ]
+    },
+    {
       "id": "diethyl-ether",
       "name": "Preparation of medicinal diethyl ether",
       "domain": "biology-medicine",
@@ -519,6 +546,29 @@
       ]
     },
     {
+      "id": "graunt-vital-statistics",
+      "name": "Graunt's mortality statistics",
+      "domain": "biology-medicine",
+      "subdomain": "epidemiology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1662,
+      "date_label": "1662",
+      "era": "early-modern",
+      "summary": "John Graunt published his analysis of London's mortality bills, tabulating causes of death and estimating population characteristics from accumulated records.",
+      "novelty": "Population-level patterns of disease and death became measurable through routine records.",
+      "sources": [
+        {
+          "title": "Natural and Political Observations Made upon the Bills of Mortality",
+          "url": "https://wellcomecollection.org/works/ear22f7e",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "hooke-cell-observation",
       "name": "Cork cellular architecture in Micrographia",
       "domain": "biology-medicine",
@@ -588,6 +638,29 @@
       ]
     },
     {
+      "id": "boerhaave-bedside-teaching",
+      "name": "Leiden bedside clinical teaching",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1714,
+      "date_label": "1714",
+      "era": "early-modern",
+      "summary": "Boerhaave became professor of practical medicine at Leiden in 1714 and conducted clinical teaching in the university hospital, integrating patient histories, examination and clinical reasoning.",
+      "novelty": "Students learned systematic diagnosis in hospital wards from actual patients.",
+      "sources": [
+        {
+          "title": "The Great Dutch Pathologist and Physician, Hermann Boerhaave: A Retrospect",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5270803/pdf/#page=6",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "lind-scurvy-trial",
       "name": "Comparative dietary treatment trial for scurvy",
       "domain": "biology-medicine",
@@ -607,6 +680,34 @@
           "title": "Historical account of James Lind's comparative scurvy trial",
           "url": "https://www.jameslindlibrary.org/wp-data/uploads/2014/05/bull-19511.pdf#page=18",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "needham-heated-broth-experiment",
+      "name": "Heated infusion generation experiments",
+      "domain": "biology-medicine",
+      "subdomain": "microbiology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1748,
+      "date_label": "1748",
+      "era": "early-modern",
+      "summary": "John Needham reported experiments examining growth in heated, closed infusions in his 1748 letter to the Royal Society. The observed growth was later explained by incomplete sterilization or contamination.",
+      "novelty": "A reproducible experimental question about microbial generation could be tested by improving heating and exclusion controls.",
+      "sources": [
+        {
+          "title": "A Summary of Some Late Observations upon the Generation, Composition, and Decomposition of Animal and Vegetable Substances",
+          "url": "https://herba.msu.ru/shipunov/school/univ_110/papers/leeuwenhoek1677_observations_concerning_little_animals.pdf#page=4",
+          "kind": "primary"
+        },
+        {
+          "title": "Linda Hall Library · John Turberville Needham",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/john-turberville-needham-2/",
+          "kind": "institutional"
         }
       ]
     },
@@ -661,6 +762,52 @@
       ]
     },
     {
+      "id": "auenbrugger-chest-percussion",
+      "name": "Thoracic percussion diagnosis",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1761,
+      "date_label": "1761",
+      "era": "industrial",
+      "summary": "Auenbrugger's Inventum Novum described diagnostic percussion of the thorax and its relationship to the condition of intrathoracic organs.",
+      "novelty": "Changes in percussion sounds provided evidence of disease inside the living chest.",
+      "sources": [
+        {
+          "title": "The Origins of the History and Physical Examination",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK458/?report=reader",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "morgagni-pathological-anatomy",
+      "name": "Organ-based pathological anatomy",
+      "domain": "biology-medicine",
+      "subdomain": "pathology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1761,
+      "date_label": "1761",
+      "era": "industrial",
+      "summary": "Morgagni published De sedibus et causis morborum, correlating clinical histories with abnormalities observed at autopsy to localize disease in organs.",
+      "novelty": "Clinical symptoms could be related to identifiable anatomical lesions.",
+      "sources": [
+        {
+          "title": "The Origins of the History and Physical Examination",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK458/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "spallanzani-broth-exclusion",
       "name": "Heated broth and sealed-vessel controls",
       "domain": "biology-medicine",
@@ -680,6 +827,57 @@
           "title": "Louis Pasteur, from crystals of life to vaccination",
           "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1469-0691.2012.03945.x",
           "kind": "paper"
+        },
+        {
+          "title": "University of Oklahoma · Spallanzani's experimental works",
+          "url": "https://galileo.ou.edu/exhibits/shorter-works-animal-and-plant-physics.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "scheele-plant-acid-isolation",
+      "name": "Isolation of crystalline plant organic acids",
+      "domain": "biology-medicine",
+      "subdomain": "pharmacology",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1770,
+      "date_label": "1770",
+      "era": "industrial",
+      "summary": "Scheele's 1770 isolation of tartaric acid from wine initiated a period of isolating chemically defined plant metabolites for pharmacy.",
+      "novelty": "Medicine could work with isolated plant constituents rather than variable crude extracts.",
+      "sources": [
+        {
+          "title": "Timeline and bibliography of early isolations of plant metabolites (1770–1820) and their impact to pharmacy",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0367326X16302908",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "jesty-cowpox-inoculation",
+      "name": "Jesty's cowpox inoculation",
+      "domain": "biology-medicine",
+      "subdomain": "immunology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1774,
+      "date_label": "1774",
+      "era": "industrial",
+      "summary": "Benjamin Jesty deliberately inoculated his family with cowpox in 1774 in an attempt to prevent smallpox, preceding Jenner's controlled studies.",
+      "novelty": "A related animal infection was deliberately used to protect against human smallpox.",
+      "sources": [
+        {
+          "title": "Benjamin Jesty: Grandfather of Vaccination",
+          "url": "https://www.history.org.uk/publications/categories/296/resource/4826/benjamin-jesty-grandfather-of-vaccination",
+          "kind": "institutional"
         }
       ]
     },
@@ -784,6 +982,29 @@
       ]
     },
     {
+      "id": "bozzini-lichtleiter",
+      "name": "Bozzini candle-lit rigid endoscope",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1806,
+      "date_label": "1806",
+      "era": "industrial",
+      "summary": "Bozzini presented his Lichtleiter in 1806, using a candle and reflected light within rigid viewing tubes to inspect accessible body cavities.",
+      "novelty": "An instrument brought illumination and a viewing path to cavities inaccessible to direct inspection.",
+      "sources": [
+        {
+          "title": "Technische Universität München · Development of medical endoscopy",
+          "url": "https://mediatum.ub.tum.de/doc/1233473/1233473.pdf#page=13",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "stethoscope",
       "name": "Stethoscope",
       "domain": "biology-medicine",
@@ -826,6 +1047,75 @@
           "title": "Evaluating Cinchona bark and quinine for treating and preventing malaria",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5298425/",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "labarraque-chloride-disinfection",
+      "name": "Chlorinated-lime and soda disinfection",
+      "domain": "biology-medicine",
+      "subdomain": "infection-control",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1825,
+      "date_label": "1825",
+      "era": "industrial",
+      "summary": "Labarraque received recognition in 1825 for applying alkaline chlorides to disinfect putrefying material and contaminated sites; his memoir also records clinical uses.",
+      "novelty": "Chemical disinfection became a reproducible approach for anatomical and clinical settings.",
+      "sources": [
+        {
+          "title": "Instructions and observations concerning the use of the chlorides of soda and lime",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Instructions_and_observations_concerning_the_use_of_the_chlorides_of_soda_and_lime_%28IA_62980020R.nlm.nih.gov%29.pdf#page=17",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "salicin-isolation",
+      "name": "Isolation of salicin from willow bark",
+      "domain": "biology-medicine",
+      "subdomain": "pharmacology",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1828,
+      "date_label": "1828",
+      "era": "industrial",
+      "summary": "Johann Büchner isolated salicin from willow bark in 1828; Leroux obtained a crystalline preparation in 1829.",
+      "novelty": "Willow-derived medicinal activity could be investigated using a chemically defined constituent.",
+      "sources": [
+        {
+          "title": "Bayer works wonders: the invention of aspirin",
+          "url": "https://blog.sciencemuseum.org.uk/bayer-works-wonders-invention-aspirin/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lister-achromatic-microscope-objective",
+      "name": "Corrected compound microscope objective",
+      "domain": "biology-medicine",
+      "subdomain": "microscopy",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1830,
+      "date_label": "1830",
+      "era": "industrial",
+      "summary": "Joseph Jackson Lister presented his work on compound objective lens combinations in 1830, reducing chromatic and spherical aberration.",
+      "novelty": "Microscopic specimens could be resolved with less optical distortion and colour fringing.",
+      "sources": [
+        {
+          "title": "On some properties in achromatic object-glasses applicable to the improvement of the microscope",
+          "url": "https://microscope-antiques.com/lister.pdf#page=2",
+          "kind": "primary"
         }
       ]
     },
@@ -904,6 +1194,29 @@
       ]
     },
     {
+      "id": "farr-mortality-classification",
+      "name": "National mortality cause classification",
+      "domain": "biology-medicine",
+      "subdomain": "epidemiology",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1839,
+      "date_label": "1839",
+      "era": "industrial",
+      "summary": "William Farr's first annual report for the registrar general in 1839 set out a statistical classification of causes of death for civil registration in England and Wales.",
+      "novelty": "Comparable mortality categories made disease patterns measurable across places and years.",
+      "sources": [
+        {
+          "title": "History of the statistical classification of diseases and causes of death",
+          "url": "https://cdc.gov/nchs/data/misc/classification_diseases2011.pdf#page=17",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "anesthesia",
       "name": "Public demonstration of ether anaesthesia",
       "domain": "biology-medicine",
@@ -923,6 +1236,29 @@
           "title": "Massachusetts General Hospital · Ether Day",
           "url": "https://www.massgeneral.org/news/hotline/HTL102320/ether-day-2020",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hutchinson-spirometer",
+      "name": "Quantitative clinical spirometry",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1846,
+      "date_label": "1846",
+      "era": "industrial",
+      "summary": "John Hutchinson's 1846 publication established systematic measurement of vital lung capacity with a spirometer and compared capacity across subjects.",
+      "novelty": "Respiratory impairment could be assessed using standardized quantitative lung volume measurements.",
+      "sources": [
+        {
+          "title": "On the Capacity of the Lungs, and on the Respiratory Functions (1856 review of Hutchinson's 1846 work)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5199598/pdf/#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -1143,6 +1479,75 @@
       ]
     },
     {
+      "id": "his-paraffin-histology",
+      "name": "Paraffin-embedded tissue sectioning",
+      "domain": "biology-medicine",
+      "subdomain": "pathology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1868,
+      "date_label": "1868",
+      "era": "industrial",
+      "summary": "Wilhelm His described paraffin embedding of chick embryos in his 1868 monograph and illustrated sectioned tissues; later reconstruction suggests his published protocol was incomplete.",
+      "novelty": "Embedding supported sectioning and microscopic comparison of delicate tissue structures.",
+      "sources": [
+        {
+          "title": "Wilhelm His Sr. and the development of paraffin embedding",
+          "url": "https://link.springer.com/article/10.1007/s00292-021-00947-4",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "woillez-spirophore",
+      "name": "Spirophore negative-pressure respirator",
+      "domain": "biology-medicine",
+      "subdomain": "respiratory-care",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1876,
+      "date_label": "1876",
+      "era": "industrial",
+      "summary": "Eugène Woillez presented the Spirophore, a cylinder enclosing the body to sustain respiratory movement through external pressure changes, in 1876.",
+      "novelty": "External pressure modulation supplied artificial breathing without an airway tube.",
+      "sources": [
+        {
+          "title": "The development of apparatus for intermittent negative pressure respiration (1) 1832–1918",
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2044.1976.tb12364.x#page=5",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "nitze-electric-cystoscope",
+      "name": "Electrically illuminated cystoscope",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1879,
+      "date_label": "1879",
+      "era": "industrial",
+      "summary": "Nitze and Leiter presented their cystoscope with an internal electrically heated light source in Vienna in 1879.",
+      "novelty": "Illumination inside the cavity and an optical lens train improved visualization of the urinary bladder.",
+      "sources": [
+        {
+          "title": "Basic considerations: history of cystoscopy",
+          "url": "https://api.pageplace.de/preview/DT0400.9781420021202_A25121962/preview-9781420021202_A25121962.pdf#page=39",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "steam-autoclave-sterilization",
       "name": "Pressurized steam sterilization",
       "domain": "biology-medicine",
@@ -1166,6 +1571,29 @@
       ]
     },
     {
+      "id": "von-basch-sphygmomanometer",
+      "name": "Von Basch noninvasive sphygmomanometer",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1881,
+      "date_label": "1881",
+      "era": "industrial",
+      "summary": "Samuel von Basch developed a clinical sphygmomanometer using a mercury column in 1881 to estimate arterial pressure without puncturing the vessel.",
+      "novelty": "Blood pressure could be measured indirectly by external arterial compression.",
+      "sources": [
+        {
+          "title": "Epistemological focus on sphygmomanometry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11995412/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "koch-causal-isolation",
       "name": "Culture-based proof of bacterial disease causation",
       "domain": "biology-medicine",
@@ -1185,6 +1613,29 @@
           "title": "CDC · Centennial: Koch's Discovery of the Tubercle Bacillus",
           "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00000222.htm",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "metchnikoff-phagocytic-immunity",
+      "name": "Cellular phagocytic immunity",
+      "domain": "biology-medicine",
+      "subdomain": "immunology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1882,
+      "date_label": "1882",
+      "era": "industrial",
+      "summary": "Metchnikoff's 1882 experiment in starfish larvae showed mobile cells gathering around a foreign body, launching his cellular theory of host defense.",
+      "novelty": "Mobile cells became recognized as active participants in innate immune defense.",
+      "sources": [
+        {
+          "title": "The Phagocyte, Metchnikoff, and the Foundation of Immunology",
+          "url": "https://journals.asm.org/doi/full/10.1128/microbiolspec.mchd-0009-2015",
+          "kind": "paper"
         }
       ]
     },
@@ -1315,6 +1766,29 @@
           "title": "A brief history of cardiac pacing",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3232561/",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "minkowski-pancreatic-diabetes",
+      "name": "Pancreatic origin of diabetes",
+      "domain": "biology-medicine",
+      "subdomain": "endocrinology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1889,
+      "date_label": "1889",
+      "era": "industrial",
+      "summary": "Minkowski and von Mering's 1889 experiment demonstrated diabetes after loss of pancreatic function in dogs.",
+      "novelty": "Pancreatic internal secretion became a candidate regulator of blood glucose.",
+      "sources": [
+        {
+          "title": "Oskar Minkowski and the discovery of the pancreatic origin of diabetes, 1889",
+          "url": "https://pedsendo.org/historical-tidbits/historical-tidbit-oskar-minkowski-january-13-1858-july-18-1931-and-the-discovery-of-the-pancreatic-origin-of-diabetes-1889/",
+          "kind": "institutional"
         }
       ]
     },
@@ -1531,6 +2005,52 @@
       ]
     },
     {
+      "id": "morawitz-coagulation-theory",
+      "name": "Classical four-factor coagulation theory",
+      "domain": "biology-medicine",
+      "subdomain": "hematology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1905,
+      "date_label": "1905",
+      "era": "industrial",
+      "summary": "Paul Morawitz formulated a two-stage model of clotting in 1905, linking clotting factors to formation of thrombin and fibrin.",
+      "novelty": "Clot formation could be understood as a sequence of interacting biochemical processes.",
+      "sources": [
+        {
+          "title": "Blood coagulation",
+          "url": "https://jcp.bmj.com/content/jclinpath/1/3/113.full.pdf#page=3",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "harrison-explant-tissue-culture",
+      "name": "Living explant tissue culture",
+      "domain": "biology-medicine",
+      "subdomain": "cell-biology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1907,
+      "date_label": "1907",
+      "era": "industrial",
+      "summary": "Ross Harrison reported growth of embryonic nerve fibers from tissue fragments maintained outside an organism in 1907.",
+      "novelty": "Living vertebrate tissues became accessible to direct microscopic study over time outside the body.",
+      "sources": [
+        {
+          "title": "Observations of the living developing nerve fiber",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ar.1090010503",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "matched-transfusion",
       "name": "Cross-matched blood transfusion",
       "domain": "biology-medicine",
@@ -1550,6 +2070,29 @@
           "title": "American Red Cross · History of blood transfusion",
           "url": "https://www.redcrossblood.org/donate-blood/blood-donation-process/what-happens-to-donated-blood/blood-transfusions/history-blood-transfusion.html",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "meltzer-auer-intratracheal-ventilation",
+      "name": "Intratracheal positive-pressure ventilation",
+      "domain": "biology-medicine",
+      "subdomain": "respiratory-care",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1909,
+      "date_label": "1909",
+      "era": "industrial",
+      "summary": "Meltzer and Auer demonstrated sustained gas exchange with intratracheal insufflation in anesthetized animals in 1909, supporting later surgical ventilation.",
+      "novelty": "Breathing could be supported directly through an airway independently of normal respiratory movements.",
+      "sources": [
+        {
+          "title": "Continuous respiration without respiratory movements",
+          "url": "https://www.woodlibrarymuseum.org/wp-content/uploads/e-books/wlmrep_10_10pdf.pdf#page=38",
+          "kind": "primary"
         }
       ]
     },
@@ -1719,6 +2262,29 @@
       ]
     },
     {
+      "id": "griffith-bacterial-transformation",
+      "name": "Bacterial hereditary transformation",
+      "domain": "biology-medicine",
+      "subdomain": "genetics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1928,
+      "date_label": "1928",
+      "era": "industrial",
+      "summary": "Griffith reported stable changes in bacterial inherited characteristics following exposure to material from a different bacterial type in 1928.",
+      "novelty": "Heritable information could pass between bacterial cells, creating an experimental route to identify its molecular basis.",
+      "sources": [
+        {
+          "title": "Griffith's 1928 transformation experiment",
+          "url": "https://hagenetics.org/hh/wp-content/uploads/2015/04/371_Lec7.pdf#page=3",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "iron-lung-ventilation",
       "name": "Tank negative-pressure ventilation",
       "domain": "biology-medicine",
@@ -1788,6 +2354,29 @@
       ]
     },
     {
+      "id": "schindler-semiflexible-gastroscope",
+      "name": "Wolf-Schindler semiflexible gastroscope",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1932,
+      "date_label": "1932",
+      "era": "industrial",
+      "summary": "Schindler presented the semiflexible gastroscope developed with Georg Wolf on 6 July 1932.",
+      "novelty": "A bendable distal portion allowed more extensive and less traumatic examination of the stomach.",
+      "sources": [
+        {
+          "title": "Rudolf Schindler · German Society of Gastroenterology historical biography",
+          "url": "https://www.dgvs-gegen-das-vergessen.de/en/biografie/rudolf-schindler-en/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "sulfonamide-antibacterials",
       "name": "Sulfonamide antibacterial therapy",
       "domain": "biology-medicine",
@@ -1807,6 +2396,29 @@
           "title": "Science History Institute · Soldier Sulfa",
           "url": "https://www.sciencehistory.org/stories/magazine/soldier-sulfa/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "tiselius-moving-boundary-electrophoresis",
+      "name": "Moving-boundary protein electrophoresis",
+      "domain": "biology-medicine",
+      "subdomain": "biochemistry",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1937,
+      "date_label": "1937",
+      "era": "industrial",
+      "summary": "Arne Tiselius developed an improved electrophoresis apparatus in 1936–1937, resolving serum proteins into distinct components.",
+      "novelty": "Biomolecules could be analytically separated by their electrophoretic mobility.",
+      "sources": [
+        {
+          "title": "Arne W. K. Tiselius · Nobel Lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/tiselius-lecture.pdf#page=3",
+          "kind": "primary"
         }
       ]
     },
@@ -1844,6 +2456,29 @@
       ]
     },
     {
+      "id": "coons-fluorescent-antibody",
+      "name": "Fluorescent antibody labeling",
+      "domain": "biology-medicine",
+      "subdomain": "immunology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1941,
+      "date_label": "1941",
+      "era": "atomic-digital",
+      "summary": "Coons and colleagues reported in 1941 that a fluorescently labeled antibody retained specific antigen recognition and made its target visible.",
+      "novelty": "Specific molecular recognition could be translated into an optical signal.",
+      "sources": [
+        {
+          "title": "Immunological Properties of an Antibody Containing a Fluorescent Group",
+          "url": "https://journals.sagepub.com/doi/10.3181/00379727-47-13084P",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "systemic-penicillin-therapy",
       "name": "Systemic penicillin therapy",
       "domain": "biology-medicine",
@@ -1863,6 +2498,29 @@
           "title": "American Chemical Society · Discovery and development of penicillin",
           "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "millikan-ear-oximeter",
+      "name": "Continuous photoelectric ear oximetry",
+      "domain": "biology-medicine",
+      "subdomain": "diagnostics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1942,
+      "date_label": "1942",
+      "era": "atomic-digital",
+      "summary": "Glenn Millikan published a photoelectric ear oximeter in 1942 for continuous measurement of arterial oxygen saturation.",
+      "novelty": "Noninvasive optical measurements provided continuous information about blood oxygenation.",
+      "sources": [
+        {
+          "title": "Ninety years of pulse oximetry: history, current status, and outlook",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11330276/pdf/#page=9",
+          "kind": "paper"
         }
       ]
     },
@@ -2047,6 +2705,75 @@
           "title": "History of Science Museum Oxford · Modelling the Structure of Penicillin",
           "url": "https://www.mhs.ox.ac.uk/backfromthedead/exhibition/the-structure-of-penicillin/index.html",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "promethazine-antihistamine",
+      "name": "Sedating phenothiazine antihistamine",
+      "domain": "biology-medicine",
+      "subdomain": "pharmacology",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1946,
+      "date_label": "1946",
+      "era": "atomic-digital",
+      "summary": "Paul Charpentier's 1946 synthesis of promethazine yielded a potent antihistamine with central sedative activity, subsequently explored in anesthesia.",
+      "novelty": "Phenothiazine pharmacology supplied a chemical starting point for later psychotropic agents.",
+      "sources": [
+        {
+          "title": "Drug Discovery: A History",
+          "url": "https://ndl.ethernet.edu.et/bitstream/123456789/91184/1/Drug%20Discovery%20A%20History-Walter%20Sneader-John%20Wiley%20%26%20Sons%20Ltd-2005-1.pdf#page=418",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "beck-internal-cardiac-defibrillation",
+      "name": "Open-chest electrical defibrillation",
+      "domain": "biology-medicine",
+      "subdomain": "cardiology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1947,
+      "date_label": "1947",
+      "era": "atomic-digital",
+      "summary": "Claude Beck and colleagues reported termination of prolonged ventricular fibrillation by electric shock during surgery in 1947.",
+      "novelty": "Electrical intervention could restore organized cardiac rhythm during ventricular fibrillation.",
+      "sources": [
+        {
+          "title": "Ventricular fibrillation of long duration abolished by electric shock",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20272528/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "ahlquist-adrenergic-receptors",
+      "name": "Alpha and beta adrenergic receptor theory",
+      "domain": "biology-medicine",
+      "subdomain": "pharmacology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1948,
+      "date_label": "1948",
+      "era": "atomic-digital",
+      "summary": "Raymond Ahlquist distinguished two classes of adrenergic receptors in his 1948 study of differing physiological responses to agonists.",
+      "novelty": "Autonomic drug responses could be explained by distinct receptor classes and selectively targeted.",
+      "sources": [
+        {
+          "title": "A study of the adrenotropic receptors (Classic Pages reprint)",
+          "url": "https://www.ahajournals.org/doi/pdf/10.1161/01.res.24.6.834?download=true#page=1",
+          "kind": "primary"
         }
       ]
     },
@@ -2441,6 +3168,29 @@
         {
           "title": "American Heart Association · History of the American Heart Association",
           "url": "https://www.heart.org/en/about-us/history-of-the-american-heart-association/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "burnet-clonal-selection",
+      "name": "Clonal selection theory of adaptive immunity",
+      "domain": "biology-medicine",
+      "subdomain": "immunology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1957,
+      "date_label": "1957",
+      "era": "atomic-digital",
+      "summary": "Macfarlane Burnet published his clonal selection theory in 1957, explaining how antigen recognition selects and expands specific immune cell populations.",
+      "novelty": "Antigen-specific immune memory and antibody specificity could be understood through selection of cell clones.",
+      "sources": [
+        {
+          "title": "WEHI History: 1957 Burnet's Theory Revolutionizes Immunology",
+          "url": "https://www.wehi.edu.au/about/history/clonal-selection-theory/",
           "kind": "institutional"
         }
       ]
@@ -3465,6 +4215,34 @@
       ]
     },
     {
+      "id": "sulbactam-beta-lactamase-inhibitor",
+      "name": "Sulbactam beta-lactamase inhibitor",
+      "domain": "biology-medicine",
+      "subdomain": "pharmacology",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1978,
+      "date_label": "1978",
+      "era": "atomic-digital",
+      "summary": "English and colleagues reported sulbactam in 1978 as a synthetic beta-lactamase inhibitor that enhanced activity of certain beta-lactam antibiotics against resistant bacteria.",
+      "novelty": "A defined inhibitor could protect susceptible antibiotics from bacterial enzymatic inactivation.",
+      "sources": [
+        {
+          "title": "CP-45,899, a beta-lactamase inhibitor that extends the antibacterial spectrum of beta-lactams: initial bacteriological characterization",
+          "url": "https://hero.epa.gov/reference/4866291/",
+          "kind": "primary"
+        },
+        {
+          "title": "Three Decades of β-Lactamase Inhibitors",
+          "url": "https://journals.asm.org/doi/10.1128/cmr.00037-09",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "omeprazole-proton-pump-inhibition",
       "name": "Omeprazole proton pump inhibitor",
       "domain": "biology-medicine",
@@ -3817,6 +4595,29 @@
       ]
     },
     {
+      "id": "glp1-insulinotropic-effect",
+      "name": "GLP-1 incretin effect in humans",
+      "domain": "biology-medicine",
+      "subdomain": "endocrinology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1987,
+      "date_label": "1987",
+      "era": "atomic-digital",
+      "summary": "Kreymann and colleagues reported in 1987 that physiologically relevant GLP-1 stimulated insulin release in human volunteers.",
+      "novelty": "An endogenous gut-derived peptide became a defined target for glucose-regulating therapy.",
+      "sources": [
+        {
+          "title": "Glucagon-like peptide-1 7–36: a physiological incretin in man",
+          "url": "https://www.uh.edu/honors/students/current-students/get-involved/journal-club-on-biological-sciences/kreymann_et_al_1987_glp.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "laparoscopic-cholecystectomy",
       "name": "Video-assisted laparoscopic gallbladder surgery",
       "domain": "biology-medicine",
@@ -4099,6 +4900,29 @@
           "title": "Cancer immunotherapy innovator James Allison receives the 2015 Lasker-DeBakey Clinical Medical Research Award",
           "url": "https://www.jci.org/articles/view/84236",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "rts-s-malaria-vaccine-trial",
+      "name": "Recombinant RTS,S malaria vaccine trial",
+      "domain": "biology-medicine",
+      "subdomain": "immunology",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1997,
+      "date_label": "1997",
+      "era": "contemporary",
+      "summary": "Stoute and colleagues reported in 1997 that one formulation of the recombinant RTS,S circumsporozoite antigen vaccine protected most recipients in a small controlled challenge study.",
+      "novelty": "A malaria subunit vaccine provided early human evidence of protection, supporting later field trials.",
+      "sources": [
+        {
+          "title": "A Preliminary Evaluation of a Recombinant Circumsporozoite Protein Vaccine against Plasmodium falciparum Malaria",
+          "url": "https://www.nejm.org/doi/pdf/10.1056/NEJM199701093360202?articleTools=true#page=1",
+          "kind": "primary"
         }
       ]
     },
@@ -5680,10 +6504,31 @@
       "confidence": "inferred"
     },
     {
-      "from": "quinine-isolation",
+      "from": "morawitz-coagulation-theory",
+      "to": "abel-artificial-kidney",
+      "type": "enables",
+      "note": "Understanding coagulation informed the problem of keeping extracorporeal blood fluid.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "schonbein-nitrocellulose",
+      "to": "abel-artificial-kidney",
+      "type": "enables",
+      "note": "Nitrocellulose formed thin collodion tubes that kept blood cells inside while allowing small dissolved substances to pass through.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "salicin-isolation",
       "to": "acetylsalicylic-acid-therapy",
       "type": "enables",
-      "note": "Earlier pharmaceutical isolation of pure compounds helped establish testing and manufacturing medicines of defined composition.",
+      "note": "Willow salicin chemistry supplied the route to its related salicylic acid derivative.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-dye",
+      "to": "acetylsalicylic-acid-therapy",
+      "type": "enables",
+      "note": "Industrial organic chemistry enabled pharmaceutical derivatization and screening.",
       "confidence": "inferred"
     },
     {
@@ -5698,6 +6543,20 @@
       "to": "acyclovir-antiviral",
       "type": "enables",
       "note": "Cultured virus-infected cells enabled measurement of selective antiviral activity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "blood-circulation",
+      "to": "ahlquist-adrenergic-receptors",
+      "type": "enables",
+      "note": "Physiological knowledge of vascular and cardiac responses supported receptor classification.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pascal-hydrostatic-pressure",
+      "to": "ahlquist-adrenergic-receptors",
+      "type": "enables",
+      "note": "Pressure measurements let Ahlquist rank drugs by their ability to raise or lower arterial pressure and compare those rankings with effects on the heart.",
       "confidence": "inferred"
     },
     {
@@ -5782,6 +6641,13 @@
       "to": "alum-vaccine-adjuvant",
       "type": "enables",
       "note": "Work on diphtheria immunity made induced antitoxin responses measurable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vaccination",
+      "to": "alum-vaccine-adjuvant",
+      "type": "enables",
+      "note": "Immunization efficacy supplied the context for evaluating substances that augment antigen responses.",
       "confidence": "inferred"
     },
     {
@@ -5897,6 +6763,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "anatomical-atlas",
+      "to": "auenbrugger-chest-percussion",
+      "type": "enables",
+      "note": "Knowledge of thoracic organs allowed percussion sounds to be anatomically interpreted.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "boerhaave-bedside-teaching",
+      "to": "auenbrugger-chest-percussion",
+      "type": "enables",
+      "note": "The Vienna clinical teaching tradition transmitted Boerhaave's examination methods.",
+      "confidence": "inferred"
+    },
+    {
       "from": "continuous-glucose-monitor",
       "to": "automated-insulin-delivery",
       "type": "requires",
@@ -5974,6 +6854,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "anesthesia",
+      "to": "beck-internal-cardiac-defibrillation",
+      "type": "enables",
+      "note": "Operative anesthesia made open-chest delivery of electrical cardiac therapy possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electrocardiography",
+      "to": "beck-internal-cardiac-defibrillation",
+      "type": "enables",
+      "note": "Electrical rhythm recording supported identification of ventricular fibrillation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "chlorpromazine-therapy",
       "to": "benzodiazepine-therapy",
       "type": "enables",
@@ -5985,6 +6879,13 @@
       "to": "benzodiazepine-therapy",
       "type": "enables",
       "note": "Controlled clinical evaluations assessed therapeutic and adverse effects of new anxiolytic medicines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galenic-anatomy",
+      "to": "bimaristan-teaching-hospital",
+      "type": "enables",
+      "note": "Study of Galenic anatomy formed part of the medical learning transmitted in Islamic hospital teaching.",
       "confidence": "inferred"
     },
     {
@@ -6086,6 +6987,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "anatomical-atlas",
+      "to": "boerhaave-bedside-teaching",
+      "type": "enables",
+      "note": "Anatomical reference supported clinical examination and interpretation of disease.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bimaristan-teaching-hospital",
+      "to": "boerhaave-bedside-teaching",
+      "type": "enables",
+      "note": "Hospital-based instruction provided an earlier model of learning from patients.",
+      "confidence": "inferred"
+    },
+    {
       "from": "capillary-circulation",
       "to": "bold-functional-mri",
       "type": "enables",
@@ -6100,6 +7015,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "anatomical-atlas",
+      "to": "bozzini-lichtleiter",
+      "type": "enables",
+      "note": "Anatomical knowledge informed access and viewing of body cavities.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "bozzini-lichtleiter",
+      "type": "enables",
+      "note": "Glass optics supported illumination and viewing within the instrument.",
+      "confidence": "inferred"
+    },
+    {
       "from": "hooke-cell-observation",
       "to": "brown-cell-nucleus",
       "type": "enables",
@@ -6107,10 +7036,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "lister-achromatic-microscope-objective",
+      "to": "brown-cell-nucleus",
+      "type": "enables",
+      "note": "Improved compound microscopy supported the identification of small intracellular structures.",
+      "confidence": "inferred"
+    },
+    {
       "from": "microscope",
       "to": "brown-cell-nucleus",
       "type": "requires",
       "note": "Fine optical resolution made recurring internal structures of plant cells visible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "diphtheria-antitoxin",
+      "to": "burnet-clonal-selection",
+      "type": "enables",
+      "note": "Antigen specificity of serum antibodies was a phenomenon the theory explained.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "metchnikoff-phagocytic-immunity",
+      "to": "burnet-clonal-selection",
+      "type": "enables",
+      "note": "Cellular immunity helped establish cells as active agents in immune responses.",
       "confidence": "inferred"
     },
     {
@@ -6135,10 +7085,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "polyacrylamide-gel-electrophoresis",
+      "to": "capillary-dna-sequencing",
+      "type": "enables",
+      "note": "Electrophoretic separation of DNA fragments supplied the principle of sequencing by capillary mobility.",
+      "confidence": "inferred"
+    },
+    {
       "from": "chimeric-antigen-receptor-t-cells",
       "to": "car-t-clinical-remission",
       "type": "requires",
       "note": "Engineered T-cell recognition was the therapeutic basis of the reported remission.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "monoclonal-antibodies",
+      "to": "car-t-clinical-remission",
+      "type": "enables",
+      "note": "Antigen-binding regions supplied the recognition component of engineered T-cell receptors.",
       "confidence": "inferred"
     },
     {
@@ -6233,6 +7197,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "anatomical-atlas",
+      "to": "cataract-extraction",
+      "type": "enables",
+      "note": "Detailed ocular anatomy supplied a structure for distinguishing the lens from surrounding tissues during surgery.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cataract-couching",
       "to": "cataract-extraction",
       "type": "derives-from",
@@ -6300,6 +7271,13 @@
       "to": "chargaff-base-composition",
       "type": "enables",
       "note": "DNA's established genetic importance motivated systematic measurement of its nucleotide composition.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "partition-chromatography",
+      "to": "chargaff-base-composition",
+      "type": "enables",
+      "note": "Chromatographic separation enabled quantitative analysis of individual nucleic acid bases.",
       "confidence": "inferred"
     },
     {
@@ -6380,10 +7358,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "anesthesia",
+      "to": "chlorpromazine-therapy",
+      "type": "enables",
+      "note": "Surgical pharmacology research on sedation led to evaluation of chlorpromazine.",
+      "confidence": "inferred"
+    },
+    {
       "from": "hypodermic-syringe",
       "to": "chlorpromazine-therapy",
       "type": "enables",
       "note": "Injectable drug delivery provided the initial clinical route for evaluating chlorpromazine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "promethazine-antihistamine",
+      "to": "chlorpromazine-therapy",
+      "type": "enables",
+      "note": "Sedating phenothiazine antihistamines supplied the pharmaceutical scaffold for chlorpromazine.",
       "confidence": "inferred"
     },
     {
@@ -6443,6 +7435,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "geissler-precision-glass-lampworking",
+      "to": "clinical-mercury-thermometry",
+      "type": "enables",
+      "note": "Drawing a narrow glass tube with a uniform bore made small changes in mercury volume easy to read against a temperature scale.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mercury-thermometer",
       "to": "clinical-mercury-thermometry",
       "type": "requires",
@@ -6483,6 +7482,34 @@
       "type": "enables",
       "note": "Clean surgery reduced the risks of leaving electrodes in tissue.",
       "confidence": "inferred"
+    },
+    {
+      "from": "condenser-microphone",
+      "to": "cochlear-implant",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Microphone transduction made sound-driven electrical stimulation possible in the external electronics of the early implant.",
+      "sources": [
+        {
+          "title": "Do Signals Have Politics? Inscribing Abilities in Cochlear Implants",
+          "url": "https://nissenbaum.tech.cornell.edu/papers/Mills%2C%20Mara%20-%20Do%20Signals%20Have%20Politics.pdf#page=7",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "cochlear-implant",
+      "type": "requires",
+      "confidence": "documented",
+      "note": "Inductive coupling enabled electrical energy transfer from external coils to the implanted electrode.",
+      "sources": [
+        {
+          "title": "Cochlear Implants and Other Implantable Hearing Devices",
+          "url": "https://www.pluralpublishing.com/application/files/1315/8715/0307/cioihd2e_SamplePages.pdf#page=22",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "pedicled-flap-reconstruction",
@@ -6534,10 +7561,24 @@
       ]
     },
     {
+      "from": "snow-cholera-epidemiology",
+      "to": "community-water-fluoridation",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Epidemiological comparison of community water exposures and disease outcomes enabled evaluation of fluoridation."
+    },
+    {
       "from": "water-chlorination",
       "to": "community-water-fluoridation",
       "type": "enables",
       "note": "Municipal water treatment already provided centralized dosing and monitoring of dissolved additives.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hickling-electronic-potentiostat",
+      "to": "continuous-glucose-monitor",
+      "type": "enables",
+      "note": "Electronic feedback held the sensing electrode at a steady potential so changes in current could track glucose.",
       "confidence": "inferred"
     },
     {
@@ -6552,6 +7593,20 @@
       "to": "continuous-glucose-monitor",
       "type": "enables",
       "note": "Local processing converted changing sensor signals into time series.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "diphtheria-antitoxin",
+      "to": "coons-fluorescent-antibody",
+      "type": "enables",
+      "note": "Specific serum antibody recognition supplied the binding principle for labeled antibodies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fluorescence-microscope",
+      "to": "coons-fluorescent-antibody",
+      "type": "requires",
+      "note": "Fluorescence microscopy enabled the direct readout of antigen-bound antibody.",
       "confidence": "inferred"
     },
     {
@@ -6672,6 +7727,13 @@
       ]
     },
     {
+      "from": "dna-polymerase-i",
+      "to": "crispr-base-editing",
+      "type": "enables",
+      "note": "DNA repair and synthesis enzymology informed designing and interpreting targeted base conversions.",
+      "confidence": "inferred"
+    },
+    {
       "from": "crispr",
       "to": "crispr-prime-editing",
       "type": "requires",
@@ -6714,10 +7776,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "recombinant-dna",
+      "to": "crispr-repeat-locus",
+      "type": "enables",
+      "note": "Molecular cloning enabled sequencing and characterization of unusual bacterial genomic loci.",
+      "confidence": "inferred"
+    },
+    {
       "from": "crispr-adaptive-immunity",
       "to": "crispr-rna-guided-interference",
       "type": "enables",
       "note": "Acquisition of foreign DNA spacers motivated study of sequence-guided interference.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "restriction-endonucleases",
+      "to": "crispr-rna-guided-interference",
+      "type": "enables",
+      "note": "Bacterial restriction systems provided a precedent for sequence-specific defense against foreign DNA.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crispr-repeat-locus",
+      "to": "crispr-tracrrna-maturation",
+      "type": "enables",
+      "note": "Characterized repeat sequences supplied the substrate for studying CRISPR RNA processing.",
       "confidence": "inferred"
     },
     {
@@ -6784,6 +7867,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "burnet-clonal-selection",
+      "to": "cyclosporine-transplant-immunosuppression",
+      "type": "enables",
+      "note": "Adaptive immune-cell activation explained suppression of graft rejection.",
+      "confidence": "inferred"
+    },
+    {
       "from": "organ-transplant",
       "to": "cyclosporine-transplant-immunosuppression",
       "type": "enables",
@@ -6833,10 +7923,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "cell-theory",
+      "from": "burnet-clonal-selection",
       "to": "dendritic-cell-discovery",
       "type": "enables",
-      "note": "Microscopic cellular differentiation enabled identification of a distinct immune-cell type.",
+      "note": "Antigen-specific lymphocyte activation motivated research into antigen-presenting cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "metchnikoff-phagocytic-immunity",
+      "to": "dendritic-cell-discovery",
+      "type": "enables",
+      "note": "Cellular immunity motivated identification of distinct immune cell populations.",
       "confidence": "inferred"
     },
     {
@@ -6844,6 +7941,13 @@
       "to": "diethyl-ether",
       "type": "enables",
       "note": "Distillation apparatus enabled separation and recovery of volatile ether.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mineral-acids",
+      "to": "diethyl-ether",
+      "type": "enables",
+      "note": "Acid-catalyzed chemistry supplied a route to synthesis of ether.",
       "confidence": "inferred"
     },
     {
@@ -6889,6 +7993,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "dna-hereditary-material",
+      "to": "dna-fiber-diffraction-photo51",
+      "type": "enables",
+      "note": "DNA's demonstrated hereditary role motivated structural analysis of the purified polymer.",
+      "confidence": "inferred"
+    },
+    {
       "from": "x-ray-crystallography",
       "to": "dna-fiber-diffraction-photo51",
       "type": "enables",
@@ -6896,17 +8007,17 @@
       "confidence": "inferred"
     },
     {
+      "from": "griffith-bacterial-transformation",
+      "to": "dna-hereditary-material",
+      "type": "enables",
+      "note": "The transforming phenomenon provided the experimental system for identifying DNA as genetic material.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mendelian-inheritance",
       "to": "dna-hereditary-material",
       "type": "enables",
       "note": "Genetic inheritance supplied a conceptual framework for identifying the molecular carrier.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "solid-agar-culture",
-      "to": "dna-hereditary-material",
-      "type": "enables",
-      "note": "Isolation of distinct bacterial populations made inherited phenotypic differences experimentally observable.",
       "confidence": "inferred"
     },
     {
@@ -7113,6 +8224,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "galvanometer",
+      "to": "electrocardiography",
+      "type": "enables",
+      "note": "Sensitive electrical measurement made small cardiac signals observable.",
+      "confidence": "inferred"
+    },
+    {
       "from": "stethoscope",
       "to": "electrocardiography",
       "type": "enables",
@@ -7127,10 +8245,31 @@
       "confidence": "inferred"
     },
     {
-      "from": "diphtheria-antitoxin",
+      "from": "vacuum-triode",
+      "to": "electroencephalography",
+      "type": "enables",
+      "note": "Electronic amplification made weak scalp potentials measurable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coons-fluorescent-antibody",
       "to": "elisa",
       "type": "enables",
-      "note": "Specific antigen-antibody recognition furnished the binding principle for immunoassays.",
+      "note": "Conjugated antibody labels established a precedent for biochemical signal-coupled immunoassays.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "widal-agglutination-test",
+      "to": "elisa",
+      "type": "enables",
+      "note": "Antigen-specific serum diagnostic assays established a precedent for measuring antibody binding in patient samples.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "beck-internal-cardiac-defibrillation",
+      "to": "external-cardiac-defibrillation",
+      "type": "enables",
+      "note": "Successful direct cardiac defibrillation preceded delivery through the chest wall.",
       "confidence": "inferred"
     },
     {
@@ -7141,17 +8280,45 @@
       "confidence": "inferred"
     },
     {
-      "from": "anatomical-atlas",
-      "to": "flexible-fiberoptic-endoscope",
+      "from": "graunt-vital-statistics",
+      "to": "farr-mortality-classification",
       "type": "enables",
-      "note": "Anatomical knowledge helped interpret direct views of internal cavities.",
+      "note": "Population mortality tabulation was developed into standardized national statistics.",
       "confidence": "inferred"
     },
     {
-      "from": "glassblowing",
+      "from": "morgagni-pathological-anatomy",
+      "to": "farr-mortality-classification",
+      "type": "enables",
+      "note": "Anatomically localized disease provided categories for cause-of-death classification.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coherent-fiber-image-bundle",
+      "to": "flexible-fiberoptic-endoscope",
+      "type": "requires",
+      "note": "Preserving the order of glass fibers at both ends of the bundle carried an image from the stomach through a bending gastroscope.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Dittrick Medical History Center · Hirschowitz fiberoptic Endoscope, 1960",
+          "url": "https://artsci.case.edu/dittrick/online-exhibits/explore-the-artifacts/hirschowitz-fiberoptic-endoscope-1960/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "nitze-electric-cystoscope",
       "to": "flexible-fiberoptic-endoscope",
       "type": "enables",
-      "note": "Glass optical fabrication supplied the fibres that carried images through a flexible instrument.",
+      "note": "Internally illuminated endoscopy established the clinical function of the later fiberscope.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "schindler-semiflexible-gastroscope",
+      "to": "flexible-fiberoptic-endoscope",
+      "type": "enables",
+      "note": "Clinical gastroscopy established the demand for a more flexible viewing instrument.",
       "confidence": "inferred"
     },
     {
@@ -7159,6 +8326,13 @@
       "to": "fluorescence-activated-cell-sorting",
       "type": "enables",
       "note": "Distinguishing cells as individual units made single-cell measurement and isolation meaningful.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coons-fluorescent-antibody",
+      "to": "fluorescence-activated-cell-sorting",
+      "type": "enables",
+      "note": "Fluorescent immunolabeling enabled identification of cell surface markers by optical signals.",
       "confidence": "inferred"
     },
     {
@@ -7173,6 +8347,13 @@
       "to": "fluorescence-activated-cell-sorting",
       "type": "enables",
       "note": "Filters that separate a label’s glow from the light exciting it let detectors distinguish labelled cells as they pass.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "iams-salzberg-photomultiplier",
+      "to": "fluorescence-activated-cell-sorting",
+      "type": "enables",
+      "note": "Photomultipliers amplified brief flashes from labeled cells into electrical pulses that triggered sorting decisions.",
       "confidence": "inferred"
     },
     {
@@ -7253,6 +8434,13 @@
       ]
     },
     {
+      "from": "radiochemistry",
+      "to": "genetic-code",
+      "type": "enables",
+      "note": "Radiolabeled amino acids made incorporation into experimentally synthesized polypeptides measurable.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fermentation",
       "to": "germ-theory",
       "type": "enables",
@@ -7296,9 +8484,37 @@
     },
     {
       "from": "insulin-therapy",
+      "to": "glp1-insulinotropic-effect",
+      "type": "enables",
+      "note": "Insulin physiology provided the measurable endpoint for incretin research.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-ion-exchange-resin",
+      "to": "glp1-insulinotropic-effect",
+      "type": "enables",
+      "note": "A charged column separated intestinal peptides so researchers could compare their immunoreactivity with that of synthetic GLP-1.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glp1-insulinotropic-effect",
+      "to": "glp1-receptor-agonist",
+      "type": "enables",
+      "note": "Discovery of GLP-1's physiological activity supplied the therapeutic target.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "insulin-therapy",
       "to": "glp1-receptor-agonist",
       "type": "enables",
       "note": "Established understanding of insulin-mediated glucose control supplied a rationale for incretin treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "his-paraffin-histology",
+      "to": "gram-staining",
+      "type": "enables",
+      "note": "Embedding and microscopic sectioning supplied the tissue preparations on which differential bacterial staining could be evaluated.",
       "confidence": "inferred"
     },
     {
@@ -7313,6 +8529,41 @@
       "to": "gram-staining",
       "type": "enables",
       "note": "Synthetic dyes provided selective contrast in otherwise transparent microscopic specimens.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "writing",
+      "to": "graunt-vital-statistics",
+      "type": "enables",
+      "note": "Routine written death records supplied the data for population tabulation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mendelian-inheritance",
+      "to": "griffith-bacterial-transformation",
+      "type": "enables",
+      "note": "The concept of inherited traits supplied the framework for recognizing persistent transformation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "solid-agar-culture",
+      "to": "griffith-bacterial-transformation",
+      "type": "enables",
+      "note": "Culture-based discrimination of bacterial phenotypes supported recognition of inherited changes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "antiseptic-surgery",
+      "to": "harrison-explant-tissue-culture",
+      "type": "enables",
+      "note": "Contamination control made sustained observation of live explants possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "virchow-cellular-pathology",
+      "to": "harrison-explant-tissue-culture",
+      "type": "enables",
+      "note": "Cellular pathology motivated observation of living tissues isolated from the organism.",
       "confidence": "inferred"
     },
     {
@@ -7351,10 +8602,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "blood-circulation",
+      "from": "matched-transfusion",
       "to": "heparin-anticoagulation",
       "type": "enables",
-      "note": "Understanding circulating blood enabled physiological experiments on clotting and anticoagulation.",
+      "note": "Manipulation of withdrawn blood created a practical need to control clotting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "morawitz-coagulation-theory",
+      "to": "heparin-anticoagulation",
+      "type": "enables",
+      "note": "The biochemical clotting model supported experimental recognition of anticoagulant activity.",
       "confidence": "inferred"
     },
     {
@@ -7376,6 +8634,20 @@
       "to": "hippocratic-case-observation",
       "type": "enables",
       "note": "Written records preserved successive patient observations for comparison.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cell-theory",
+      "to": "his-paraffin-histology",
+      "type": "enables",
+      "note": "Cellular tissue organization motivated serial examination of thin sections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lister-achromatic-microscope-objective",
+      "to": "his-paraffin-histology",
+      "type": "enables",
+      "note": "Microscope resolution made thin tissue sections useful for tissue architecture.",
       "confidence": "inferred"
     },
     {
@@ -7470,6 +8742,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "monoclonal-antibodies",
+      "to": "humanized-monoclonal-antibody",
+      "type": "enables",
+      "note": "Hybridoma-derived binding specificities supplied the starting antibody regions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hales-pneumatic-trough",
+      "to": "hutchinson-spirometer",
+      "type": "enables",
+      "note": "Gas-volume measurement techniques supported calibration of respiratory volumes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lavoisier-water-seal-gasometer",
+      "to": "hutchinson-spirometer",
+      "type": "derives-from",
+      "note": "A counterbalanced bell rising in a water seal turned the volume of an exhaled breath into a displacement on a scale.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stethoscope",
+      "to": "hutchinson-spirometer",
+      "type": "enables",
+      "note": "Thoracic physical diagnosis created a clinical context for quantitative respiratory measurement.",
+      "confidence": "inferred"
+    },
+    {
       "from": "blood-circulation",
       "to": "hypodermic-syringe",
       "type": "enables",
@@ -7510,6 +8810,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "imatinib",
+      "type": "enables",
+      "note": "Molecular expression of kinase targets supported testing small-molecule inhibition against defined targets.",
+      "confidence": "inferred"
     },
     {
       "from": "antiseptic-surgery",
@@ -7778,10 +9085,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "anatomical-atlas",
+      "from": "meltzer-auer-intratracheal-ventilation",
       "to": "iron-lung-ventilation",
       "type": "enables",
-      "note": "Knowledge of respiratory anatomy and thoracic movement supported mechanical breathing assistance.",
+      "note": "Prior artificial respiration work demonstrated that normal respiratory muscular motion could be bypassed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "woillez-spirophore",
+      "to": "iron-lung-ventilation",
+      "type": "enables",
+      "note": "The earlier tank respirator established the negative-pressure body enclosure principle.",
       "confidence": "inferred"
     },
     {
@@ -7811,6 +9125,20 @@
       "type": "requires",
       "note": "Reprogrammed cells supply replacement insulin-producing tissue.",
       "confidence": "projected"
+    },
+    {
+      "from": "domestication",
+      "to": "jesty-cowpox-inoculation",
+      "type": "enables",
+      "note": "Contact with cattle exposed the connection between cowpox and smallpox protection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "variolation",
+      "to": "jesty-cowpox-inoculation",
+      "type": "enables",
+      "note": "Deliberate inoculation provided an earlier approach to acquired smallpox protection.",
+      "confidence": "inferred"
     },
     {
       "from": "confocal-scanning-microscope",
@@ -7853,6 +9181,27 @@
       "type": "enables",
       "note": "Isolated bacterial growth supported tests linking an organism to a disease.",
       "confidence": "inferred"
+    },
+    {
+      "from": "berthollet-chlorine-bleach",
+      "to": "labarraque-chloride-disinfection",
+      "type": "enables",
+      "note": "Chlorine-based bleaching chemistry supplied the active disinfecting preparations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tennant-bleaching-powder",
+      "to": "labarraque-chloride-disinfection",
+      "type": "enables",
+      "note": "Labarraque dissolved bleaching powder to obtain a disinfectant for contaminated rooms and surfaces.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Davis and Langenhan · Hypochlorite Solutions",
+          "url": "https://www.electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20Pharmaceutical%20Sciences/Volumes%201-31/Volume%2013/Issue%201/118638157.pdf#page=2",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "anesthesia",
@@ -7911,6 +9260,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "chemical-isomerism",
+      "to": "lidocaine-local-anesthetic",
+      "type": "enables",
+      "note": "Structural organic chemistry supported synthesis and comparison of new local anesthetics.",
+      "confidence": "inferred"
+    },
+    {
       "from": "local-anesthesia",
       "to": "lidocaine-local-anesthetic",
       "type": "enables",
@@ -7918,10 +9274,24 @@
       "confidence": "inferred"
     },
     {
-      "from": "hippocratic-case-observation",
+      "from": "avicenna-canon-medicine",
       "to": "lind-scurvy-trial",
       "type": "enables",
-      "note": "Tracking symptoms and their progression supported comparing outcomes after different treatments.",
+      "note": "The Canon specified conditions for evaluating drug efficacy, an early methodological precedent for comparative treatment testing.",
+      "confidence": "inferred",
+      "sources": [
+        {
+          "title": "Ibn Sina’s Canon of Medicine: 11th century rules for assessing the effects of drugs",
+          "url": "https://www.jameslindlibrary.org/articles/ibn-sinas-canon-of-medicine-11th-century-rules-for-assessing-the-effects-of-drugs/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "boerhaave-bedside-teaching",
+      "to": "lind-scurvy-trial",
+      "type": "enables",
+      "note": "Clinical observation and systematic patient comparison provided a contemporary methodological foundation.",
       "confidence": "inferred"
     },
     {
@@ -7974,6 +9344,20 @@
       ]
     },
     {
+      "from": "achromatic-lens",
+      "to": "lister-achromatic-microscope-objective",
+      "type": "enables",
+      "note": "Achromatic lens combinations provided the optical principle for objective correction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microscope",
+      "to": "lister-achromatic-microscope-objective",
+      "type": "requires",
+      "note": "The compound microscope supplied the optical architecture to be corrected.",
+      "confidence": "inferred"
+    },
+    {
       "from": "anesthesia",
       "to": "local-anesthesia",
       "type": "enables",
@@ -8002,6 +9386,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "triangulation-surveying",
+      "to": "lyell-geological-deep-time",
+      "type": "enables",
+      "note": "Spatial survey methods supported comparison of geological strata and landforms in field geology.",
+      "confidence": "inferred"
+    },
+    {
       "from": "alum-vaccine-adjuvant",
       "to": "malaria-vaccine",
       "type": "enables",
@@ -8013,6 +9404,13 @@
       "to": "malaria-vaccine",
       "type": "enables",
       "note": "Trials distinguished protection from changes in seasonal transmission.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rts-s-malaria-vaccine-trial",
+      "to": "malaria-vaccine",
+      "type": "enables",
+      "note": "Early human protection evidence supported subsequent field trials and routine use.",
       "confidence": "inferred"
     },
     {
@@ -8058,10 +9456,80 @@
       ]
     },
     {
+      "from": "anesthesia",
+      "to": "meltzer-auer-intratracheal-ventilation",
+      "type": "enables",
+      "note": "Surgical anesthesia created the need for assisted breathing during operative procedures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pascal-hydrostatic-pressure",
+      "to": "meltzer-auer-intratracheal-ventilation",
+      "type": "enables",
+      "note": "A liquid column gave the experimenters a pressure reference for the air supplied to the airway.",
+      "confidence": "inferred"
+    },
+    {
       "from": "dna-structure",
       "to": "messenger-rna",
       "type": "enables",
       "note": "The structure of DNA supplied the molecular framework for transient information transfer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hershey-chase-phage-dna",
+      "to": "messenger-rna",
+      "type": "enables",
+      "note": "Phage infection experiments supplied a system for following information transfer from DNA into newly synthesized RNA.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cell-theory",
+      "to": "metchnikoff-phagocytic-immunity",
+      "type": "enables",
+      "note": "Cellular biology enabled the study of defense by individual mobile cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microscope",
+      "to": "metchnikoff-phagocytic-immunity",
+      "type": "requires",
+      "note": "Magnification let Metchnikoff follow individual mobile cells in a transparent starfish larva as they gathered around a foreign body.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "The Phagocyte, Metchnikoff, and the Foundation of Immunology",
+          "url": "https://journals.asm.org/doi/full/10.1128/microbiolspec.mchd-0009-2015",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "photoelectric-effect",
+      "to": "millikan-ear-oximeter",
+      "type": "requires",
+      "note": "Photoelectric detection converted transmitted light to a measurable signal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "millikan-ear-oximeter",
+      "type": "enables",
+      "note": "Wavelength-dependent hemoglobin absorption enabled optical quantification of oxygenation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "malus-reflection-polarization",
+      "to": "minkowski-pancreatic-diabetes",
+      "type": "enables",
+      "note": "Measuring the rotation of polarized light by dissolved sugar gave Minkowski a quantitative check on glucose excretion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "virchow-cellular-pathology",
+      "to": "minkowski-pancreatic-diabetes",
+      "type": "enables",
+      "note": "Localization of disease to organ and cellular dysfunction supported experimental investigation of diabetes.",
       "confidence": "inferred"
     },
     {
@@ -8072,17 +9540,52 @@
       "confidence": "inferred"
     },
     {
-      "from": "diphtheria-antitoxin",
+      "from": "burnet-clonal-selection",
       "to": "monoclonal-antibodies",
       "type": "enables",
-      "note": "Serum-mediated protection established the biomedical value of specific antibodies.",
+      "note": "Antibody specificity of individual clones supplied the rationale for monoclonal antibody production.",
       "confidence": "inferred"
     },
     {
-      "from": "official-pharmacopoeia",
+      "from": "blood-circulation",
+      "to": "morawitz-coagulation-theory",
+      "type": "enables",
+      "note": "The circulation provided the physiological context for a biochemical model of clot formation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "catalysis-concept",
+      "to": "morawitz-coagulation-theory",
+      "type": "enables",
+      "note": "Enzyme catalysis explained how a small amount of thrombin could convert a much larger quantity of soluble fibrinogen into fibrin.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "anatomical-atlas",
+      "to": "morgagni-pathological-anatomy",
+      "type": "enables",
+      "note": "Anatomical descriptions supplied the reference for locating pathological lesions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "boerhaave-bedside-teaching",
+      "to": "morgagni-pathological-anatomy",
+      "type": "enables",
+      "note": "Systematic clinical histories supported linking the course of illness to postmortem findings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paracelsus-laudanum",
       "to": "morphine-isolation",
       "type": "enables",
-      "note": "Standardized medicinal opium preparations provided a known substrate for investigation of active constituents.",
+      "note": "Prepared opium medicines motivated isolating the chemically active constituent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "scheele-plant-acid-isolation",
+      "to": "morphine-isolation",
+      "type": "enables",
+      "note": "Isolation and crystallization of plant constituents provided a pharmaceutical precedent.",
       "confidence": "inferred"
     },
     {
@@ -8303,6 +9806,20 @@
       "confidence": "projected"
     },
     {
+      "from": "laplace-central-limit-theorem",
+      "to": "multicancer-mortality-screen",
+      "type": "enables",
+      "note": "Large-sample approximations would quantify uncertainty in the difference in cancer mortality between screened and control groups.",
+      "confidence": "projected"
+    },
+    {
+      "from": "neyman-potential-outcomes",
+      "to": "multicancer-mortality-screen",
+      "type": "enables",
+      "note": "Random allocation would let investigators estimate how offering screening changes mortality across the eligible population.",
+      "confidence": "projected"
+    },
+    {
       "from": "randomized-clinical-trial",
       "to": "multicancer-mortality-screen",
       "type": "requires",
@@ -8321,6 +9838,13 @@
       "to": "myoelectric-prosthetic-hand",
       "type": "enables",
       "note": "Recording small bioelectric signals with skin electrodes supplied instrumentation principles for muscle-signal control.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electroencephalography",
+      "to": "myoelectric-prosthetic-hand",
+      "type": "enables",
+      "note": "Amplified recordings of biological electrical activity supported acquisition of a weak muscle-control signal.",
       "confidence": "inferred"
     },
     {
@@ -8380,10 +9904,59 @@
       "confidence": "inferred"
     },
     {
+      "from": "leeuwenhoek-microbial-observation",
+      "to": "needham-heated-broth-experiment",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Microscopic observation allowed growth of microorganisms in experimental infusions to be recognized."
+    },
+    {
+      "from": "redi-controlled-generation",
+      "to": "needham-heated-broth-experiment",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Earlier experiments distinguishing spontaneous generation from contamination defined the experimental question."
+    },
+    {
       "from": "hales-pneumatic-trough",
       "to": "nitrous-oxide-analgesia",
       "type": "enables",
       "note": "Gas collection apparatus enabled the isolation and administration of gases for physiological experiments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "oxygen-gas-isolation",
+      "to": "nitrous-oxide-analgesia",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Pneumatic chemistry established experimental investigation of the physiological effects of distinct gases."
+    },
+    {
+      "from": "bozzini-lichtleiter",
+      "to": "nitze-electric-cystoscope",
+      "type": "derives-from",
+      "note": "Earlier rigid illuminated cavity inspection supplied the clinical endoscopy concept.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Technische Universität München · Development of medical endoscopy",
+          "url": "https://mediatum.ub.tum.de/doc/1233473/1233473.pdf#page=13",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "daniell-cell",
+      "to": "nitze-electric-cystoscope",
+      "type": "enables",
+      "note": "Electrical current supplied the energy for an internal light source.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "joule-resistive-heating-law",
+      "to": "nitze-electric-cystoscope",
+      "type": "enables",
+      "note": "Current heated a fine platinum wire to incandescence, lighting the inside of the bladder at the tip of the instrument.",
       "confidence": "inferred"
     },
     {
@@ -8398,6 +9971,13 @@
       "to": "nmr-tissue-contrast",
       "type": "enables",
       "note": "Refocusing spins cancels much of the dephasing from field variations so that echo decay reveals differences in tissue relaxation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dendritic-cell-discovery",
+      "to": "nucleoside-modified-mrna",
+      "type": "enables",
+      "note": "Dendritic cells provided the experimental system for measuring innate immune recognition of modified RNA.",
       "confidence": "inferred"
     },
     {
@@ -8429,11 +10009,25 @@
       "confidence": "inferred"
     },
     {
+      "from": "promethazine-antihistamine",
+      "to": "omeprazole-proton-pump-inhibition",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Antihistamine pharmacology stimulated characterization of distinct gastric secretory pathways for acid-suppression research."
+    },
+    {
       "from": "randomized-clinical-trial",
       "to": "omeprazole-proton-pump-inhibition",
       "type": "enables",
       "note": "Clinical evaluation compared acid suppression and ulcer healing with prior therapies.",
       "confidence": "inferred"
+    },
+    {
+      "from": "grignard-carbon-synthesis",
+      "to": "oral-hormonal-contraceptive",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Carbon-carbon bond-forming organometallic chemistry supported the synthesis of related oral progestins."
     },
     {
       "from": "randomized-clinical-trial",
@@ -8548,6 +10142,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "minkowski-pancreatic-diabetes",
+      "to": "pancreatic-insulin-extraction",
+      "type": "enables",
+      "note": "The pancreatic origin of diabetes motivated isolation of its glucose-regulating secretion.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Oskar Minkowski and the discovery of the pancreatic origin of diabetes, 1889",
+          "url": "https://pedsendo.org/historical-tidbits/historical-tidbit-oskar-minkowski-january-13-1858-july-18-1931-and-the-discovery-of-the-pancreatic-origin-of-diabetes-1889/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "distillation",
+      "to": "paracelsus-laudanum",
+      "type": "enables",
+      "note": "Chemical separation and solvent preparation supported medicinal extracts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "official-pharmacopoeia",
+      "to": "paracelsus-laudanum",
+      "type": "enables",
+      "note": "Compounding traditions supplied a framework for chemically prepared remedies.",
+      "confidence": "inferred"
+    },
+    {
       "from": "germ-theory",
       "to": "pasteur-swan-neck-flask",
       "type": "enables",
@@ -8587,6 +10209,13 @@
       "to": "pcr",
       "type": "enables",
       "note": "Strand separation and template-directed copying supplied the underlying replication logic.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "burnet-clonal-selection",
+      "to": "pd1-immune-checkpoint",
+      "type": "enables",
+      "note": "Antigen-driven lymphocyte activation motivated the search for regulatory receptors.",
       "confidence": "inferred"
     },
     {
@@ -8674,6 +10303,13 @@
       ]
     },
     {
+      "from": "distillation",
+      "to": "penicillin-solvent-extraction",
+      "type": "enables",
+      "note": "Solvent separation and recovery supported isolation of antibiotic from culture liquid.",
+      "confidence": "inferred"
+    },
+    {
       "from": "penicillin",
       "to": "penicillin-solvent-extraction",
       "type": "requires",
@@ -8733,6 +10369,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "hershey-chase-phage-dna",
+      "to": "phage-display",
+      "type": "enables",
+      "note": "Phage genetic material provided a basis for linking encoded sequences to phage particles.",
+      "confidence": "inferred"
+    },
+    {
       "from": "recombinant-dna",
       "to": "phage-display",
       "type": "requires",
@@ -8747,6 +10390,13 @@
       ]
     },
     {
+      "from": "dna-structure",
+      "to": "phosphoramidite-oligo-synthesis",
+      "type": "enables",
+      "note": "Defined nucleotide structure supplied the chemical basis for sequence-specific assembly.",
+      "confidence": "inferred"
+    },
+    {
       "from": "dna-synthesis",
       "to": "phosphoramidite-oligo-synthesis",
       "type": "derives-from",
@@ -8754,10 +10404,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "spectroscopy",
+      "from": "macromolecular-theory",
       "to": "polyacrylamide-gel-electrophoresis",
       "type": "enables",
-      "note": "Analytical separation and optical detection of macromolecular components furnished a biochemical measurement context.",
+      "note": "Polymer chemistry supplied the basis for a tunable molecular sieving matrix.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tiselius-moving-boundary-electrophoresis",
+      "to": "polyacrylamide-gel-electrophoresis",
+      "type": "enables",
+      "note": "Electrophoretic protein separation preceded the use of gel matrices for higher resolution.",
       "confidence": "inferred"
     },
     {
@@ -8780,6 +10437,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "meltzer-auer-intratracheal-ventilation",
+      "to": "positive-pressure-intensive-ventilation",
+      "type": "enables",
+      "note": "Intratracheal insufflation was an early demonstration of airway-based assisted ventilation.",
+      "confidence": "inferred"
     },
     {
       "from": "ai-de-novo-protein-design",
@@ -8831,6 +10495,27 @@
       "confidence": "projected"
     },
     {
+      "from": "kekule-benzene",
+      "to": "promethazine-antihistamine",
+      "type": "enables",
+      "note": "Aromatic structural formulas let chemists distinguish substitutions on the two benzene rings of the phenothiazine scaffold.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-dye",
+      "to": "promethazine-antihistamine",
+      "type": "enables",
+      "note": "Phenothiazine chemistry emerged from organic dye research.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ahlquist-adrenergic-receptors",
+      "to": "propranolol-beta-blockade",
+      "type": "enables",
+      "note": "Identification of beta receptors enabled selective pharmacological blockade.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electrocardiography",
       "to": "propranolol-beta-blockade",
       "type": "enables",
@@ -8866,6 +10551,13 @@
       ]
     },
     {
+      "from": "electronic-computer",
+      "to": "protein-xray-structure",
+      "type": "enables",
+      "note": "Digital calculation made Fourier maps and three-dimensional structural refinement practical.",
+      "confidence": "inferred"
+    },
+    {
       "from": "x-ray-crystallography",
       "to": "protein-xray-structure",
       "type": "requires",
@@ -8887,6 +10579,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "x-ray-imaging",
+      "to": "proton-beam-radiotherapy",
+      "type": "enables",
+      "note": "Radiation oncology developed clinical procedures for localized irradiation of tumors.",
+      "confidence": "inferred"
+    },
+    {
       "from": "blood-circulation",
       "to": "pulse-oximetry",
       "type": "enables",
@@ -8901,10 +10600,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "spectroscopy",
+      "from": "millikan-ear-oximeter",
       "to": "pulse-oximetry",
       "type": "enables",
-      "note": "Wavelength-dependent light absorption distinguished oxygenated and deoxygenated haemoglobin.",
+      "note": "Ear oximetry demonstrated continuous measurement of hemoglobin oxygenation with optical signals.",
       "confidence": "inferred"
     },
     {
@@ -9020,6 +10719,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "dna-polymerase-i",
+      "to": "recombinant-dna",
+      "type": "enables",
+      "note": "Enzymatic DNA synthesis and manipulation supported the construction and analysis of recombinant DNA.",
+      "confidence": "inferred"
+    },
+    {
       "from": "restriction-endonucleases",
       "to": "recombinant-dna",
       "type": "requires",
@@ -9055,6 +10761,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "epoxy-thermoset",
+      "to": "resin-composite-dental-restoration",
+      "type": "enables",
+      "note": "Polymeric resin chemistry supported highly filled crosslinking restorative formulations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "pmma-acrylic-glass",
       "to": "resin-composite-dental-restoration",
       "type": "enables",
@@ -9062,10 +10775,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "dna-hereditary-material",
+      "to": "restriction-endonucleases",
+      "type": "enables",
+      "note": "DNA's hereditary role established the substrate for studying bacterial restriction.",
+      "confidence": "inferred"
+    },
+    {
       "from": "dna-structure",
       "to": "restriction-endonucleases",
       "type": "enables",
       "note": "Sequence-specific recognition became interpretable in terms of DNA's molecular structure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dna-polymerase-i",
+      "to": "reverse-transcriptase",
+      "type": "enables",
+      "note": "DNA polymerase enzymology established assays of template-directed DNA synthesis.",
       "confidence": "inferred"
     },
     {
@@ -9104,25 +10831,25 @@
       "confidence": "projected"
     },
     {
-      "from": "galenic-pulse-diagnosis",
-      "to": "riva-rocci-blood-pressure-cuff",
-      "type": "enables",
-      "note": "The cuff approach uses disappearance and return of the palpable arterial pulse as its pressure indicator.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "mercury-barometer",
-      "to": "riva-rocci-blood-pressure-cuff",
-      "type": "enables",
-      "note": "Mercury-column pressure measurement provided the instrumentation principle for the cuff manometer.",
-      "confidence": "inferred"
-    },
-    {
       "from": "stethoscope",
       "to": "riva-rocci-blood-pressure-cuff",
       "type": "enables",
       "note": "Clinical cardiovascular examination established the need for quantitative assessment of circulation.",
       "confidence": "inferred"
+    },
+    {
+      "from": "von-basch-sphygmomanometer",
+      "to": "riva-rocci-blood-pressure-cuff",
+      "type": "derives-from",
+      "note": "Von Basch's pressure measurement design preceded the improved inflatable cuff.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Epistemological focus on sphygmomanometry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11995412/",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "messenger-rna",
@@ -9181,6 +10908,20 @@
       ]
     },
     {
+      "from": "randomized-clinical-trial",
+      "to": "rts-s-malaria-vaccine-trial",
+      "type": "enables",
+      "note": "Clinical trial methodology enabled systematic assessment of vaccine protection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recombinant-dna",
+      "to": "rts-s-malaria-vaccine-trial",
+      "type": "requires",
+      "note": "Recombinant DNA enabled production of a fusion vaccine antigen.",
+      "confidence": "inferred"
+    },
+    {
       "from": "antiseptic-surgery",
       "to": "rubber-glove-asepsis",
       "type": "enables",
@@ -9202,6 +10943,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "quinine-isolation",
+      "to": "salicin-isolation",
+      "type": "enables",
+      "note": "Isolation of medicinal plant constituents established precedent for extraction of willow's active compounds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "scheele-plant-acid-isolation",
+      "to": "salicin-isolation",
+      "type": "enables",
+      "note": "Plant constituent isolation supplied a basis for purified willow compounds.",
+      "confidence": "inferred"
+    },
+    {
       "from": "koch-causal-isolation",
       "to": "salvarsan",
       "type": "enables",
@@ -9213,6 +10968,34 @@
       "to": "salvarsan",
       "type": "enables",
       "note": "Ehrlich's selective dye-binding research informed his search for selective chemotherapy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "official-pharmacopoeia",
+      "to": "scheele-plant-acid-isolation",
+      "type": "enables",
+      "note": "Medicinal substance standards motivated characterization of individual chemical constituents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paracelsus-laudanum",
+      "to": "scheele-plant-acid-isolation",
+      "type": "enables",
+      "note": "Chemical pharmacy established interest in extracting defined medicinal constituents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "achromatic-lens",
+      "to": "schindler-semiflexible-gastroscope",
+      "type": "enables",
+      "note": "Lens trains provided the image relay within a partly flexible gastroscope.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nitze-electric-cystoscope",
+      "to": "schindler-semiflexible-gastroscope",
+      "type": "enables",
+      "note": "Electrically lit optical endoscopy formed the basis for later gastric inspection instruments.",
       "confidence": "inferred"
     },
     {
@@ -9265,17 +11048,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "bimaristan-teaching-hospital",
+      "from": "boerhaave-bedside-teaching",
       "to": "semmelweis-hand-antisepsis",
       "type": "enables",
-      "note": "The hospital model brought patients and clinical staff together where outcomes of ward practices could be compared.",
+      "note": "Clinical observation in wards enabled comparison of puerperal fever outcomes.",
       "confidence": "inferred"
     },
     {
-      "from": "hippocratic-case-observation",
+      "from": "labarraque-chloride-disinfection",
       "to": "semmelweis-hand-antisepsis",
       "type": "enables",
-      "note": "Clinical case observation supported comparison of mortality patterns between maternity wards.",
+      "note": "Chloride disinfection provided an established chemical means of removing contamination.",
       "confidence": "inferred"
     },
     {
@@ -9321,6 +11104,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "farr-mortality-classification",
+      "to": "snow-cholera-epidemiology",
+      "type": "enables",
+      "note": "National death registration supplied mortality data for comparing cholera exposures.",
+      "confidence": "inferred"
+    },
+    {
       "from": "probability-theory",
       "to": "snow-cholera-epidemiology",
       "type": "enables",
@@ -9356,11 +11146,39 @@
       "confidence": "inferred"
     },
     {
+      "from": "glassblowing",
+      "to": "spallanzani-broth-exclusion",
+      "type": "requires",
+      "note": "Glass vessels could be heated and tightly sealed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hearth-cooking",
+      "to": "spallanzani-broth-exclusion",
+      "type": "requires",
+      "note": "Heating an organic liquid was the central experimental intervention.",
+      "confidence": "inferred"
+    },
+    {
       "from": "leeuwenhoek-microbial-observation",
       "to": "spallanzani-broth-exclusion",
       "type": "enables",
-      "note": "Microbial observation made growth in infusions interpretable as the proliferation of organisms.",
+      "note": "Microscopy supplied a way of observing microbial growth.",
       "confidence": "inferred"
+    },
+    {
+      "from": "needham-heated-broth-experiment",
+      "to": "spallanzani-broth-exclusion",
+      "type": "derives-from",
+      "confidence": "documented",
+      "note": "Spallanzani repeated and refined Needham's disputed infusion experiments with more rigorous exclusion and heating.",
+      "sources": [
+        {
+          "title": "Linda Hall Library · John Turberville Needham",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/john-turberville-needham-2/",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "redi-controlled-generation",
@@ -9461,10 +11279,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "anatomical-atlas",
+      "from": "auenbrugger-chest-percussion",
       "to": "stethoscope",
       "type": "enables",
-      "note": "Maps of chest organs helped clinicians localize the source of a sound.",
+      "note": "Percussion established acoustic physical diagnosis of internal thoracic disease.",
       "confidence": "inferred"
     },
     {
@@ -9472,6 +11290,20 @@
       "to": "stethoscope",
       "type": "enables",
       "note": "The pump model helped physicians relate chest sounds to successive phases of a heartbeat.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "morgagni-pathological-anatomy",
+      "to": "stethoscope",
+      "type": "enables",
+      "note": "Correlating physical signs with organ lesions guided auscultatory diagnosis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "penicillin",
+      "to": "streptomycin",
+      "type": "enables",
+      "note": "Discovery of a microbial antibiotic encouraged screening for other microorganism-derived antibiotics.",
       "confidence": "inferred"
     },
     {
@@ -9508,6 +11340,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "penicillin-beta-lactam-structure",
+      "to": "sulbactam-beta-lactamase-inhibitor",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Knowledge of beta-lactam structure enabled development of molecules that interfere with beta-lactamase activity."
+    },
+    {
+      "from": "semisynthetic-penicillin-6apa",
+      "to": "sulbactam-beta-lactamase-inhibitor",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Semisynthetic penicillin chemistry supplied the scaffold used in developing penicillinate sulfones."
+    },
+    {
       "from": "semisynthetic-penicillin-6apa",
       "to": "sulbactam-durlobactam",
       "type": "enables",
@@ -9515,10 +11361,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "sulbactam-beta-lactamase-inhibitor",
+      "to": "sulbactam-durlobactam",
+      "type": "requires",
+      "confidence": "inferred",
+      "note": "The approved combination contains sulbactam as its antibacterial component protected by durlobactam."
+    },
+    {
       "from": "salvarsan",
       "to": "sulfonamide-antibacterials",
       "type": "derives-from",
       "note": "Systematic antimicrobial chemotherapy provided the intellectual precedent for sulfonamide drug discovery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-dye",
+      "to": "sulfonamide-antibacterials",
+      "type": "enables",
+      "note": "Azo dye chemistry supplied the chemical class from which Prontosil emerged.",
       "confidence": "inferred"
     },
     {
@@ -9581,6 +11441,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "solid-agar-culture",
+      "to": "taq-polymerase-isolation",
+      "type": "enables",
+      "note": "Microbial culture enabled recovery of enzymes from bacterial isolates.",
+      "confidence": "inferred"
+    },
+    {
       "from": "pcr",
       "to": "thermostable-pcr-polymerase",
       "type": "derives-from",
@@ -9607,6 +11474,27 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "arrhenius-electrolytic-dissociation",
+      "to": "tiselius-moving-boundary-electrophoresis",
+      "type": "enables",
+      "note": "Charged solutes in solution move in electric fields, enabling electrophoretic separation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "diphtheria-antitoxin",
+      "to": "tiselius-moving-boundary-electrophoresis",
+      "type": "enables",
+      "note": "Characterization of serum proteins and antibodies supplied a key early application.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "tiselius-moving-boundary-electrophoresis",
+      "type": "enables",
+      "note": "Optical measurements resolved moving concentration boundaries in the electrophoresis apparatus.",
+      "confidence": "inferred"
     },
     {
       "from": "anesthesia",
@@ -9644,6 +11532,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "hypodermic-syringe",
+      "to": "tuberculin-diagnosis",
+      "type": "enables",
+      "confidence": "inferred",
+      "note": "Controlled administration of tuberculin enabled measurement of a diagnostic reaction in patients."
+    },
+    {
       "from": "koch-causal-isolation",
       "to": "tuberculin-diagnosis",
       "type": "requires",
@@ -9662,6 +11557,13 @@
       "to": "vaccination",
       "type": "enables",
       "note": "Following clinical outcomes made it possible to compare susceptibility to smallpox after prior cowpox.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "jesty-cowpox-inoculation",
+      "to": "vaccination",
+      "type": "enables",
+      "note": "The earlier cowpox inoculation demonstrated the feasibility of the protective approach.",
       "confidence": "inferred"
     },
     {
@@ -9686,10 +11588,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "virchow-cellular-pathology",
+      "from": "germ-theory",
       "to": "viral-tissue-culture",
       "type": "enables",
-      "note": "Cellular continuity supplied the framework for maintaining living cells as substrates for viral growth.",
+      "note": "Identification of infectious agents motivated studying viral replication in living tissue.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "harrison-explant-tissue-culture",
+      "to": "viral-tissue-culture",
+      "type": "enables",
+      "note": "Explant culture supplied a method for maintaining susceptible tissue outside the body.",
       "confidence": "inferred"
     },
     {
@@ -9697,6 +11606,27 @@
       "to": "virchow-cellular-pathology",
       "type": "derives-from",
       "note": "Virchow extended the cellular view of tissues to cell division and pathological change.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "morgagni-pathological-anatomy",
+      "to": "virchow-cellular-pathology",
+      "type": "enables",
+      "note": "Organ-based pathology supplied the clinical context for locating disease at the cellular scale.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galenic-pulse-diagnosis",
+      "to": "von-basch-sphygmomanometer",
+      "type": "enables",
+      "note": "Arterial pulse examination supplied the observable endpoint for indirect pressure estimation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mercury-barometer",
+      "to": "von-basch-sphygmomanometer",
+      "type": "enables",
+      "note": "Mercury columns enabled measurement of externally applied pressure.",
       "confidence": "inferred"
     },
     {
@@ -9739,6 +11669,20 @@
       "to": "widal-agglutination-test",
       "type": "enables",
       "note": "Isolation of bacteria supplied defined organisms for serological identification.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hutchinson-spirometer",
+      "to": "woillez-spirophore",
+      "type": "enables",
+      "note": "Quantitative respiratory physiology supplied the basis for judging effective assisted breathing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-pump",
+      "to": "woillez-spirophore",
+      "type": "enables",
+      "note": "Controlled reduction of air pressure enabled external negative-pressure ventilation.",
       "confidence": "inferred"
     },
     {

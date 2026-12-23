@@ -74,6 +74,43 @@
       ]
     },
     {
+      "id": "multi-strand-laid-rope",
+      "name": "Multi-strand laid fibre rope",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -2500,
+      "date_label": "c. 2500 BCE",
+      "era": "bronze-iron",
+      "summary": "Old Kingdom Egyptian rope finds and later workshop scenes attest to the production of heavy ropes from separately twisted strands. The date represents the Giza era.",
+      "novelty": "Opposite-direction twisting of grouped strands made thicker, more durable tensile members.",
+      "sources": [
+        {
+          "title": "Cairo University · Mechanical engineering in ancient Egypt: rope",
+          "url": "https://scholar.cu.edu.eg/sites/default/files/galal/files/55_me_part_55_.pdf#page=9",
+          "kind": "paper"
+        },
+        {
+          "title": "Metropolitan Museum of Art · Box Coffin and Rope",
+          "url": "https://www.metmuseum.org/art/collection/search/551049",
+          "kind": "institutional"
+        },
+        {
+          "title": "Universität Innsbruck · Rope making Egypt",
+          "url": "https://www.uibk.ac.at/en/archaeologien/arbeitsgemeinschaften/abt/spindeltypologie/rope-making-egypt/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -2600,
+        -2400
+      ]
+    },
+    {
       "id": "urban-drainage",
       "name": "Planned urban drainage",
       "domain": "infrastructure-math",
@@ -477,6 +514,33 @@
       ]
     },
     {
+      "id": "roman-concrete-groin-vault",
+      "name": "Roman concrete groin vault",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 110,
+      "date_label": "c. 110 CE",
+      "era": "classical",
+      "summary": "Trajan's Markets in Rome used intersecting concrete barrel vaults in the great hall, concentrating support at piers. The date marks its early second-century construction.",
+      "novelty": "Intersecting vaults allowed large masonry interiors to remain open between supports.",
+      "sources": [
+        {
+          "title": "Ungaro, Vitti and Speranza · The great hall of the Trajan Markets throughout the centuries",
+          "url": "https://www.rilievoarcheologico.it/home-articoli-li_g000015.pdf#page=1",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        100,
+        117
+      ]
+    },
+    {
       "id": "coffered-concrete-dome",
       "name": "Roman coffered unreinforced concrete dome",
       "domain": "infrastructure-math",
@@ -555,6 +619,29 @@
       ]
     },
     {
+      "id": "byzantine-pendentive-dome",
+      "name": "Byzantine pendentive dome",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 537,
+      "date_label": "537 CE",
+      "era": "medieval",
+      "summary": "Hagia Sophia was dedicated in 537 with a dome carried on curved triangular pendentives connecting four great arches. Its central dome was reconstructed after a collapse in 558.",
+      "novelty": "A round dome could be suspended above a square bay on four piers.",
+      "sources": [
+        {
+          "title": "National Park Service · Byzantine architectural context, NRHP nomination",
+          "url": "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001943.pdf#page=22",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "zhaozhou-segmental-arch",
       "name": "Open-spandrel segmental arch bridge",
       "domain": "infrastructure-math",
@@ -613,6 +700,33 @@
           "url": "https://en.wikipedia.org/wiki/0",
           "kind": "encyclopedia"
         }
+      ]
+    },
+    {
+      "id": "umayyad-pointed-arch",
+      "name": "Umayyad pointed masonry arch",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 715,
+      "date_label": "c. 715 CE",
+      "era": "medieval",
+      "summary": "Surviving Umayyad architecture attests to true pointed arches in masonry and vault construction. The date represents the early eighth-century building tradition.",
+      "novelty": "Two converging curved arch segments made pointed openings and vault profiles practicable.",
+      "sources": [
+        {
+          "title": "Ignacio Arce · Umayyad Arches, Vaults & Domes",
+          "url": "https://www.arct.cam.ac.uk/system/files/documents/vol-1-195-220-arce.pdf#page=5",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        680,
+        750
       ]
     },
     {
@@ -831,6 +945,34 @@
       ]
     },
     {
+      "id": "tibetan-iron-chain-bridge",
+      "name": "Tibetan iron-chain suspension bridge",
+      "domain": "infrastructure-math",
+      "subdomain": "bridges",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1430,
+      "date_label": "1430 CE",
+      "era": "medieval",
+      "summary": "Thangtong Gyalpo built an iron-chain bridge across the Lhasa River in 1430, beginning a tradition of forged-chain suspension crossings in Tibet.",
+      "novelty": "Forged iron chains carried deck loads across rivers without intermediate piers.",
+      "sources": [
+        {
+          "title": "Thangtong Gyalpo · Chakzampa, Heidelberg University repository",
+          "url": "https://fid4sa-repository.ub.uni-heidelberg.de/311/1/Chakzampa.pdf#page=71",
+          "kind": "institutional"
+        },
+        {
+          "title": "Vitali · Records of Tho.ling, historical events",
+          "url": "https://pahar.in/pahar/Books%20and%20Articles/Tibet%20and%20China/1999%20Records%20of%20Tho.Ling--literary%20and%20visual%20reconstruction%20of%20Mother%20monastery%20in%20Gu.Ge%20by%20Vitali%20s.pdf#page=49",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "inka-rope-bridge",
       "name": "Inka rope suspension bridge",
       "domain": "infrastructure-math",
@@ -855,6 +997,29 @@
       "year_range": [
         1400,
         1500
+      ]
+    },
+    {
+      "id": "orthographic-architectural-drafting",
+      "name": "Orthographic plan, elevation and section drafting",
+      "domain": "infrastructure-math",
+      "subdomain": "surveying",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1519,
+      "date_label": "1519 CE",
+      "era": "early-modern",
+      "summary": "Raphael's 1519 letter to Leo X described recording buildings with measured plans, exterior elevations and interior sections as distinct drawings.",
+      "novelty": "Complementary scaled views captured dimensions hidden by perspective foreshortening.",
+      "sources": [
+        {
+          "title": "Italian Renaissance Document Site · The Letter to Leo X (Mantua manuscript)",
+          "url": "https://irds-project.org/doc/2559/3373/",
+          "kind": "primary"
+        }
       ]
     },
     {
@@ -1175,6 +1340,29 @@
       ]
     },
     {
+      "id": "desargues-projective-geometry",
+      "name": "Desargues projective geometry",
+      "domain": "infrastructure-math",
+      "subdomain": "geometry",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1639,
+      "date_label": "1639 CE",
+      "era": "early-modern",
+      "summary": "Desargues published his Brouillon project on conic sections in 1639, studying configurations under projection and treating points at infinity uniformly.",
+      "novelty": "Incidence relationships and conic transformations became objects of a common projective geometry.",
+      "sources": [
+        {
+          "title": "Field and Gray · The Geometrical Work of Girard Desargues (translation of 1639 treatise)",
+          "url": "https://link.springer.com/book/10.1007/978-1-4613-8692-6",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "binomial-combinatorics",
       "name": "Pascal triangle and binomial counting",
       "domain": "infrastructure-math",
@@ -1349,6 +1537,57 @@
       ]
     },
     {
+      "id": "taylor-series-finite-differences",
+      "name": "Taylor series and finite differences",
+      "domain": "infrastructure-math",
+      "subdomain": "analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1715,
+      "date_label": "1715 CE",
+      "era": "early-modern",
+      "summary": "Brook Taylor published Methodus incrementorum directa et inversa in 1715, including a general expansion in successive derivatives and methods of finite differences.",
+      "novelty": "Local derivatives supplied systematically computable polynomial approximations.",
+      "sources": [
+        {
+          "title": "Taylor · Methodus incrementorum directa & inversa (Huntington collection)",
+          "url": "https://www.huntington.org/collections/lib-701091",
+          "kind": "primary"
+        },
+        {
+          "title": "Taylor · Methodus incrementorum (translated by Ian Bruce)",
+          "url": "https://www.17centurymaths.com/contents/brooktaylor/methodofincrementspartone.pdf#page=24",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "belidor-retaining-wall-mechanics",
+      "name": "Bélidor retaining-wall mechanics",
+      "domain": "infrastructure-math",
+      "subdomain": "geotechnics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1729,
+      "date_label": "1729 CE",
+      "era": "early-modern",
+      "summary": "Bélidor's 1729 La science des ingénieurs applied force and equilibrium calculations to fortification and retaining-wall design.",
+      "novelty": "Masonry retaining walls were sized through quantitative mechanics rather than empirical proportions alone.",
+      "sources": [
+        {
+          "title": "Bélidor · La science des ingénieurs dans la conduite des travaux de fortification et d'architecture civile",
+          "url": "https://projetlafleche.uqam.ca/items/show/1368",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "saccheri-quadrilateral",
       "name": "Saccheri quadrilateral geometry",
       "domain": "infrastructure-math",
@@ -1446,6 +1685,57 @@
       ]
     },
     {
+      "id": "euler-complex-exponential",
+      "name": "Euler complex exponential formula",
+      "domain": "infrastructure-math",
+      "subdomain": "analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1748,
+      "date_label": "1748 CE",
+      "era": "early-modern",
+      "summary": "Euler's Introductio of 1748 published the expression of complex exponentials in terms of sine and cosine.",
+      "novelty": "Circular rotation and exponential analysis were linked by a single complex identity.",
+      "sources": [
+        {
+          "title": "Euler–Goldbach letters · Rowan University translation and historical notes",
+          "url": "https://users.rowan.edu/~nguyen/euler/translations/Euler%20Goldbach%20Letters%20Complex%20Exponential%20Paradox%20English%20Translation.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "euler-lagrange-variational-calculus",
+      "name": "Euler–Lagrange calculus of variations",
+      "domain": "infrastructure-math",
+      "subdomain": "analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1755,
+      "date_label": "1755 CE",
+      "era": "early-modern",
+      "summary": "Lagrange communicated his variation method to Euler in 1755, deriving conditions for extrema of functionals by varying entire curves.",
+      "novelty": "Optimization extended from a finite set of parameters to unknown functions.",
+      "sources": [
+        {
+          "title": "Université Paris Dauphine · Calculus of variations: first-order necessary conditions",
+          "url": "https://www.ceremade.dauphine.fr/~mazari/data/medias/documents/cours_pristina_mazari.pdf#page=20",
+          "kind": "institutional"
+        },
+        {
+          "title": "Euler · Octodecim litterae ad Cel. Lagrange datae annis 1755 ad 1775",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/822/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "euler-column-buckling",
       "name": "Euler critical column buckling load",
       "domain": "infrastructure-math",
@@ -1488,6 +1778,113 @@
           "title": "MacTutor · Bayes",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bayes/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "metcalf-drained-turnpike-road",
+      "name": "Metcalf crowned and drained turnpike road",
+      "domain": "infrastructure-math",
+      "subdomain": "roads",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1765,
+      "date_label": "1765 CE",
+      "era": "industrial",
+      "summary": "John Metcalf began contracting for turnpike roads in Yorkshire in 1765, using stable foundations, convex surfaces and roadside drainage suited to wet ground.",
+      "novelty": "Drainage and roadbed construction became coordinated parts of engineered gravel roads.",
+      "sources": [
+        {
+          "title": "Roadwork: Theory and Practice · John Metcalf",
+          "url": "https://api.pageplace.de/preview/DT0400.9781351205108_A37400998/preview-9781351205108_A37400998.pdf#page=15",
+          "kind": "institutional"
+        },
+        {
+          "title": "Tring Local History Museum · Roads, and those in Tring",
+          "url": "https://tringhistory.tringlocalhistorymuseum.org.uk/Tring/c_chapter%2010.htm",
+          "kind": "institutional"
+        },
+        {
+          "title": "Epsom & Ewell History Explorer · Turnpikes",
+          "url": "https://eehe.org.uk/69536/turnpikes/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lambert-parallel-line-theory",
+      "name": "Lambert parallel-line theory",
+      "domain": "infrastructure-math",
+      "subdomain": "geometry",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1766,
+      "date_label": "1766 CE",
+      "era": "industrial",
+      "summary": "Lambert completed Theorie der Parallellinien in manuscript in 1766, published posthumously in 1786, examining alternative angle sums under different parallel hypotheses.",
+      "novelty": "He explicitly explored geometry under alternatives to Euclid's parallel axiom.",
+      "sources": [
+        {
+          "title": "Imperial College · J. H. Lambert, history of mathematics",
+          "url": "https://www.ma.imperial.ac.uk/~bin06/HoM/m3hw7.pdf#page=9",
+          "kind": "institutional"
+        },
+        {
+          "title": "Papadopoulos and Théret · Hyperbolic geometry in the work of Johann Heinrich Lambert",
+          "url": "https://arxiv.org/abs/1503.01865",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "euler-principal-surface-curvatures",
+      "name": "Euler principal surface curvatures",
+      "domain": "infrastructure-math",
+      "subdomain": "geometry",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1767,
+      "date_label": "1767 CE",
+      "era": "industrial",
+      "summary": "Euler's Recherches sur la courbure des surfaces was published in 1767, defining the variation of normal-section curvature with direction at a surface point.",
+      "novelty": "Two extremal curvatures characterized the local bending of a smooth surface.",
+      "sources": [
+        {
+          "title": "Euler · Recherches sur la courbure des surfaces (E333)",
+          "url": "https://scholarlycommons.pacific.edu/euler-works/333/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lagrange-root-permutation-resolvents",
+      "name": "Lagrange root-permutation resolvents",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1770,
+      "date_label": "1770 CE",
+      "era": "industrial",
+      "summary": "Lagrange's 1770–1771 memoir examined equations whose roots are functions of the original roots and how their values change under permutations.",
+      "novelty": "Algebraic solvability was related to symmetries of root expressions.",
+      "sources": [
+        {
+          "title": "Lagrange · Réflexions sur la résolution algébrique des équations",
+          "url": "https://fr.wikisource.org/wiki/M%C3%A9moires_extraits_des_recueils_de_l%E2%80%99Acad%C3%A9mie_royale_de_Berlin/R%C3%A9flexions_sur_la_r%C3%A9solution_alg%C3%A9brique_des_%C3%A9quations",
+          "kind": "primary"
         }
       ]
     },
@@ -1617,6 +2014,38 @@
       ]
     },
     {
+      "id": "finley-iron-chain-suspension-bridge",
+      "name": "Finley level-deck iron-chain suspension bridge",
+      "domain": "infrastructure-math",
+      "subdomain": "bridges",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1801,
+      "date_label": "1801–1802 CE",
+      "era": "industrial",
+      "summary": "James Finley began the Jacob's Creek bridge in Pennsylvania in 1801, suspending a level roadway from wrought-iron chains on towers. A newspaper confirmed completion in May 1802.",
+      "novelty": "The chain-supported level deck accommodated wheeled traffic.",
+      "sources": [
+        {
+          "title": "Pennsylvania DOT · Historic Bridges of Pennsylvania",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/pubsforms/publications/pub-862.pdf#page=54",
+          "kind": "institutional"
+        },
+        {
+          "title": "STRUCTURE · Schuylkill Falls Chain Suspension Bridge (1809), quoting contemporary 1802 report",
+          "url": "https://www.structuremag.org/article/schuylkill-falls-chain-suspension-bridge-1809/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1801,
+        1802
+      ]
+    },
+    {
       "id": "telford-drained-roadbed",
       "name": "Telford engineered stone roadbed",
       "domain": "infrastructure-math",
@@ -1659,6 +2088,34 @@
           "title": "Stigler · Gauss and the invention of least squares",
           "url": "https://doi.org/10.1214/aos/1176345451",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "argand-complex-plane",
+      "name": "Geometric complex plane",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1806,
+      "date_label": "1806 CE",
+      "era": "industrial",
+      "summary": "Argand's 1806 Essai represented complex numbers as directed plane magnitudes; Wessel had independently published a related account in 1799.",
+      "novelty": "Complex multiplication acquired a concrete interpretation as scaling and rotation.",
+      "sources": [
+        {
+          "title": "Argand · Essai sur une manière de représenter les quantités imaginaires",
+          "url": "https://bibnum.publimath.fr/IPS/IPS86018.pdf#page=62",
+          "kind": "primary"
+        },
+        {
+          "title": "University of St Andrews · Jean Robert Argand",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Argand/",
+          "kind": "institutional"
         }
       ]
     },
@@ -1742,6 +2199,57 @@
       ]
     },
     {
+      "id": "congreve-piped-fire-suppression",
+      "name": "Congreve manually actuated sprinkler network",
+      "domain": "infrastructure-math",
+      "subdomain": "water",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1812,
+      "date_label": "1812 CE",
+      "era": "industrial",
+      "summary": "William Congreve installed a manual fire suppression system at London's Drury Lane Theatre in 1812, distributing reservoir water through perforated overhead piping.",
+      "novelty": "A building-wide network could deliver water to an affected area from a single valve.",
+      "sources": [
+        {
+          "title": "Notarianni · Fire Safety Engineering Design Calculations, historical installations",
+          "url": "https://www.venicefse.org/edizione2019/wp-content/uploads/2019/11/Venice-FireSafety-Engineering-Design-Calculations-Notarianni-1.pdf#page=10",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "laplace-central-limit-theorem",
+      "name": "Laplace analytic probability and central limit theorem",
+      "domain": "infrastructure-math",
+      "subdomain": "probability",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1812,
+      "date_label": "1812 CE",
+      "era": "industrial",
+      "summary": "Laplace's 1812 Théorie analytique des probabilités consolidated his 1810–1811 work on asymptotic normal laws for sums and their application to observational errors.",
+      "novelty": "Approximate distributions of sums of many random quantities became analytically calculable.",
+      "sources": [
+        {
+          "title": "Laplace · Probability and statistics, collected original works and editions",
+          "url": "https://www.gtfp.cs.rhul.ac.uk/pulskamp/Laplace/index.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Laplace · Théorie analytique des probabilités (1812), Bibliothèque nationale de France",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb35795753v",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "laplace-integral-transform",
       "name": "Laplace transforms and analytical celestial mechanics",
       "domain": "infrastructure-math",
@@ -1794,6 +2302,29 @@
           "title": "STRUCTURE · Fairmount Bridge across the Schuylkill River",
           "url": "https://www.structuremag.org/article/fairmount-bridge-across-the-schuylkill-river/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "bolzano-analytic-continuity",
+      "name": "Bolzano analytic continuity and intermediate values",
+      "domain": "infrastructure-math",
+      "subdomain": "analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1817,
+      "date_label": "1817 CE",
+      "era": "industrial",
+      "summary": "Bolzano's Rein analytischer Beweis of 1817 used a purely analytic proof of the intermediate value theorem, articulating continuity through arbitrarily small differences.",
+      "novelty": "An existence theorem for roots received a proof independent of geometric intuition.",
+      "sources": [
+        {
+          "title": "Bolzano · Rein analytischer Beweis",
+          "url": "https://dml.cz/handle/10338.dmlcz/400019",
+          "kind": "primary"
         }
       ]
     },
@@ -1877,6 +2408,29 @@
       ]
     },
     {
+      "id": "abel-ruffini-quintic-unsolvability",
+      "name": "Abel–Ruffini quintic unsolvability",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1824,
+      "date_label": "1824 CE",
+      "era": "industrial",
+      "summary": "Abel's 1824 pamphlet proved that a general fifth-degree algebraic equation has no solution in radicals, following Ruffini's earlier attempts.",
+      "novelty": "The general limit of radical formulas was established before the classification of solvable equations.",
+      "sources": [
+        {
+          "title": "Abel · Mémoire sur les équations algébriques (1824)",
+          "url": "https://books.google.com/books?id=HPcSAQAAMAAJ",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "tunnelling-shield",
       "name": "Tunnelling shield",
       "domain": "infrastructure-math",
@@ -1906,6 +2460,29 @@
           "title": "Wikipedia · Tunnelling shield",
           "url": "https://en.wikipedia.org/wiki/Tunnelling_shield",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "dutrochet-osmotic-membrane",
+      "name": "Dutrochet osmotic membrane experiments",
+      "domain": "infrastructure-math",
+      "subdomain": "water",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1826,
+      "date_label": "1826 CE",
+      "era": "industrial",
+      "summary": "In 1826 Dutrochet described endosmosis and exosmosis, investigating liquid passage through biological membranes under concentration differences.",
+      "novelty": "Selective membranes produced measurable liquid transport and osmotic pressure.",
+      "sources": [
+        {
+          "title": "Museo virtuale di Fisica · Endosmosometro di Dutrochet",
+          "url": "https://www.museotraversi.it/virtuale/endos.phtml",
+          "kind": "institutional"
         }
       ]
     },
@@ -2007,6 +2584,34 @@
       ]
     },
     {
+      "id": "peacock-symbolic-algebra-laws",
+      "name": "Peacock laws of symbolic algebra",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1830,
+      "date_label": "1830 CE",
+      "era": "industrial",
+      "summary": "Peacock's 1830 Treatise on Algebra distinguished symbolic operations and their formal laws from the interpretation of particular arithmetic quantities.",
+      "novelty": "Algebraic operations could be studied by their defining rules across different interpretations.",
+      "sources": [
+        {
+          "title": "Peacock · A Treatise on Algebra, excerpt from the preface",
+          "url": "https://mathshistory.st-andrews.ac.uk/Extras/Peacock_Treatise/",
+          "kind": "primary"
+        },
+        {
+          "title": "Peacock · A Treatise on Algebra (1830)",
+          "url": "https://books.google.com/books/about/A_Treatise_on_Algebra.html?id=b81dyh-E6xUC",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "galois-group-theory",
       "name": "Galois theory and permutation groups",
       "domain": "infrastructure-math",
@@ -2031,6 +2636,29 @@
           "title": "The development of group theory — MacTutor History of Mathematics",
           "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Development_group_theory/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hamilton-jacobi-equation",
+      "name": "Hamilton characteristic-function equation",
+      "domain": "infrastructure-math",
+      "subdomain": "analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1834,
+      "date_label": "1834 CE",
+      "era": "industrial",
+      "summary": "Hamilton's 1834 general method in dynamics expressed motion through a characteristic function satisfying partial differential relations later generalized by Jacobi.",
+      "novelty": "A whole family of trajectories could be recovered from one scalar action function.",
+      "sources": [
+        {
+          "title": "Hamilton · On a General Method in Dynamics",
+          "url": "https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf#page=1",
+          "kind": "primary"
         }
       ]
     },
@@ -2142,6 +2770,29 @@
       ]
     },
     {
+      "id": "navier-stokes-viscous-flow",
+      "name": "Navier–Stokes viscous-flow equations",
+      "domain": "infrastructure-math",
+      "subdomain": "hydraulics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1845,
+      "date_label": "1845 CE",
+      "era": "industrial",
+      "summary": "Stokes's 1845 paper derived fluid motion equations accounting for internal friction, building on earlier viscous formulations by Navier and others.",
+      "novelty": "Viscous momentum transport could be calculated from local velocity gradients.",
+      "sources": [
+        {
+          "title": "Stokes · On the Theories of the Internal Friction of Fluids in Motion",
+          "url": "https://pages.mtu.edu/~fmorriso/cm310/StokesLaw1845.pdf#page=3",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "spun-wire-suspension-cable",
       "name": "Spun wire suspension cables",
       "domain": "infrastructure-math",
@@ -2249,6 +2900,34 @@
       ]
     },
     {
+      "id": "clark-pneumatic-tube-dispatch",
+      "name": "Clark pneumatic tube dispatch network",
+      "domain": "infrastructure-math",
+      "subdomain": "transport",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1853,
+      "date_label": "1853 CE",
+      "era": "industrial",
+      "summary": "Latimer Clark installed a pneumatic tube link between the London Stock Exchange and Electric Telegraph Company offices in 1853.",
+      "novelty": "Physical message carriers moved through sealed conduits under pressure differences.",
+      "sources": [
+        {
+          "title": "Richard Logan · London's Rail Mail, Royal Philatelic Society of Canada",
+          "url": "https://www.rpsc.org/tcp/index.php?file=402&vloc=TCPlist#page=30",
+          "kind": "institutional"
+        },
+        {
+          "title": "Batcheller · The Pneumatic Despatch Tube System",
+          "url": "https://dev.gutenberg.org/cache/epub/63952/pg63952-images.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "elevator",
       "name": "Safety elevator",
       "domain": "infrastructure-math",
@@ -2323,6 +3002,52 @@
           "title": "Cimbéton · History of concrete",
           "url": "https://www.infociments.fr/sites/default/files/article/fichier/CT-B90A.pdf#page=10",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "darcy-porous-flow-law",
+      "name": "Darcy law of saturated porous flow",
+      "domain": "infrastructure-math",
+      "subdomain": "hydraulics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1856,
+      "date_label": "1856 CE",
+      "era": "industrial",
+      "summary": "Darcy's 1856 work on Dijon water supplies reported experiments relating water discharge through sand beds to hydraulic head, bed length and permeability.",
+      "novelty": "Flow through porous media could be predicted quantitatively.",
+      "sources": [
+        {
+          "title": "Darcy · Les fontaines publiques de la ville de Dijon",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb30300204t",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "rankine-earth-pressure-theory",
+      "name": "Rankine granular earth-pressure theory",
+      "domain": "infrastructure-math",
+      "subdomain": "geotechnics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1857,
+      "date_label": "1857 CE",
+      "era": "industrial",
+      "summary": "Rankine's 1857 paper derived stress conditions and limiting equilibrium of loose granular earth from internal friction.",
+      "novelty": "Active and passive earth-pressure states could be calculated from stress equilibrium.",
+      "sources": [
+        {
+          "title": "Rankine · On the Stability of Loose Earth",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/On_the_Stability_of_Loose_Earth_%28IA_jstor-108608%29.pdf#page=10",
+          "kind": "primary"
         }
       ]
     },
@@ -2506,6 +3231,29 @@
       ]
     },
     {
+      "id": "chebyshev-probability-inequality",
+      "name": "Chebyshev probability inequality",
+      "domain": "infrastructure-math",
+      "subdomain": "probability",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1867,
+      "date_label": "1867 CE",
+      "era": "industrial",
+      "summary": "Chebyshev's Des valeurs moyennes, read in 1866 and published in 1867, derived a probability bound from the second moment and used it for convergence of averages.",
+      "novelty": "Dispersion alone bounded the chance of large deviations without a normality assumption.",
+      "sources": [
+        {
+          "title": "Chebyshev · Des valeurs moyennes",
+          "url": "https://www.numdam.org/item/JMPA_1867_2_12__177_0.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "reinforced-concrete",
       "name": "Reinforced concrete",
       "domain": "infrastructure-math",
@@ -2534,6 +3282,29 @@
           "title": "Wikipedia · Reinforced concrete",
           "url": "https://en.wikipedia.org/wiki/Reinforced_concrete",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "maxwell-governor-stability",
+      "name": "Maxwell governor stability analysis",
+      "domain": "infrastructure-math",
+      "subdomain": "control",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1868,
+      "date_label": "1868 CE",
+      "era": "industrial",
+      "summary": "Maxwell's 1868 On Governors used differential equations and characteristic roots to analyze whether feedback governors settle or oscillate.",
+      "novelty": "Feedback stability became a mathematical design condition.",
+      "sources": [
+        {
+          "title": "Maxwell · On Governors",
+          "url": "https://www.damtp.cam.ac.uk/user/gold/pdfs/teaching/old_literature/Maxwell1868.pdf#page=2",
+          "kind": "primary"
         }
       ]
     },
@@ -2681,6 +3452,34 @@
       ]
     },
     {
+      "id": "milne-seismic-isolation-test",
+      "name": "Milne rolling-support seismic isolation experiments",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1885,
+      "date_label": "1885 CE",
+      "era": "industrial",
+      "summary": "Milne's 1885 Nature letter described model houses he constructed in Japan based on the same isolation principle as ball-and-plate seismographs and aseismic tables.",
+      "novelty": "A flexible separation between foundations and superstructure could attenuate shaking.",
+      "sources": [
+        {
+          "title": "Milne · An Earthquake Invention (1885)",
+          "url": "https://www.nature.com/articles/032573b0",
+          "kind": "primary"
+        },
+        {
+          "title": "Milne · On Construction in Earthquake Countries",
+          "url": "https://aees.org.au/wp-content/uploads/2013/11/31-TWYCROSS.pdf#page=6",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "skyscraper",
       "name": "Steel-frame skyscraper",
       "domain": "infrastructure-math",
@@ -2705,6 +3504,29 @@
           "title": "Wikipedia · Home Insurance Building",
           "url": "https://en.wikipedia.org/wiki/Home_Insurance_Building",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "galton-correlation-measurement",
+      "name": "Galton correlation measurement",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1888,
+      "date_label": "1888 CE",
+      "era": "industrial",
+      "summary": "Galton's 1888 Royal Society paper quantified association between standardized measurements and described a correlation index.",
+      "novelty": "Association between measured variables became a numerical statistical quantity.",
+      "sources": [
+        {
+          "title": "Galton · Co-relations and their Measurement",
+          "url": "https://pdf.galton.org/essays/1880-1889/galton-1888-co-relations-rsoc.pdf#page=2",
+          "kind": "primary"
         }
       ]
     },
@@ -3124,6 +3946,33 @@
       ]
     },
     {
+      "id": "freyssinet-concrete-creep-observation",
+      "name": "Freyssinet concrete creep and shrinkage observation",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1912,
+      "year_range": [
+        1911,
+        1912
+      ],
+      "date_label": "1911–1912 CE",
+      "era": "industrial",
+      "summary": "At the Veurdre Bridge, Freyssinet observed progressive deformation of concrete arches under sustained load and restored their geometry with jacks, leading him to study delayed deformation.",
+      "novelty": "Recognition of time-dependent concrete deformation allowed designers to account for long-term losses of introduced compression.",
+      "sources": [
+        {
+          "title": "Xercavins, Demarthe and Shushkewich · Eugene Freyssinet: The Origins of Prestressed Concrete",
+          "url": "https://pci.org/Common/Uploaded%20files/PCI/Papers/2008/Eugene-Freyssinet%E2%80%93the-Origins-of-Prestressed-Concrete.pdf#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "building-electrical-grounding",
       "name": "Building electrical safety and grounding codes",
       "domain": "infrastructure-math",
@@ -3189,6 +4038,34 @@
           "title": "MacTutor · Noether Emmy",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "wright-structural-path-analysis",
+      "name": "Wright structural path analysis",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1921,
+      "date_label": "1921 CE",
+      "era": "industrial",
+      "summary": "Sewall Wright's Correlation and Causation (1921) introduced path coefficients to decompose correlations according to hypothesized causal paths.",
+      "novelty": "Directed relationships and coefficients represented causal assumptions in statistical models.",
+      "sources": [
+        {
+          "title": "Wright · Correlation and Causation",
+          "url": "https://books.google.com/books/about/Correlation_and_Causation.html?id=U2w3YgEACAAJ",
+          "kind": "primary"
+        },
+        {
+          "title": "Denis and Legerski · Causal Modeling and the Origins of Path Analysis",
+          "url": "https://theoryandscience.icaap.org/content/vol7.1/denis.html",
+          "kind": "paper"
         }
       ]
     },
@@ -3262,6 +4139,29 @@
         {
           "title": "Minorsky, US patent 1703280 — Directional stabilizer",
           "url": "https://patents.google.com/patent/US1703280A/en",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "neyman-potential-outcomes",
+      "name": "Neyman randomized potential-outcomes model",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1923,
+      "date_label": "1923 CE",
+      "era": "industrial",
+      "summary": "Neyman's 1923 agricultural experiment paper represented potential yields for every treatment and plot, and derived sampling properties for randomized comparisons.",
+      "novelty": "Treatment effects were defined over potential responses even when only one response per unit is observed.",
+      "sources": [
+        {
+          "title": "Neyman · On the Application of Probability Theory to Agricultural Experiments (1923, translated)",
+          "url": "https://ics.uci.edu/~sternh/courses/265/neyman_statsci1990.pdf#page=2",
           "kind": "primary"
         }
       ]
@@ -5914,6 +6814,20 @@
   ],
   "edges": [
     {
+      "from": "complex-numbers",
+      "to": "abel-ruffini-quintic-unsolvability",
+      "type": "enables",
+      "note": "The roots and radical expressions can take complex values.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lagrange-root-permutation-resolvents",
+      "to": "abel-ruffini-quintic-unsolvability",
+      "type": "enables",
+      "note": "Permutation behavior of root expressions informs the proof.",
+      "confidence": "inferred"
+    },
+    {
       "from": "germ-theory",
       "to": "activated-sludge",
       "type": "enables",
@@ -6068,6 +6982,13 @@
       ]
     },
     {
+      "from": "euler-lagrange-variational-calculus",
+      "to": "analytical-mechanics",
+      "type": "enables",
+      "note": "Lagrange's variational method supplies equations of motion.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ironworking",
       "to": "aqueduct",
       "type": "enables",
@@ -6138,10 +7059,38 @@
       ]
     },
     {
+      "from": "analytic-geometry",
+      "to": "argand-complex-plane",
+      "type": "enables",
+      "note": "Cartesian coordinates provide the plane and directed axes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "complex-numbers",
+      "to": "argand-complex-plane",
+      "type": "requires",
+      "note": "The representation gives geometric meaning to complex operations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "geometry",
       "to": "aryabhata-sine-tables",
       "type": "requires",
       "note": "Half-chords were defined by the geometry of circles.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dutrochet-osmotic-membrane",
+      "to": "asymmetric-ro-membrane",
+      "type": "enables",
+      "note": "Selective membranes and osmotic pressure supplied the separation mechanism.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "macromolecular-theory",
+      "to": "asymmetric-ro-membrane",
+      "note": "Polymer-chain structure and phase behavior inform formation of a selectively permeable polymer film.",
+      "type": "enables",
       "confidence": "inferred"
     },
     {
@@ -6222,6 +7171,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "congreve-piped-fire-suppression",
+      "to": "automatic-fire-sprinkler",
+      "type": "enables",
+      "note": "Distributed overhead piping preceded individually actuated heads.",
+      "confidence": "inferred"
+    },
+    {
       "to": "axiomatic-set-theory",
       "type": "derives-from",
       "note": "Zermelo axiomatized operations and restricted formation of the sets studied by Cantor.",
@@ -6247,6 +7203,13 @@
       "to": "banach-complete-normed-spaces",
       "type": "enables",
       "note": "Hilbert spaces supplied a prominent model for complete infinite-dimensional spaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lebesgue-measure-integral",
+      "to": "banach-complete-normed-spaces",
+      "type": "enables",
+      "note": "Function spaces motivated abstract normed-space definitions.",
       "confidence": "inferred"
     },
     {
@@ -6278,10 +7241,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "bernoulli-law-large-numbers",
+      "to": "bayes-inverse-probability",
+      "note": "Convergence of observed frequencies supplied the statistical setting for inferring an unknown probability.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
       "from": "probability-theory",
       "to": "bayes-inverse-probability",
       "type": "requires",
       "note": "Conditional probabilities of outcomes make inference over unknown probabilities possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "archimedean-statics",
+      "to": "belidor-retaining-wall-mechanics",
+      "type": "requires",
+      "note": "Force balance underlies wall stability.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "trace-italienne-earthworks",
+      "to": "belidor-retaining-wall-mechanics",
+      "type": "enables",
+      "note": "Fortification earthworks created the retaining-wall sizing problem.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "graunt-vital-statistics",
+      "to": "bernoulli-law-large-numbers",
+      "type": "enables",
+      "note": "Mortality counts showed that stable proportions can emerge from observation, the kind of inference Bernoulli sought to justify.",
       "confidence": "inferred"
     },
     {
@@ -6320,6 +7311,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "aquaculture-biofilter",
+      "to": "biological-nutrient-removal",
+      "note": "Nitrifying biofilters demonstrated biological conversion of dissolved nitrogen in managed water systems.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
+      "from": "calculus",
+      "to": "bolzano-analytic-continuity",
+      "type": "enables",
+      "note": "The continuity problem arose from differential and integral analysis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "taylor-series-finite-differences",
+      "to": "bolzano-analytic-continuity",
+      "type": "enables",
+      "note": "Widespread use of infinite series prompted Bolzano's convergence criterion, on which his proof relies.",
+      "confidence": "inferred"
+    },
+    {
       "from": "binary-arithmetic",
       "to": "boolean-algebra",
       "type": "enables",
@@ -6327,10 +7339,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "literal-symbolic-algebra",
+      "from": "peacock-symbolic-algebra-laws",
       "to": "boolean-algebra",
-      "type": "derives-from",
-      "note": "Symbolic transformations with literal variables provided Boole with a model of formal calculation.",
+      "note": "Abstract rules for operations independent of numerical meaning made logical algebra possible.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fisher-maximum-likelihood",
+      "to": "bootstrap-resampling",
+      "type": "enables",
+      "note": "Estimators and their sampling variability motivate resampling.",
       "confidence": "inferred"
     },
     {
@@ -6425,6 +7444,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "coffered-concrete-dome",
+      "to": "byzantine-pendentive-dome",
+      "type": "enables",
+      "note": "Large Roman domes established spanning shell construction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-concrete-groin-vault",
+      "to": "byzantine-pendentive-dome",
+      "type": "enables",
+      "note": "Curved vaults over intersecting bays supplied a structural precedent.",
+      "confidence": "inferred"
+    },
+    {
       "from": "orthotropic-steel-deck",
       "to": "cable-stayed-bridge",
       "type": "enables",
@@ -6500,24 +7533,52 @@
       "confidence": "inferred"
     },
     {
-      "from": "calculus",
+      "from": "axiomatic-set-theory",
+      "to": "category-theory",
+      "note": "Set-based mathematical structure and mappings provided a formal setting for abstract objects and arrows.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bolzano-analytic-continuity",
       "to": "cauchy-limit-analysis",
-      "type": "requires",
-      "note": "Limits put differential and integral operations on a rigorous footing.",
+      "type": "enables",
+      "note": "Earlier analytic continuity work supplied a conceptual precedent.",
       "confidence": "inferred"
     },
     {
-      "from": "bayes-inverse-probability",
-      "to": "causal-do-calculus",
+      "from": "taylor-series-finite-differences",
+      "to": "cauchy-limit-analysis",
       "type": "enables",
-      "note": "Probability and directed graphs enabled formal descriptions of causal dependencies and interventions.",
+      "note": "Infinite series and convergence raised questions requiring rigorous analysis.",
       "confidence": "inferred"
     },
     {
-      "from": "graph-theory",
+      "from": "bayesian-belief-networks",
       "to": "causal-do-calculus",
       "type": "enables",
-      "note": "Probability and directed graphs enabled formal descriptions of causal dependencies and interventions.",
+      "note": "Directed graphical factorization provided conditional-independence machinery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "neyman-potential-outcomes",
+      "to": "causal-do-calculus",
+      "type": "enables",
+      "note": "Potential outcomes gave a formal framework for intervention effects.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wright-structural-path-analysis",
+      "to": "causal-do-calculus",
+      "type": "enables",
+      "note": "Structural equations and directed path assumptions supplied a causal modeling precursor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "switching-logic",
+      "to": "cellular-automata",
+      "type": "enables",
+      "note": "Discrete local logic rules implement cell transitions.",
       "confidence": "inferred"
     },
     {
@@ -6528,10 +7589,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "bernoulli-law-large-numbers",
+      "to": "chebyshev-probability-inequality",
+      "type": "enables",
+      "note": "Convergence of averages is a fundamental application.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laplace-central-limit-theorem",
+      "to": "chebyshev-probability-inequality",
+      "type": "enables",
+      "note": "Limit theorems raised the need for distribution-independent bounds.",
+      "confidence": "inferred"
+    },
+    {
       "from": "standardized-cubit-weights",
       "to": "chorobates-level",
       "type": "enables",
       "note": "Standard length units allowed a leveling instrument to be built and read consistently.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cast-iron-water-mains",
+      "to": "clark-pneumatic-tube-dispatch",
+      "type": "enables",
+      "note": "Pressure-tight conduit construction supported buried pipe links.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-pump",
+      "to": "clark-pneumatic-tube-dispatch",
+      "type": "requires",
+      "note": "Pressure differences propel the carrier.",
       "confidence": "inferred"
     },
     {
@@ -6546,6 +7635,13 @@
       "to": "coffered-concrete-dome",
       "type": "enables",
       "note": "Concrete and equilibrium principles provided the material and structural basis for a compression shell.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-concrete-groin-vault",
+      "to": "coffered-concrete-dome",
+      "type": "enables",
+      "note": "Cast spanning vaults were a structural precedent for monumental shells.",
       "confidence": "inferred"
     },
     {
@@ -6647,6 +7743,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "cast-iron-water-mains",
+      "to": "congreve-piped-fire-suppression",
+      "type": "enables",
+      "note": "Pressure-capable piping supplied a model for water distribution.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pascal-hydrostatic-pressure",
+      "to": "congreve-piped-fire-suppression",
+      "type": "enables",
+      "note": "The head of water in the supply reservoir sets the pressure available at the perforated pipes.",
+      "confidence": "inferred"
+    },
+    {
       "to": "container-gantry-crane",
       "type": "enables",
       "note": "Powered hoists and traversing trolleys raise, lower and position containers.",
@@ -6668,6 +7778,13 @@
       ]
     },
     {
+      "from": "portland-cement",
+      "to": "continuous-concrete-slipform",
+      "type": "enables",
+      "note": "Predictable cement setting permits continuous formation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "reinforced-concrete",
       "to": "continuous-concrete-slipform",
       "type": "enables",
@@ -6682,10 +7799,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "trace-italienne-earthworks",
+      "from": "belidor-retaining-wall-mechanics",
       "to": "coulomb-earth-pressure",
       "type": "enables",
-      "note": "Static equilibrium and large retaining earthworks motivated quantitative analysis of soil forces.",
+      "note": "Earlier retaining-wall statics supplied the engineering problem.",
       "confidence": "inferred"
     },
     {
@@ -6693,6 +7810,20 @@
       "to": "cubic-equation-radicals",
       "type": "requires",
       "note": "Equation transformations and radical solutions of quadratics furnished the method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "liber-abaci-arithmetic",
+      "to": "cubic-equation-radicals",
+      "type": "enables",
+      "note": "Practiced algebraic arithmetic supplied methods for polynomial equations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mcculloch-pitts-neuron",
+      "to": "cybernetics",
+      "type": "enables",
+      "note": "A logical model of nerve nets gave cybernetics a common description for nervous systems and switching machines.",
       "confidence": "inferred"
     },
     {
@@ -6724,6 +7855,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "mercury-barometer",
+      "to": "darcy-porous-flow-law",
+      "type": "enables",
+      "note": "Mercury manometers, which use the barometer's balanced column, measured pressure above and below the sand.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "slow-sand-filtration",
+      "to": "darcy-porous-flow-law",
+      "type": "enables",
+      "note": "Sand beds provided the experimental medium.",
+      "confidence": "inferred"
+    },
+    {
       "from": "boolean-algebra",
       "to": "de-morgan-formal-logic",
       "type": "enables",
@@ -6731,10 +7876,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "peacock-symbolic-algebra-laws",
+      "to": "de-morgan-formal-logic",
+      "note": "Symbolic algebra independent of arithmetic interpretation enabled formal logical operations.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
       "from": "place-value-zero",
       "to": "decimal-algorism",
       "type": "requires",
       "note": "Indian decimal positions and zero underpin the written digit operations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bolzano-analytic-continuity",
+      "to": "dedekind-real-number-cuts",
+      "type": "enables",
+      "note": "Rigorous continuity exposed the need to characterize completeness.",
       "confidence": "inferred"
     },
     {
@@ -6799,25 +7958,32 @@
       "from": "predicate-logic"
     },
     {
-      "to": "descriptive-geometry",
-      "type": "requires",
-      "note": "Construction of intersections and true dimensions uses geometric relations between projected views.",
-      "confidence": "documented",
       "from": "geometry",
-      "sources": [
-        {
-          "title": "Jullien Models for Descriptive Geometry — Smithsonian",
-          "url": "https://americanhistory.si.edu/ar/collections/object-groups/geometric-models-jullien-models-for-descriptive-geometry",
-          "kind": "institutional"
-        }
-      ]
+      "to": "desargues-projective-geometry",
+      "type": "requires",
+      "note": "Classical conics supplied the objects projected.",
+      "confidence": "inferred"
     },
     {
+      "from": "linear-perspective",
+      "to": "desargues-projective-geometry",
+      "type": "enables",
+      "note": "Perspective projection motivated invariant incidence relationships.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "desargues-projective-geometry",
       "to": "descriptive-geometry",
       "type": "enables",
-      "note": "Earlier geometric projection techniques made spatial objects representable on flat drawings.",
-      "confidence": "inferred",
-      "from": "linear-perspective"
+      "note": "Projective relationships supplied a mathematical precedent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "orthographic-architectural-drafting",
+      "to": "descriptive-geometry",
+      "type": "requires",
+      "note": "Measured plans and elevations provide the practical projection system.",
+      "confidence": "inferred"
     },
     {
       "to": "differential-equations",
@@ -6904,11 +8070,53 @@
       "confidence": "inferred"
     },
     {
+      "from": "submerged-arc-welding",
+      "to": "ductile-steel-moment-frame",
+      "note": "Controlled industrial welding permits robust moment-transmitting structural connections.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
+      "from": "archimedean-statics",
+      "to": "dutrochet-osmotic-membrane",
+      "type": "enables",
+      "note": "Hydrostatic head supplied a pressure measure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hales-plant-water-relations",
+      "to": "dutrochet-osmotic-membrane",
+      "type": "enables",
+      "note": "Hales's measurements of sap pressure left a question about plant water movement that Dutrochet sought to answer with osmosis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pascal-hydrostatic-pressure",
+      "to": "dutrochet-osmotic-membrane",
+      "type": "enables",
+      "note": "The height of a liquid column measured the pressure produced as water crossed the membrane.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hamilton-jacobi-equation",
       "to": "dynamic-programming",
       "type": "enables",
-      "note": "Multistage dynamical decisions require modeling how actions change the state over time.",
-      "confidence": "inferred",
-      "from": "differential-equations"
+      "note": "Action-value equations provide a continuous optimization analogue.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "linear-programming",
+      "to": "dynamic-programming",
+      "type": "enables",
+      "note": "Mathematical optimization of allocation problems supplied a related formulation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "markov-dependent-chains",
+      "to": "dynamic-programming",
+      "type": "enables",
+      "note": "State transitions supply the basis of multistage stochastic decisions.",
+      "confidence": "inferred"
     },
     {
       "from": "bus-rapid-transit",
@@ -6929,6 +8137,13 @@
       "to": "elevator",
       "type": "enables",
       "note": "Hoists for goods in factories and warehouses came first.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spun-wire-suspension-cable",
+      "to": "elevator",
+      "type": "enables",
+      "note": "Stranded wire cable supplied reliable hoisting lines.",
       "confidence": "inferred"
     },
     {
@@ -7006,6 +8221,34 @@
       "to": "euler-column-buckling",
       "type": "enables",
       "note": "Elastic proportionality and calculus supported analysis of instability of a slender column.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "complex-numbers",
+      "to": "euler-complex-exponential",
+      "type": "requires",
+      "note": "Imaginary arguments and complex arithmetic are essential.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "taylor-series-finite-differences",
+      "to": "euler-complex-exponential",
+      "type": "enables",
+      "note": "Power-series expansions connect exponentials and trigonometric functions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "differential-equations",
+      "to": "euler-lagrange-variational-calculus",
+      "type": "requires",
+      "note": "Stationary-curve conditions are expressed as differential equations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "calculus",
+      "to": "euler-principal-surface-curvatures",
+      "type": "requires",
+      "note": "Local curvature is expressed using derivatives.",
       "confidence": "inferred"
     },
     {
@@ -7100,6 +8343,13 @@
       "from": "electronic-computer"
     },
     {
+      "from": "navier-stokes-viscous-flow",
+      "to": "finite-volume-cfd",
+      "note": "Numerical flux balances discretize the viscous fluid momentum equations.",
+      "type": "requires",
+      "confidence": "inferred"
+    },
+    {
       "from": "numerical-weather-prediction",
       "to": "finite-volume-cfd",
       "type": "enables",
@@ -7114,10 +8364,45 @@
       "from": "vector-calculus"
     },
     {
+      "from": "inka-rope-bridge",
+      "to": "finley-iron-chain-suspension-bridge",
+      "note": "Suspended fibre cables and decks had demonstrated the structural principle of suspension crossings.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
+      "from": "puddling-wrought-iron",
+      "to": "finley-iron-chain-suspension-bridge",
+      "type": "enables",
+      "note": "Malleable iron supplied a scalable material for chain links.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tibetan-iron-chain-bridge",
+      "to": "finley-iron-chain-suspension-bridge",
+      "type": "enables",
+      "note": "Forged-chain suspension was a prior structural form.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galton-correlation-measurement",
+      "to": "fisher-maximum-likelihood",
+      "type": "enables",
+      "note": "Statistical estimation of association was an established application.",
+      "confidence": "inferred"
+    },
+    {
       "from": "gaussian-error-model",
       "to": "fisher-maximum-likelihood",
       "type": "enables",
       "note": "The likelihood of noisy observations generalizes Gaussian estimation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laplace-central-limit-theorem",
+      "to": "fisher-maximum-likelihood",
+      "type": "enables",
+      "note": "Asymptotic sampling laws underpin large-sample estimation.",
       "confidence": "inferred"
     },
     {
@@ -7135,6 +8420,34 @@
       "from": "differential-equations"
     },
     {
+      "from": "euler-complex-exponential",
+      "to": "fourier-analysis",
+      "type": "enables",
+      "note": "Complex trigonometric relations aid harmonic representation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bramah-hydraulic-press",
+      "to": "freyssinet-concrete-creep-observation",
+      "type": "enables",
+      "note": "Hydraulic jacks let Freyssinet lift the sagging arches and restore their shape.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reinforced-concrete",
+      "to": "freyssinet-concrete-creep-observation",
+      "note": "Large concrete structural members subjected to sustained load exposed delayed deformation.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
+      "from": "abel-ruffini-quintic-unsolvability",
+      "to": "galois-group-theory",
+      "type": "enables",
+      "note": "The general insolubility result motivated criteria for solvability.",
+      "confidence": "inferred"
+    },
+    {
       "to": "galois-group-theory",
       "type": "requires",
       "note": "The group of permutations encodes algebraic relations between polynomial roots.",
@@ -7149,11 +8462,32 @@
       ]
     },
     {
+      "from": "lagrange-root-permutation-resolvents",
       "to": "galois-group-theory",
       "type": "enables",
-      "note": "Complex arithmetic provides a setting in which polynomial roots and their permutations can be studied.",
-      "confidence": "inferred",
-      "from": "complex-numbers"
+      "note": "Permutations of roots supply the central mathematical structure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gaussian-error-model",
+      "to": "galton-correlation-measurement",
+      "type": "enables",
+      "note": "Normalized deviations provide a scale for correlation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "least-squares",
+      "to": "galton-correlation-measurement",
+      "type": "enables",
+      "note": "Regression and residual measurements quantify co-variation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kolmogorov-probability-axioms",
+      "to": "game-theory",
+      "note": "Probability measures provide the formal basis for mixed strategies and expected payoffs.",
+      "type": "enables",
+      "confidence": "inferred"
     },
     {
       "to": "game-theory",
@@ -7170,10 +8504,17 @@
       "from": "probability-theory"
     },
     {
-      "from": "calculus",
+      "from": "analytic-geometry",
       "to": "gauss-intrinsic-curvature",
-      "type": "requires",
-      "note": "Differentiation of the metric provides intrinsic surface curvature.",
+      "note": "Parametric surface coordinates define the metric and its derivatives.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
+      "from": "euler-principal-surface-curvatures",
+      "to": "gauss-intrinsic-curvature",
+      "type": "enables",
+      "note": "The product of principal curvatures gives the curvature later shown to be intrinsic.",
       "confidence": "inferred"
     },
     {
@@ -7181,6 +8522,13 @@
       "to": "gaussian-elimination",
       "type": "enables",
       "note": "Least-squares normal equations created a practical need for systematic elimination.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "literal-symbolic-algebra",
+      "to": "gaussian-elimination",
+      "type": "enables",
+      "note": "Symbolic linear equations permit elimination.",
       "confidence": "inferred"
     },
     {
@@ -7268,10 +8616,24 @@
       "from": "predicate-logic"
     },
     {
-      "from": "masonry-arch",
+      "from": "byzantine-pendentive-dome",
+      "to": "gothic-rib-vault-buttressing",
+      "type": "enables",
+      "note": "Concentrating vault loads at supports supplied a parallel construction precedent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-concrete-groin-vault",
+      "to": "gothic-rib-vault-buttressing",
+      "type": "enables",
+      "note": "Intersecting vaults are a structural antecedent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "umayyad-pointed-arch",
       "to": "gothic-rib-vault-buttressing",
       "type": "requires",
-      "note": "Ribs and buttresses combine pointed arches to resolve masonry thrust.",
+      "note": "Pointed arches supply the geometry for rib profiles.",
       "confidence": "inferred"
     },
     {
@@ -7296,6 +8658,13 @@
       "from": "iron-truss-bridge"
     },
     {
+      "from": "astronomical-cross-staff",
+      "to": "graduated-theodolite",
+      "note": "Graduated sighting instruments supplied angular measurement techniques.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
       "from": "roman-surveying",
       "to": "graduated-theodolite",
       "type": "enables",
@@ -7317,10 +8686,31 @@
       "from": "geometry"
     },
     {
-      "from": "complex-numbers",
+      "from": "euler-lagrange-variational-calculus",
+      "to": "hamilton-jacobi-equation",
+      "type": "enables",
+      "note": "Stationary action supplies the optimized functional.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hamiltonian-mechanics",
+      "to": "hamilton-jacobi-equation",
+      "type": "enables",
+      "note": "The action function reformulates Hamiltonian dynamics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "argand-complex-plane",
       "to": "hamilton-quaternions",
       "type": "enables",
-      "note": "Complex-number algebra motivated generalizations to higher-dimensional number systems.",
+      "note": "Plane rotations motivated the extension to spatial rotation algebra.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "euler-complex-exponential",
+      "to": "hamilton-quaternions",
+      "type": "enables",
+      "note": "Complex rotation formulas gave an algebraic model for rotation.",
       "confidence": "inferred"
     },
     {
@@ -7328,6 +8718,20 @@
       "to": "hamiltonian-mechanics",
       "type": "enables",
       "note": "Lagrangian coordinates and variational mechanics supplied the framework for canonical mechanics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "euler-lagrange-variational-calculus",
+      "to": "hamiltonian-mechanics",
+      "type": "enables",
+      "note": "Stationary action connects variational mechanics and canonical equations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cemented-tungsten-carbide",
+      "to": "hard-rock-disc-cutterhead",
+      "type": "enables",
+      "note": "Hard wear-resistant materials support hard-rock cutting.",
       "confidence": "inferred"
     },
     {
@@ -7352,6 +8756,20 @@
       "from": "fourier-analysis"
     },
     {
+      "from": "nyquist-pulse-transmission",
+      "to": "hartley-information-bandwidth",
+      "type": "enables",
+      "note": "Nyquist's limit on independent pulses per second supports Hartley's link between bandwidth, time and transmitted information.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radio-broadcasting",
+      "to": "hartley-information-bandwidth",
+      "type": "enables",
+      "note": "Practical signaling channels motivated limits on information transmission.",
+      "confidence": "inferred"
+    },
+    {
       "to": "hartley-information-bandwidth",
       "type": "enables",
       "note": "Telephone transmission posed the problem of limited bandwidth.",
@@ -7373,10 +8791,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "weierstrass-epsilon-delta",
+      "to": "hilbert-function-space",
+      "type": "enables",
+      "note": "Completeness and convergence require rigorous limiting arguments.",
+      "confidence": "inferred"
+    },
+    {
       "from": "archimedean-statics",
       "to": "hooke-linear-elasticity",
       "type": "enables",
       "note": "Statics supplied the equilibrium framework for relating applied load to elastic displacement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "huygens-balance-spring",
+      "to": "hooke-linear-elasticity",
+      "note": "Precision balance springs provided a concrete application of proportional restoring force.",
+      "type": "enables",
       "confidence": "inferred"
     },
     {
@@ -7398,6 +8830,13 @@
       "to": "immersed-tube-tunnel",
       "type": "enables",
       "note": "Existing waterfront foundations and underwater tunnelling methods informed immersed-section construction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reinforced-concrete",
+      "to": "immersed-tube-tunnel",
+      "type": "enables",
+      "note": "Reinforced concrete forms durable immersed tube elements.",
       "confidence": "inferred"
     },
     {
@@ -7450,18 +8889,18 @@
       "confidence": "inferred"
     },
     {
+      "from": "multi-strand-laid-rope",
       "to": "inka-rope-bridge",
       "type": "requires",
-      "note": "Braided fiber cords are assembled into the cables that carry the span.",
-      "confidence": "documented",
-      "from": "twisted-cord",
-      "sources": [
-        {
-          "title": "Q’eswachaka, the Last Inka Suspension Bridge — National Museum of the American Indian",
-          "url": "https://www.smithsonianmag.com/blogs/national-museum-american-indian/2017/08/05/qeswachaka-last-inka-suspension-bridge/",
-          "kind": "institutional"
-        }
-      ]
+      "note": "Thick laid cables provide tensile load-bearing members.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "timber-joints",
+      "to": "inka-rope-bridge",
+      "type": "enables",
+      "note": "Timber deck assemblies and connections stabilize the crossing.",
+      "confidence": "inferred"
     },
     {
       "from": "kkt-constrained-optimality",
@@ -7482,6 +8921,13 @@
       "to": "iron-bridge",
       "type": "requires",
       "note": "Coke-fired furnaces made enough cheap iron for large castings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coulomb-earth-pressure",
+      "to": "iron-bridge",
+      "type": "enables",
+      "note": "Abutment design benefits from earth-pressure analysis.",
       "confidence": "inferred"
     },
     {
@@ -7576,6 +9022,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "euler-lagrange-variational-calculus",
+      "to": "kkt-constrained-optimality",
+      "type": "enables",
+      "note": "Stationarity conditions motivate constrained optimization.",
+      "confidence": "inferred"
+    },
+    {
       "from": "linear-programming",
       "to": "kkt-constrained-optimality",
       "type": "enables",
@@ -7604,6 +9057,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "cubic-equation-radicals",
+      "to": "lagrange-root-permutation-resolvents",
+      "type": "enables",
+      "note": "Existing cubic and quartic solutions motivated the resolvent analysis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "literal-symbolic-algebra",
+      "to": "lagrange-root-permutation-resolvents",
+      "type": "requires",
+      "note": "General symbolic polynomial equations permit root permutations.",
+      "confidence": "inferred"
+    },
+    {
       "to": "lambda-calculus",
       "type": "enables",
       "note": "Gödel’s arithmetic of effectively computable syntactic relations helped motivate precise definitions of calculability.",
@@ -7618,6 +9085,34 @@
       "from": "predicate-logic"
     },
     {
+      "from": "complex-numbers",
+      "to": "lambert-parallel-line-theory",
+      "type": "enables",
+      "note": "Lambert remarked that the acute-angle case behaves like geometry on a sphere of imaginary radius.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "saccheri-quadrilateral",
+      "to": "lambert-parallel-line-theory",
+      "type": "derives-from",
+      "note": "Alternative quadrilateral angle hypotheses framed the parallel-line problem.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bernoulli-law-large-numbers",
+      "to": "laplace-central-limit-theorem",
+      "type": "enables",
+      "note": "Convergence of sample means motivated finer distributional approximations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gaussian-error-model",
+      "to": "laplace-central-limit-theorem",
+      "type": "enables",
+      "note": "The normal law provided the limiting error distribution.",
+      "confidence": "inferred"
+    },
+    {
       "to": "laplace-integral-transform",
       "type": "enables",
       "note": "Analytical treatment of gravitational motion supplied differential and integral problems.",
@@ -7629,6 +9124,13 @@
       "to": "laplace-integral-transform",
       "type": "enables",
       "note": "Laplace applied transforms to probability problems and generating functions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "milne-seismic-isolation-test",
+      "to": "lead-rubber-seismic-bearing",
+      "type": "enables",
+      "note": "Decoupled foundations supplied the isolation principle.",
       "confidence": "inferred"
     },
     {
@@ -7657,6 +9159,13 @@
       "to": "least-squares",
       "type": "requires",
       "note": "The best fit is found by setting rates of change to zero.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "taylor-series-finite-differences",
+      "to": "least-squares",
+      "type": "enables",
+      "note": "Local approximations support fitting nonlinear observational equations.",
       "confidence": "inferred"
     },
     {
@@ -7842,6 +9351,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "bernoulli-law-large-numbers",
+      "to": "markov-dependent-chains",
+      "type": "enables",
+      "note": "Dependent trials generalized the independent-trial convergence problem.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chebyshev-probability-inequality",
+      "to": "markov-dependent-chains",
+      "type": "enables",
+      "note": "Chebyshev's probability bounds and convergence methods supplied Markov's mathematical context.",
+      "confidence": "inferred"
+    },
+    {
       "from": "probability-theory",
       "to": "markov-dependent-chains",
       "type": "requires",
@@ -7874,6 +9397,20 @@
       "to": "matrix-algebra",
       "type": "enables",
       "note": "Systematic operations on coupled equations motivated matrix notation and computation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "centrifugal-governor",
+      "to": "maxwell-governor-stability",
+      "type": "enables",
+      "note": "Mechanical governors supplied the feedback problem.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "differential-equations",
+      "to": "maxwell-governor-stability",
+      "type": "requires",
+      "note": "Characteristic roots of differential equations decide linearized stability.",
       "confidence": "inferred"
     },
     {
@@ -7926,6 +9463,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "water-powered-sawmill",
+      "to": "medieval-timber-roof-truss",
+      "note": "Regular sawn timber members support repeatable truss construction.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-roads",
+      "to": "metcalf-drained-turnpike-road",
+      "type": "enables",
+      "note": "Older stone road foundations supplied a construction precedent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "urban-drainage",
+      "to": "metcalf-drained-turnpike-road",
+      "type": "enables",
+      "note": "Side ditches and runoff grading apply drainage practice.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bayes-inverse-probability",
       "to": "metropolis-mcmc",
       "type": "enables",
@@ -7968,6 +9526,20 @@
       ]
     },
     {
+      "from": "ewing-milne-seismograph",
+      "to": "milne-seismic-isolation-test",
+      "type": "derives-from",
+      "note": "The test houses used the same rolling-support principle as ball-and-plate seismographs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "milne-seismic-isolation-test",
+      "type": "enables",
+      "note": "Inertial response determines relative motion.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electronic-computer",
       "to": "monte-carlo-method",
       "type": "requires",
@@ -8000,6 +9572,13 @@
       "to": "mudbrick-construction",
       "type": "enables",
       "note": "Stone tools dug the clay and cut the straw.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "twisted-cord",
+      "to": "multi-strand-laid-rope",
+      "type": "requires",
+      "note": "Individual cords form the strands of heavier laid cable.",
       "confidence": "inferred"
     },
     {
@@ -8087,10 +9666,45 @@
       "confidence": "inferred"
     },
     {
+      "from": "bernoulli-hydrodynamics",
+      "to": "navier-stokes-viscous-flow",
+      "type": "enables",
+      "note": "Ideal fluid dynamics provided a limiting case.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "differential-equations",
+      "to": "navier-stokes-viscous-flow",
+      "type": "requires",
+      "note": "Fluid momentum balance is formulated as coupled differential equations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fisher-maximum-likelihood",
       "to": "neyman-pearson-testing",
       "type": "requires",
       "note": "Likelihood ratios compare competing statistical models.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "neyman-potential-outcomes",
+      "to": "neyman-pearson-testing",
+      "type": "enables",
+      "note": "Neyman's earlier sampling theory supports repeated-sampling inference.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "long-term-field-trials",
+      "to": "neyman-potential-outcomes",
+      "type": "enables",
+      "note": "Plot-based crop trials posed the problem of comparing yields when each plot can receive only one treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probability-theory",
+      "to": "neyman-potential-outcomes",
+      "type": "requires",
+      "note": "Random treatment assignment is analyzed probabilistically.",
       "confidence": "inferred"
     },
     {
@@ -8101,10 +9715,31 @@
       "confidence": "inferred"
     },
     {
-      "from": "saccheri-quadrilateral",
+      "from": "euler-lagrange-variational-calculus",
+      "to": "noether-symmetry-conservation",
+      "type": "enables",
+      "note": "Noether's theorem concerns symmetries of variational problems.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hamiltonian-mechanics",
+      "to": "noether-symmetry-conservation",
+      "note": "Canonical dynamics connects continuous invariances to conserved quantities.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
+      "from": "analytic-geometry",
       "to": "non-euclidean-geometry",
-      "type": "derives-from",
-      "note": "Deducing consequences of non-right summit angles opened a route to non-Euclidean geometry.",
+      "type": "enables",
+      "note": "Analytic representations support geometric consistency arguments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lambert-parallel-line-theory",
+      "to": "non-euclidean-geometry",
+      "type": "enables",
+      "note": "Alternative parallel axioms and triangle sums anticipated non-Euclidean theory.",
       "confidence": "inferred"
     },
     {
@@ -8133,6 +9768,13 @@
       "to": "np-completeness",
       "type": "requires",
       "note": "Difficulty is defined by the running time of a Turing machine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coriolis-rotating-frame-dynamics",
+      "to": "numerical-weather-prediction",
+      "type": "requires",
+      "note": "The equations stepped forward by the forecast contain the Coriolis term that governs large-scale flow on a rotating Earth.",
       "confidence": "inferred"
     },
     {
@@ -8206,10 +9848,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "geometry",
+      "to": "orthographic-architectural-drafting",
+      "type": "requires",
+      "note": "Projection and scale depend on plane geometry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-surveying",
+      "to": "orthographic-architectural-drafting",
+      "type": "enables",
+      "note": "Measured building dimensions supplied the data for plans.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bessemer-steel",
       "to": "orthotropic-steel-deck",
       "type": "enables",
       "note": "Structural steel and efficient rolled sections preceded welded load-bearing deck plates.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-arc-welding",
+      "to": "orthotropic-steel-deck",
+      "type": "enables",
+      "note": "Welding joins stiffeners and deck plates into load-bearing panels.",
       "confidence": "inferred"
     },
     {
@@ -8234,6 +9897,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "matrix-algebra",
+      "to": "pagerank-eigenvector-ranking",
+      "note": "The stationary ranking is computed as an eigenvector of the link-transition matrix.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
+      "from": "world-wide-web",
+      "to": "pagerank-eigenvector-ranking",
+      "note": "Hyperlinks form the directed web graph on which link ranking operates.",
+      "type": "requires",
+      "confidence": "inferred"
+    },
+    {
       "from": "bootstrap-resampling",
       "to": "particle-filter",
       "type": "enables",
@@ -8245,6 +9922,27 @@
       "to": "particle-filter",
       "type": "enables",
       "note": "Recursive state estimation and resampling supplied building blocks for particle-based filtering.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "complex-numbers",
+      "to": "peacock-symbolic-algebra-laws",
+      "type": "enables",
+      "note": "Working with negative and imaginary quantities required rules that did not depend on ordinary arithmetic meaning.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "literal-symbolic-algebra",
+      "to": "peacock-symbolic-algebra-laws",
+      "note": "Literal general symbols supplied the language whose operation rules Peacock abstracted.",
+      "type": "derives-from",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cantorian-set-theory",
+      "to": "peano-arithmetic-axioms",
+      "type": "enables",
+      "note": "Sets and mappings support the abstract construction of natural numbers.",
       "confidence": "inferred"
     },
     {
@@ -8269,6 +9967,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "electronic-computer",
+      "to": "persistent-homology",
+      "note": "Digital computation makes reduction of finite filtration boundary matrices practicable.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
       "from": "centrifugal-governor",
       "to": "pid-feedback-control",
       "type": "enables",
@@ -8288,6 +9993,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "maxwell-governor-stability",
+      "to": "pid-feedback-control",
+      "type": "enables",
+      "note": "Feedback stability analysis supplied the governing mathematics.",
+      "confidence": "inferred"
     },
     {
       "to": "piled-cofferdam",
@@ -8346,6 +10058,13 @@
       "from": "archimedean-statics"
     },
     {
+      "from": "bramah-hydraulic-press",
+      "to": "pneumatic-caisson",
+      "type": "enables",
+      "note": "Pressure-sealed mechanical systems supplied an engineering precedent.",
+      "confidence": "inferred"
+    },
+    {
       "to": "pneumatic-caisson",
       "type": "enables",
       "note": "Prior temporary enclosures established underwater foundation work that caissons expanded into saturated ground.",
@@ -8358,6 +10077,13 @@
       "note": "Steam-driven machinery supplied the compressed air needed to maintain a dry working face.",
       "confidence": "inferred",
       "from": "steam-engine"
+    },
+    {
+      "from": "clark-pneumatic-tube-dispatch",
+      "to": "pneumatic-refuse-collection",
+      "type": "enables",
+      "note": "Pressure-driven movement through a duct supplied the transport principle.",
+      "confidence": "inferred"
     },
     {
       "from": "vacuum-pump",
@@ -8388,10 +10114,31 @@
       "from": "laplace-integral-transform"
     },
     {
+      "from": "vector-calculus",
+      "to": "poincare-dynamical-chaos",
+      "note": "Vector fields and flow along trajectories express qualitative dynamical behavior.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
       "from": "analytical-mechanics",
       "to": "pontryagin-maximum-principle",
       "type": "enables",
       "note": "Hamiltonian variational reasoning appears in the optimal control conditions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dynamic-programming",
+      "to": "pontryagin-maximum-principle",
+      "type": "enables",
+      "note": "Sequential optimization provides a related method for optimal policies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hamilton-jacobi-equation",
+      "to": "pontryagin-maximum-principle",
+      "note": "Action-based dynamics supplies the Hamiltonian used in optimal control.",
+      "type": "enables",
       "confidence": "inferred"
     },
     {
@@ -8444,6 +10191,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "aqueduct",
+      "to": "pound-lock",
+      "type": "enables",
+      "note": "Managed channel water levels provide a hydraulic precedent.",
+      "confidence": "inferred"
+    },
+    {
       "from": "irrigation",
       "to": "pound-lock",
       "type": "derives-from",
@@ -8472,6 +10226,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "reinforced-concrete",
+      "to": "precast-prestressed-bridge-girder",
+      "type": "enables",
+      "note": "Cast concrete with reinforcement supports durable girders.",
+      "confidence": "inferred"
+    },
+    {
       "from": "boolean-algebra",
       "to": "predicate-logic",
       "type": "enables",
@@ -8490,6 +10251,13 @@
       "to": "predicate-logic",
       "type": "enables",
       "note": "Euclid’s chains of proof were the model of rigour to be made exact.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "al-jazari-crankshaft",
+      "to": "pressurized-wood-lead-water-pipes",
+      "note": "Rotary-to-reciprocating linkages enabled waterwheel-powered piston pumps.",
+      "type": "enables",
       "confidence": "inferred"
     },
     {
@@ -8512,6 +10280,20 @@
       "type": "enables",
       "note": "Cheap steelmaking prepared the way for high-strength wire.",
       "confidence": "inferred"
+    },
+    {
+      "from": "freyssinet-concrete-creep-observation",
+      "to": "prestressed-concrete",
+      "note": "Freyssinet's observations of creep and shrinkage led him to select high-strength steel and account for loss of prestress.",
+      "type": "enables",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Xercavins, Demarthe and Shushkewich · Eugene Freyssinet: The Origins of Prestressed Concrete",
+          "url": "https://pci.org/Common/Uploaded%20files/PCI/Papers/2008/Eugene-Freyssinet%E2%80%93the-Origins-of-Prestressed-Concrete.pdf#page=2",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "reinforced-concrete",
@@ -8539,6 +10321,13 @@
       "to": "probability-theory",
       "type": "enables",
       "note": "The triangle supplies exact counts for possible outcomes in repeated games.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "darcy-porous-flow-law",
+      "to": "proctor-soil-compaction",
+      "type": "enables",
+      "note": "Water content and permeability influence compaction.",
       "confidence": "inferred"
     },
     {
@@ -8584,10 +10373,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "bernoulli-law-large-numbers",
+      "to": "quasi-monte-carlo",
+      "type": "enables",
+      "note": "Convergence of averages supplies an analytical benchmark.",
+      "confidence": "inferred"
+    },
+    {
       "from": "monte-carlo-method",
       "to": "quasi-monte-carlo",
       "type": "enables",
       "note": "Monte Carlo integration motivated deterministic alternatives to pseudorandom sample points.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coulomb-earth-pressure",
+      "to": "rankine-earth-pressure-theory",
+      "type": "enables",
+      "note": "Coulomb's earth-pressure theory framed the equilibrium problem.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "navier-elastic-beam-theory",
+      "to": "rankine-earth-pressure-theory",
+      "type": "enables",
+      "note": "Continuum stress and equilibrium methods supplied analytical tools.",
       "confidence": "inferred"
     },
     {
@@ -8668,6 +10478,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "milne-seismic-isolation-test",
+      "to": "reinforced-seismic-masonry",
+      "type": "enables",
+      "note": "Earthquake engineering experiments motivated measures to control seismic response.",
+      "confidence": "inferred"
+    },
+    {
       "from": "reinforced-concrete",
       "to": "reinforced-seismic-masonry",
       "type": "enables",
@@ -8686,6 +10503,13 @@
       "to": "reverse-mode-differentiation",
       "type": "enables",
       "note": "An executed calculation supplies intermediate values for reverse accumulation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pontryagin-maximum-principle",
+      "to": "reverse-mode-differentiation",
+      "type": "enables",
+      "note": "Backward adjoint equations from optimal control carry sensitivities from an outcome to earlier variables, as reverse accumulation does.",
       "confidence": "inferred"
     },
     {
@@ -8801,6 +10625,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "masonry-arch",
+      "to": "roman-concrete-groin-vault",
+      "type": "requires",
+      "note": "Intersecting curved vaults inherit compressive arch action.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-concrete",
+      "to": "roman-concrete-groin-vault",
+      "type": "requires",
+      "note": "Cast concrete forms the intersecting vault shells.",
+      "confidence": "inferred"
+    },
+    {
       "from": "aqueduct",
       "to": "roman-inverted-siphon-aqueduct",
       "type": "enables",
@@ -8868,6 +10706,13 @@
       "to": "rtk-gnss-surveying",
       "type": "enables",
       "note": "Satellite navigation measurements and established geodetic control enabled real-time reference corrections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cauchy-limit-analysis",
+      "to": "runge-kutta-integration",
+      "note": "Cauchy's analysis of differential equation solutions supplied a convergence and approximation framework.",
+      "type": "enables",
       "confidence": "inferred"
     },
     {
@@ -8983,6 +10828,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "watt-parallel-motion",
+      "to": "sewer-lift-pumping-station",
+      "note": "Double-acting beam engines provided sustained reciprocating pumping motion.",
+      "type": "enables",
+      "confidence": "inferred"
+    },
+    {
       "from": "tally-marks",
       "to": "sexagesimal-place-value",
       "type": "derives-from",
@@ -9044,6 +10896,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "bernoulli-hydrodynamics",
+      "to": "slow-sand-filtration",
+      "type": "enables",
+      "note": "Hydraulic head drives water through the filtering medium.",
+      "confidence": "inferred"
     },
     {
       "to": "slow-sand-filtration",
@@ -9130,10 +10989,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "long-term-field-trials",
+      "to": "statistical-experiment-design",
+      "type": "enables",
+      "note": "Fisher developed randomisation, blocking and variance analysis while working on field data at Rothamsted.",
+      "confidence": "inferred"
+    },
+    {
       "from": "probability-theory",
       "to": "statistical-experiment-design",
       "type": "requires",
       "note": "Tests of significance compare results with what chance would produce.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gaussian-error-model",
+      "to": "statistical-mechanics",
+      "type": "enables",
+      "note": "Maxwell's distribution of molecular velocities takes the same form as the normal law of errors.",
       "confidence": "inferred"
     },
     {
@@ -9165,10 +11038,24 @@
       ]
     },
     {
+      "from": "rolled-i-beam",
+      "to": "steel-frame-curtain-wall",
+      "type": "enables",
+      "note": "Rolled structural members support skeletal load paths.",
+      "confidence": "inferred"
+    },
+    {
       "from": "skyscraper",
       "to": "steel-frame-curtain-wall",
       "type": "enables",
       "note": "Frame-supported floors allow an independent facade.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "darcy-porous-flow-law",
+      "to": "stormwater-bioswale",
+      "type": "enables",
+      "note": "Porous flow models infiltration through engineered soils.",
       "confidence": "inferred"
     },
     {
@@ -9305,10 +11192,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "least-squares",
+      "from": "electronic-computer",
       "to": "svd-pca-numerical-reduction",
       "type": "enables",
-      "note": "Matrix algebra and least-squares approximation supported numerical extraction of dominant orthogonal modes.",
+      "note": "Digital computation permits numerical matrix decompositions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galton-correlation-measurement",
+      "to": "svd-pca-numerical-reduction",
+      "type": "enables",
+      "note": "Principal components summarise the correlations among many variables, extending Galton's measure for two.",
       "confidence": "inferred"
     },
     {
@@ -9323,6 +11217,13 @@
       "to": "tally-marks",
       "type": "requires",
       "note": "The notches were cut into bone with sharp stone edges.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "calculus",
+      "to": "taylor-series-finite-differences",
+      "type": "requires",
+      "note": "Successive differentiation supplies series coefficients.",
       "confidence": "inferred"
     },
     {
@@ -9361,24 +11262,45 @@
       "from": "vector-calculus"
     },
     {
-      "from": "coulomb-earth-pressure",
+      "from": "darcy-porous-flow-law",
       "to": "terzaghi-effective-stress",
       "type": "enables",
-      "note": "Terzaghi’s effective-stress and consolidation analysis advanced the earth-pressure mechanics begun by Coulomb.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "USDA NRCS · Lateral Earth Pressures",
-          "url": "https://www.nrcs.usda.gov/sites/default/files/2026-12/tr-eng-210-74-lateral-earth-pressures_0.pdf#page=17",
-          "kind": "institutional"
-        }
-      ]
+      "note": "Pore-water drainage controls consolidation time.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rankine-earth-pressure-theory",
+      "to": "terzaghi-effective-stress",
+      "type": "enables",
+      "note": "Granular stress equilibrium underpins effective-stress mechanics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "tibetan-iron-chain-bridge",
+      "type": "requires",
+      "note": "Forged iron links carry tensile deck loads.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "multi-strand-laid-rope",
+      "to": "tibetan-iron-chain-bridge",
+      "type": "enables",
+      "note": "Suspended tensile members provided a structural analogue.",
+      "confidence": "inferred"
     },
     {
       "from": "medieval-timber-roof-truss",
       "to": "timber-truss-bridge",
       "type": "requires",
       "note": "The bridge uses braced timber assemblies with joints that transfer tension and compression.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "orthographic-architectural-drafting",
+      "to": "timber-truss-bridge",
+      "type": "enables",
+      "note": "Measured elevations and sections assist structural layout.",
       "confidence": "inferred"
     },
     {
@@ -9403,6 +11325,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "orthographic-architectural-drafting",
+      "to": "trace-italienne-earthworks",
+      "type": "enables",
+      "note": "Plans and sections enable layout of earthworks.",
+      "confidence": "inferred"
+    },
+    {
       "from": "roman-roads",
       "to": "trace-italienne-earthworks",
       "type": "enables",
@@ -9410,10 +11339,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "roman-roads",
+      "from": "chorobates-level",
       "to": "tresaguet-layered-roadbed",
       "type": "enables",
-      "note": "Earlier paved roads established the precedent for layered stone pavements.",
+      "note": "Grade and crown require measurement of level and slope.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "metcalf-drained-turnpike-road",
+      "to": "tresaguet-layered-roadbed",
+      "type": "enables",
+      "note": "Contemporary drained, crowned roads exemplified engineered roadbeds.",
       "confidence": "inferred"
     },
     {
@@ -9463,6 +11399,13 @@
       "to": "tubular-skyscraper",
       "type": "enables",
       "note": "Skeleton-frame high-rise construction and continuous concrete walls supplied construction precedents for tubular structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ductile-steel-moment-frame",
+      "to": "tubular-skyscraper",
+      "type": "enables",
+      "note": "Rigid joints transfer lateral loads within framed tube systems.",
       "confidence": "inferred"
     },
     {
@@ -9522,6 +11465,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "masonry-arch",
+      "to": "umayyad-pointed-arch",
+      "type": "derives-from",
+      "note": "Pointed voussoir geometry develops the compressive masonry arch.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "standard-gauge-railway",
+      "to": "underground-metropolitan-railway",
+      "type": "requires",
+      "note": "Standardized track gauge allowed rolling stock operation.",
+      "confidence": "inferred"
+    },
+    {
       "to": "underground-metropolitan-railway",
       "type": "requires",
       "note": "Steam locomotives hauled the first Metropolitan Railway passenger trains.",
@@ -9534,6 +11491,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "tunnelling-shield",
+      "to": "underground-metropolitan-railway",
+      "type": "enables",
+      "note": "Underground excavation technology supplied a tunnel-building precedent.",
+      "confidence": "inferred"
     },
     {
       "from": "irrigation",
@@ -9648,10 +11612,24 @@
       "from": "slow-sand-filtration"
     },
     {
+      "from": "bolzano-analytic-continuity",
+      "to": "weierstrass-epsilon-delta",
+      "type": "enables",
+      "note": "Earlier purely analytic continuity arguments anticipated epsilon-delta methods.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cauchy-limit-analysis",
       "to": "weierstrass-epsilon-delta",
       "type": "enables",
       "note": "Weierstrass refined limit-based analysis by explicit quantitative bounds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "miter-gate-canal-lock",
+      "to": "wind-pumped-polder",
+      "type": "enables",
+      "note": "Gated water-control infrastructure supports managed canals.",
       "confidence": "inferred"
     },
     {
@@ -9683,11 +11661,11 @@
       "confidence": "inferred"
     },
     {
+      "from": "finley-iron-chain-suspension-bridge",
       "to": "wire-suspension-footbridge",
       "type": "enables",
-      "note": "Suspended decks on flexible cables supplied the structural principle.",
-      "confidence": "inferred",
-      "from": "inka-rope-bridge"
+      "note": "The level-deck suspended bridge provided a structural precedent for wire cables.",
+      "confidence": "inferred"
     },
     {
       "to": "wire-suspension-footbridge",
@@ -9697,11 +11675,53 @@
       "from": "ironworking"
     },
     {
+      "from": "galton-correlation-measurement",
+      "to": "wright-structural-path-analysis",
+      "type": "enables",
+      "note": "Path coefficients decompose observed correlations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "graph-theory",
+      "to": "wright-structural-path-analysis",
+      "type": "enables",
+      "note": "Directed paths provide a representation of relations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mendelian-inheritance",
+      "to": "wright-structural-path-analysis",
+      "type": "enables",
+      "note": "Wright developed path coefficients while separating hereditary and environmental influences in animal breeding.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "euler-column-buckling",
+      "to": "young-elastic-modulus",
+      "type": "enables",
+      "note": "Elastic deformation in loaded columns motivated stiffness characterization.",
+      "confidence": "inferred"
+    },
+    {
       "from": "hooke-linear-elasticity",
       "to": "young-elastic-modulus",
       "type": "enables",
       "note": "Proportional elastic deformation motivated a stiffness measure independent of specimen dimensions.",
       "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "zhaozhou-segmental-arch",
+      "type": "requires",
+      "note": "Forged iron dovetails join the limestone arch elements and provide transverse integrity.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "American Society of Civil Engineers · Zhaozhou Bridge",
+          "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/zhaozhou-bridge/",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "masonry-arch",

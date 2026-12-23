@@ -319,6 +319,33 @@
       ]
     },
     {
+      "id": "warp-weighted-frame-loom",
+      "name": "Warp-weighted upright frame loom",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -540,
+      "date_label": "c. 540 BCE",
+      "era": "bronze-iron",
+      "summary": "An Attic vase of circa 550–530 BCE depicts weavers using an upright loom with individual weights hanging from groups of warp threads.",
+      "novelty": "Weights tension the warp independently while the weaver inserts and beats the weft.",
+      "sources": [
+        {
+          "title": "Textile Research Centre – Ancient Greek loom weights",
+          "url": "https://trc-leiden.nl/trc-digital-exhibition/index.php/ancient-greek-loom-weights/item/132-4-what-is-a-warp-weighted-loom",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -550,
+        -530
+      ]
+    },
+    {
       "id": "reusable-cast-iron-mould",
       "name": "Reusable iron implement casting mould",
       "domain": "manufacturing-robotics",
@@ -523,6 +550,33 @@
       ]
     },
     {
+      "id": "han-spindle-wheel",
+      "name": "Han silk-associated spindle wheel",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 200,
+      "date_label": "Han dynasty, c. 200 CE",
+      "era": "classical",
+      "summary": "Han stone reliefs depict the Chinese spindle wheel associated with silk work. The dated milestone marks the Han-period pictorial evidence discussed in Early China.",
+      "novelty": "Rotary drive multiplies the speed of fibre twisting and winding above hand-spindle operation.",
+      "sources": [
+        {
+          "title": "The Spindle-Wheel: A Chou Chinese Invention",
+          "url": "https://www.cambridge.org/core/journals/early-china/article/abs/spindlewheel-a-chou-chinese-invention/D6D953FAE263938D621CC5E80C1A6FD8",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        -200,
+        220
+      ]
+    },
+    {
       "id": "water-powered-sawmill",
       "name": "Water-powered reciprocating sawmill",
       "domain": "manufacturing-robotics",
@@ -547,6 +601,65 @@
       "year_range": [
         200,
         300
+      ]
+    },
+    {
+      "id": "nanbeichao-large-iron-statuary-casting",
+      "name": "Northern and Southern dynasties iron statuary casting",
+      "domain": "manufacturing-robotics",
+      "subdomain": "precision-casting",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 500,
+      "year_range": [
+        386,
+        581
+      ],
+      "date_label": "c. 500 CE (386–581 CE)",
+      "era": "medieval",
+      "summary": "Large Buddhist iron figures began to be cast during the Northern and Southern dynasties, following Han large castings such as the Luo River bridge pier of 96 BCE. The date represents the documented period of statuary casting.",
+      "novelty": "Large refractory moulds extend casting from utilitarian objects to complex sculptural forms.",
+      "sources": [
+        {
+          "title": "Li Yingfu et al. – Early cast iron pier from China",
+          "url": "https://hmsjournal.org/index.php/home/article/download/73/71#page=5",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "indian-roller-cotton-gin",
+      "name": "Indian roller cotton gin (churka)",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 550,
+      "date_label": "c. 550 CE",
+      "era": "medieval",
+      "summary": "A sixth-century Ajanta painting has been interpreted as showing cotton roller ginning. The traditional Indian double-roller churka removed lint from seeds; the precise date of the double-roller form is disputed.",
+      "novelty": "Mechanical rolling separates seeds from fibre without hand-picking each seed.",
+      "sources": [
+        {
+          "title": "IGNOU – Expansion and Growth of Medieval Economy",
+          "url": "https://egyankosh.ac.in/bitstream/123456789/67199/1/Block-5.pdf#page=38",
+          "kind": "institutional"
+        },
+        {
+          "title": "World Bank – The State of Cotton Ginning Technology in the World",
+          "url": "https://documents1.worldbank.org/curated/en/155031468010247522/pdf/628680WP0Econo00Box0361494B0PUBLIC0.pdf#page=17",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        500,
+        600
       ]
     },
     {
@@ -596,6 +709,97 @@
           "title": "Li et al. · Early cast iron pier from China",
           "url": "https://hmsjournal.org/index.php/home/article/download/73/71#page=5",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "early-medieval-wire-drawplate",
+      "name": "Early medieval precious-metal wire drawing",
+      "domain": "manufacturing-robotics",
+      "subdomain": "metal-forming",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 800,
+      "year_range": [
+        750,
+        850
+      ],
+      "date_label": "c. 800 CE",
+      "era": "medieval",
+      "summary": "Archaeological surveys identify a mid-eighth-century western European drawplate and late-eighth- or early-ninth-century objects bearing drawn jewellery wire. Wire drawing was established by the Viking period.",
+      "novelty": "Drawing through sized holes regularizes metal wire for fine metalwork.",
+      "sources": [
+        {
+          "title": "Niamh Whitfield – Round wire in the Early Middle Ages",
+          "url": "https://archaeologydataservice.ac.uk/library/browse/details.xhtml?recordId=3090308&recordType=Journal",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "carolingian-crank-grindstone",
+      "name": "Carolingian crank-driven grindstone",
+      "domain": "manufacturing-robotics",
+      "subdomain": "hand-tools",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 830,
+      "year_range": [
+        816,
+        834
+      ],
+      "date_label": "c. 830 CE",
+      "era": "medieval",
+      "summary": "The Utrecht Psalter, illuminated in the early ninth century, depicts a rotary sharpening stone driven by a hand crank.",
+      "novelty": "A cranked shaft turns an abrasive wheel continuously for edge maintenance.",
+      "sources": [
+        {
+          "title": "Sachsensymposium – In search of the origins of rotating grinding technology",
+          "url": "https://www.uis.no/sites/default/files/2023-09/Sachsensymposium_2023_programme_and_abstracts.pdf#page=18",
+          "kind": "paper"
+        },
+        {
+          "title": "Lynn White – Medieval Technology and Social Change",
+          "url": "https://maelstromlife.com/wp-content/uploads/2015/12/lynn-white__medieval-technology-and-social-change-1962.pdf#page=122",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "anglo-scandinavian-woodturning-lathe",
+      "name": "Anglo-Scandinavian woodturning lathe",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 975,
+      "year_range": [
+        950,
+        1000
+      ],
+      "date_label": "late 10th century",
+      "era": "medieval",
+      "summary": "Excavated cores, waste and turned wooden vessels from Coppergate in York attest to specialized lathe turning during the late tenth century.",
+      "novelty": "Lathe work generates rotationally symmetrical wooden objects reproducibly.",
+      "sources": [
+        {
+          "title": "York Archaeological Trust – Wood and Woodworking in Anglo-Scandinavian and Medieval York",
+          "url": "https://collections.yorkarchaeologicaltrust.co.uk/files/original/74502/GB2837-PUB-AY-17-13_Wood-and-Woodworking-in-Anglo-Scandinavian-and-Medieval-York_C-A-Morris_web.pdf#page=381",
+          "kind": "paper"
+        },
+        {
+          "title": "Historic England Archive – Viking-era lathe turning at Coppergate",
+          "url": "https://historicengland.org.uk/images-books/photos/item/IC128/008",
+          "kind": "institutional"
         }
       ]
     },
@@ -768,6 +972,52 @@
       ]
     },
     {
+      "id": "late-medieval-european-iron-foundry",
+      "name": "Late-medieval European iron foundry casting",
+      "domain": "manufacturing-robotics",
+      "subdomain": "precision-casting",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1454,
+      "date_label": "1454",
+      "era": "early-modern",
+      "summary": "A German manuscript dated 1454 records iron casting in European foundries. Earlier surviving large iron castings date to around 1400, establishing the technique before widespread direct blast-furnace pouring.",
+      "novelty": "Foundries adapt established high-temperature casting practice to reproducibly form iron objects.",
+      "sources": [
+        {
+          "title": "Donald B. Wagner – Cast Iron in China and Europe",
+          "url": "https://www.donwagner.dk/cice/cice.html",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "renaissance-master-screw-lathe",
+      "name": "Renaissance master-screw cutting lathe",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1483,
+      "date_label": "1483",
+      "era": "early-modern",
+      "summary": "Drawings dated 1483 depict an early screw-thread cutting lathe. Smithsonian historian Edwin Battison documents it as an early example of the master-screw method.",
+      "novelty": "A mechanically guided tool produces a helical thread on a rotating workpiece.",
+      "sources": [
+        {
+          "title": "Edwin Battison – Screw-Thread Cutting by the Master-Screw Method Since 1480",
+          "url": "https://www.gutenberg.org/cache/epub/31756/pg31756-images.html",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "flywheel-treadle-lathe",
       "name": "Continuous-rotation treadle lathe",
       "domain": "manufacturing-robotics",
@@ -877,6 +1127,33 @@
       ]
     },
     {
+      "id": "water-powered-plating-forge",
+      "name": "Water-powered iron plating forge",
+      "domain": "manufacturing-robotics",
+      "subdomain": "metal-forming",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1600,
+      "date_label": "c. 1600",
+      "era": "early-modern",
+      "summary": "By the early modern period, European plating forges used waterwheels and cam mechanisms to raise and drop hammers for forging and thinning iron goods.",
+      "novelty": "Powered repeatable blows scale production of shaped iron goods.",
+      "sources": [
+        {
+          "title": "Historic England – Archaeometallurgy: Guidelines for Best Practice",
+          "url": "https://old.historicalmetallurgy.org/wp-content/uploads/2020/01/HEAG003-Archaeometallurgy-Guidelines.pdf#page=43",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1500,
+        1650
+      ]
+    },
+    {
       "id": "dangon-figured-drawloom",
       "name": "Dangon figured-fabric drawloom",
       "domain": "manufacturing-robotics",
@@ -901,6 +1178,33 @@
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co44931",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "water-powered-rolling-slitting-mill",
+      "name": "Water-powered rolling and slitting mill",
+      "domain": "manufacturing-robotics",
+      "subdomain": "metal-forming",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1650,
+      "date_label": "17th century, c. 1650",
+      "era": "early-modern",
+      "summary": "Seventeenth-century water-powered mills used opposed adjustable rolls to flatten heated iron and cutting rolls to slit sheets into rods for nails.",
+      "novelty": "Adjustable roll clearance and powered slitting convert hot iron into reproducible sections.",
+      "sources": [
+        {
+          "title": "Historic England – Archaeometallurgy: Guidelines for Best Practice",
+          "url": "https://old.historicalmetallurgy.org/wp-content/uploads/2020/01/HEAG003-Archaeometallurgy-Guidelines.pdf#page=43",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1600,
+        1699
       ]
     },
     {
@@ -1073,6 +1377,34 @@
       ]
     },
     {
+      "id": "verbruggen-precision-boring-mill",
+      "name": "Verbruggen large-scale precision boring mill",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1770,
+      "date_label": "1770",
+      "era": "industrial",
+      "summary": "Jan and Pieter Verbruggen built a precision boring mill at Woolwich in 1770, following earlier cast-metal boring developments by Jean Maritz in 1714. The mill remained in service into the 1840s.",
+      "novelty": "Externally powered precision boring enables accurate internal cylindrical surfaces at large scale.",
+      "sources": [
+        {
+          "title": "Science Museum Group – Model of horse-power gun-boring machine",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46453/model-of-horse-power-gun-boring-machine",
+          "kind": "institutional"
+        },
+        {
+          "title": "Association du patrimoine militaire de Lyon – Les Maritz fondeurs de canons",
+          "url": "https://museemilitairelyon.com/2023/01/19/les-maritz-et-lartillerie-au-xviii-siecle/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "factory-system",
       "name": "Water-powered factory",
       "domain": "manufacturing-robotics",
@@ -1193,6 +1525,29 @@
         {
           "title": "Strutt's North Mill · The spinning mule",
           "url": "https://www.belpernorthmill.org.uk/collections/our-favourite-things/the-spinning-mule/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "steam-driven-rolling-mill",
+      "name": "Steam-driven metal rolling mill",
+      "domain": "manufacturing-robotics",
+      "subdomain": "metal-forming",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1781,
+      "date_label": "1781",
+      "era": "industrial",
+      "summary": "Matthew Boulton and James Watt applied steam power to an iron rolling mill in 1781, extending powered rolling beyond sites with suitable water flows.",
+      "novelty": "Steam power supplies regular rotary drive to metal rolling machinery independent of river flow.",
+      "sources": [
+        {
+          "title": "Historic England – Archaeometallurgy: Guidelines for Best Practice",
+          "url": "https://old.historicalmetallurgy.org/wp-content/uploads/2020/01/HEAG003-Archaeometallurgy-Guidelines.pdf#page=43",
           "kind": "institutional"
         }
       ]
@@ -1322,6 +1677,29 @@
           "title": "Henry Maudslay's original screw-cutting lathe, c.1800",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46284/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hare-oxyhydrogen-blowpipe",
+      "name": "Hare oxyhydrogen blowpipe",
+      "domain": "manufacturing-robotics",
+      "subdomain": "thermal-processing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1801,
+      "date_label": "10 December 1801",
+      "era": "industrial",
+      "summary": "Robert Hare reported his blowpipe work to the Chemical Society of Philadelphia in December 1801; his 1802 memoir describes intense heat from hydrogen and oxygen combustion.",
+      "novelty": "A concentrated gas flame makes fusion of difficult-to-melt materials feasible.",
+      "sources": [
+        {
+          "title": "Robert Hare – Memoir on the supply and application of the blow-pipe",
+          "url": "https://wellcomecollection.org/works/xdt98avf",
+          "kind": "primary"
         }
       ]
     },
@@ -1483,6 +1861,29 @@
           "title": "European Route of Industrial Heritage · Textile processes",
           "url": "https://www.erih.net/fileadmin/Mediendatenbank/Downloads/7_SERVICE/SERVICE_DOWNLOADS/ERIH_Brochures/ERIH-BROCHURE_EN_10.2017.pdf#page=30",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "whitehead-spiral-gear-hobbing",
+      "name": "Whitehead spiral-gear hobbing",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1835,
+      "date_label": "1835",
+      "era": "industrial",
+      "summary": "Joseph Whitehead applied the hobbing principle to a production machine for spiral gears in 1835, before later general-purpose cylindrical gear hobs.",
+      "novelty": "Relative cutter and blank motion generates gear teeth progressively.",
+      "sources": [
+        {
+          "title": "Gear Cutting Tools: Science and Engineering",
+          "url": "https://api.pageplace.de/preview/DT0400.9781351712224_A31470338/preview-9781351712224_A31470338.pdf#page=36",
+          "kind": "paper"
         }
       ]
     },
@@ -1676,6 +2077,75 @@
       ]
     },
     {
+      "id": "talbot-photographic-metal-etching",
+      "name": "Talbot bichromated-gelatin metal etching",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1852,
+      "date_label": "1852",
+      "era": "industrial",
+      "summary": "William Henry Fox Talbot patented photographic engraving in 1852, transferring an image to a light-sensitive gelatin coating on a metal plate before etching.",
+      "novelty": "Light exposure hardens a resist so selected metal regions survive chemical etching.",
+      "sources": [
+        {
+          "title": "RISD Museum – Talbot and the Mechanization of Labor in Victorian Britain",
+          "url": "https://risdmuseum.org/issue-20-technologies/object-lesson-printers-ink-and-old-lace-talbot-and-mechanization-labor",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hydraulic-mining-monitor",
+      "name": "Hydraulic mining nozzle",
+      "domain": "manufacturing-robotics",
+      "subdomain": "jet-machining",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1853,
+      "date_label": "1853",
+      "era": "industrial",
+      "summary": "In spring 1853 Edward Matteson used a hose and brass nozzle at American Hill near Nevada City, directing a pressurized water jet against gold-bearing gravel.",
+      "novelty": "A localized high-velocity water stream removes solid material mechanically.",
+      "sources": [
+        {
+          "title": "Caltrans – Water Conveyance Systems in California",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/environmental-analysis/documents/ser/canalsditches-a11y.pdf#page=45",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fluted-paper-corrugating",
+      "name": "Fluted paper corrugating",
+      "domain": "manufacturing-robotics",
+      "subdomain": "packaging",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1856,
+      "date_label": "1856",
+      "era": "industrial",
+      "summary": "Healy and Allen patented corrugation of sheet material in England in 1856 for use in ventilated hatbands.",
+      "novelty": "Repeated flutes give thin sheet material an elastic corrugated profile.",
+      "sources": [
+        {
+          "title": "Coffin – Progress in Paper Physics Seminar, history of corrugated board",
+          "url": "https://publications.vtt.fi/pdf/technology/2020/T378.pdf#page=27",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "gear-hobbing",
       "name": "Generating gear hobbing",
       "domain": "manufacturing-robotics",
@@ -1722,6 +2192,33 @@
       ]
     },
     {
+      "id": "brown-cylindrical-grinding-attachment",
+      "name": "Brown cylindrical lathe grinding attachment",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1865,
+      "date_label": "c. 1865",
+      "era": "industrial",
+      "summary": "Brown & Sharpe developed lathe-mounted grinding attachments for sewing-machine needle bars and other precision cylindrical parts between 1865 and 1875.",
+      "novelty": "A rotating abrasive attachment finishes hardened cylindrical work on a conventional lathe.",
+      "sources": [
+        {
+          "title": "Tempe History Museum – Brown & Sharpe Manufacturing Corporation",
+          "url": "https://emuseum.tempe.gov/people/17949/brown--sharpe-manufacturing-corporation?ctx=bd3b7579d32054ce386a83aa1fabc12cc0536439&idx=6",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1865,
+        1874
+      ]
+    },
+    {
       "id": "cam-controlled-automatic-screw-machine",
       "name": "Cam-sequenced automatic screw machine",
       "domain": "manufacturing-robotics",
@@ -1763,6 +2260,29 @@
         {
           "title": "1880 US Census · Report on the manufactures of the United States",
           "url": "https://www2.census.gov/library/publications/decennial/1880/vol-02-manufactures/1880_v2-13.pdf#page=26",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "reuleaux-kinematic-chain-theory",
+      "name": "Reuleaux kinematic-chain theory",
+      "domain": "manufacturing-robotics",
+      "subdomain": "robot-kinematics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1875,
+      "date_label": "1875",
+      "era": "industrial",
+      "summary": "Franz Reuleaux published Theoretische Kinematik in 1875, treating machinery as connected constrained mechanisms through a systematic kinematic theory.",
+      "novelty": "The mechanism can be analyzed through links and constrained relative motions.",
+      "sources": [
+        {
+          "title": "Franz Reuleaux – Theoretische Kinematik (1875)",
+          "url": "https://www.dmg-lib.org/dmglib/main/portal.jsp?id=17009&mainNaviState=browsen.docum.meta",
           "kind": "primary"
         }
       ]
@@ -1837,6 +2357,52 @@
         {
           "title": "US Supreme Court · Thomson Spot Welder Co. v. Ford Motor Co.",
           "url": "https://www.govinfo.gov/content/pkg/USREPORTS-265/pdf/USREPORTS-265-445.pdf#page=5",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "crown-cork-bottle-seal",
+      "name": "Painter crown cork bottle seal",
+      "domain": "manufacturing-robotics",
+      "subdomain": "packaging",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1892,
+      "date_label": "2 February 1892",
+      "era": "industrial",
+      "summary": "William Painter received patent 468258 on 2 February 1892 for his crown cork bottle cap, using a crimped metal flange and compressible liner around a defined bottle neck.",
+      "novelty": "A reproducible disposable bottle seal supports machine filling and capping.",
+      "sources": [
+        {
+          "title": "ASME – Crown Cork and Soda Filling Machine",
+          "url": "https://www.asme.org/wwwasmeorg/media/resourcefiles/aboutasme/who%20we%20are/engineering%20history/landmarks/174-crown-cork-soda-filling-machine.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "judson-clasp-locker",
+      "name": "Judson sliding clasp locker",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1893,
+      "date_label": "29 August 1893",
+      "era": "industrial",
+      "summary": "Whitcomb Judson received US patent 504038 on 29 August 1893 for a guide operated along rows of interlocking shoe clasps.",
+      "novelty": "A single sliding movement progressively engages or disengages a line of clasps.",
+      "sources": [
+        {
+          "title": "Whitcomb Judson – US504038, Clasp locker or unlocker for shoes",
+          "url": "https://patentyogi.com/wp-content/uploads/2015/11/US504038.pdf#page=2",
           "kind": "primary"
         }
       ]
@@ -2063,6 +2629,52 @@
       ]
     },
     {
+      "id": "self-aligning-ball-bearing",
+      "name": "Wingquist self-aligning steel ball bearing",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-elements",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1907,
+      "date_label": "1907",
+      "era": "industrial",
+      "summary": "Sven Wingquist designed a self-aligning steel ball bearing in 1907 with two rows of balls in a common outer race.",
+      "novelty": "The bearing accommodates shaft misalignment while retaining low-friction rolling contact.",
+      "sources": [
+        {
+          "title": "MoMA – Sven Wingquist, Self-Aligning Ball Bearing (1907)",
+          "url": "https://www.moma.org/collection/works/2682?art_term_slug=industrial-design&sov_referrer=art_term",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "taggart-dental-investment-casting",
+      "name": "Taggart compressed-gas dental investment casting",
+      "domain": "manufacturing-robotics",
+      "subdomain": "precision-casting",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1907,
+      "date_label": "1907",
+      "era": "industrial",
+      "summary": "William Taggart introduced a cast-inlay machine in 1907 using gas pressure to fill a refractory mold formed around a sacrificial wax pattern.",
+      "novelty": "Pressure-assisted casting reproduces the fine geometry of a dental wax pattern.",
+      "sources": [
+        {
+          "title": "Sindecuse Museum of Dentistry – Taggart Cast Inlay Machine",
+          "url": "https://www.sindecusekiosk.org/artifacts-history/1890-1915-taggart-cast-inlay-machine",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "assembly-line",
       "name": "Moving assembly line",
       "domain": "manufacturing-robotics",
@@ -2105,6 +2717,29 @@
           "title": "US1236783 · Separable fastener",
           "url": "https://patentimages.storage.googleapis.com/3e/c3/6a/b953f875a37c4f/US1236783.pdf#page=2",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "maag-involute-gear-grinding",
+      "name": "Maag involute gear grinding",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1913,
+      "date_label": "1913",
+      "era": "industrial",
+      "summary": "Maag developed a prototype gear-grinding method in 1913 using a profiled wheel and automatic compensation for abrasive wear.",
+      "novelty": "Controlled abrasive finishing improves gear tooth profile accuracy.",
+      "sources": [
+        {
+          "title": "Gear Cutting Tools: Science and Engineering",
+          "url": "https://api.pageplace.de/preview/DT0400.9781351712224_A31470338/preview-9781351712224_A31470338.pdf#page=36",
+          "kind": "paper"
         }
       ]
     },
@@ -2168,6 +2803,29 @@
       ]
     },
     {
+      "id": "centrifugal-dental-investment-casting",
+      "name": "Centrifugal dental investment casting",
+      "domain": "manufacturing-robotics",
+      "subdomain": "precision-casting",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1919,
+      "date_label": "1919",
+      "era": "industrial",
+      "summary": "The Hollenback centrifugal dental casting machine was patented in 1919, using rotation to fill a refractory lost-wax mold.",
+      "novelty": "Centrifugal force drives molten dental alloy into finely detailed cavities.",
+      "sources": [
+        {
+          "title": "Sindecuse Museum of Dentistry – Taggart Cast Inlay Machine",
+          "url": "https://www.sindecusekiosk.org/artifacts-history/1890-1915-taggart-cast-inlay-machine",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "statistical-process-control",
       "name": "Statistical process control",
       "domain": "manufacturing-robotics",
@@ -2210,6 +2868,56 @@
           "title": "NASA proceedings · A historical view on the Bridgman method",
           "url": "https://ntrs.nasa.gov/api/citations/19930002495/downloads/19930002495.pdf#page=208",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "bridgman-high-pressure-pumping",
+      "name": "Bridgman high-pressure hydraulic apparatus",
+      "domain": "manufacturing-robotics",
+      "subdomain": "jet-machining",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1925,
+      "date_label": "1920s, c. 1925",
+      "era": "industrial",
+      "summary": "By the 1920s Percy Bridgman used multiple pumps with hydraulic presses in Harvard high-pressure experiments. Later work increased the achievable pressure substantially.",
+      "novelty": "Staged hydraulic pumping and reliable pressure containment enable experiments at extreme fluid pressures.",
+      "sources": [
+        {
+          "title": "Harvard Collection of Historical Scientific Instruments – High pressure apparatus components and samples",
+          "url": "https://chsi.emuseum.com/objects/19573/high-pressure-apparatus-components-and-samples",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1920,
+        1929
+      ]
+    },
+    {
+      "id": "nicholls-automatic-sand-molding",
+      "name": "Nicholls automatic sand mold-making machine",
+      "domain": "manufacturing-robotics",
+      "subdomain": "precision-casting",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1926,
+      "date_label": "1 April 1926",
+      "era": "industrial",
+      "summary": "William Nicholls filed a mold-making machine patent in 1926 for automatically filling, jolting, squeezing and unloading foundry mold flasks.",
+      "novelty": "Sequential powered operations mechanize the production of reproducible sand molds.",
+      "sources": [
+        {
+          "title": "William H. Nicholls – US1707411, Automatically-operating mold-making machine",
+          "url": "https://patents.google.com/patent/US1707411A/en",
+          "kind": "primary"
         }
       ]
     },
@@ -2273,6 +2981,34 @@
       ]
     },
     {
+      "id": "jacquet-anodic-electropolishing",
+      "name": "Jacquet anodic electropolishing",
+      "domain": "manufacturing-robotics",
+      "subdomain": "surface-finishing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1930,
+      "date_label": "1930",
+      "era": "industrial",
+      "summary": "French patent 707526 of 1930 records electropolishing work by Pierre Jacquet and H. Figour; Jacquet reported bright copper surfaces in 1935.",
+      "novelty": "Controlled anodic dissolution produces smooth metal surfaces without mechanical abrasives.",
+      "sources": [
+        {
+          "title": "Pierre Jacquet – Electrolytic and Chemical Polishing",
+          "url": "https://elchi.eu/wp-content/uploads/Electropolishing-Jacquet-1956-review.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "Concordia University – History of electropolishing",
+          "url": "https://spectrum.library.concordia.ca/id/eprint/987996/1/Krishna_MASc_S2021.pdf#page=14",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "sintered-porous-metal-bearing",
       "name": "Press-and-sinter porous metal bearings",
       "domain": "manufacturing-robotics",
@@ -2319,6 +3055,29 @@
       ]
     },
     {
+      "id": "penning-magnetron-sputter-cathode",
+      "name": "Penning magnetron sputter cathode",
+      "domain": "manufacturing-robotics",
+      "subdomain": "thin-films",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1936,
+      "date_label": "1936",
+      "era": "industrial",
+      "summary": "Penning described magnetron cathode configurations in 1936; later versions confined electron motion within a cylindrical geometry.",
+      "novelty": "Magnetic confinement sustains ionization adjacent to the cathode for sputter deposition.",
+      "sources": [
+        {
+          "title": "Society of Vacuum Coaters – Historical Development of Controlled Ion-assisted and Plasma-assisted PVD Processes",
+          "url": "https://www.svc.org/clientuploads/directory/resource_library/97_109.pdf#page=4",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "stockbarger-temperature-gradient",
       "name": "Stockbarger gradient-controlled crystal growth",
       "domain": "manufacturing-robotics",
@@ -2337,6 +3096,34 @@
         {
           "title": "NASA proceedings · A historical view on the Bridgman method",
           "url": "https://ntrs.nasa.gov/api/citations/19930002495/downloads/19930002495.pdf#page=208",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "vitallium-precision-investment-casting",
+      "name": "Vitallium precision dental investment casting",
+      "domain": "manufacturing-robotics",
+      "subdomain": "precision-casting",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1936,
+      "date_label": "1936",
+      "era": "industrial",
+      "summary": "By 1936 cast Vitallium dental alloy had been refined for improved strength and ductility and adapted to orthopedic use. The precision casting practice subsequently transferred to aircraft engine blades.",
+      "novelty": "Refractory investment molds reproduce precise cobalt-alloy components.",
+      "sources": [
+        {
+          "title": "Association of Surgical Technologists – Understanding Metals in the Operating Room",
+          "url": "https://www.ast.org/pdf/213.pdf#page=5",
+          "kind": "institutional"
+        },
+        {
+          "title": "Casting Superalloys for Structural Applications",
+          "url": "https://www.tms.org/Superalloys/10.7449/2010/Superalloys_2010_117_130.pdf#page=2",
           "kind": "paper"
         }
       ]
@@ -2635,6 +3422,29 @@
           "title": "MIT Science Reporter—\"Automatically Programmed Tools\" (1959) | Infinite MIT",
           "url": "https://infinite.mit.edu/video/mit-science-reporter%E2%80%94automatically-programmed-tools-1959/",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "absolute-glass-fibre-air-filter",
+      "name": "Absolute glass-fibre air filter",
+      "domain": "manufacturing-robotics",
+      "subdomain": "clean-manufacturing",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1953,
+      "date_label": "1953",
+      "era": "atomic-digital",
+      "summary": "Walter Smith at Arthur D. Little developed an absolute air filter for the US Atomic Energy Commission in 1953, following development of all-glass-fibre filter paper in 1951.",
+      "novelty": "Fine fibrous filtration removes airborne particles from a controlled air stream.",
+      "sources": [
+        {
+          "title": "ASHRAE Journal – History of HEPA Filters",
+          "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/ASHRAE%20Journal/125thAnniversaryArticles/38-54_Naughton_Historical_V2.pdf#page=4",
+          "kind": "institutional"
         }
       ]
     },
@@ -6037,10 +6847,45 @@
       ]
     },
     {
-      "from": "lost-wax-casting",
+      "from": "fiberglass-composite",
+      "to": "absolute-glass-fibre-air-filter",
+      "type": "enables",
+      "note": "Industrial glass fibre production supplies fine fibre material for filter media.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourdrinier-paper-machine",
+      "to": "absolute-glass-fibre-air-filter",
+      "type": "enables",
+      "note": "Papermaking machinery forms fibrous filter sheets.",
+      "confidence": "inferred"
+    },
+    {
       "to": "aerospace-investment-casting",
-      "type": "derives-from",
-      "note": "Sacrificial patterns generate refractory molds with detailed contours.",
+      "type": "enables",
+      "note": "Gas-turbine development creates demand for precise heat-resistant blade geometries.",
+      "confidence": "inferred",
+      "from": "centrifugal-turbojet-ground-test"
+    },
+    {
+      "from": "vitallium-precision-investment-casting",
+      "to": "aerospace-investment-casting",
+      "type": "enables",
+      "note": "Investment-cast dental alloy Vitallium was adapted successfully to turbine blade manufacture.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Casting Superalloys for Structural Applications",
+          "url": "https://www.tms.org/Superalloys/10.7449/2010/Superalloys_2010_117_130.pdf#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "carolingian-crank-grindstone",
+      "to": "al-jazari-crankshaft",
+      "type": "enables",
+      "note": "Hand-cranked machines illustrate continuous rotary mechanisms before the linkage described by Al-Jazari.",
       "confidence": "inferred"
     },
     {
@@ -6055,6 +6900,20 @@
       "to": "al-jazari-crankshaft",
       "type": "enables",
       "note": "A turning waterwheel provides a continuous drive for the lifting mechanism.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "flywheel-pump-drill",
+      "to": "anglo-scandinavian-woodturning-lathe",
+      "type": "enables",
+      "note": "Earlier rotational woodworking machinery demonstrates cord-driven spindle motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "amici-immersion-objective",
+      "to": "arf-immersion-lithography",
+      "type": "enables",
+      "note": "Filling the lens gap with a higher-index liquid raised the numerical aperture and let the projection optics resolve finer features.",
       "confidence": "inferred"
     },
     {
@@ -6135,6 +6994,13 @@
       "confidence": "inferred"
     },
     {
+      "to": "atom-positioning",
+      "type": "enables",
+      "note": "Piezoelectric actuation provides fine tip motion to relocate individual atoms.",
+      "confidence": "inferred",
+      "from": "piezoelectricity"
+    },
+    {
       "from": "scanning-tunneling-microscope",
       "to": "atom-positioning",
       "type": "requires",
@@ -6147,6 +7013,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "to": "atom-positioning",
+      "type": "enables",
+      "note": "High-vacuum equipment supports clean surfaces during atom manipulation.",
+      "confidence": "inferred",
+      "from": "vacuum-pump"
     },
     {
       "from": "glassmaking",
@@ -6240,11 +7113,18 @@
       "confidence": "inferred"
     },
     {
-      "from": "bramah-hydraulic-press",
+      "from": "crown-cork-bottle-seal",
       "to": "automatic-bottle-fill-cap",
       "type": "enables",
-      "note": "A guided press can apply controlled force to crimp caps onto bottles.",
-      "confidence": "inferred"
+      "note": "Painter designed filling and capping machinery to apply his crown cork closure.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "ASME – Crown Cork and Soda Filling Machine",
+          "url": "https://www.asme.org/wwwasmeorg/media/resourcefiles/aboutasme/who%20we%20are/engineering%20history/landmarks/174-crown-cork-soda-filling-machine.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "glassmaking",
@@ -6254,11 +7134,11 @@
       "confidence": "inferred"
     },
     {
-      "from": "blast-furnace-mold-casting",
       "to": "automatic-green-sand-molding",
-      "type": "enables",
-      "note": "The casting process requires a cavity for each poured component.",
-      "confidence": "inferred"
+      "type": "derives-from",
+      "note": "Automated filling and compaction precede modern green-sand molding cycles.",
+      "confidence": "inferred",
+      "from": "nicholls-automatic-sand-molding"
     },
     {
       "from": "pressure-die-casting",
@@ -6366,10 +7246,24 @@
       "confidence": "inferred"
     },
     {
+      "to": "blanchard-copying-lathe",
+      "type": "enables",
+      "note": "A rotating cutter removes material along the mechanically copied contour.",
+      "confidence": "inferred",
+      "from": "horizontal-milling-machine"
+    },
+    {
       "from": "screw-cutting-lathe",
       "to": "blanchard-copying-lathe",
       "type": "enables",
       "note": "Rotating workholding and controlled tool motion underpin profile duplication.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "late-medieval-european-iron-foundry",
+      "to": "blast-furnace-mold-casting",
+      "type": "enables",
+      "note": "Established late-medieval iron casting precedes the widespread direct pouring of liquid iron from blast furnaces.",
       "confidence": "inferred"
     },
     {
@@ -6464,6 +7358,48 @@
       "confidence": "inferred"
     },
     {
+      "to": "bridgman-directional-solidification",
+      "type": "enables",
+      "note": "Crystal growth through controlled melting and solidification supplies a related laboratory method.",
+      "confidence": "inferred",
+      "from": "verneuil-flame-fusion"
+    },
+    {
+      "to": "bridgman-high-pressure-pumping",
+      "type": "derives-from",
+      "note": "Hydraulic force multiplication underlies the pressure apparatus.",
+      "confidence": "inferred",
+      "from": "bramah-hydraulic-press"
+    },
+    {
+      "from": "pascal-hydrostatic-pressure",
+      "to": "bridgman-high-pressure-pumping",
+      "type": "enables",
+      "note": "A confined liquid transmitted pressure from the small pump pistons to the larger working face of the press.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lockstitch-machine",
+      "to": "brown-cylindrical-grinding-attachment",
+      "type": "enables",
+      "note": "Sewing-machine production prompted precision needle-bar grinding.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Tempe History Museum – Brown & Sharpe Manufacturing Corporation",
+          "url": "https://emuseum.tempe.gov/people/17949/brown--sharpe-manufacturing-corporation?ctx=bd3b7579d32054ce386a83aa1fabc12cc0536439&idx=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "screw-cutting-lathe",
+      "to": "brown-cylindrical-grinding-attachment",
+      "type": "enables",
+      "note": "A lathe supplies workpiece rotation and controlled longitudinal feed.",
+      "confidence": "inferred"
+    },
+    {
       "from": "brushless-dc-motor",
       "to": "brushless-servo-motor",
       "type": "derives-from",
@@ -6492,6 +7428,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "silicon-steel-magnetic-core",
+      "to": "brushless-servo-motor",
+      "type": "enables",
+      "note": "Thin silicon steel laminations limited losses as the changing stator field drove repeated cycles of magnetization.",
+      "confidence": "inferred"
+    },
+    {
       "from": "transistor",
       "to": "brushless-servo-motor",
       "type": "requires",
@@ -6510,6 +7453,13 @@
       "to": "cam-controlled-automatic-screw-machine",
       "type": "derives-from",
       "note": "Indexable tooling carries out multiple cuts from a single workholding setup.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rotary-quern",
+      "to": "carolingian-crank-grindstone",
+      "type": "enables",
+      "note": "A rotary stone working surface is adapted to sharpening with continuous cranked rotation.",
       "confidence": "inferred"
     },
     {
@@ -6541,11 +7491,39 @@
       "confidence": "inferred"
     },
     {
+      "to": "centerless-grinding",
+      "type": "enables",
+      "note": "Bearing production creates demand for dimensionally consistent cylindrical components.",
+      "confidence": "inferred",
+      "from": "self-aligning-ball-bearing"
+    },
+    {
       "from": "universal-cylindrical-grinding",
       "to": "centerless-grinding",
       "type": "derives-from",
       "note": "A rotating abrasive wheel finishes a cylindrical workpiece.",
       "confidence": "inferred"
+    },
+    {
+      "from": "hooke-linear-elasticity",
+      "to": "centrifugal-dental-investment-casting",
+      "type": "enables",
+      "note": "Elastic energy stored in a wound spring drove the casting arm as it spun the mold and crucible.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "centrifugal-dental-investment-casting",
+      "type": "derives-from",
+      "note": "Centrifugal machines improved the pressure-based dental casting procedure.",
+      "confidence": "documented",
+      "from": "taggart-dental-investment-casting",
+      "sources": [
+        {
+          "title": "Sindecuse Museum of Dentistry – Taggart Cast Inlay Machine",
+          "url": "https://www.sindecusekiosk.org/artifacts-history/1890-1915-taggart-cast-inlay-machine",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "automated-fiber-placement",
@@ -6623,6 +7601,13 @@
       "type": "enables",
       "note": "A precision worm and indexed wheel demonstrate controlled angular graduation in instrument manufacture.",
       "confidence": "inferred"
+    },
+    {
+      "to": "circular-dividing-engine",
+      "type": "enables",
+      "note": "Precision endless screws and toothed wheels from instrument clockwork support angular indexing.",
+      "confidence": "inferred",
+      "from": "mechanical-clock"
     },
     {
       "from": "digital-micromirror-device",
@@ -6828,10 +7813,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "grooved-rolling-mill",
+      "from": "fluted-paper-corrugating",
       "to": "continuous-corrugated-board",
       "type": "enables",
-      "note": "Driven profiled rolls provide a way to form repeated corrugations in passing stock.",
+      "note": "Fluting practice advanced from 1856 hatbands through Jones’s packing and Long’s liner-bonded board to continuous production.",
       "confidence": "inferred"
     },
     {
@@ -6856,6 +7841,13 @@
       "from": "gauge-blocks"
     },
     {
+      "from": "orthographic-architectural-drafting",
+      "to": "coordinate-measuring-machine",
+      "type": "enables",
+      "note": "A dimensioned plan supplied the nominal positions of holes and edges against which inspectors checked the machine’s two coordinate readings.",
+      "confidence": "inferred"
+    },
+    {
       "from": "recirculating-ball-screw",
       "to": "coordinate-measuring-machine",
       "type": "enables",
@@ -6867,6 +7859,13 @@
       "to": "copper-dual-damascene",
       "type": "requires",
       "note": "Polishing removes excess copper above the embedded wiring.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "elkington-electroplating",
+      "to": "copper-dual-damascene",
+      "type": "enables",
+      "note": "Electroplating grew copper from a conductive seed layer to fill the trenches and vias before polishing.",
       "confidence": "inferred"
     },
     {
@@ -6919,18 +7918,32 @@
       "confidence": "inferred"
     },
     {
+      "from": "bramah-hydraulic-press",
+      "to": "crown-cork-bottle-seal",
+      "type": "enables",
+      "note": "Press-forming and crimping principles support closing a formed metal cap.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cold-die-press-forming",
+      "to": "crown-cork-bottle-seal",
+      "type": "enables",
+      "note": "Stamped metal caps require shaped sheet-metal flanges.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "crown-cork-bottle-seal",
+      "type": "enables",
+      "note": "Bottle necks provide the mating surface on which the closure forms a seal.",
+      "confidence": "inferred"
+    },
+    {
       "to": "cylinder-boring",
       "type": "enables",
       "note": "Large hollow iron castings supply the stock for accurately bored cylinders.",
       "confidence": "inferred",
       "from": "blast-furnace-mold-casting"
-    },
-    {
-      "from": "bow-drill",
-      "to": "cylinder-boring",
-      "type": "enables",
-      "note": "Rotary drilling established controlled material removal around a fixed cutting axis.",
-      "confidence": "inferred"
     },
     {
       "from": "cast-iron",
@@ -6944,6 +7957,13 @@
       "to": "cylinder-boring",
       "type": "enables",
       "note": "Steam engine builders needed large cylinders that lost little steam past the piston.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "verbruggen-precision-boring-mill",
+      "to": "cylinder-boring",
+      "type": "derives-from",
+      "note": "Large-scale precision boring at Woolwich preceded the Bersham steam-cylinder machine.",
       "confidence": "inferred"
     },
     {
@@ -6966,6 +7986,13 @@
       "type": "enables",
       "note": "Centralized power and preparation of fibre at the mill support continuous powered carding.",
       "confidence": "inferred"
+    },
+    {
+      "to": "cylindrical-carding-engine",
+      "type": "enables",
+      "note": "Seed removal prepares cotton for subsequent mechanical fibre preparation.",
+      "confidence": "inferred",
+      "from": "indian-roller-cotton-gin"
     },
     {
       "from": "copper-smelting",
@@ -6996,6 +8023,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "flyer-bobbin-spinning-wheel",
+      "to": "dangon-figured-drawloom",
+      "type": "enables",
+      "note": "Steady yarn winding and supply support repeated fine pattern weaving.",
+      "confidence": "inferred"
+    },
+    {
       "from": "horizontal-treadle-loom",
       "to": "dangon-figured-drawloom",
       "type": "enables",
@@ -7019,9 +8053,16 @@
     {
       "to": "denavit-hartenberg-kinematics",
       "type": "enables",
-      "note": "Coordinate transformations express relative position and orientation of links.",
+      "note": "Matrices express changes of coordinate frames along serial mechanisms.",
       "confidence": "inferred",
-      "from": "analytic-geometry"
+      "from": "matrix-algebra"
+    },
+    {
+      "to": "denavit-hartenberg-kinematics",
+      "type": "enables",
+      "note": "Kinematic chains of constrained links provide the subject of the matrix notation.",
+      "confidence": "inferred",
+      "from": "reuleaux-kinematic-chain-theory"
     },
     {
       "from": "planar-process",
@@ -7052,10 +8093,31 @@
       "confidence": "inferred"
     },
     {
+      "to": "dnq-novolac-positive-resist",
+      "type": "enables",
+      "note": "Phenol-formaldehyde resin chemistry provides the novolac polymer family.",
+      "confidence": "inferred",
+      "from": "bakelite"
+    },
+    {
+      "to": "dnq-novolac-positive-resist",
+      "type": "enables",
+      "note": "Coating, mask exposure and selective development provide the established lithographic workflow.",
+      "confidence": "inferred",
+      "from": "negative-photoresist-patterning"
+    },
+    {
       "from": "photolithography",
       "to": "dnq-novolac-positive-resist",
       "type": "enables",
       "note": "Photographic pattern transfer creates the application for positive-tone etch masks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "han-spindle-wheel",
+      "to": "drawloom-pattern-harness",
+      "type": "enables",
+      "note": "Mechanized preparation of silk yarn supports the patterned silk weaving carried out on drawlooms.",
       "confidence": "inferred"
     },
     {
@@ -7066,10 +8128,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "ironworking",
+      "from": "early-medieval-wire-drawplate",
       "to": "drawplate-wire-drawing",
-      "type": "enables",
-      "note": "A durable perforated die constrains softer metal as it is drawn through it.",
+      "type": "derives-from",
+      "note": "Medieval drawing benches extend the earlier hand-drawing method to wire manufacture.",
       "confidence": "inferred"
     },
     {
@@ -7094,11 +8156,46 @@
       "from": "servo-actuator-feedback"
     },
     {
+      "from": "ironworking",
+      "to": "early-medieval-wire-drawplate",
+      "type": "enables",
+      "note": "Ironworking supplies hard plate material for drawing softer wire.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "metal-hand-saw-file",
+      "to": "early-medieval-wire-drawplate",
+      "type": "enables",
+      "note": "Metal tooling and fine-file finishing enable preparation of smooth drawplate holes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "absolute-glass-fibre-air-filter",
+      "to": "electret-meltblown-filtration",
+      "type": "enables",
+      "note": "Existing fine-fibre filtration practice establishes the particulate capture function.",
+      "confidence": "inferred"
+    },
+    {
       "from": "screw-injection-molding",
       "to": "electret-meltblown-filtration",
       "type": "enables",
       "note": "Extrusion of thermoplastics supplies a route to fine polymer fibre production.",
       "confidence": "inferred"
+    },
+    {
+      "to": "electret-meltblown-filtration",
+      "type": "enables",
+      "note": "Stereospecific propylene polymerization supplies isotactic polypropylene for fine meltblown fibre webs.",
+      "confidence": "inferred",
+      "from": "ziegler-natta-polymerization"
+    },
+    {
+      "to": "electric-arc-welding",
+      "type": "enables",
+      "note": "Sustained electric arcs established a concentrated source of heat.",
+      "confidence": "inferred",
+      "from": "carbon-arc-lamp"
     },
     {
       "to": "electric-arc-welding",
@@ -7115,11 +8212,32 @@
       "from": "electric-arc-welding"
     },
     {
-      "from": "faraday-electrolysis-laws",
+      "to": "electrical-discharge-machining",
+      "type": "enables",
+      "note": "High-voltage switching demonstrates repeatable electrical breakdown across a gap.",
+      "confidence": "inferred",
+      "from": "high-voltage-magneto-ignition"
+    },
+    {
+      "to": "electrical-discharge-machining",
+      "type": "enables",
+      "note": "Repeated controlled spark discharges provide a practical basis for noncontact metal erosion.",
+      "confidence": "inferred",
+      "from": "spark-gap-radio-transmitter"
+    },
+    {
       "to": "electrochemical-machining",
       "type": "enables",
-      "note": "Controlled electrical charge removes conductive metal at an anodic interface.",
-      "confidence": "inferred"
+      "note": "Controlled tool-workpiece clearance establishes a precision noncontact machine architecture.",
+      "confidence": "inferred",
+      "from": "electrical-discharge-machining"
+    },
+    {
+      "to": "electrochemical-machining",
+      "type": "enables",
+      "note": "Anodic dissolution extends from surface smoothing to controlled shaping.",
+      "confidence": "inferred",
+      "from": "jacquet-anodic-electropolishing"
     },
     {
       "from": "bramah-hydraulic-press",
@@ -7353,11 +8471,25 @@
       "confidence": "inferred"
     },
     {
+      "to": "fixed-abrasive-multiwire-slicing",
+      "type": "enables",
+      "note": "Fine uniform metal wire is the basis of the parallel cutting wires.",
+      "confidence": "inferred",
+      "from": "drawplate-wire-drawing"
+    },
+    {
       "from": "float-zone-silicon",
       "to": "fixed-abrasive-multiwire-slicing",
       "type": "enables",
       "note": "Large crystal rods supply feedstock for parallel wafer cutting.",
       "confidence": "inferred"
+    },
+    {
+      "to": "fixed-abrasive-multiwire-slicing",
+      "type": "enables",
+      "note": "Hard abrasive grains can cut crystalline silicon on moving wires.",
+      "confidence": "inferred",
+      "from": "synthetic-diamond-hpht"
     },
     {
       "from": "integrated-circuit",
@@ -7395,11 +8527,32 @@
       ]
     },
     {
+      "to": "fluted-paper-corrugating",
+      "type": "enables",
+      "note": "Continuous manufactured sheet supplies paper for fluting.",
+      "confidence": "inferred",
+      "from": "fourdrinier-paper-machine"
+    },
+    {
+      "to": "fluted-paper-corrugating",
+      "type": "enables",
+      "note": "Opposed profiled rollers form repeated ridges in sheet stock.",
+      "confidence": "inferred",
+      "from": "grooved-rolling-mill"
+    },
+    {
       "from": "spinning-wheel",
       "to": "flyer-bobbin-spinning-wheel",
       "type": "derives-from",
       "note": "A large wheel drives the spindle, with a flyer and bobbin adding continuous winding.",
       "confidence": "inferred"
+    },
+    {
+      "to": "flying-shuttle",
+      "type": "enables",
+      "note": "Developed treadle-operated loom mechanisms support independently actuated picking.",
+      "confidence": "inferred",
+      "from": "dangon-figured-drawloom"
     },
     {
       "from": "horizontal-treadle-loom",
@@ -7521,11 +8674,18 @@
       "confidence": "inferred"
     },
     {
-      "from": "screw-cutting-lathe",
       "to": "gear-hobbing",
-      "type": "enables",
-      "note": "Geared feed synchronizes two rotating axes at a controlled speed ratio.",
-      "confidence": "inferred"
+      "type": "derives-from",
+      "note": "Earlier production hobbing of spiral gears preceded Schiele’s cylindrical gear method.",
+      "confidence": "documented",
+      "from": "whitehead-spiral-gear-hobbing",
+      "sources": [
+        {
+          "title": "Gear Cutting Tools: Science and Engineering",
+          "url": "https://api.pageplace.de/preview/DT0400.9781351712224_A31470338/preview-9781351712224_A31470338.pdf#page=36",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "ccd-industrial-machine-vision",
@@ -7593,16 +8753,30 @@
     {
       "to": "grooved-rolling-mill",
       "type": "enables",
-      "note": "Foundry castings supply rigid frames and rolls capable of handling hot iron.",
+      "note": "Industrial ironmaking supplies large amounts of stock for hot deformation.",
       "confidence": "inferred",
-      "from": "blast-furnace-mold-casting"
+      "from": "coke-smelting"
     },
     {
       "to": "grooved-rolling-mill",
       "type": "enables",
-      "note": "Industrial ironmaking supplies large amounts of stock for hot deformation.",
+      "note": "Steam-powered rolling supplies an increasingly independent source of rotary power for profiled rolls.",
       "confidence": "inferred",
-      "from": "coke-smelting"
+      "from": "steam-driven-rolling-mill"
+    },
+    {
+      "to": "grooved-rolling-mill",
+      "type": "derives-from",
+      "note": "Cort adapted powered roll forming to grooved bar production.",
+      "confidence": "documented",
+      "from": "water-powered-rolling-slitting-mill",
+      "sources": [
+        {
+          "title": "Historic England – Archaeometallurgy: Guidelines for Best Practice",
+          "url": "https://old.historicalmetallurgy.org/wp-content/uploads/2020/01/HEAG003-Archaeometallurgy-Guidelines.pdf#page=43",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "hafted-tools",
@@ -7624,6 +8798,41 @@
       "type": "requires",
       "note": "Flake production supplied stone blanks for the mounted points.",
       "confidence": "inferred"
+    },
+    {
+      "to": "han-spindle-wheel",
+      "type": "enables",
+      "note": "Silk processing supplied an application for rotary fibre machinery.",
+      "confidence": "inferred",
+      "from": "mulberry-sericulture"
+    },
+    {
+      "to": "han-spindle-wheel",
+      "type": "derives-from",
+      "note": "Rotating spindles provide the fibre-twisting working element.",
+      "confidence": "inferred",
+      "from": "spindle-whorl"
+    },
+    {
+      "to": "han-spindle-wheel",
+      "type": "enables",
+      "note": "Rotary drive supplies faster spindle rotation.",
+      "confidence": "inferred",
+      "from": "wheel"
+    },
+    {
+      "to": "hare-oxyhydrogen-blowpipe",
+      "type": "requires",
+      "note": "Isolated hydrogen supplies fuel for the concentrated flame.",
+      "confidence": "inferred",
+      "from": "cavendish-hydrogen"
+    },
+    {
+      "to": "hare-oxyhydrogen-blowpipe",
+      "type": "requires",
+      "note": "Isolated oxygen supports the high-temperature combustion.",
+      "confidence": "inferred",
+      "from": "oxygen-gas-isolation"
     },
     {
       "from": "abbe-diffraction-limit",
@@ -7689,11 +8898,25 @@
       "confidence": "projected"
     },
     {
-      "from": "bramah-hydraulic-press",
       "to": "high-pressure-waterjet-cutting",
       "type": "enables",
-      "note": "Hydraulic pressure generation supports a sustained high-energy water stream.",
-      "confidence": "inferred"
+      "note": "High-pressure fluid generation supports narrow high-velocity cutting jets.",
+      "confidence": "inferred",
+      "from": "bridgman-high-pressure-pumping"
+    },
+    {
+      "to": "high-pressure-waterjet-cutting",
+      "type": "enables",
+      "note": "Pressurized vessel and seal technology supports generation of sustained high-pressure liquid flow.",
+      "confidence": "inferred",
+      "from": "high-pressure-autoclave"
+    },
+    {
+      "to": "high-pressure-waterjet-cutting",
+      "type": "enables",
+      "note": "Material removal by a concentrated water stream precedes precision jet cutting.",
+      "confidence": "inferred",
+      "from": "hydraulic-mining-monitor"
     },
     {
       "to": "high-speed-cutting-tools",
@@ -7717,10 +8940,24 @@
       "confidence": "inferred"
     },
     {
+      "to": "hindley-wheel-cutting-engine",
+      "type": "enables",
+      "note": "Precision clock and watch construction creates demand for regularly spaced gear teeth.",
+      "confidence": "inferred",
+      "from": "huygens-balance-spring"
+    },
+    {
       "from": "mechanical-clock",
       "to": "hindley-wheel-cutting-engine",
       "type": "enables",
       "note": "Clockmaking creates the need for uniformly spaced wheel teeth and supplies the gearing used to index them.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "renaissance-master-screw-lathe",
+      "to": "hindley-wheel-cutting-engine",
+      "type": "enables",
+      "note": "Master screws and mechanical indexing support precise wheel-cutting mechanisms.",
       "confidence": "inferred"
     },
     {
@@ -7729,6 +8966,13 @@
       "type": "enables",
       "note": "Synthetic filament fibres can form resilient hooks and durable receiving loops.",
       "confidence": "inferred"
+    },
+    {
+      "to": "hook-loop-textile-fastener",
+      "type": "enables",
+      "note": "Loop-forming textile machinery supplies the loop surface for mechanical fastening.",
+      "confidence": "inferred",
+      "from": "stocking-frame-knitting"
     },
     {
       "to": "horizontal-milling-machine",
@@ -7766,6 +9010,13 @@
       "confidence": "inferred"
     },
     {
+      "to": "horizontal-treadle-loom",
+      "type": "enables",
+      "note": "Upright weighted warps precede frame looms with foot-operated heddles.",
+      "confidence": "inferred",
+      "from": "warp-weighted-frame-loom"
+    },
+    {
       "from": "bramah-hydraulic-press",
       "to": "hydraulic-extrusion-press",
       "type": "requires",
@@ -7778,6 +9029,27 @@
       "note": "Hot-deformation and die-forming practice support controlled production of continuous stock.",
       "confidence": "inferred",
       "from": "grooved-rolling-mill"
+    },
+    {
+      "to": "hydraulic-mining-monitor",
+      "type": "enables",
+      "note": "Converting hydraulic head into jet velocity explains the erosive action.",
+      "confidence": "inferred",
+      "from": "bernoulli-hydrodynamics"
+    },
+    {
+      "from": "spelter-brass",
+      "to": "hydraulic-mining-monitor",
+      "type": "enables",
+      "note": "Workable brass let machinists shape a smooth nozzle that concentrated the flow from the hose into a jet.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "indian-roller-cotton-gin",
+      "type": "enables",
+      "note": "A wooden frame locates the two rollers and maintains their spacing.",
+      "confidence": "inferred",
+      "from": "timber-joints"
     },
     {
       "from": "basic-oxygen-steelmaking",
@@ -7934,10 +9206,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "drawplate-wire-drawing",
+      "from": "judson-clasp-locker",
       "to": "interlocking-slider-zipper",
-      "type": "enables",
-      "note": "Uniformly formed thin metal stock supports mass production of interlocking fastener teeth.",
+      "type": "derives-from",
+      "note": "Judson’s mechanically operated series of clasps precedes Sundback’s interlocking slider fastener.",
       "confidence": "inferred"
     },
     {
@@ -7990,6 +9262,13 @@
       ]
     },
     {
+      "to": "jacquard-control",
+      "type": "enables",
+      "note": "Mechanized shuttle operation complements punched-card warp selection.",
+      "confidence": "inferred",
+      "from": "flying-shuttle"
+    },
+    {
       "from": "loom",
       "to": "jacquard-control",
       "type": "requires",
@@ -8002,6 +9281,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "power-loom",
+      "to": "jacquard-control",
+      "type": "enables",
+      "note": "Mechanized loom cycles provide an application for automatic pattern selection.",
+      "confidence": "inferred"
     },
     {
       "from": "vaucanson-automatic-loom",
@@ -8018,6 +9304,48 @@
       ]
     },
     {
+      "to": "jacquet-anodic-electropolishing",
+      "type": "enables",
+      "note": "Electrolytic dissolution is governed by transferred electric charge.",
+      "confidence": "inferred",
+      "from": "faraday-electrolysis-laws"
+    },
+    {
+      "to": "jacquet-anodic-electropolishing",
+      "type": "enables",
+      "note": "Metal surface finishing provides the established task that electrolytic polishing performs.",
+      "confidence": "inferred",
+      "from": "universal-cylindrical-grinding"
+    },
+    {
+      "from": "drawplate-wire-drawing",
+      "to": "judson-clasp-locker",
+      "type": "enables",
+      "note": "Metal wire and forming supply interlocking clasp elements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lockstitch-machine",
+      "to": "judson-clasp-locker",
+      "type": "enables",
+      "note": "Sewn seams and shoe textile construction supply the use case for a removable fastening line.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "absolute-glass-fibre-air-filter",
+      "to": "laminar-flow-cleanroom",
+      "type": "enables",
+      "note": "High-efficiency filtration enables clean airflow in Whitfield’s laminar-flow room.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "ASHRAE Journal – History of HEPA Filters",
+          "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/ASHRAE%20Journal/125thAnniversaryArticles/38-54_Naughton_Historical_V2.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "to": "laminar-flow-cleanroom",
       "type": "enables",
       "note": "Powered fans sustain controlled airflow through particle filters.",
@@ -8029,6 +9357,13 @@
       "to": "laminar-flow-cleanroom",
       "type": "enables",
       "note": "Conditioned air kept temperature and humidity stable as blowers circulated filtered air through the work area.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-blown-medieval-blast-furnace",
+      "to": "late-medieval-european-iron-foundry",
+      "type": "enables",
+      "note": "Liquid iron production supplies the metal used for casting.",
       "confidence": "inferred"
     },
     {
@@ -8088,6 +9423,34 @@
       "confidence": "inferred"
     },
     {
+      "to": "low-pressure-cvd",
+      "type": "enables",
+      "note": "Reduced-pressure gas handling permits deposition below atmospheric pressure.",
+      "confidence": "inferred",
+      "from": "sprengel-mercury-vacuum-pump"
+    },
+    {
+      "to": "low-pressure-cvd",
+      "type": "enables",
+      "note": "Controlled heated wafer processing provides relevant tube-furnace practice.",
+      "confidence": "inferred",
+      "from": "thermal-oxide-diffusion-mask"
+    },
+    {
+      "from": "gear-hobbing",
+      "to": "maag-involute-gear-grinding",
+      "type": "enables",
+      "note": "Generated gear tooth geometry defines the profiles that precision abrasive grinding finishes.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "maag-involute-gear-grinding",
+      "type": "enables",
+      "note": "Abrasive machine finishing supplies precision grinding machinery.",
+      "confidence": "inferred",
+      "from": "universal-cylindrical-grinding"
+    },
+    {
       "from": "cnc-machining",
       "to": "material-extrusion",
       "type": "enables",
@@ -8132,9 +9495,23 @@
     {
       "to": "micrometer-screw-caliper",
       "type": "enables",
+      "note": "Accurate graduation of the screw barrel makes its rotation readable.",
+      "confidence": "inferred",
+      "from": "circular-dividing-engine"
+    },
+    {
+      "to": "micrometer-screw-caliper",
+      "type": "enables",
       "note": "A fine-pitch accurately formed screw translates rotation into measurable displacement.",
       "confidence": "inferred",
       "from": "screw-cutting-lathe"
+    },
+    {
+      "to": "micrometer-screw-caliper",
+      "type": "enables",
+      "note": "Flat contact faces and dimensional references support repeatable measurements.",
+      "confidence": "inferred",
+      "from": "three-plate-surface-metrology"
     },
     {
       "from": "automated-xray-board-inspection",
@@ -8200,11 +9577,18 @@
       "confidence": "inferred"
     },
     {
-      "from": "reusable-cast-iron-mould",
+      "from": "nanbeichao-large-iron-statuary-casting",
       "to": "monumental-iron-mould-casting",
-      "type": "enables",
-      "note": "Early iron mould casting developed the control of mould cavities and molten iron needed for later large castings.",
-      "confidence": "inferred"
+      "type": "derives-from",
+      "note": "Large sculptural casting in the Northern and Southern dynasties preceded the Tang monumental iron castings.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Li Yingfu et al. – Early cast iron pier from China",
+          "url": "https://hmsjournal.org/index.php/home/article/download/73/71#page=5",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "to": "multiple-patterning-lithography",
@@ -8242,11 +9626,53 @@
       "from": "reactive-ion-etching"
     },
     {
+      "from": "bronze-casting",
+      "to": "nanbeichao-large-iron-statuary-casting",
+      "type": "enables",
+      "note": "Complex sculptural mold techniques were previously developed for casting bronze.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reusable-cast-iron-mould",
+      "to": "nanbeichao-large-iron-statuary-casting",
+      "type": "enables",
+      "note": "Established iron casting provided the prior practice for more complex shaped iron castings.",
+      "confidence": "inferred"
+    },
+    {
       "to": "negative-photoresist-patterning",
       "type": "enables",
-      "note": "Photosensitive coatings transform light exposure into a chemical latent pattern.",
+      "note": "Photomechanical plate production establishes practical resist-mediated etching.",
       "confidence": "inferred",
-      "from": "photography"
+      "from": "photogravure"
+    },
+    {
+      "from": "synthetic-rubber",
+      "to": "negative-photoresist-patterning",
+      "type": "enables",
+      "note": "Developed rubber-polymer chemistry supplies related film-forming technology for rubber-based photoresists.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "negative-photoresist-patterning",
+      "type": "enables",
+      "note": "Photo-hardened films over metal establish a working negative-tone etching method.",
+      "confidence": "inferred",
+      "from": "talbot-photographic-metal-etching"
+    },
+    {
+      "to": "nicholls-automatic-sand-molding",
+      "type": "enables",
+      "note": "Sequenced station operations organize mold preparation and transfer.",
+      "confidence": "inferred",
+      "from": "assembly-line"
+    },
+    {
+      "to": "nicholls-automatic-sand-molding",
+      "type": "enables",
+      "note": "Sand-mold iron foundry practice is mechanized by the automatic machine.",
+      "confidence": "inferred",
+      "from": "blast-furnace-mold-casting"
     },
     {
       "from": "dnq-novolac-positive-resist",
@@ -8324,6 +9750,13 @@
       "type": "enables",
       "note": "Wave-optical mask engineering motivates computational compensation.",
       "confidence": "inferred"
+    },
+    {
+      "to": "optical-rotary-encoder",
+      "type": "enables",
+      "note": "Light-dependent signals enable electronic reading of angular code patterns.",
+      "confidence": "inferred",
+      "from": "photoelectric-effect"
     },
     {
       "from": "servo-actuator-feedback",
@@ -8438,11 +9871,18 @@
       ]
     },
     {
-      "from": "electric-arc-welding",
       "to": "oxyacetylene-torch-welding",
       "type": "enables",
-      "note": "Localized fusion joining established the use of concentrated heat to form metal joints.",
-      "confidence": "inferred"
+      "note": "Concentrating a fuel and oxygen flame is the underlying torch principle.",
+      "confidence": "inferred",
+      "from": "hare-oxyhydrogen-blowpipe"
+    },
+    {
+      "to": "oxyacetylene-torch-welding",
+      "type": "requires",
+      "note": "An industrial oxyfuel torch requires an oxygen supply for the concentrated flame.",
+      "confidence": "inferred",
+      "from": "oxygen-gas-isolation"
     },
     {
       "from": "loom",
@@ -8478,6 +9918,34 @@
       "type": "derives-from",
       "note": "Gaseous precursor reactions produce films; plasma activation increases reaction rate.",
       "confidence": "inferred"
+    },
+    {
+      "to": "pecvd-silicon-nitride",
+      "type": "enables",
+      "note": "Low-pressure electrical discharges supply a plasma for chemical activation.",
+      "confidence": "inferred",
+      "from": "geissler-discharge-tube"
+    },
+    {
+      "to": "pecvd-silicon-nitride",
+      "type": "enables",
+      "note": "Silicon nitride chemistry establishes the material being deposited.",
+      "confidence": "inferred",
+      "from": "silicon-nitride-ceramic"
+    },
+    {
+      "from": "geissler-discharge-tube",
+      "to": "penning-magnetron-sputter-cathode",
+      "type": "enables",
+      "note": "Sustained low-pressure glow discharges supply the basis for magnetic confinement of a sputtering plasma.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "penning-magnetron-sputter-cathode",
+      "type": "enables",
+      "note": "Magnetic forces change electron trajectories and confine ionizing electrons.",
+      "confidence": "inferred",
+      "from": "lorentz-electron-force"
     },
     {
       "from": "electron-beam-mask-writing",
@@ -8543,10 +10011,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "lorentz-electron-force",
+      "from": "penning-magnetron-sputter-cathode",
       "to": "planar-magnetron-sputtering",
-      "type": "enables",
-      "note": "A magnetic field bends electron paths near the target, increasing the chance of collisions that sustain the plasma.",
+      "type": "derives-from",
+      "note": "Crossed-field cathodes developed by Penning precede high-density surface magnetrons and Chapin’s planar design.",
       "confidence": "inferred"
     },
     {
@@ -8618,6 +10086,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "elkington-electroplating",
+      "to": "plated-through-hole-pcb",
+      "type": "enables",
+      "note": "Electrodeposition built up a continuous copper lining on the conductive walls of drilled holes, joining traces on different layers.",
+      "confidence": "inferred"
     },
     {
       "from": "epoxy-thermoset",
@@ -8954,6 +10429,27 @@
       "confidence": "inferred"
     },
     {
+      "to": "recirculating-ball-screw",
+      "type": "enables",
+      "note": "Precision steel balls and raceways support low-friction rolling-contact screw motion.",
+      "confidence": "inferred",
+      "from": "self-aligning-ball-bearing"
+    },
+    {
+      "from": "olive-wine-screw-press",
+      "to": "renaissance-master-screw-lathe",
+      "type": "enables",
+      "note": "Established screw geometry supplies the master screw and the thread to be reproduced.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spring-pole-lathe",
+      "to": "renaissance-master-screw-lathe",
+      "type": "enables",
+      "note": "Turning machines establish workpiece rotation and stationary cutting support.",
+      "confidence": "inferred"
+    },
+    {
       "from": "dynamo",
       "to": "resistance-butt-welding",
       "type": "enables",
@@ -8961,11 +10457,46 @@
       "confidence": "inferred"
     },
     {
+      "from": "joule-resistive-heating-law",
+      "to": "resistance-butt-welding",
+      "type": "enables",
+      "note": "Resistance at the contact between the workpieces concentrated electrical heating at the joint.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "resistance-butt-welding",
+      "type": "enables",
+      "note": "Electrical resistance localizes heating when current passes through the joint.",
+      "confidence": "inferred",
+      "from": "ohm-resistance-law"
+    },
+    {
+      "to": "resistance-spot-welding",
+      "type": "enables",
+      "note": "Sheet-metal components provide the overlapping joint geometry used in spot welding.",
+      "confidence": "inferred",
+      "from": "cold-die-press-forming"
+    },
+    {
       "from": "resistance-butt-welding",
       "to": "resistance-spot-welding",
       "type": "derives-from",
       "note": "Current through a pressed interface localizes heating to the weld site.",
       "confidence": "inferred"
+    },
+    {
+      "to": "reuleaux-kinematic-chain-theory",
+      "type": "enables",
+      "note": "Geometry describes the allowed relative motions of linked mechanisms.",
+      "confidence": "inferred",
+      "from": "analytic-geometry"
+    },
+    {
+      "to": "reuleaux-kinematic-chain-theory",
+      "type": "enables",
+      "note": "Mechanics provides the framework for analyzing constrained motion.",
+      "confidence": "inferred",
+      "from": "analytical-mechanics"
     },
     {
       "from": "bronze-casting",
@@ -9052,6 +10583,20 @@
       "confidence": "inferred"
     },
     {
+      "to": "saw-tooth-cotton-gin",
+      "type": "enables",
+      "note": "Rotating toothed fibre-working machinery supplied an established mechanical pattern.",
+      "confidence": "inferred",
+      "from": "cylindrical-carding-engine"
+    },
+    {
+      "to": "saw-tooth-cotton-gin",
+      "type": "enables",
+      "note": "Roller ginning established mechanical cotton seed separation before saw ginning.",
+      "confidence": "inferred",
+      "from": "indian-roller-cotton-gin"
+    },
+    {
       "from": "metal-hand-saw-file",
       "to": "saw-tooth-cotton-gin",
       "type": "enables",
@@ -9105,6 +10650,13 @@
       "to": "screw-cutting-lathe",
       "type": "enables",
       "note": "Gear trains supplied a way to maintain a precise ratio between two motions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "renaissance-master-screw-lathe",
+      "to": "screw-cutting-lathe",
+      "type": "derives-from",
+      "note": "Mechanically guided screw-thread cutting precedes Maudslay’s geared metal lathe.",
       "confidence": "inferred"
     },
     {
@@ -9164,6 +10716,20 @@
       "confidence": "inferred"
     },
     {
+      "to": "self-aligning-ball-bearing",
+      "type": "enables",
+      "note": "Steel production supplies the material for hardened rolling elements and races.",
+      "confidence": "inferred",
+      "from": "bessemer-steel"
+    },
+    {
+      "to": "self-aligning-ball-bearing",
+      "type": "enables",
+      "note": "Precision abrasive finishing improves bearing race surfaces.",
+      "confidence": "inferred",
+      "from": "universal-cylindrical-grinding"
+    },
+    {
       "from": "autonomous-general-factory",
       "to": "self-replicating-lunar-foundry",
       "type": "bottlenecks",
@@ -9190,6 +10756,13 @@
       "note": "Electric motor torque supplies controlled movement of machine axes.",
       "confidence": "inferred",
       "from": "electric-motor"
+    },
+    {
+      "from": "maxwell-governor-stability",
+      "to": "servo-actuator-feedback",
+      "type": "enables",
+      "note": "Stability analysis let designers identify feedback settings that damped positioning errors instead of producing growing oscillations.",
+      "confidence": "inferred"
     },
     {
       "to": "servo-actuator-feedback",
@@ -9241,6 +10814,13 @@
       "from": "thermal-oxide-diffusion-mask"
     },
     {
+      "from": "catmull-texture-mapping",
+      "to": "sim-to-real-domain-randomization",
+      "type": "enables",
+      "note": "Varying surface textures across rendered scenes discouraged a grasping model from identifying objects by a single background or finish.",
+      "confidence": "inferred"
+    },
+    {
       "to": "sim-to-real-domain-randomization",
       "type": "requires",
       "note": "A physical robot executes grasps and pushing actions to test transferred policies.",
@@ -9262,11 +10842,32 @@
       "confidence": "inferred"
     },
     {
+      "to": "sintered-porous-metal-bearing",
+      "type": "enables",
+      "note": "Pressure forming establishes the means to compact metal powder before sintering.",
+      "confidence": "inferred",
+      "from": "hydraulic-extrusion-press"
+    },
+    {
       "from": "computer-controlled-arm",
       "to": "six-axis-wrist-force-sensor",
       "type": "enables",
       "note": "Articulated hands create the need to sense contact loads.",
       "confidence": "inferred"
+    },
+    {
+      "to": "six-axis-wrist-force-sensor",
+      "type": "enables",
+      "note": "Elastic deformation relates forces and moments to measured strain.",
+      "confidence": "inferred",
+      "from": "hooke-linear-elasticity"
+    },
+    {
+      "to": "six-axis-wrist-force-sensor",
+      "type": "enables",
+      "note": "A calibration matrix separates coupled force and torque signals.",
+      "confidence": "inferred",
+      "from": "matrix-algebra"
     },
     {
       "from": "poka-yoke-mistake-proofing",
@@ -9437,6 +11038,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "nishizawa-avalanche-photodiode",
+      "to": "spinning-multibeam-lidar",
+      "type": "enables",
+      "note": "Hall paired each rotating laser emitter with an avalanche photodiode sensitive enough to register faint return pulses.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Hall · High definition lidar system, US7969558B2, claims 1–3",
+          "url": "https://patents.google.com/patent/US7969558B2/en",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "from": "optical-rotary-encoder",
       "to": "spinning-multibeam-lidar",
       "type": "enables",
@@ -9446,29 +11061,22 @@
     {
       "to": "spinning-wheel",
       "type": "derives-from",
-      "note": "The wheel-driven spindle retains twisting and winding functions of hand spinning.",
+      "note": "Asian spindle-wheel development precedes the European band-driven spinning wheel.",
       "confidence": "inferred",
-      "from": "spindle-whorl"
+      "from": "han-spindle-wheel"
     },
     {
-      "to": "spinning-wheel",
-      "type": "enables",
-      "note": "The large driven wheel acts as a speed-multiplying transmission to the spindle.",
-      "confidence": "inferred",
-      "from": "wheel"
+      "from": "anglo-scandinavian-woodturning-lathe",
+      "to": "spring-pole-lathe",
+      "type": "derives-from",
+      "note": "Specialized medieval woodturning precedes the documented spring-pole lathe.",
+      "confidence": "inferred"
     },
     {
       "from": "bow-drill",
       "to": "spring-pole-lathe",
       "type": "enables",
       "note": "A wound cord transfers reciprocating motion to a rotating axis.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "flywheel-pump-drill",
-      "to": "spring-pole-lathe",
-      "type": "enables",
-      "note": "Cord-driven reciprocating rotation illustrates repeated tool motion with automatic return.",
       "confidence": "inferred"
     },
     {
@@ -9479,6 +11087,27 @@
       "from": "assembly-line"
     },
     {
+      "from": "chebyshev-probability-inequality",
+      "to": "statistical-process-control",
+      "type": "enables",
+      "note": "Shewhart used Chebyshev’s inequality to bound the chance of a sample statistic falling outside control limits when its distribution was unknown.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Shewhart · Economic Control of Quality of Manufactured Product, p. 176",
+          "url": "https://pqm-online.com/assets/files/lib/books/shewhart1.pdf#page=181",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "laplace-central-limit-theorem",
+      "to": "statistical-process-control",
+      "type": "enables",
+      "note": "A normal approximation for subgroup means let factories estimate how often a stable process would cross a control limit by chance.",
+      "confidence": "inferred"
+    },
+    {
       "to": "statistical-process-control",
       "type": "enables",
       "note": "Probability models distinguish unusual process behavior from routine variation.",
@@ -9486,11 +11115,32 @@
       "from": "probability-theory"
     },
     {
+      "from": "steam-engine",
+      "to": "steam-driven-rolling-mill",
+      "type": "requires",
+      "note": "Steam-generated mechanical power replaces the waterwheel as the source of mill drive.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "steam-driven-rolling-mill",
+      "type": "derives-from",
+      "note": "Steam machinery substituted for water power in the existing rolling-mill mechanism.",
+      "confidence": "documented",
+      "from": "water-powered-rolling-slitting-mill",
+      "sources": [
+        {
+          "title": "Historic England – Archaeometallurgy: Guidelines for Best Practice",
+          "url": "https://old.historicalmetallurgy.org/wp-content/uploads/2020/01/HEAG003-Archaeometallurgy-Guidelines.pdf#page=43",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "to": "steam-forging-hammer",
       "type": "enables",
-      "note": "Forging practice supplies the hot-working technique scaled by the hammer.",
+      "note": "Steam-pressure machinery enables powerful controlled ram motion.",
       "confidence": "inferred",
-      "from": "ironworking"
+      "from": "high-pressure-steam-engine"
     },
     {
       "to": "steam-forging-hammer",
@@ -9500,11 +11150,11 @@
       "from": "steam-engine"
     },
     {
-      "from": "water-driven-trip-hammer",
       "to": "steam-forging-hammer",
-      "type": "enables",
-      "note": "Powered lifting and repeated impacts established a mechanical alternative to hand hammering.",
-      "confidence": "inferred"
+      "type": "derives-from",
+      "note": "Steam power replaces water-driven lifting and improves control of forging blows.",
+      "confidence": "inferred",
+      "from": "water-powered-plating-forge"
     },
     {
       "to": "step-and-repeat-wafer-stepper",
@@ -9563,6 +11213,13 @@
       "confidence": "inferred"
     },
     {
+      "to": "stockbarger-temperature-gradient",
+      "type": "enables",
+      "note": "Heat transfer governs the steep temperature gradient at the interface.",
+      "confidence": "inferred",
+      "from": "thermodynamics"
+    },
+    {
       "from": "eyed-needle",
       "to": "stocking-frame-knitting",
       "type": "enables",
@@ -9575,6 +11232,13 @@
       "type": "enables",
       "note": "A frame and coordinated repeated motion let a worker form textile structures mechanically.",
       "confidence": "inferred"
+    },
+    {
+      "to": "stocking-frame-knitting",
+      "type": "enables",
+      "note": "Consistent yarn supplies the continuous feed for mechanically knitted loops.",
+      "confidence": "inferred",
+      "from": "spinning-wheel"
     },
     {
       "from": "stone-tools",
@@ -9598,11 +11262,11 @@
       "confidence": "inferred"
     },
     {
-      "from": "universal-cylindrical-grinding",
       "to": "strain-wave-reduction-gear",
       "type": "enables",
-      "note": "Precision machining produces mating toothed mechanical components.",
-      "confidence": "inferred"
+      "note": "Precise tooth profiles permit distributed flexible-spline engagement.",
+      "confidence": "inferred",
+      "from": "maag-involute-gear-grinding"
     },
     {
       "from": "electric-arc-welding",
@@ -9610,6 +11274,13 @@
       "type": "derives-from",
       "note": "Arc fusion and consumable electrode delivery are retained beneath the flux.",
       "confidence": "inferred"
+    },
+    {
+      "to": "submerged-arc-welding",
+      "type": "enables",
+      "note": "Continuously supplied wire and sustained arcs support automated welding along a seam.",
+      "confidence": "inferred",
+      "from": "wire-arc-directed-energy-deposition"
     },
     {
       "from": "epoxy-thermoset",
@@ -9631,6 +11302,13 @@
       "type": "enables",
       "note": "Programmable sequencing coordinates component supply and tool motion.",
       "confidence": "inferred"
+    },
+    {
+      "to": "surface-mount-pick-and-place",
+      "type": "enables",
+      "note": "Controlled robotic positioning supports accurate component placement.",
+      "confidence": "inferred",
+      "from": "scara-assembly-robot"
     },
     {
       "from": "smt-reflow-soldering",
@@ -9666,6 +11344,41 @@
       "type": "requires",
       "note": "Joint controllers translate the surgeon’s hand motion into instrument motion.",
       "confidence": "inferred"
+    },
+    {
+      "to": "taggart-dental-investment-casting",
+      "type": "enables",
+      "note": "Concentrated flame heating supports melting metal for casts.",
+      "confidence": "inferred",
+      "from": "hare-oxyhydrogen-blowpipe"
+    },
+    {
+      "to": "taggart-dental-investment-casting",
+      "type": "derives-from",
+      "note": "Taggart employed the established sacrificial wax pattern and investment mold.",
+      "confidence": "documented",
+      "from": "lost-wax-casting",
+      "sources": [
+        {
+          "title": "Sindecuse Museum of Dentistry – Taggart Cast Inlay Machine",
+          "url": "https://www.sindecusekiosk.org/artifacts-history/1890-1915-taggart-cast-inlay-machine",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "to": "talbot-photographic-metal-etching",
+      "type": "enables",
+      "note": "Etched metal printing plates supply the production application.",
+      "confidence": "inferred",
+      "from": "intaglio-printing"
+    },
+    {
+      "to": "talbot-photographic-metal-etching",
+      "type": "enables",
+      "note": "Photographic image exposure transfers the desired pattern.",
+      "confidence": "inferred",
+      "from": "photography"
     },
     {
       "from": "czochralski",
@@ -9809,10 +11522,24 @@
     },
     {
       "to": "tin-plasma-euv-source",
+      "type": "enables",
+      "note": "High-power focused laser processing supplies experience delivering energy to small material targets.",
+      "confidence": "inferred",
+      "from": "industrial-laser-processing"
+    },
+    {
+      "to": "tin-plasma-euv-source",
       "type": "requires",
       "note": "Repeated laser pulses excite tin droplets into EUV-emitting plasma.",
       "confidence": "inferred",
       "from": "laser"
+    },
+    {
+      "to": "tin-plasma-euv-source",
+      "type": "enables",
+      "note": "Multilayer optics collect and redirect EUV photons from the plasma.",
+      "confidence": "inferred",
+      "from": "mo-si-multilayer-mirror"
     },
     {
       "to": "tin-plasma-euv-source",
@@ -9827,6 +11554,20 @@
       "type": "enables",
       "note": "Coordinate measurement requires a repeatable means of locating surface contact.",
       "confidence": "inferred"
+    },
+    {
+      "to": "touch-trigger-cmm-probe",
+      "type": "enables",
+      "note": "Electrical contacts convert a small stylus displacement into a discrete trigger.",
+      "confidence": "inferred",
+      "from": "electromagnetic-relay"
+    },
+    {
+      "to": "touch-trigger-cmm-probe",
+      "type": "enables",
+      "note": "Encoded position supplies the machine coordinates latched when the stylus triggers.",
+      "confidence": "inferred",
+      "from": "optical-rotary-encoder"
     },
     {
       "to": "toyota-production-system",
@@ -9899,11 +11640,25 @@
       "confidence": "inferred"
     },
     {
-      "from": "screw-cutting-lathe",
+      "from": "brown-cylindrical-grinding-attachment",
+      "to": "universal-cylindrical-grinding",
+      "type": "derives-from",
+      "note": "Brown expanded lathe-based cylindrical grinding into a dedicated universal machine.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Tempe History Museum – Brown & Sharpe Manufacturing Corporation",
+          "url": "https://emuseum.tempe.gov/people/17949/brown--sharpe-manufacturing-corporation?ctx=bd3b7579d32054ce386a83aa1fabc12cc0536439&idx=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "to": "universal-cylindrical-grinding",
       "type": "enables",
-      "note": "A supported rotating workpiece and guided longitudinal motion underpin grinding.",
-      "confidence": "inferred"
+      "note": "Reference lengths and contact instruments enable verification of precision-ground diameters.",
+      "confidence": "inferred",
+      "from": "whitworth-end-measurement"
     },
     {
       "from": "circular-dividing-engine",
@@ -9927,6 +11682,20 @@
       "confidence": "inferred"
     },
     {
+      "to": "vacuum-assisted-resin-transfer",
+      "type": "enables",
+      "note": "Controlled composite reinforcement layup supplies the fibre preform manufacturing context.",
+      "confidence": "inferred",
+      "from": "automated-composite-tape-laying"
+    },
+    {
+      "to": "vacuum-assisted-resin-transfer",
+      "type": "enables",
+      "note": "Flowable thermosetting resin hardens into the reinforcement matrix.",
+      "confidence": "inferred",
+      "from": "epoxy-thermoset"
+    },
+    {
       "from": "fiberglass-composite",
       "to": "vacuum-assisted-resin-transfer",
       "type": "enables",
@@ -9948,6 +11717,20 @@
       "confidence": "inferred"
     },
     {
+      "to": "vacuum-sheet-thermoforming",
+      "type": "enables",
+      "note": "Thermoplastic sheet can be softened and reshaped into relief forms.",
+      "confidence": "inferred",
+      "from": "pmma-acrylic-glass"
+    },
+    {
+      "to": "vacuum-sheet-thermoforming",
+      "type": "enables",
+      "note": "An evacuated mold supplies the pressure difference that shapes softened sheet.",
+      "confidence": "inferred",
+      "from": "vacuum-pump"
+    },
+    {
       "from": "falcon-card-chain-loom",
       "to": "vaucanson-automatic-loom",
       "type": "enables",
@@ -9955,11 +11738,32 @@
       "confidence": "inferred"
     },
     {
-      "from": "copper-smelting",
+      "from": "blast-furnace-mold-casting",
+      "to": "verbruggen-precision-boring-mill",
+      "type": "enables",
+      "note": "Foundry practice supplies large cast objects for precision machining.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "flywheel-treadle-lathe",
+      "to": "verbruggen-precision-boring-mill",
+      "type": "enables",
+      "note": "Powered workpiece rotation and tool guidance support large boring machines.",
+      "confidence": "inferred"
+    },
+    {
       "to": "verneuil-flame-fusion",
       "type": "enables",
-      "note": "Controlled high-temperature melting provides a precedent for solidifying molten feed.",
-      "confidence": "inferred"
+      "note": "Industrial alumina refining supplies the oxide feedstock for synthetic ruby.",
+      "confidence": "inferred",
+      "from": "bayer-alumina-process"
+    },
+    {
+      "to": "verneuil-flame-fusion",
+      "type": "enables",
+      "note": "An oxygen-hydrogen flame melts refractory oxide powder.",
+      "confidence": "inferred",
+      "from": "hare-oxyhydrogen-blowpipe"
     },
     {
       "from": "clip-vision-language",
@@ -9994,6 +11798,20 @@
       "to": "vision-language-robot",
       "type": "requires",
       "note": "The model represents visual context, text and actions as sequences for a transformer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "centrifugal-dental-investment-casting",
+      "to": "vitallium-precision-investment-casting",
+      "type": "enables",
+      "note": "Established fine-detail pressure-assisted dental casting supports precise alloy prostheses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lost-wax-casting",
+      "to": "vitallium-precision-investment-casting",
+      "type": "enables",
+      "note": "A disposable wax pattern left a refractory cavity that reproduced the fine contours of a dental framework in cobalt alloy.",
       "confidence": "inferred"
     },
     {
@@ -10060,6 +11878,13 @@
       "confidence": "inferred"
     },
     {
+      "to": "warp-weighted-frame-loom",
+      "type": "derives-from",
+      "note": "A frame supports the warp and separates it into sheds.",
+      "confidence": "inferred",
+      "from": "loom"
+    },
+    {
       "from": "cast-iron",
       "to": "water-blown-medieval-blast-furnace",
       "type": "enables",
@@ -10067,10 +11892,24 @@
       "confidence": "inferred"
     },
     {
+      "to": "water-blown-medieval-blast-furnace",
+      "type": "enables",
+      "note": "Efficient vertical waterwheel drive provides sustained power for bellows.",
+      "confidence": "inferred",
+      "from": "overshot-waterwheel"
+    },
+    {
       "from": "water-driven-trip-hammer",
       "to": "water-blown-medieval-blast-furnace",
       "type": "enables",
       "note": "Cam-driven mechanisms can turn continuous water-wheel rotation into repeated pumping strokes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-powered-bellows",
+      "to": "water-blown-medieval-blast-furnace",
+      "type": "enables",
+      "note": "Water-powered air delivery sustains the strong blast needed in a furnace.",
       "confidence": "inferred"
     },
     {
@@ -10102,6 +11941,34 @@
       "confidence": "inferred"
     },
     {
+      "to": "water-powered-plating-forge",
+      "type": "enables",
+      "note": "Iron forging supplies the established material-shaping practice.",
+      "confidence": "inferred",
+      "from": "ironworking"
+    },
+    {
+      "to": "water-powered-plating-forge",
+      "type": "derives-from",
+      "note": "Repeated lifting and falling hammer strokes provide the basis for powered forge hammers.",
+      "confidence": "inferred",
+      "from": "water-driven-trip-hammer"
+    },
+    {
+      "to": "water-powered-rolling-slitting-mill",
+      "type": "enables",
+      "note": "Foundry production supplies iron for subsequent hot working.",
+      "confidence": "inferred",
+      "from": "blast-furnace-mold-casting"
+    },
+    {
+      "to": "water-powered-rolling-slitting-mill",
+      "type": "enables",
+      "note": "Water-powered ironworking shops provided the drive and hot-working infrastructure.",
+      "confidence": "inferred",
+      "from": "water-powered-plating-forge"
+    },
+    {
       "to": "water-powered-sawmill",
       "type": "enables",
       "note": "Guided saw blades supply the reciprocating cutting action.",
@@ -10123,11 +11990,32 @@
       "from": "water-wheel"
     },
     {
+      "to": "wave-soldering-pcb",
+      "type": "enables",
+      "note": "Conveyorized assembly enables boards to traverse a flowing molten solder wave.",
+      "confidence": "inferred",
+      "from": "assembly-line"
+    },
+    {
       "from": "plated-through-hole-pcb",
       "to": "wave-soldering-pcb",
       "type": "requires",
       "note": "Exposed terminals and metallized board holes serve as the joint sites contacted by the solder wave.",
       "confidence": "inferred"
+    },
+    {
+      "from": "analytic-geometry",
+      "to": "whitehead-spiral-gear-hobbing",
+      "type": "enables",
+      "note": "Expressing a helix by its pitch relates the rotation of the gear blank to the axial travel needed to cut a spiral tooth.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "whitehead-spiral-gear-hobbing",
+      "type": "enables",
+      "note": "Synchronized rotating work and cutter movements permit generating cuts.",
+      "confidence": "inferred",
+      "from": "screw-cutting-lathe"
     },
     {
       "from": "screw-cutting-lathe",
@@ -10142,6 +12030,13 @@
       "type": "enables",
       "note": "Reference planes support alignment and bearing surfaces of comparators.",
       "confidence": "inferred"
+    },
+    {
+      "to": "whitworth-screw-thread",
+      "type": "enables",
+      "note": "Interchangeable bolts and nuts require consistent thread geometry.",
+      "confidence": "inferred",
+      "from": "interchangeable-parts"
     },
     {
       "from": "screw-cutting-lathe",

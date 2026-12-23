@@ -74,6 +74,28 @@
       ]
     },
     {
+      "id": "printed-lattice-multiplication",
+      "name": "Printed lattice multiplication",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1478,
+      "date_label": "1478",
+      "era": "early-modern",
+      "summary": "The Treviso Arithmetic illustrates multiplying decimal integers by arranging partial products in a diagonal grid and summing with carries.",
+      "novelty": "A written grid makes multiplication a repeatable sequence of single-digit products and additions.",
+      "sources": [
+        {
+          "title": "Open University · Napier’s bones and Treviso arithmetic",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1981&section=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "slide-rule",
       "name": "Slide rule",
       "domain": "computation-ai",
@@ -184,6 +206,28 @@
       ]
     },
     {
+      "id": "hahn-stepped-drum-calculator",
+      "name": "Hahn stepped-drum calculator",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1774,
+      "date_label": "1774",
+      "era": "industrial",
+      "summary": "Philipp Matthäus Hahn completed a circular calculating machine using stepped drums in 1774. A surviving original and functioning replicas attest to the mechanism.",
+      "novelty": "A compact arrangement of stepped cylinders and decimal registers made multi-digit arithmetic mechanical.",
+      "sources": [
+        {
+          "title": "Arithmeum · Hahn I, 1774",
+          "url": "https://www.arithmeum.uni-bonn.de/sammlungen/rechnen-einst/objekt.html?tx_arithinventory%5Bobject%5D=1708",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "arithmometer",
       "name": "Thomas de Colmar arithmometer",
       "domain": "computation-ai",
@@ -201,6 +245,28 @@
         {
           "title": "The Arithmometer",
           "url": "https://www.computerhistory.org/revolution/calculators/1/52",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "babbage-difference-engine",
+      "name": "Babbage Difference Engine demonstration",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1832,
+      "date_label": "1832",
+      "era": "industrial",
+      "summary": "Joseph Clement completed a working section of Babbage’s first Difference Engine in 1832, with separate digit columns for tabulated values and successive differences.",
+      "novelty": "Mechanical repeated addition evaluates successive values of a polynomial.",
+      "sources": [
+        {
+          "title": "Arithmeum · Babbage Difference Engine",
+          "url": "https://www.arithmeum.uni-bonn.de/en/collection/calculating-in-olden-times/object.html?tx_arithinventory%5Bobject%5D=1619",
           "kind": "institutional"
         }
       ]
@@ -277,6 +343,28 @@
       ]
     },
     {
+      "id": "harmonic-tidal-analysis",
+      "name": "Harmonic analysis of tidal observations",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1867,
+      "date_label": "1867",
+      "era": "industrial",
+      "summary": "The British Association tidal committee began applying harmonic analysis to tide records in 1867, decomposing observations into constituents of known astronomical frequencies.",
+      "novelty": "Port-specific phases and amplitudes can be estimated and recombined to predict water levels.",
+      "sources": [
+        {
+          "title": "US Coast and Geodetic Survey · Manual of Harmonic Analysis and Prediction of Tides",
+          "url": "https://tidesandcurrents.noaa.gov/publications/SpecialPubNo98.pdf#page=7",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "mechanical-tide-predictor",
       "name": "Kelvin mechanical harmonic tide predictor",
       "domain": "computation-ai",
@@ -323,6 +411,60 @@
           "title": "CHM · Who Invented the Diode?",
           "url": "https://computerhistory.org/blog/who-invented-the-diode/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "pinwheel-mechanical-calculator",
+      "name": "Retractable-tooth pinwheel calculator",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1874,
+      "date_label": "1874 · commercial Baldwin; Odhner development",
+      "era": "industrial",
+      "summary": "Baldwin’s pinwheel calculator entered commercial use in 1874, while Odhner developed his version in St Petersburg. Adjustable teeth transfer decimal digits to a register; Baldwin patented his machine in 1875.",
+      "novelty": "Thin adjustable wheels replace bulkier stepped cylinders while retaining multi-digit arithmetic.",
+      "sources": [
+        {
+          "title": "Baldwin · Improvement in calculating-machines, US159244A",
+          "url": "https://patents.google.com/patent/US159244A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Computer History Museum · Pins and Levers",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/54",
+          "kind": "institutional"
+        },
+        {
+          "title": "John Wolff · Pin-wheel calculators",
+          "url": "https://www.johnwolff.au/calculators/pinwheel/pinwheel.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "thomson-mechanical-integrator",
+      "name": "Thomson disk-sphere-cylinder integrator",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1876,
+      "date_label": "1876",
+      "era": "industrial",
+      "summary": "James Thomson published an integrating mechanism using a movable sphere between a turning disk and cylinder in 1876. The displacement varies the transmission ratio.",
+      "novelty": "Continuous rotation accumulates the integral of a changing mechanical input.",
+      "sources": [
+        {
+          "title": "Development of the Differential Analyzer",
+          "url": "https://turing.iem.thm.de/routeplanning/publications/historyasg1.pdf#page=2",
+          "kind": "paper"
         }
       ]
     },
@@ -452,6 +594,28 @@
       ]
     },
     {
+      "id": "bush-continuous-integraph",
+      "name": "Bush continuous integraph",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1927,
+      "date_label": "1927",
+      "era": "industrial",
+      "summary": "Bush and colleagues published continuous integrating machines at MIT in 1927, using an integrating meter and servo-followed output to evaluate integrals of plotted functions.",
+      "novelty": "An electrically followed integrator produces continuous numerical-equation solutions.",
+      "sources": [
+        {
+          "title": "Murray-Smith · Kelvin and Bush: contributions to system modelling and simulation",
+          "url": "https://eprints.gla.ac.uk/345660/2/345660.pdf#page=3",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "differential-analyzer",
       "name": "Differential analyzer",
       "domain": "computation-ai",
@@ -475,6 +639,28 @@
         {
           "title": "Computer History Museum · Bush’s Analog Solution",
           "url": "https://www.computerhistory.org/revolution/story/143",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ibm-multiplying-punch",
+      "name": "IBM punched-card multiplying machine",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1931,
+      "date_label": "1931",
+      "era": "industrial",
+      "summary": "IBM introduced a multiplying punch that read decimal factors from cards and punched their product into a field on the same card. It could also add and subtract.",
+      "novelty": "Card-controlled automatic multiplication extends punched-card calculation beyond tabulation.",
+      "sources": [
+        {
+          "title": "Columbia University · IBM 601 Multiplying Punch",
+          "url": "https://www.columbia.edu/cu/computinghistory/mpunch.html",
           "kind": "institutional"
         }
       ]
@@ -663,6 +849,28 @@
           "title": "National Museum of Computing · Colossus",
           "url": "https://www.tnmoc.org/colossus",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mcculloch-pitts-neuron",
+      "name": "McCulloch–Pitts threshold neuron model",
+      "domain": "computation-ai",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1943,
+      "date_label": "1943",
+      "era": "atomic-digital",
+      "summary": "McCulloch and Pitts published a logical model of neural networks in 1943, using all-or-none units whose activity depends on inputs and thresholds.",
+      "novelty": "Networks of simplified neurons implement logical functions and stateful computation.",
+      "sources": [
+        {
+          "title": "McCulloch and Pitts · A logical calculus of the ideas immanent in nervous activity",
+          "url": "https://www.cs.cmu.edu/~cdm/resources/McCullochPitts1943.pdf#page=20",
+          "kind": "paper"
         }
       ]
     },
@@ -1098,6 +1306,28 @@
       ]
     },
     {
+      "id": "kleene-regular-events",
+      "name": "Kleene regular expressions and finite automata",
+      "domain": "computation-ai",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1956,
+      "date_label": "1956",
+      "era": "atomic-digital",
+      "summary": "Kleene’s 1956 chapter characterized regular events and showed their equivalence to behavior representable in finite automata.",
+      "novelty": "Finite-state recognition can be specified algebraically using regular expressions.",
+      "sources": [
+        {
+          "title": "Kleene · Representation of events in nerve nets and finite automata",
+          "url": "https://www2.fiit.stuba.sk/~kvasnicka/CognitiveScience/2.prednaska/kleene56representation%5B1%5D.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "logic-theorist",
       "name": "Symbolic AI theorem proving",
       "domain": "computation-ai",
@@ -1388,6 +1618,33 @@
       ]
     },
     {
+      "id": "quicksort",
+      "name": "Quicksort partition-exchange sorting",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1961,
+      "date_label": "1961",
+      "era": "atomic-digital",
+      "summary": "Hoare published Algorithms 63 and 64 in July 1961, specifying partition-based recursive in-place sorting; the 1962 journal paper analyzed and refined the method.",
+      "novelty": "Recursively sorts arrays using comparisons and exchanges with expected logarithmic work per element.",
+      "sources": [
+        {
+          "title": "Hoare · Algorithms 63 and 64 (1961), reprinted in Aarhus University slides",
+          "url": "https://cs.au.dk/~gerth/slides/alenex05.pdf#page=2",
+          "kind": "paper"
+        },
+        {
+          "title": "The Computer Journal · 65th anniversary perspective on Quicksort",
+          "url": "https://academic.oup.com/comjnl/pages/65th-anniversary-perspective-ym2",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "time-sharing",
       "name": "Time-sharing",
       "domain": "computation-ai",
@@ -1525,6 +1782,28 @@
         {
           "title": "Huff · From the Lab to the Fab",
           "url": "https://www.chiphistory.org/exhibits/ex_howard_huff_transistors_integrated_circuits/howard_huff_section2.pdf#page=14",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "bresenham-line-rasterization",
+      "name": "Bresenham integer line rasterization",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1965,
+      "date_label": "1965",
+      "era": "atomic-digital",
+      "summary": "Bresenham published a digital plotter algorithm in 1965 for selecting successive discrete points near a line using integer error accumulation.",
+      "novelty": "A straight segment can be drawn efficiently on a discrete grid without multiplication or division.",
+      "sources": [
+        {
+          "title": "Bresenham · Algorithm for computer control of a digital plotter",
+          "url": "https://janmr.com/files/papers/bresenham65.pdf#page=1",
           "kind": "paper"
         }
       ]
@@ -1695,6 +1974,28 @@
       ]
     },
     {
+      "id": "appel-ray-casting",
+      "name": "Appel ray-casting visibility and shadows",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1968,
+      "date_label": "1968",
+      "era": "atomic-digital",
+      "summary": "Appel published algorithms for shaded computer renderings in 1968, using geometric visibility calculations toward surfaces and light sources.",
+      "novelty": "A computer can resolve occluded surfaces and cast shadows when rendering solids.",
+      "sources": [
+        {
+          "title": "Appel · Some techniques for shading machine renderings of solids",
+          "url": "https://cg.informatik.uni-freiburg.de/intern/seminar/raytracing_1968_Appel.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "computer-mouse",
       "name": "Mouse and hypertext",
       "domain": "computation-ai",
@@ -1814,6 +2115,55 @@
       ]
     },
     {
+      "id": "floyd-hoare-program-verification",
+      "name": "Floyd–Hoare assertion-based program verification",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1969,
+      "date_label": "1967 Floyd; 1969 Hoare",
+      "era": "atomic-digital",
+      "summary": "Floyd’s 1967 work assigned assertions to control-flow arcs; Hoare’s 1969 paper provided axioms and inference rules to reason about program statements and correctness.",
+      "novelty": "Local proof obligations establish program-level properties by deduction.",
+      "sources": [
+        {
+          "title": "Hoare · An axiomatic basis for computer programming",
+          "url": "https://sites.cs.ucsb.edu/~kemm/courses/cs266/acmhoare69.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "Floyd · Assigning meanings to programs",
+          "url": "https://userweb.cs.txstate.edu/~rp31/papers/Floyd.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "bloom-filter",
+      "name": "Bloom probabilistic membership filter",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1970,
+      "date_label": "1970",
+      "era": "atomic-digital",
+      "summary": "Bloom’s 1970 paper described compact membership tests that set multiple hash-selected bits and allow controlled false-positive rates.",
+      "novelty": "A small bit array cheaply rules out nonmembers before expensive exact lookups.",
+      "sources": [
+        {
+          "title": "Bloom · Space/time trade-offs in hash coding with allowable errors",
+          "url": "https://pages.cs.wisc.edu/~markhill/restricted/cacm70_bloom.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "dram",
       "name": "DRAM chip",
       "domain": "computation-ai",
@@ -1878,6 +2228,28 @@
           "title": "IBM · The relational database",
           "url": "https://www.ibm.com/history/relational-database",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "gouraud-shading",
+      "name": "Gouraud smooth polygon shading",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1971,
+      "date_label": "1971",
+      "era": "atomic-digital",
+      "summary": "Gouraud’s June 1971 paper computed illumination at polygon vertices and interpolated it across their surfaces, approximating smoothly curved objects with polygon meshes.",
+      "novelty": "Interpolated vertex intensity reduces visible discontinuities between polygon faces.",
+      "sources": [
+        {
+          "title": "Gouraud · Continuous shading of curved surfaces",
+          "url": "https://page.mi.fu-berlin.de/block/htw-lehre/wise2012_2013/bel_und_rend/skripte/gouraud1971.pdf#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -2125,6 +2497,72 @@
       ]
     },
     {
+      "id": "abstract-data-types",
+      "name": "Liskov–Zilles abstract data types",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1974,
+      "date_label": "1974",
+      "era": "atomic-digital",
+      "summary": "Liskov and Zilles presented programming with abstract data types in 1974, separating operations on user-defined values from their internal representation.",
+      "novelty": "Programs can depend on a data abstraction’s specified operations while hiding implementation details.",
+      "sources": [
+        {
+          "title": "Liskov and Zilles · Programming with abstract data types",
+          "url": "https://gleitzman.com/media/docs/adt-liskov.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "catmull-texture-mapping",
+      "name": "Catmull texture-mapped surface rendering",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1974,
+      "date_label": "1974",
+      "era": "atomic-digital",
+      "summary": "Catmull’s December 1974 dissertation described recursive curved-surface subdivision and mapping image textures onto projected surfaces.",
+      "novelty": "Surface appearance can incorporate image detail independently of geometric tessellation.",
+      "sources": [
+        {
+          "title": "Catmull · A subdivision algorithm for computer display of curved surfaces",
+          "url": "https://ohiostate.pressbooks.pub/app/uploads/sites/45/2017/09/catmull_thesis.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "markov-random-fields",
+      "name": "Besag conditional Markov random fields",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1974,
+      "date_label": "1974",
+      "era": "atomic-digital",
+      "summary": "Besag formulated conditional probability models for spatially interacting variables in 1974, relating neighborhood specifications to joint distributions on lattices.",
+      "novelty": "Graph-local dependence describes high-dimensional probability distributions compactly.",
+      "sources": [
+        {
+          "title": "Besag · Spatial interaction and the statistical analysis of lattice systems",
+          "url": "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/GibbsFieldEst/BesagJRSSB1974.pdf#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "z-buffer-rasterization",
       "name": "Z-buffer hidden-surface raster rendering",
       "domain": "computation-ai",
@@ -2166,6 +2604,28 @@
           "title": "Computer History Museum · Computers timeline",
           "url": "https://www.computerhistory.org/timeline/computers/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "phong-shading",
+      "name": "Phong interpolated-normal illumination",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1975,
+      "date_label": "1975",
+      "era": "atomic-digital",
+      "summary": "Phong’s 1975 paper interpolated surface normals across polygon faces and evaluated an illumination model including specular reflection.",
+      "novelty": "Per-point lighting places more faithful highlights across a coarse polygon mesh.",
+      "sources": [
+        {
+          "title": "Phong · Illumination for computer generated pictures",
+          "url": "https://people.computing.clemson.edu/~ekp/courses/dpa8090/assets/papers/Phong1975Shading.pdf#page=4",
+          "kind": "paper"
         }
       ]
     },
@@ -2242,6 +2702,72 @@
       ]
     },
     {
+      "id": "temporal-logic-programs",
+      "name": "Pnueli temporal logic for reactive programs",
+      "domain": "computation-ai",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1977,
+      "date_label": "1977",
+      "era": "atomic-digital",
+      "summary": "Pnueli presented temporal reasoning about sequential and concurrent programs in 1977, formalizing invariance and eventuality over execution paths.",
+      "novelty": "Specifications express safety and progress across sequences of program states.",
+      "sources": [
+        {
+          "title": "Pnueli · The temporal logic of programs",
+          "url": "https://users.cs.utah.edu/~tch/notes/PSSAT/IR/SAT/pnueli_temporal_1977.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "lamport-logical-clocks",
+      "name": "Lamport logical clocks and event ordering",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1978,
+      "date_label": "1978",
+      "era": "atomic-digital",
+      "summary": "Lamport’s July 1978 paper defined causal event ordering and a logical clock algorithm extending it to a consistent total order across distributed processes.",
+      "novelty": "Message timestamps provide a consistent ordering without synchronized physical clocks.",
+      "sources": [
+        {
+          "title": "Lamport · Time, clocks, and the ordering of events in a distributed system",
+          "url": "https://lamport.org/pubs/time-clocks.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "systolic-array-computation",
+      "name": "Kung–Leiserson systolic array computation",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1978,
+      "date_label": "1978",
+      "era": "atomic-digital",
+      "summary": "Kung and Leiserson’s 1978 report arranged regular processing cells into arrays that pass operands rhythmically through local interconnections for matrix calculations.",
+      "novelty": "Pipelined local data movement reuses operands and limits costly global communication.",
+      "sources": [
+        {
+          "title": "Kung and Leiserson · Systolic arrays for (VLSI)",
+          "url": "https://www.eecs.harvard.edu/htk/static/files/1978-cmu-cs-report-kung-leiserson.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "write-ahead-transaction-log",
       "name": "Transactional write-ahead logging and recovery",
       "domain": "computation-ai",
@@ -2305,6 +2831,28 @@
           "title": "IEEE Milestone: First Commercial Digital Signal Processor Chip",
           "url": "https://ieee-jp.org/section/tokyo/adm/info/bulletin/No.127eng.pdf",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "neocognitron",
+      "name": "Fukushima neocognitron",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1980,
+      "date_label": "1980",
+      "era": "atomic-digital",
+      "summary": "Fukushima published simulation results in 1980 for a hierarchy of feature-selective and position-tolerant cells learned from repeatedly presented patterns.",
+      "novelty": "Local receptive fields followed by pooling support visual recognition across shifts.",
+      "sources": [
+        {
+          "title": "Fukushima · Neocognitron",
+          "url": "https://link.springer.com/article/10.1007/BF00344251",
+          "kind": "paper"
         }
       ]
     },
@@ -2500,6 +3048,28 @@
       ]
     },
     {
+      "id": "gibbs-sampling",
+      "name": "Gibbs sampling for graphical image models",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1984,
+      "date_label": "1984",
+      "era": "atomic-digital",
+      "summary": "Stuart and Donald Geman’s 1984 restoration algorithm sampled local conditional distributions in a Markov random field, with annealing to find likely images.",
+      "novelty": "Repeated local probabilistic updates sample or optimize a complex joint distribution.",
+      "sources": [
+        {
+          "title": "Geman and Geman · Stochastic relaxation, Gibbs distributions, and the Bayesian restoration of images",
+          "url": "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "mesi-cache-coherence",
       "name": "MESI multiprocessor cache coherence",
       "domain": "computation-ai",
@@ -2663,6 +3233,55 @@
       ]
     },
     {
+      "id": "restricted-boltzmann-machine",
+      "name": "Bipartite harmonium energy-based model",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1986,
+      "date_label": "1986",
+      "era": "atomic-digital",
+      "summary": "Smolensky’s 1986 harmony theory chapter described the harmonium, a stochastic energy-based network with separate feature and hidden units and restricted connections.",
+      "novelty": "Bipartite connectivity makes conditional unit updates tractable for unsupervised learning.",
+      "sources": [
+        {
+          "title": "Smolensky · Information processing in dynamical systems: foundations of harmony theory",
+          "url": "https://stanford.edu/~jlmcc/papers/PDP/Volume%201/Chap6_PDP86.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "analog-vlsi-silicon-retina",
+      "name": "Analog VLSI silicon retina",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1988,
+      "date_label": "1988 retina; 1989 Analog VLSI",
+      "era": "atomic-digital",
+      "summary": "Mead and Mahowald described an analog silicon retina in 1988, implementing retinal computations with transistor circuits; Mead consolidated the approach in his 1989 book.",
+      "novelty": "Neural sensory operations run directly in physical circuits rather than through a conventional processor.",
+      "sources": [
+        {
+          "title": "Mead and Mahowald · A silicon model of early visual processing",
+          "url": "https://authors.library.caltech.edu/records/fmtk4-y3964",
+          "kind": "paper"
+        },
+        {
+          "title": "Carver Mead · Research overview",
+          "url": "https://www.calyptus.caltech.edu/mead/research.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "adaptive-jit-compilation",
       "name": "Run-time optimizing JIT compilation",
       "domain": "computation-ai",
@@ -2761,6 +3380,28 @@
       ]
     },
     {
+      "id": "adaptive-mixture-of-experts",
+      "name": "Adaptive mixtures of local neural experts",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1991,
+      "date_label": "1991",
+      "era": "contemporary",
+      "summary": "Jacobs, Jordan, Nowlan and Hinton published a learned mixture of neural experts in 1991, where a gating network allocates training cases to specialized submodels.",
+      "novelty": "A learned gate partitions a task among cooperating specialist networks.",
+      "sources": [
+        {
+          "title": "Jacobs et al. · Adaptive mixtures of local experts",
+          "url": "https://www.cs.utoronto.ca/~hinton/absps/jjnh91.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "linux",
       "name": "Linux",
       "domain": "computation-ai",
@@ -2785,6 +3426,55 @@
           "title": "Wikipedia · Linux",
           "url": "https://en.wikipedia.org/wiki/Linux",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "recurrent-gradient-analysis",
+      "name": "Vanishing and exploding recurrent gradients",
+      "domain": "computation-ai",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1991,
+      "date_label": "1991",
+      "era": "contemporary",
+      "summary": "Hochreiter’s June 1991 thesis analyzed training recurrent neural networks and how backpropagated error can decay or grow across time steps.",
+      "novelty": "Identifies why conventional recurrent training struggles to learn long-range dependencies.",
+      "sources": [
+        {
+          "title": "Hochreiter · Untersuchungen zu dynamischen neuronalen Netzen",
+          "url": "https://gwern.net/doc/ai/nn/rnn/1991-hochreiter.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "spin-valve-magnetic-sensor",
+      "name": "Room-temperature spin-valve sensor",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1991,
+      "date_label": "1991",
+      "era": "contemporary",
+      "summary": "Dieny and colleagues reported room-temperature magnetoresistance in layered structures in 1991, with one magnetic layer constrained relative to a more easily rotated layer.",
+      "novelty": "Low-field changes in electrical resistance allow sensitive magnetic readout.",
+      "sources": [
+        {
+          "title": "Dieny et al. · Spin-valve effect in soft ferromagnetic sandwiches",
+          "url": "https://research.ibm.com/publications/spin-valve-effect-in-soft-ferromagnetic-sandwiches",
+          "kind": "paper"
+        },
+        {
+          "title": "Dieny et al. · Spin-valve effect in soft ferromagnetic sandwiches (full paper)",
+          "url": "https://nsdl.library.cornell.edu/websites/wiki/index.php/PALE_ClassicArticles/archives/classic_articles/issue2_giant_magnetoresistance/mss6-JMM_1991.pdf#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -5846,6 +6536,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "algol-block-structure",
+      "to": "abstract-data-types",
+      "type": "enables",
+      "note": "Lexical scope and procedural abstraction support implementation hiding.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "simula-object-oriented",
+      "to": "abstract-data-types",
+      "type": "enables",
+      "note": "Classes provided a precedent for separating user-visible operations from data representation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cart-decision-trees",
       "to": "adaboost",
       "type": "enables",
@@ -5893,6 +6597,27 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "backpropagation",
+      "to": "adaptive-mixture-of-experts",
+      "type": "enables",
+      "note": "Gradient training adapts both the local networks and their gating weights.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "expectation-maximization",
+      "to": "adaptive-mixture-of-experts",
+      "type": "enables",
+      "note": "Soft responsibility assignments partition examples across competing experts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "instruction-tuning-rlhf",
+      "to": "agentic-tool-execution",
+      "type": "enables",
+      "note": "Instruction-following behavior makes language models reliably interpret tool descriptions and return structured actions.",
+      "confidence": "inferred"
     },
     {
       "from": "large-language-model",
@@ -5944,10 +6669,45 @@
       "confidence": "inferred"
     },
     {
+      "from": "fortran-compiler",
+      "to": "algol-block-structure",
+      "type": "enables",
+      "note": "Prior compiler experience established the practicality of portable high-level procedural code.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lambda-calculus",
+      "to": "algol-block-structure",
+      "type": "enables",
+      "note": "Formal function binding and lexical abstraction support nested scopes and procedures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mosfet",
+      "to": "analog-vlsi-silicon-retina",
+      "type": "requires",
+      "note": "Analog transistor currents implement local neural responses in silicon.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "perceptron",
+      "to": "analog-vlsi-silicon-retina",
+      "type": "enables",
+      "note": "Artificial neural units motivate physical computation implemented by transistor networks.",
+      "confidence": "inferred"
+    },
+    {
       "from": "antikythera-mechanism",
       "to": "analytical-engine",
       "type": "enables",
       "note": "Geared astronomical calculators are the older tradition of computing tables by machine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "babbage-difference-engine",
+      "to": "analytical-engine",
+      "type": "enables",
+      "note": "The working difference-engine section supplied Babbage with practical experience in decimal carry and automatic mechanical calculation.",
       "confidence": "inferred"
     },
     {
@@ -5963,13 +6723,6 @@
           "kind": "institutional"
         }
       ]
-    },
-    {
-      "from": "pascaline",
-      "to": "analytical-engine",
-      "type": "enables",
-      "note": "Earlier calculators showed how mechanisms could perform arithmetic and carry digits.",
-      "confidence": "inferred"
     },
     {
       "from": "precision-metal-planer",
@@ -6000,6 +6753,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "analytic-geometry",
+      "to": "appel-ray-casting",
+      "type": "enables",
+      "note": "Intersections of lines and planar faces determine surface visibility and shadows.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "matrix-algebra",
+      "to": "appel-ray-casting",
+      "type": "enables",
+      "note": "Coordinate transformations and geometric intersections project solids into the view.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hahn-stepped-drum-calculator",
+      "to": "arithmometer",
+      "type": "enables",
+      "note": "Working stepped-cylinder calculators established mechanically carried multi-digit operations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "leibniz-stepped-reckoner",
       "to": "arithmometer",
       "type": "derives-from",
@@ -6012,6 +6786,20 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "screw-cutting-lathe",
+      "to": "arithmometer",
+      "type": "enables",
+      "note": "Precision machine tools facilitated repeatable manufacture of shafts and calculator gearing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "binary-arithmetic",
+      "to": "assembler",
+      "type": "enables",
+      "note": "Machine operations and addresses are encoded as binary instruction words.",
+      "confidence": "inferred"
     },
     {
       "from": "stored-program",
@@ -6042,17 +6830,24 @@
       "confidence": "inferred"
     },
     {
-      "from": "least-squares",
-      "to": "automatic-interaction-detection",
-      "type": "enables",
-      "note": "The method selects partitions using a variance-reduction criterion.",
-      "confidence": "inferred"
-    },
-    {
       "from": "probability-theory",
       "to": "automatic-interaction-detection",
       "type": "enables",
       "note": "Statistical comparison of group means identifies informative survey splits.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "statistical-experiment-design",
+      "to": "automatic-interaction-detection",
+      "type": "enables",
+      "note": "Comparing within-group and between-group variation supplies the split criterion for survey partitions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stored-program",
+      "to": "automatic-interaction-detection",
+      "type": "enables",
+      "note": "Programmed computation makes iterative searches across candidate survey partitions practical.",
       "confidence": "inferred"
     },
     {
@@ -6133,6 +6928,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "pascaline",
+      "to": "babbage-difference-engine",
+      "type": "enables",
+      "note": "Mechanical decimal addition with carries is repeated across columns of differences.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "screw-cutting-lathe",
+      "to": "babbage-difference-engine",
+      "type": "enables",
+      "note": "Precision-machined gearing keeps long runs of decimal carry operations aligned.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "taylor-series-finite-differences",
+      "to": "babbage-difference-engine",
+      "type": "requires",
+      "note": "The engine tabulates polynomials by repeated addition of finite differences, which can approximate other functions over short intervals.",
+      "confidence": "inferred"
+    },
+    {
       "from": "calculus",
       "to": "backpropagation",
       "type": "requires",
@@ -6175,6 +6991,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "backpropagation",
+      "to": "batch-normalization",
+      "type": "enables",
+      "note": "Differentiable normalization participates in end-to-end gradient training.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "convolutional-network",
+      "to": "batch-normalization",
+      "type": "enables",
+      "note": "Convolutional channels provide the activation groups normalized across training batches.",
+      "confidence": "inferred"
+    },
+    {
       "from": "deep-learning",
       "to": "batch-normalization",
       "type": "requires",
@@ -6182,10 +7012,38 @@
       "confidence": "inferred"
     },
     {
-      "from": "probability-theory",
+      "from": "bayes-inverse-probability",
       "to": "bayesian-belief-networks",
       "type": "requires",
-      "note": "Bayesian inference represents conditional probability and updates beliefs using observations.",
+      "note": "Conditional belief updates explicitly apply Bayes’ rule.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gibbs-sampling",
+      "to": "bayesian-belief-networks",
+      "type": "enables",
+      "note": "Neighborhood conditional sampling supplies inference for multiply connected belief networks, discussed in Pearl’s 1986 follow-up.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Pearl · Fusion, propagation, and structuring in belief networks",
+          "url": "https://www.cs.cmu.edu/~bhiksha/courses/10-601/bayesnets/Pearl.pdf#page=9",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "markov-random-fields",
+      "to": "bayesian-belief-networks",
+      "type": "enables",
+      "note": "Local conditional independence permits factorized graphical representations and neighborhood inference.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wright-structural-path-analysis",
+      "to": "bayesian-belief-networks",
+      "type": "enables",
+      "note": "Path diagrams showed how a directed graph can encode dependence among variables, a precursor of Pearl's networks.",
       "confidence": "inferred"
     },
     {
@@ -6193,6 +7051,13 @@
       "to": "bert-masked-language-model",
       "type": "requires",
       "note": "BERT uses a bidirectional stack of Transformer encoders.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "word2vec",
+      "to": "bert-masked-language-model",
+      "type": "enables",
+      "note": "Context-prediction pretraining established learned word representations that BERT extends to contextual encodings.",
       "confidence": "inferred"
     },
     {
@@ -6252,6 +7117,20 @@
       ]
     },
     {
+      "from": "vacuum-tube-oscillator",
+      "to": "bistable-flip-flop",
+      "type": "enables",
+      "note": "Regenerative feedback in tube circuits enables self-sustaining bistable states.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bresenham-line-rasterization",
+      "to": "bitmap-framebuffer",
+      "type": "enables",
+      "note": "Integer line drawing makes geometric primitives efficient on a pixel-addressed display.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cathode-ray-tube",
       "to": "bitmap-framebuffer",
       "type": "requires",
@@ -6271,6 +7150,27 @@
           "kind": "primary"
         }
       ]
+    },
+    {
+      "from": "probability-theory",
+      "to": "bloom-filter",
+      "type": "enables",
+      "note": "False-positive probabilities determine the size and number of hash locations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "static-ram",
+      "to": "bloom-filter",
+      "type": "enables",
+      "note": "Compact random-access bit storage permits inexpensive membership tests.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gibbs-sampling",
+      "to": "boltzmann-machine",
+      "type": "enables",
+      "note": "Stochastic conditional updates sample network states from an energy distribution.",
+      "confidence": "inferred"
     },
     {
       "from": "hopfield-network",
@@ -6315,6 +7215,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "analytic-geometry",
+      "to": "bresenham-line-rasterization",
+      "type": "enables",
+      "note": "Coordinate representations supply endpoints and the ideal line against which grid steps are compared.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stored-program",
+      "to": "bresenham-line-rasterization",
+      "type": "enables",
+      "note": "A stored program iterates and updates the discrete plotter coordinates.",
+      "confidence": "inferred"
+    },
+    {
       "from": "tcp-ip",
       "to": "bsd-sockets",
       "type": "enables",
@@ -6326,6 +7240,20 @@
       "to": "bsd-sockets",
       "type": "requires",
       "note": "BSD extends the Unix operating system with a network communication interface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-motor",
+      "to": "bush-continuous-integraph",
+      "type": "enables",
+      "note": "A servo motor follows the integrating meter and drives the output recorder.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thomson-mechanical-integrator",
+      "to": "bush-continuous-integraph",
+      "type": "enables",
+      "note": "Variable-ratio mechanical integration provided a way to accumulate changing functions mechanically.",
       "confidence": "inferred"
     },
     {
@@ -6361,6 +7289,34 @@
       "to": "cart-decision-trees",
       "type": "enables",
       "note": "Sequential data partitioning established a practical statistical approach to decision tree induction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bootstrap-resampling",
+      "to": "cart-decision-trees",
+      "type": "enables",
+      "note": "Resampling supplies validation estimates of prediction error for selecting tree complexity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "statistical-experiment-design",
+      "to": "cart-decision-trees",
+      "type": "enables",
+      "note": "Partition-based variance and impurity comparisons quantify improvement from splitting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "analytic-geometry",
+      "to": "catmull-texture-mapping",
+      "type": "enables",
+      "note": "Surface parameter coordinates identify image samples on the subdivided curved surface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bitmap-framebuffer",
+      "to": "catmull-texture-mapping",
+      "type": "enables",
+      "note": "Raster display memory holds the projected surface samples.",
       "confidence": "inferred"
     },
     {
@@ -6682,6 +7638,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "fortran-compiler",
+      "to": "cobol-compiler",
+      "type": "enables",
+      "note": "Demonstrated high-level language translation made machine-independent business compilers feasible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tabulating-machine",
+      "to": "cobol-compiler",
+      "type": "enables",
+      "note": "Business record processing supplied the established operations and data layouts expressed by COBOL.",
+      "confidence": "inferred"
+    },
+    {
       "from": "switching-logic",
       "to": "colossus-computer",
       "type": "enables",
@@ -6724,10 +7694,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "magnetic-drum-memory",
+      "to": "computer-magnetic-tape",
+      "type": "enables",
+      "note": "Digital magnetic recording provides experience with writing, detecting and timing encoded computer bits.",
+      "confidence": "inferred"
+    },
+    {
       "from": "magnetic-tape-recording",
       "to": "computer-magnetic-tape",
       "type": "requires",
       "note": "A reusable coated magnetic ribbon provides the medium for encoded data.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stored-program",
+      "to": "computer-magnetic-tape",
+      "type": "enables",
+      "note": "Digital computers provide the stream of encoded records written and read by tape controllers.",
       "confidence": "inferred"
     },
     {
@@ -6757,6 +7741,20 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "neocognitron",
+      "to": "convolutional-network",
+      "type": "enables",
+      "note": "Hierarchical local receptive fields and pooling anticipate shift-tolerant convolutional networks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ohm-resistance-law",
+      "to": "crystal-rectifier",
+      "type": "enables",
+      "note": "Current-voltage comparisons distinguish asymmetric point-contact conduction from ordinary resistance.",
+      "confidence": "inferred"
     },
     {
       "from": "semiconductor-temperature-effect",
@@ -6892,6 +7890,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "bush-continuous-integraph",
+      "to": "differential-analyzer",
+      "type": "derives-from",
+      "note": "Bush’s earlier continuous integraph demonstrated linked integrating stages before the larger general-purpose machine.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Murray-Smith · Kelvin and Bush: contributions to system modelling and simulation",
+          "url": "https://eprints.gla.ac.uk/345660/2/345660.pdf#page=3",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "from": "calculus",
       "to": "differential-analyzer",
       "type": "requires",
@@ -6906,18 +7918,11 @@
       "confidence": "inferred"
     },
     {
-      "from": "mechanical-tide-predictor",
+      "from": "thomson-mechanical-integrator",
       "to": "differential-analyzer",
       "type": "enables",
-      "note": "Kelvin's later mechanical integration proposals helped establish continuous mechanical equation solving.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Kelvin and Bush: their contributions to today’s system modelling and simulation methods",
-          "url": "https://eprints.gla.ac.uk/345660/",
-          "kind": "paper"
-        }
-      ]
+      "note": "Cascaded disk integrators evaluate continuous differential equations.",
+      "confidence": "inferred"
     },
     {
       "from": "probability-theory",
@@ -7004,6 +8009,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "bandlimited-sampling-theorem",
+      "to": "digital-signal-processor",
+      "type": "enables",
+      "note": "The sampling theorem sets the rate at which a signal must be digitised for numerical filtering to represent it.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fast-fourier-transform",
       "to": "digital-signal-processor",
       "type": "enables",
@@ -7025,10 +8037,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "rlhf",
+      "to": "direct-preference-optimization",
+      "type": "enables",
+      "note": "Pairwise human preferences provide the supervision used in the direct loss.",
+      "confidence": "inferred"
+    },
+    {
       "from": "b-tree-index",
       "to": "distributed-file-table-storage",
       "type": "enables",
       "note": "Sorted indexing methods established efficient lookup and range access to ordered stored records.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bloom-filter",
+      "to": "distributed-file-table-storage",
+      "type": "enables",
+      "note": "Bloom filters reject absent keys before expensive disk or network table reads.",
       "confidence": "inferred"
     },
     {
@@ -7095,6 +8121,13 @@
       ]
     },
     {
+      "from": "bistable-flip-flop",
+      "to": "dynamic-branch-prediction",
+      "type": "enables",
+      "note": "Small state-holding counters remember recent branch outcomes.",
+      "confidence": "inferred"
+    },
+    {
       "from": "instruction-pipelining",
       "to": "dynamic-branch-prediction",
       "type": "requires",
@@ -7123,6 +8156,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "bistable-flip-flop",
+      "to": "edvac-stored-program-report",
+      "type": "enables",
+      "note": "Bistable circuits supply electronically stored binary state for registers and control.",
+      "confidence": "inferred"
+    },
+    {
       "from": "turing-machine",
       "to": "edvac-stored-program-report",
       "type": "enables",
@@ -7134,6 +8174,13 @@
       "to": "electromagnetic-relay",
       "type": "enables",
       "note": "Electromagnetic experimentation established control of mechanical motion by electrical circuits.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "oersted-current-magnetism",
+      "to": "electromagnetic-relay",
+      "type": "enables",
+      "note": "Current in a coil creates magnetic force to close a separate contact.",
       "confidence": "inferred"
     },
     {
@@ -7340,6 +8387,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "microprocessor",
+      "to": "flash-ssd-wear-leveling",
+      "type": "enables",
+      "note": "Controller firmware tracks erase counts and maps logical addresses to physical blocks.",
+      "confidence": "inferred"
+    },
+    {
       "from": "gpu-tensor-cores",
       "to": "flashattention",
       "type": "enables",
@@ -7375,10 +8429,38 @@
       ]
     },
     {
+      "from": "thermal-oxide-diffusion-mask",
+      "to": "floating-gate-mosfet",
+      "type": "enables",
+      "note": "Silicon oxide insulation allows charge retention on an electrically isolated gate.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "algol-block-structure",
+      "to": "floyd-hoare-program-verification",
+      "type": "enables",
+      "note": "Structured imperative statements provide compositional proof rules for blocks and loops.",
+      "confidence": "inferred"
+    },
+    {
       "from": "predicate-logic",
+      "to": "floyd-hoare-program-verification",
+      "type": "requires",
+      "note": "Logical assertions express preconditions, postconditions and invariants.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kleene-regular-events",
       "to": "formal-model-checking",
       "type": "enables",
-      "note": "Formal logical specifications provide a language for expressing verifiable properties.",
+      "note": "Finite-state machines supply the models whose reachable states are explored.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "temporal-logic-programs",
+      "to": "formal-model-checking",
+      "type": "requires",
+      "note": "Temporal formulas specify the properties checked across reachable execution paths.",
       "confidence": "inferred"
     },
     {
@@ -7473,6 +8555,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "markov-random-fields",
+      "to": "gibbs-sampling",
+      "type": "requires",
+      "note": "Neighborhood conditional distributions determine each local stochastic update.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "metropolis-mcmc",
+      "to": "gibbs-sampling",
+      "type": "derives-from",
+      "note": "Heat-bath updates exploit the Markov-chain sampling approach to statistical equilibria.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Geman and Geman · Stochastic relaxation, Gibbs distributions, and the Bayesian restoration of images",
+          "url": "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "from": "linux",
       "to": "git-version-control",
       "type": "enables",
@@ -7498,6 +8601,34 @@
       "to": "gmr-disk-read-head",
       "type": "enables",
       "note": "Magnetic recording drives provide the application for high-sensitivity read heads.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spin-valve-magnetic-sensor",
+      "to": "gmr-disk-read-head",
+      "type": "requires",
+      "note": "A low-field spin-valve sensor converts a passing magnetic bit into a resistance change.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "appel-ray-casting",
+      "to": "gouraud-shading",
+      "type": "enables",
+      "note": "Early polygon shading exposed discontinuous face intensity that Gouraud’s interpolation addresses.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Gouraud · Continuous shading of curved surfaces",
+          "url": "https://page.mi.fu-berlin.de/block/htw-lehre/wise2012_2013/bel_und_rend/skripte/gouraud1971.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "vector-calculus",
+      "to": "gouraud-shading",
+      "type": "enables",
+      "note": "Surface normals and light directions determine illumination at polygon vertices.",
       "confidence": "inferred"
     },
     {
@@ -7690,6 +8821,20 @@
       ]
     },
     {
+      "from": "leibniz-stepped-reckoner",
+      "to": "hahn-stepped-drum-calculator",
+      "type": "derives-from",
+      "note": "Hahn arranged Leibniz-style stepped cylinders around a circular register.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-clock",
+      "to": "hahn-stepped-drum-calculator",
+      "type": "enables",
+      "note": "Clockmaking supplied compact precision gearing and carry mechanisms.",
+      "confidence": "inferred"
+    },
+    {
       "from": "computer-magnetic-tape",
       "to": "hard-disk",
       "type": "enables",
@@ -7767,6 +8912,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "fourier-analysis",
+      "to": "harmonic-tidal-analysis",
+      "type": "requires",
+      "note": "Harmonic decomposition supplies the method for extracting periodic constituents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "least-squares",
+      "to": "harmonic-tidal-analysis",
+      "type": "enables",
+      "note": "Fitting periodic coefficients from observations uses regression over sampled water heights.",
+      "confidence": "inferred"
+    },
+    {
       "from": "analytical-engine",
       "to": "harvard-mark-i",
       "type": "enables",
@@ -7781,11 +8940,25 @@
       "confidence": "inferred"
     },
     {
-      "from": "tabulating-machine",
+      "from": "ibm-multiplying-punch",
       "to": "harvard-mark-i",
       "type": "enables",
-      "note": "IBM's punched-media equipment provided experience with automatically controlled calculating machinery.",
+      "note": "Commercial punched-card multiplication provided IBM with arithmetic mechanisms for automatic scientific calculation.",
       "confidence": "inferred"
+    },
+    {
+      "from": "pinwheel-mechanical-calculator",
+      "to": "harvard-mark-i",
+      "type": "enables",
+      "note": "Aiken cited pinwheel and stepped-drum mechanisms as prior calculating machinery when defining the automatic calculator.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Aiken · Proposed automatic calculating machine",
+          "url": "https://history-computer.com/Library/AikenProposal.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
     },
     {
       "from": "dynamic-programming",
@@ -7876,6 +9049,20 @@
       "to": "hopfield-network",
       "type": "enables",
       "note": "An energy function describes stable collective configurations of coupled binary units.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-relay",
+      "to": "ibm-multiplying-punch",
+      "type": "enables",
+      "note": "Electromechanical switching sequences operations on the card values.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tabulating-machine",
+      "to": "ibm-multiplying-punch",
+      "type": "enables",
+      "note": "Punched cards and tabulator mechanisms supplied automated input and decimal registers.",
       "confidence": "inferred"
     },
     {
@@ -8061,6 +9248,27 @@
       ]
     },
     {
+      "from": "mcculloch-pitts-neuron",
+      "to": "kleene-regular-events",
+      "type": "derives-from",
+      "note": "Kleene explicitly starts from logical nerve nets to characterize their representable events.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Kleene · Representation of events in nerve nets and finite automata",
+          "url": "https://www2.fiit.stuba.sk/~kvasnicka/CognitiveScience/2.prednaska/kleene56representation%5B1%5D.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "turing-machine",
+      "to": "kleene-regular-events",
+      "type": "enables",
+      "note": "Finite automata restrict computation to finite internal state and input-driven transitions.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cloud-computing",
       "to": "kubernetes-container-orchestration",
       "type": "enables",
@@ -8079,6 +9287,20 @@
       "to": "kubernetes-container-orchestration",
       "type": "enables",
       "note": "Authenticated remote administration assists provisioning and managing cluster hosts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "packet-switching",
+      "to": "lamport-logical-clocks",
+      "type": "enables",
+      "note": "Message transmission defines causal relationships between independently executing processes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "special-relativity",
+      "to": "lamport-logical-clocks",
+      "type": "derives-from",
+      "note": "Lamport carried over the relativistic idea that events are only partially ordered by which could have influenced which.",
       "confidence": "inferred"
     },
     {
@@ -8201,6 +9423,13 @@
       ]
     },
     {
+      "from": "lstm",
+      "to": "layer-normalization",
+      "type": "enables",
+      "note": "Normalizing each hidden-state vector stabilizes recurrent models without batch dependence.",
+      "confidence": "inferred"
+    },
+    {
       "from": "gpu-computing",
       "to": "learned-radiance-field-rendering",
       "type": "enables",
@@ -8226,6 +9455,13 @@
       "to": "leibniz-stepped-reckoner",
       "type": "enables",
       "note": "Mechanical registers and carrying mechanisms provided a basis for improved geared arithmetic.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nishizawa-avalanche-photodiode",
+      "to": "linear-optical-quantum-gate",
+      "type": "enables",
+      "note": "Avalanche photodiodes provide the photon detection on which measurement-induced gates are conditioned.",
       "confidence": "inferred"
     },
     {
@@ -8404,6 +9640,20 @@
       ]
     },
     {
+      "from": "recurrent-gradient-analysis",
+      "to": "lstm",
+      "type": "enables",
+      "note": "The long-term error-flow problem motivates the gated memory path.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Hochreiter and Schmidhuber · Long short-term memory",
+          "url": "https://gwern.net/doc/ai/nn/rnn/1997-hochreiter.pdf#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "from": "electromagnetic-induction",
       "to": "magnetic-core-memory",
       "type": "requires",
@@ -8453,10 +9703,59 @@
       "confidence": "inferred"
     },
     {
-      "from": "fourier-analysis",
+      "from": "quicksort",
+      "to": "mapreduce",
+      "type": "enables",
+      "note": "Efficient in-memory partition and sort operations help order intermediate key-value data.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tcp-ip",
+      "to": "mapreduce",
+      "type": "enables",
+      "note": "A network transports shuffled key-value partitions among independent workers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "graph-theory",
+      "to": "markov-random-fields",
+      "type": "enables",
+      "note": "Graph neighborhoods identify the direct conditional relationships between variables.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "markov-dependent-chains",
+      "to": "markov-random-fields",
+      "type": "enables",
+      "note": "Local conditional dependence extends Markov modeling to a spatial neighborhood graph.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "boolean-algebra",
+      "to": "mcculloch-pitts-neuron",
+      "type": "enables",
+      "note": "Threshold units implement propositional logic using binary activity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "turing-machine",
+      "to": "mcculloch-pitts-neuron",
+      "type": "enables",
+      "note": "McCulloch and Pitts compared the reach of their nets with that of Turing's machines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gear-hobbing",
+      "to": "mechanical-tide-predictor",
+      "type": "enables",
+      "note": "Accurately formed gears maintain the ratios between shafts representing different tidal periods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "harmonic-tidal-analysis",
       "to": "mechanical-tide-predictor",
       "type": "requires",
-      "note": "Harmonic analysis supplies the periodic components combined by the machine.",
+      "note": "Estimated constituent amplitudes and phases set the machine’s crank positions and periods.",
       "confidence": "inferred"
     },
     {
@@ -8478,6 +9777,13 @@
       "to": "mercury-delay-line-memory",
       "type": "enables",
       "note": "EDSAC used circulating memory to retain executable instructions and working values.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "graph-theory",
+      "to": "merkle-hash-tree",
+      "type": "enables",
+      "note": "A rooted tree organizes leaf commitments and a logarithmic authentication path.",
       "confidence": "inferred"
     },
     {
@@ -8684,6 +9990,20 @@
       "confidence": "projected"
     },
     {
+      "from": "perceptron",
+      "to": "neocognitron",
+      "type": "enables",
+      "note": "Feature-selective cells extend learned threshold units into hierarchical receptive-field layers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "deep-learning",
+      "to": "neural-scaling-laws",
+      "type": "enables",
+      "note": "Measured neural training loss across data and parameter scales provides the fitted scaling relationships.",
+      "confidence": "inferred"
+    },
+    {
       "from": "transformer",
       "to": "neural-scaling-laws",
       "type": "enables",
@@ -8696,6 +10016,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "analog-vlsi-silicon-retina",
+      "to": "neuromorphic-chip",
+      "type": "enables",
+      "note": "Silicon neural circuits established a hardware approach to neural computation at low power.",
+      "confidence": "inferred"
     },
     {
       "from": "integrated-circuit",
@@ -8730,6 +10057,13 @@
       "to": "nvlink-gpu-fabric",
       "type": "requires",
       "note": "The connected devices execute parallel GPU workloads and exchange intermediate values.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pcie-serial-interconnect",
+      "to": "nvlink-gpu-fabric",
+      "type": "enables",
+      "note": "Existing serial accelerator links established packetized memory and device communication.",
       "confidence": "inferred"
     },
     {
@@ -8775,6 +10109,20 @@
       ]
     },
     {
+      "from": "helium-dilution-refrigerator",
+      "to": "parametric-qubit-readout",
+      "type": "enables",
+      "note": "Millikelvin refrigeration limits thermal noise and supports superconducting resonators.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "josephson-junction",
+      "to": "parametric-qubit-readout",
+      "type": "enables",
+      "note": "Josephson nonlinear inductance enables parametric amplification of microwave readout signals.",
+      "confidence": "inferred"
+    },
+    {
       "from": "transmon-qubit",
       "to": "parametric-qubit-readout",
       "type": "requires",
@@ -8810,6 +10158,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "lamport-logical-clocks",
+      "to": "paxos-consensus",
+      "type": "enables",
+      "note": "Ordered proposal numbers and logical event ordering underpin coordinated replicated state.",
+      "confidence": "inferred"
+    },
+    {
       "from": "packet-switching",
       "to": "paxos-consensus",
       "type": "enables",
@@ -8824,6 +10179,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "error-correcting-codes",
+      "to": "pcie-serial-interconnect",
+      "type": "enables",
+      "note": "Error-detection coding supplies cyclic redundancy checks for link packets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ethernet",
+      "to": "pcie-serial-interconnect",
+      "type": "enables",
+      "note": "Packetized point-to-point communication offers precedent for framed, checked link transfers.",
+      "confidence": "inferred"
+    },
+    {
       "from": "interrupt-dma-channel",
       "to": "pcie-serial-interconnect",
       "type": "enables",
@@ -8835,6 +10204,13 @@
       "to": "perceptron",
       "type": "enables",
       "note": "Rosenblatt first simulated the perceptron on an IBM 704.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mcculloch-pitts-neuron",
+      "to": "perceptron",
+      "type": "derives-from",
+      "note": "The perceptron adapts threshold units by learning weighted inputs.",
       "confidence": "inferred"
     },
     {
@@ -8894,6 +10270,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "gouraud-shading",
+      "to": "phong-shading",
+      "type": "derives-from",
+      "note": "Phong replaces interpolated vertex intensity with interpolated normals and per-point lighting.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Phong · Illumination for computer generated pictures",
+          "url": "https://people.computing.clemson.edu/~ekp/courses/dpa8090/assets/papers/Phong1975Shading.pdf#page=4",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "optics-theory",
+      "to": "phong-shading",
+      "type": "enables",
+      "note": "The highlight term is centred on the mirror direction given by the law of equal angles.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ai-accelerator",
       "to": "photonic-ai-accelerator",
       "type": "derives-from",
@@ -8915,10 +10312,59 @@
       "confidence": "projected"
     },
     {
+      "from": "arithmometer",
+      "to": "pinwheel-mechanical-calculator",
+      "type": "derives-from",
+      "note": "Pinwheel mechanisms adapt the existing repeated-addition calculator into a thinner variable-tooth wheel.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Computer History Museum · Pins and Levers",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/54",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "gear-hobbing",
+      "to": "pinwheel-mechanical-calculator",
+      "type": "enables",
+      "note": "Accurately made gears mesh with the selectively extended teeth and decimal counters.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "decimal-algorism",
+      "to": "printed-lattice-multiplication",
+      "type": "requires",
+      "note": "Decimal partial products are aligned by place and summed with carries.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printing-press",
+      "to": "printed-lattice-multiplication",
+      "type": "enables",
+      "note": "Printing distributed illustrated worked arithmetic procedures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "catmull-texture-mapping",
+      "to": "programmable-gpu-shaders",
+      "type": "enables",
+      "note": "Shader programs sample image textures at interpolated surface coordinates.",
+      "confidence": "inferred"
+    },
+    {
       "from": "graphics-processor",
       "to": "programmable-gpu-shaders",
       "type": "requires",
       "note": "Programmable shaders execute on the graphics processing architecture.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "phong-shading",
+      "to": "programmable-gpu-shaders",
+      "type": "enables",
+      "note": "Programmable pixel stages implement interpolated-normal illumination.",
       "confidence": "inferred"
     },
     {
@@ -9062,6 +10508,27 @@
       ]
     },
     {
+      "from": "algol-block-structure",
+      "to": "quicksort",
+      "type": "enables",
+      "note": "Recursive ALGOL procedures express the two partition subproblems.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stored-program",
+      "to": "quicksort",
+      "type": "enables",
+      "note": "Addressable computer memory stores the arrays that partition exchanges reorder.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lamport-logical-clocks",
+      "to": "raft-consensus",
+      "type": "enables",
+      "note": "Monotone term numbers impose an ordering on successive leadership epochs.",
+      "confidence": "inferred"
+    },
+    {
       "from": "paxos-consensus",
       "to": "raft-consensus",
       "type": "derives-from",
@@ -9076,10 +10543,38 @@
       ]
     },
     {
-      "from": "matrix-algebra",
+      "from": "write-ahead-transaction-log",
+      "to": "raft-consensus",
+      "type": "enables",
+      "note": "Replicated ordered logs preserve durable state transitions across leader changes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "backpropagation",
+      "to": "recurrent-gradient-analysis",
+      "type": "enables",
+      "note": "Backpropagation through unrolled recurrent connections exposes multiplication of time-step derivatives.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hopfield-network",
+      "to": "recurrent-gradient-analysis",
+      "type": "enables",
+      "note": "Recurrent neural architectures motivate studying how gradients propagate along repeated state transitions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "appel-ray-casting",
+      "to": "recursive-ray-tracing",
+      "type": "derives-from",
+      "note": "Primary and shadow ray visibility calculations extend to recursively traced reflected and transmitted rays.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "phong-shading",
       "to": "recursive-ray-tracing",
       "type": "enables",
-      "note": "Vector and matrix operations support the ray and surface intersection calculations.",
+      "note": "Local normal-based diffuse and specular lighting is evaluated at ray intersections.",
       "confidence": "inferred"
     },
     {
@@ -9087,6 +10582,13 @@
       "to": "regular-expression-search",
       "type": "requires",
       "note": "Pattern compilation transforms a regular expression into machine instructions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kleene-regular-events",
+      "to": "regular-expression-search",
+      "type": "requires",
+      "note": "Finite-state recognition provides the semantics for compiling regular patterns.",
       "confidence": "inferred"
     },
     {
@@ -9132,18 +10634,39 @@
       "confidence": "inferred"
     },
     {
+      "from": "convolutional-network",
+      "to": "residual-network",
+      "type": "enables",
+      "note": "Residual blocks build image classifiers from learned convolutional transformations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "boltzmann-machine",
+      "to": "restricted-boltzmann-machine",
+      "type": "enables",
+      "note": "Restricting energy-based network connections to bipartite layers simplifies conditional updates.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "graph-theory",
+      "to": "restricted-boltzmann-machine",
+      "type": "enables",
+      "note": "The model is defined by a bipartite graph, whose missing within-layer links make units in one layer conditionally independent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "backpropagation",
       "to": "restricted-boltzmann-pretraining",
-      "type": "derives-from",
-      "note": "Restricting visible-hidden interactions to a bipartite graph simplifies conditional sampling and layerwise fitting.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Hinton, Osindero and Teh · A fast learning algorithm for deep belief nets",
-          "url": "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf",
-          "kind": "paper"
-        }
-      ]
+      "type": "enables",
+      "note": "Supervised fine-tuning adjusts a deep model after unsupervised layer initialization.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "restricted-boltzmann-machine",
+      "to": "restricted-boltzmann-pretraining",
+      "type": "requires",
+      "note": "The bipartite model supplies the unsupervised layerwise training units.",
+      "confidence": "inferred"
     },
     {
       "from": "bert-masked-language-model",
@@ -9300,6 +10823,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "printed-lattice-multiplication",
+      "to": "schickard-calculating-clock",
+      "type": "derives-from",
+      "note": "Napier’s rods turn the written lattice multiplication procedure into movable strips.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Open University · Napier’s bones and Treviso arithmetic",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1981&section=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "bsd-sockets",
       "to": "secure-shell-protocol",
       "type": "enables",
@@ -9360,6 +10897,20 @@
       "to": "silicon-gate-mosfet",
       "type": "requires",
       "note": "A silicon-gate device preserves the insulated field-effect gate while aligning it to the junctions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photolithography",
+      "to": "silicon-gate-mosfet",
+      "type": "enables",
+      "note": "Patterned polysilicon defines gate geometry and self-aligns subsequent source-drain processing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermal-oxide-diffusion-mask",
+      "to": "silicon-gate-mosfet",
+      "type": "enables",
+      "note": "Oxide masking and insulated gate processing enable alignment of transistor regions.",
       "confidence": "inferred"
     },
     {
@@ -9426,6 +10977,13 @@
       ]
     },
     {
+      "from": "lisp-garbage-collection",
+      "to": "simula-object-oriented",
+      "type": "enables",
+      "note": "Automatic memory management supports dynamically allocated object lifetimes.",
+      "confidence": "inferred"
+    },
+    {
       "from": "logarithms",
       "to": "slide-rule",
       "type": "requires",
@@ -9482,10 +11040,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "adaptive-mixture-of-experts",
+      "to": "sparse-mixture-of-experts",
+      "type": "derives-from",
+      "note": "Sparse expert routing scales the earlier learned gating architecture to many experts.",
+      "confidence": "inferred"
+    },
+    {
       "from": "deep-learning",
       "to": "sparse-mixture-of-experts",
       "type": "requires",
       "note": "Learned routing and expert function networks are jointly trained with neural objectives.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gpu-computing",
+      "to": "sparse-mixture-of-experts",
+      "type": "enables",
+      "note": "Parallel accelerators execute the subset of expert subnetworks selected by a router.",
       "confidence": "inferred"
     },
     {
@@ -9501,6 +11073,27 @@
       "type": "enables",
       "note": "Cache reuse retains computations for accepted prefixes and limits repeated autoregressive prefix evaluation.",
       "confidence": "inferred"
+    },
+    {
+      "from": "molecular-beam-epitaxy",
+      "to": "spin-valve-magnetic-sensor",
+      "type": "enables",
+      "note": "Giant magnetoresistance was found in epitaxial magnetic multilayers, which the spin valve reworked into a low-field sensor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "planar-magnetron-sputtering",
+      "to": "spin-valve-magnetic-sensor",
+      "type": "requires",
+      "note": "Dieny’s group used magnetron sputtering to deposit the thin ferromagnetic and spacer layers.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Dieny et al. · Spin-valve effect in soft ferromagnetic sandwiches (full paper)",
+          "url": "https://nsdl.library.cornell.edu/websites/wiki/index.php/PALE_ClassicArticles/archives/classic_articles/issue2_giant_magnetoresistance/mss6-JMM_1991.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "bistable-flip-flop",
@@ -9543,6 +11136,20 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "strowger-switch",
+      "to": "stibitz-complex-relay-calculator",
+      "type": "enables",
+      "note": "Telephone switching equipment provided mature electromechanical switching and sequencing components.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "switching-logic",
+      "to": "stibitz-complex-relay-calculator",
+      "type": "enables",
+      "note": "Boolean relay contact arrangements implement arithmetic switching and conditional control.",
+      "confidence": "inferred"
     },
     {
       "from": "analytical-engine",
@@ -9601,10 +11208,24 @@
       ]
     },
     {
+      "from": "abstract-data-types",
+      "to": "structured-exception-handling",
+      "type": "enables",
+      "note": "Abstract operations need a defined way to signal failures across their interface.",
+      "confidence": "inferred"
+    },
+    {
       "from": "algol-block-structure",
       "to": "structured-exception-handling",
       "type": "enables",
       "note": "Nested blocks provide scopes within which handlers can be defined.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "simula-object-oriented",
+      "to": "structured-exception-handling",
+      "type": "enables",
+      "note": "Nested object and procedure scopes motivate propagation and handling of exceptional control flow.",
       "confidence": "inferred"
     },
     {
@@ -9706,6 +11327,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "algebraic-topology",
+      "to": "surface-code",
+      "type": "enables",
+      "note": "Homological classes describe logical operators on a topological lattice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "error-correcting-codes",
+      "to": "surface-code",
+      "type": "enables",
+      "note": "Parity-check syndromes distinguish correctable physical errors.",
+      "confidence": "inferred"
+    },
+    {
       "from": "quantum-block-error-codes",
       "to": "surface-code",
       "type": "derives-from",
@@ -9748,6 +11383,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "instruction-pipelining",
+      "to": "systolic-array-computation",
+      "type": "enables",
+      "note": "Pipeline stages stream successive operands through successive processing elements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "systolic-array-computation",
+      "type": "enables",
+      "note": "Dense repeated circuit cells permit local data paths between adjacent processing elements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "matrix-algebra",
+      "to": "systolic-array-computation",
+      "type": "enables",
+      "note": "Matrix products and factorizations supply the regular computations mapped onto the array.",
+      "confidence": "inferred"
+    },
+    {
       "from": "arithmometer",
       "to": "tabulating-machine",
       "type": "enables",
@@ -9769,6 +11425,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "floyd-hoare-program-verification",
+      "to": "temporal-logic-programs",
+      "type": "enables",
+      "note": "Temporal logic extends assertion-based reasoning to progress and invariants of concurrent processes.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Pnueli · The temporal logic of programs",
+          "url": "https://users.cs.utah.edu/~tch/notes/PSSAT/IR/SAT/pnueli_temporal_1977.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "kleene-regular-events",
+      "to": "temporal-logic-programs",
+      "type": "enables",
+      "note": "Finite-state transition models supply state sequences over which temporal properties are evaluated.",
+      "confidence": "inferred"
+    },
+    {
       "from": "incandescent-bulb",
       "to": "thermionic-emission",
       "type": "enables",
@@ -9781,6 +11458,27 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "sprengel-mercury-vacuum-pump",
+      "to": "thermionic-emission",
+      "type": "enables",
+      "note": "A high vacuum permits observation of electron current across the gap between heated filament and electrode.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "calculus",
+      "to": "thomson-mechanical-integrator",
+      "type": "requires",
+      "note": "The varying ratio of disk motion to output motion implements integration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-tide-predictor",
+      "to": "thomson-mechanical-integrator",
+      "type": "enables",
+      "note": "The tide predictor established continuous mechanical representation of mathematical functions.",
+      "confidence": "inferred"
     },
     {
       "from": "batch-monitor",
@@ -9811,6 +11509,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "bistable-flip-flop",
+      "to": "tomasulo-register-renaming",
+      "type": "enables",
+      "note": "Reservation stations and result tags are held in digital state while operations wait for operands.",
+      "confidence": "inferred"
+    },
+    {
       "from": "instruction-pipelining",
       "to": "tomasulo-register-renaming",
       "type": "enables",
@@ -9823,6 +11528,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "microprogrammed-control",
+      "to": "tomasulo-register-renaming",
+      "type": "enables",
+      "note": "Sequenced internal processor control supports decomposing instructions into operations and forwarding results.",
+      "confidence": "inferred"
     },
     {
       "from": "cathode-ray-tube",
@@ -9850,6 +11562,20 @@
       "to": "tpu-systolic-matrix-processor",
       "type": "derives-from",
       "note": "The TPU specializes machine-learning acceleration in a matrix multiplication array.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "matrix-algebra",
+      "to": "tpu-systolic-matrix-processor",
+      "type": "enables",
+      "note": "The accelerator’s multiply-accumulate units implement neural matrix products.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "systolic-array-computation",
+      "to": "tpu-systolic-matrix-processor",
+      "type": "requires",
+      "note": "The TPU matrix unit implements a grid of locally communicating multiply-accumulate elements.",
       "confidence": "inferred"
     },
     {
@@ -9923,6 +11649,20 @@
       ]
     },
     {
+      "from": "hardware-cache-memory",
+      "to": "transformer-kv-cache",
+      "type": "enables",
+      "note": "Caching expensive computed values is the design principle used to reuse earlier attention projections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sequence-attention",
+      "to": "transformer-kv-cache",
+      "type": "enables",
+      "note": "Autoregressive attention repeatedly reuses prior key and value representations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "transformer",
       "to": "transformer-kv-cache",
       "type": "requires",
@@ -9976,6 +11716,13 @@
       "to": "transistor-transistor-logic",
       "type": "requires",
       "note": "TTL families integrate bipolar input, logic and output transistor stages on a chip.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "switching-logic",
+      "to": "transistor-transistor-logic",
+      "type": "enables",
+      "note": "Boolean gate synthesis supplies the switching functions implemented by transistor logic.",
       "confidence": "inferred"
     },
     {
@@ -10070,6 +11817,20 @@
       ]
     },
     {
+      "from": "chebyshev-probability-inequality",
+      "to": "tree-ensemble-learning",
+      "type": "enables",
+      "note": "Breiman's error bound for random forests applies Chebyshev's inequality to the voting margin.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bitmap-framebuffer",
+      "to": "truetype-outline-fonts",
+      "type": "enables",
+      "note": "The pixel grid is the destination of hinted outline rasterization.",
+      "confidence": "inferred"
+    },
+    {
       "from": "postscript-page-description",
       "to": "truetype-outline-fonts",
       "type": "enables",
@@ -10102,6 +11863,13 @@
       "to": "turing-machine",
       "type": "requires",
       "note": "Turing answered a question about whether statements of formal logic can be decided.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "convolutional-network",
+      "to": "unet-image-segmentation",
+      "type": "enables",
+      "note": "Convolutional feature extraction and upsampling construct dense pixel predictions.",
       "confidence": "inferred"
     },
     {
@@ -10294,6 +12062,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "floyd-hoare-program-verification",
+      "to": "verified-kernel",
+      "type": "enables",
+      "note": "Assertions and invariants establish that kernel operations refine their formal specification.",
+      "confidence": "inferred"
+    },
+    {
       "from": "formal-model-checking",
       "to": "verified-kernel",
       "type": "enables",
@@ -10434,6 +12209,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "photolithography",
+      "to": "wafer-scale-ai-chip",
+      "type": "enables",
+      "note": "Reticle patterning and stitching support an integrated processor spanning multiple lithographic exposure fields.",
+      "confidence": "inferred"
+    },
+    {
       "from": "adaptive-jit-compilation",
       "to": "webassembly",
       "type": "enables",
@@ -10481,6 +12263,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "programmable-gpu-shaders",
+      "to": "webgpu",
+      "type": "enables",
+      "note": "Programmable vertex, fragment and compute stages provide the GPU execution model exposed by the API.",
+      "confidence": "inferred"
     },
     {
       "from": "v8-browser-jit-sandbox",
@@ -10623,6 +12412,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "convolutional-network",
+      "to": "yolo-object-detection",
+      "type": "enables",
+      "note": "Shared convolutional image features support bounding-box and class prediction.",
+      "confidence": "inferred"
+    },
+    {
       "from": "deep-learning",
       "to": "yolo-object-detection",
       "type": "requires",
@@ -10630,10 +12426,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "imagenet",
+      "to": "yolo-object-detection",
+      "type": "enables",
+      "note": "Large labeled visual datasets support pretraining the detector’s feature extractor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "appel-ray-casting",
+      "to": "z-buffer-rasterization",
+      "type": "enables",
+      "note": "Earlier visibility algorithms established the nearest-surface problem for solid rendering.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bitmap-framebuffer",
       "to": "z-buffer-rasterization",
       "type": "enables",
       "note": "Raster graphics memory provides a per-pixel grid for storing color and depth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "matrix-algebra",
+      "to": "z-buffer-rasterization",
+      "type": "enables",
+      "note": "Projection transforms vertices and supports interpolation of depth over each polygon.",
       "confidence": "inferred"
     },
     {

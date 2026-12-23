@@ -81,7 +81,7 @@ To revise a date without resolving the goal, give the evidence that changed your
 
 ## Upgrade a source
 
-This is the best first contribution. Edition 2.4.0 has **zero** `W02` encyclopedia-only milestone warnings, so the highest-leverage improvements now are:
+This is the best first contribution. Edition 2.5.0 has **zero** `W02` encyclopedia-only milestone warnings, so the highest-leverage improvements now are:
 
 1. **Upgrading `inferred` historical edges to `documented`** by attaching a primary paper, museum record, patent, or technical history showing the direct causal transfer.
 2. **Adding stronger primary sources** (patents, original papers, archival museum records) to milestones that currently cite only a secondary institutional overview.

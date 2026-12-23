@@ -70,6 +70,38 @@
       ]
     },
     {
+      "id": "han-sinan-lodestone-pointer",
+      "name": "Han lodestone south-pointing spoon",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -100,
+      "date_label": "c. 100 BCE (traditional dating)",
+      "era": "classical",
+      "summary": "Ancient Chinese accounts describe a south-pointing ladle on a directional board. The Han-period sinan is commonly reconstructed as a lodestone spoon on a bronze plate; surviving written descriptions are later than this conventional date.",
+      "novelty": "Natural magnetic alignment supplied a terrestrial direction reference.",
+      "sources": [
+        {
+          "title": "National MagLab · Early Chinese compass",
+          "url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/early-chinese-compass-400-bc/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Academy of Chinese Studies · The compass and ancient sailing",
+          "url": "https://chiculture.org.hk/index.php/en/china-five-thousand-years/2036",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -206,
+        100
+      ]
+    },
+    {
       "id": "planispheric-astrolabe",
       "name": "Planispheric astronomical astrolabe",
       "domain": "physics-instrumentation",
@@ -144,6 +176,66 @@
       ]
     },
     {
+      "id": "zhang-sixun-mercury-astronomical-clock",
+      "name": "Zhang Sixun mercury astronomical clock",
+      "domain": "physics-instrumentation",
+      "subdomain": "timekeeping",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 979,
+      "date_label": "979 (clock completion)",
+      "era": "medieval",
+      "summary": "Zhang Sixun submitted a design in 976 and completed an astronomical clock around 979. It elaborated the earlier Chinese water-clock tradition using mercury to drive its regulated mechanical celestial display.",
+      "novelty": "A liquid-driven astronomical clock used mercury to avoid the freezing of water during winter operation.",
+      "sources": [
+        {
+          "title": "Hay · Collaborative planning at the early Song Directorate of Construction",
+          "url": "https://eap.princeton.edu/sites/g/files/toruqf1436/files/media/haycollaborative.pdf#page=30",
+          "kind": "paper"
+        },
+        {
+          "title": "A General History of Horology · China to 1900",
+          "url": "https://api.pageplace.de/preview/DT0400.9780192609366_A43749408/preview-9780192609366_A43749408.pdf#page=60",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        976,
+        980
+      ]
+    },
+    {
+      "id": "ibn-sahl-burning-lens-optics",
+      "name": "Ibn Sahl geometrical optics of burning lenses",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 984,
+      "date_label": "c. 984",
+      "era": "medieval",
+      "summary": "Ibn Sahl’s treatise on burning instruments derived the shape of a focusing lens using a geometrical relationship equivalent to the sine law of refraction. The manuscript dates to approximately 984.",
+      "novelty": "Linked refractive geometry to deliberate lens surface design.",
+      "sources": [
+        {
+          "title": "Zubairy · A very brief history of light",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-319-31903-2_1",
+          "kind": "paper"
+        },
+        {
+          "title": "DTU · Historical perspective on radiation and optics",
+          "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/4951374/phd188_jrf-net.pdf#page=39",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "camera-obscura",
       "name": "Camera obscura in optics",
       "domain": "physics-instrumentation",
@@ -194,6 +286,34 @@
           "title": "Al-Khalili · In retrospect: Book of Optics",
           "url": "https://doi.org/10.1038/518164a",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "song-floating-magnetic-fish",
+      "name": "Song floating magnetic iron fish",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1044,
+      "date_label": "1044 (Wujing Zongyao)",
+      "era": "medieval",
+      "summary": "The Song military compendium Wujing Zongyao of 1044 describes a magnetized iron fish that floats freely on water and aligns with the magnetic field to indicate a direction.",
+      "novelty": "Used an artificially magnetized floating iron pointer shortly before Shen Kuo’s needle compass.",
+      "sources": [
+        {
+          "title": "Virginia Museum of Fine Arts · Magnetic compass history",
+          "url": "https://vmfa.museum/pressroom/wp-content/uploads/sites/24/2015/01/VMFA-Magnetic-Compass-Lesson-Plan.pdf#page=6",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wujing Zongyao, part 1 volume 15 · Magnetic fish passage",
+          "url": "https://commons.wikimedia.org/wiki/File%3A%E6%AD%A6%E7%BB%8F%E6%80%BB%E8%A6%81%E5%89%8D%E5%8D%B7%E5%8D%81%E4%BA%94%E6%8C%87%E5%8D%97%E9%B1%BC.jpg",
+          "kind": "primary"
         }
       ]
     },
@@ -258,6 +378,57 @@
       ]
     },
     {
+      "id": "al-jazari-castle-water-clock",
+      "name": "Al-Jazari astronomical castle water clock",
+      "domain": "physics-instrumentation",
+      "subdomain": "timekeeping",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1206,
+      "date_label": "1206 (manuscript)",
+      "era": "medieval",
+      "summary": "Al-Jazari’s 1206 compendium describes a large hydraulic clock with a regulated water supply, mechanically sequenced displays and signs of the zodiac. A float and mechanical transmission coordinate the indications.",
+      "novelty": "Integrated timed celestial displays and mechanically actuated events in a single clock.",
+      "sources": [
+        {
+          "title": "The manuscript machine: assemblages and divisions in Jazarī’s Compendium",
+          "url": "https://www.academia.edu/126855643/The_Manuscript_Machine_Assemblages_and_Divisions_in_Jazar%C4%AB_s_Compendium",
+          "kind": "paper"
+        },
+        {
+          "title": "Mechanical Sciences · Historical development of water-powered mechanical clocks",
+          "url": "https://ms.copernicus.org/articles/12/203/2021/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "bacon-perspectiva-optics",
+      "name": "Roger Bacon Perspectiva and lens optics",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1267,
+      "date_label": "1267 (Opus Maius)",
+      "era": "medieval",
+      "summary": "Bacon sent the Opus Maius to Pope Clement IV in 1267. Its optical investigations included the passage of rays through transparent curved surfaces, illustrated in surviving manuscripts.",
+      "novelty": "Geometrical analysis of curved transparent media circulated in medieval Latin optics.",
+      "sources": [
+        {
+          "title": "Winchester College · Roger Bacon scientific manuscript",
+          "url": "https://winchestercollections.co.uk/collection/roger-bacon/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "eyeglasses",
       "name": "Eyeglasses",
       "domain": "physics-instrumentation",
@@ -286,6 +457,29 @@
           "title": "Wikipedia · Glasses",
           "url": "https://en.wikipedia.org/wiki/Glasses",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "profatius-astrolabic-quadrant",
+      "name": "Profatius astrolabic quadrant",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1288,
+      "date_label": "1288 (treatise)",
+      "era": "medieval",
+      "summary": "Jacob ben Makhir ibn Tibbon described the quadrans novus in 1288. It combined altitude-based time finding and astronomical computations in a portable quarter-circle instrument.",
+      "novelty": "Condensed celestial altitude measurement and astrolabe calculations into one compact instrument.",
+      "sources": [
+        {
+          "title": "Nothaft · Measurements of altitude and geographic latitude in Latin astronomy, 1100–1300",
+          "url": "https://link.springer.com/article/10.1007/s00407-023-00312-2",
+          "kind": "paper"
         }
       ]
     },
@@ -345,6 +539,38 @@
       ]
     },
     {
+      "id": "precision-spectacle-lens-grinding",
+      "name": "Flat-blank precision spectacle lens grinding",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1490,
+      "date_label": "Late 15th century",
+      "era": "early-modern",
+      "summary": "Concave spectacle lenses were sold in Florence by 1451. By the late fifteenth century Nuremberg opticians cut blanks from flat glass and ground controlled convex or concave spherical surfaces.",
+      "novelty": "Repeatable positive and negative lenses made compound optical instruments practical.",
+      "sources": [
+        {
+          "title": "Museo Galileo · The craft of lens-making",
+          "url": "https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50007",
+          "kind": "institutional"
+        },
+        {
+          "title": "Whipple Museum · Glass and the optical instrument",
+          "url": "https://www.whipplemuseum.cam.ac.uk/files/mcconnell_glass_monograph.pdf#page=55",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1451,
+        1500
+      ]
+    },
+    {
       "id": "nunes-nonius",
       "name": "Nunes concentric graduated nonius",
       "domain": "physics-instrumentation",
@@ -393,6 +619,33 @@
           "url": "https://web.astronomicalheritage.net/show-entity?identity=000100",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "burgi-cross-beat-clock",
+      "name": "Bürgi cross-beat astronomical clock",
+      "domain": "physics-instrumentation",
+      "subdomain": "timekeeping",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1590,
+      "date_label": "By c. 1590",
+      "era": "early-modern",
+      "summary": "Jost Bürgi developed an astronomical precision clock with a cross-beat escapement in the late sixteenth century, improving the steadiness of the regulation of a mechanical clock.",
+      "novelty": "Mechanical clock regulators could approach the precision demanded by astronomical observations.",
+      "sources": [
+        {
+          "title": "Metropolitan Museum of Art · Seventeenth-century European watches",
+          "url": "https://www.metmuseum.org/ko/essays/seventeenth-century-european-watches",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1580,
+        1595
       ]
     },
     {
@@ -1119,6 +1372,38 @@
       ]
     },
     {
+      "id": "bradley-stellar-aberration",
+      "name": "Bradley stellar aberration light-speed measurement",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1728,
+      "date_label": "1728–29",
+      "era": "early-modern",
+      "summary": "Bradley explained the annual apparent shifts of stellar positions by combining the finite speed of light with Earth’s orbital motion. His report was read to the Royal Society in January 1729.",
+      "novelty": "Provided an independent astronomical estimate of light speed from stellar angles.",
+      "sources": [
+        {
+          "title": "MacTutor · James Bradley",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bradley/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Bradley · Letter read to the Royal Society in 1747",
+          "url": "https://mathshistory.st-andrews.ac.uk/Extras/Bradley_letter/",
+          "kind": "primary"
+        }
+      ],
+      "year_range": [
+        1725,
+        1729
+      ]
+    },
+    {
       "id": "celsius-centigrade-scale",
       "name": "Celsius centigrade temperature scale",
       "domain": "physics-instrumentation",
@@ -1137,6 +1422,34 @@
         {
           "title": "NIST · Kelvin history",
           "url": "https://www.nist.gov/si-redefinition/kelvin/kelvin-history",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "buffon-echelon-lens",
+      "name": "Buffon stepped echelon lens design",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1748,
+      "date_label": "1748 (memoir; printed 1752)",
+      "era": "early-modern",
+      "summary": "Buffon’s 1748 memoir described reducing the thickness of large burning lenses by dividing their surfaces into concentric steps while preserving diameter and focal length. His concept preceded practical segmented lighthouse lenses.",
+      "novelty": "Described a way to concentrate rays using a thin stepped lens rather than a massive solid lens.",
+      "sources": [
+        {
+          "title": "Buffon · Nouvelle invention de miroirs ardents (1748)",
+          "url": "https://www.academie-sciences.fr/pdf/dossiers/Buffon/Buffon_pdf/Mem1748_p305.pdf#page=6",
+          "kind": "primary"
+        },
+        {
+          "title": "Société Française de Physique, Université de Lille · Buffon et la loupe à échelons",
+          "url": "https://sfp.univ-lille.fr/fresnel/buffon.php",
           "kind": "institutional"
         }
       ]
@@ -1185,6 +1498,56 @@
           "url": "https://www.rmg.co.uk/stories/topics/harrisons-clocks-longitude-problem",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "scheele-radiant-heat",
+      "name": "Scheele experiments on radiant heat",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1777,
+      "date_label": "1777 (treatise)",
+      "era": "industrial",
+      "summary": "In his Chemical Treatise on Air and Fire, Scheele distinguished heat carried by air from heat propagating from a source and reflected by metal mirrors. He showed that glass could transmit visible light while intercepting substantial radiant heat.",
+      "novelty": "Separated radiative heat transfer experimentally from conduction and convection.",
+      "sources": [
+        {
+          "title": "Scheele · Chemical Treatise on Air and Fire, sections LV–LVIII (1781 French edition)",
+          "url": "https://www.alchemy-texts.com/book/chemical-treatment-of-air-and-fire/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "teulere-parabolic-lighthouse-reflector",
+      "name": "Teulère–Borda parabolic lighthouse reflector",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1782,
+      "date_label": "1782 design; 1791 installation",
+      "era": "industrial",
+      "summary": "In 1782 Joseph Teulère and Jean-Charles de Borda enlisted Lenoir to develop a silvered parabolic reflector for lighthouse illumination. Trials followed and revolving reflectors were installed at Cordouan in 1791.",
+      "novelty": "Formed a directed beacon beam by collecting light around a focus in a polished reflector.",
+      "sources": [
+        {
+          "title": "Bibnum · Fresnel’s echelon lens and its antecedents",
+          "url": "https://www.bibnum.education.fr/sites/default/files/7-fresnel-analysis.pdf#page=4",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        1782,
+        1791
       ]
     },
     {
@@ -1280,6 +1643,66 @@
       ]
     },
     {
+      "id": "young-acoustic-wave-analysis",
+      "name": "Young quantitative sound-wave experiments",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1800,
+      "date_label": "16 January 1800",
+      "era": "industrial",
+      "summary": "Young’s Royal Society paper examined sound propagation, resonant cavities, pitch, vibrating plates and the superposition of sound. It explicitly considered the analogy between light and sound.",
+      "novelty": "Quantitative wave experiments supplied the analogy for optical interference and frequency measurements.",
+      "sources": [
+        {
+          "title": "Young · Outlines of experiments and inquiries respecting sound and light",
+          "url": "https://en.wikisource.org/wiki/Outlines_of_Experiments_and_Inquiries_Respecting_Sound_and_Light",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "hauy-crystal-symmetry-pyroelectricity",
+      "name": "Haüy crystallography and crystal pyroelectricity",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1801,
+      "date_label": "1784 / 1801 (treatises)",
+      "era": "industrial",
+      "summary": "Haüy developed a geometrical theory of crystal structure in 1784 and expanded it in his 1801 Traité de minéralogie, classifying crystal forms and noting pyroelectric behavior in certain crystals.",
+      "novelty": "Related crystal shape and symmetry to repeatable material properties, including electrical polarity.",
+      "sources": [
+        {
+          "title": "University of Barcelona · Commented chronology of crystallography and structural chemistry",
+          "url": "https://diposit.ub.edu/dspace/bitstream/2445/120608/1/Chronology_crystallography_6_ang.pdf#page=7",
+          "kind": "paper"
+        },
+        {
+          "title": "ENS · Haüy, Traité de minéralogie, 1801",
+          "url": "https://lucienne.ens.fr/s/lucienne/item/198301",
+          "kind": "institutional"
+        },
+        {
+          "title": "Haüy · Traité élémentaire de physique, chapter V",
+          "url": "https://fr.wikisource.org/wiki/Trait%C3%A9_%C3%A9l%C3%A9mentaire_de_physique_%28Ha%C3%BCy%29/1803/Chapitre_V",
+          "kind": "primary"
+        }
+      ],
+      "year_range": [
+        1784,
+        1801
+      ]
+    },
+    {
       "id": "ritter-ultraviolet-radiation",
       "name": "Ritter discovery of ultraviolet radiation",
       "domain": "physics-instrumentation",
@@ -1322,6 +1745,29 @@
           "title": "Mollon — The origins of the concept of interference",
           "url": "https://vision.psychol.cam.ac.uk/jdmollon/papers/Mollon%282002%29Interference.pdf#page=1",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "malus-reflection-polarization",
+      "name": "Malus polarization by reflection",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1808,
+      "date_label": "1808",
+      "era": "industrial",
+      "summary": "Étienne-Louis Malus found that reflected sunlight showed orientation-dependent intensity when viewed through Iceland spar. This 1808 observation established polarization by reflection.",
+      "novelty": "Showed that reflection can change the orientation properties of light.",
+      "sources": [
+        {
+          "title": "Kenyon College · Polarimeter",
+          "url": "https://physics.kenyon.edu/EarlyApparatus/Polarized_Light/Polarimeter/Polarimeter.html",
+          "kind": "institutional"
         }
       ]
     },
@@ -1548,6 +1994,29 @@
       ]
     },
     {
+      "id": "coriolis-rotating-frame-dynamics",
+      "name": "Coriolis rotating-frame force law",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1835,
+      "date_label": "1835 (paper)",
+      "era": "industrial",
+      "summary": "Coriolis published equations for relative motion in rotating systems in 1835, identifying the transverse velocity-dependent term that appears in a rotating coordinate frame.",
+      "novelty": "Made systematic prediction of deflections caused by a rotating frame possible.",
+      "sources": [
+        {
+          "title": "University of Oklahoma · Coriolis, On the equations of relative movement of systems of bodies",
+          "url": "https://galileo.ou.edu/exhibits/equations-relative-movement-systems-bodies.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "faraday-dielectric-field",
       "name": "Dielectric polarization and electric field lines",
       "domain": "physics-instrumentation",
@@ -1617,6 +2086,57 @@
       ]
     },
     {
+      "id": "amici-immersion-objective",
+      "name": "Amici immersion microscope objective",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1847,
+      "date_label": "1847",
+      "era": "industrial",
+      "summary": "Giovanni Battista Amici introduced water immersion in microscope objectives in 1847, later using oils. The liquid reduced discontinuities between the cover glass and the front lens and permitted wider usable apertures.",
+      "novelty": "Extended practical microscope numerical aperture and image resolution.",
+      "sources": [
+        {
+          "title": "INAF Arcetri Observatory · Amici’s achromatic microscope and immersion technique",
+          "url": "https://www.arcetri.inaf.it/gbamici/eng/strumenti/microscopio_acromatico.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fizeau-toothed-wheel-light-speed",
+      "name": "Fizeau toothed-wheel light-speed apparatus",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1849,
+      "date_label": "July 1849",
+      "era": "industrial",
+      "summary": "Fizeau measured the speed of light over a terrestrial optical path using a rotating toothed wheel and a distant reflecting station. He reported the experiment to the French Academy in July 1849.",
+      "novelty": "Measured light travel time directly on Earth with a mechanical timing device.",
+      "sources": [
+        {
+          "title": "Fizeau · Sur une expérience relative à la vitesse de propagation de la lumière",
+          "url": "https://www.academie-sciences.fr/pdf/dossiers/Fizeau/Fizeau_pdf/CR1849_p90.pdf#page=3",
+          "kind": "primary"
+        },
+        {
+          "title": "Académie des sciences · Fizeau’s sealed note of 22 January 1849",
+          "url": "https://www.academie-sciences.fr/pdf/dossiers/Fizeau/Fizeau_pdf/pli878.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "foucault-rotating-mirror",
       "name": "Foucault rotating-mirror light-speed measurement",
       "domain": "physics-instrumentation",
@@ -1681,6 +2201,29 @@
         {
           "title": "University of Queensland Physics Museum — Ruhmkorff induction coil",
           "url": "https://physicsmuseum.uq.edu.au/ruhmkorff-induction-coil",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "geissler-precision-glass-lampworking",
+      "name": "Geissler precision glass instrument making",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1854,
+      "date_label": "1854 (Bonn workshop)",
+      "era": "industrial",
+      "summary": "Heinrich Geissler established his instrument-making workshop in Bonn in 1854, drawing on extensive glassblowing experience. His precision thermometers and glass assemblies preceded his mercury air pump of 1855.",
+      "novelty": "Precision glass vessels and tubes could be fabricated for liquid seals and sensitive measurements.",
+      "sources": [
+        {
+          "title": "Deutsche Biographie · Heinrich Geißler",
+          "url": "https://www.deutsche-biographie.de/sfz20234.html",
           "kind": "institutional"
         }
       ]
@@ -1842,6 +2385,29 @@
         {
           "title": "Science Museum Group — Sprengel's mercury pump",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co3120/sprengels-mercury-pump-with-funnel-and-mercury-t",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "thomson-quadrant-electrometer",
+      "name": "Thomson quadrant electrometer",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1867,
+      "date_label": "1867 (improved form)",
+      "era": "industrial",
+      "summary": "William Thomson developed the mature quadrant electrometer design in 1867. A charged suspended vane deflects between opposed electrode pairs in response to small potential differences.",
+      "novelty": "Enabled sensitive quantitative measurements of electrostatic potential and charge.",
+      "sources": [
+        {
+          "title": "Kenyon College · Quadrant electrometer",
+          "url": "https://physics.kenyon.edu/EarlyApparatus/Electrical_Measurements/Quandrant_Electrometer/Quadrant_Electrometer.html",
           "kind": "institutional"
         }
       ]
@@ -2040,6 +2606,33 @@
       ]
     },
     {
+      "id": "hale-deslandres-spectroheliograph",
+      "name": "Hale–Deslandres monochromatic spectroheliograph",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1892,
+      "date_label": "1890–92 (development)",
+      "era": "industrial",
+      "summary": "George Ellery Hale and Henri Deslandres independently developed instruments to image the Sun in selected spectral lines in the early 1890s. Deslandres began imaging spectroscopy at Paris Observatory in 1892.",
+      "novelty": "Isolated structures of the solar atmosphere using wavelength-selected images.",
+      "sources": [
+        {
+          "title": "Malherbe · 130 years of spectroheliograms at Paris–Meudon observatories",
+          "url": "https://journals.sagepub.com/doi/10.1177/00218286231184193",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        1890,
+        1892
+      ]
+    },
+    {
       "id": "lorentz-electron-force",
       "name": "Lorentz electron theory and electromagnetic force",
       "domain": "physics-instrumentation",
@@ -2082,6 +2675,29 @@
           "title": "NIST — Optical pyrometry",
           "url": "https://nvlpubs.nist.gov/nistpubs/bulletin/01/nbsbulletinv1n2p189_A2b.pdf#page=14",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "wien-lummer-blackbody-cavity",
+      "name": "Wien–Lummer blackbody cavity radiator design",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1895,
+      "date_label": "1895 (cavity proposal)",
+      "era": "industrial",
+      "summary": "Wien and Lummer proposed an isothermal cavity radiator in 1895. Practical cavity sources developed at the PTR enabled calibrated measurements over broad temperature and wavelength ranges.",
+      "novelty": "Provided a reproducible source approaching ideal blackbody radiation for precision spectral measurement.",
+      "sources": [
+        {
+          "title": "PTR/PTB · 125 years of metrological research",
+          "url": "https://users.df.uba.ar/dmitnik/fisica4/articulos/cuantica/Lummer.pdf#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -2294,6 +2910,57 @@
           "title": "Einstein · Zur Elektrodynamik bewegter Körper",
           "url": "https://doi.org/10.1002/andp.19053221004",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "rutherford-geiger-ionization-counter",
+      "name": "Rutherford–Geiger electrical ionization counter",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1908,
+      "date_label": "1908",
+      "era": "industrial",
+      "summary": "Rutherford and Geiger described an electrical apparatus for counting individual alpha particles in 1908. Gas ionization was amplified electrically so a single particle could register a measurable pulse.",
+      "novelty": "Converted individual particle passages into countable electrical events.",
+      "sources": [
+        {
+          "title": "National Bureau of Standards · Circular 490: The Geiger–Müller counter",
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular490.pdf#page=7",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "taylor-continental-displacement",
+      "name": "Taylor continental displacement hypothesis",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1910,
+      "date_label": "June 1910 (paper)",
+      "era": "industrial",
+      "summary": "Frank Bursley Taylor published a hypothesis in 1910 relating horizontal displacement of continents to mountain belts and ocean basins. Earlier matching-margin reconstructions by Snider-Pellegrini in 1858 anticipated this line of inquiry.",
+      "novelty": "Proposed large horizontal motion of continental crust as a mechanism of geological change.",
+      "sources": [
+        {
+          "title": "Geological Society of America · When the continents crept away",
+          "url": "https://rock.geosociety.org/net/gsatoday/archive/15/7/pdf/gt0507.pdf#page=29",
+          "kind": "institutional"
+        },
+        {
+          "title": "USGS · Plate-tectonic map explanation",
+          "url": "https://pubs.usgs.gov/cp/41/report.pdf#page=8",
+          "kind": "institutional"
         }
       ]
     },
@@ -2584,6 +3251,29 @@
       ]
     },
     {
+      "id": "compton-xray-scattering",
+      "name": "Compton X-ray scattering",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1923,
+      "date_label": "May 1923",
+      "era": "industrial",
+      "summary": "Compton measured an angle-dependent increase in the wavelength of X-rays scattered by matter and accounted for it through energy and momentum exchange with an electron.",
+      "novelty": "Established a quantitative photon momentum transfer law and made inelastic X-ray scattering a probe of matter.",
+      "sources": [
+        {
+          "title": "Compton · A quantum theory of the scattering of X-rays by light elements",
+          "url": "https://history.aip.org/exhibits/gap/PDF/compton.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "matter-waves",
       "name": "de Broglie matter waves",
       "domain": "physics-instrumentation",
@@ -2659,6 +3349,33 @@
           "url": "https://doi.org/10.1103/PhysRev.28.1049",
           "kind": "paper"
         }
+      ]
+    },
+    {
+      "id": "wood-anderson-torsion-seismometer",
+      "name": "Wood–Anderson torsion seismometer",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1925,
+      "date_label": "1925 (published description)",
+      "era": "industrial",
+      "summary": "Anderson and Wood published their short-period horizontal torsion seismometer design in 1925. A suspended eccentric mass and mirror registered local ground motion as an optical trace.",
+      "novelty": "Provided standardized sensitive local earthquake records suitable for comparable amplitude-based magnitudes.",
+      "sources": [
+        {
+          "title": "Anderson and Wood · Description and theory of the torsion seismometer",
+          "url": "https://www.eas.slu.edu/eqc/eqc_history/Instruments/torsion_seis.html",
+          "kind": "primary"
+        }
+      ],
+      "year_range": [
+        1922,
+        1925
       ]
     },
     {
@@ -3017,6 +3734,38 @@
       ]
     },
     {
+      "id": "pauli-fermi-neutrino-beta-decay",
+      "name": "Pauli–Fermi neutrino and beta decay theory",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1934,
+      "date_label": "1930–34",
+      "era": "industrial",
+      "summary": "Pauli proposed a neutral light particle in 1930 to account for missing energy in beta decay. In 1934 Fermi formulated a theory in which beta decay creates an electron and a neutrino.",
+      "novelty": "Predicted a weakly interacting particle and supplied a quantitative framework for nuclear beta transitions.",
+      "sources": [
+        {
+          "title": "ETH Library · The neutrino and Wolfgang Pauli",
+          "url": "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/wolfgang-pauli-and-modern-physics/the-neutrino.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "INFN · 70 years of neutrinos",
+          "url": "https://www.infn.it/en/70-years-of-neutrinos/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1930,
+        1934
+      ]
+    },
+    {
       "id": "phase-contrast-microscope",
       "name": "Zernike phase-contrast microscopy",
       "domain": "physics-instrumentation",
@@ -3036,6 +3785,29 @@
           "title": "University of Groningen — Zernike's research",
           "url": "https://www.rug.nl/fse/nobelprize-zernike/zernike_s-research-in-physical-optics-?lang=en",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "iams-salzberg-photomultiplier",
+      "name": "Iams–Salzberg secondary-emission photomultiplier",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "date_label": "1935",
+      "era": "industrial",
+      "summary": "H. Iams and B. Salzberg reported a vacuum photocell with a secondary-emission electrode in 1935. The extra emission stage amplified photoelectrons and improved the response of optical detectors.",
+      "novelty": "Provided electrical gain within a vacuum photosensor before external amplification.",
+      "sources": [
+        {
+          "title": "RCA Engineer · Photomultiplier tube development history",
+          "url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Engineer/1978-06-07.pdf#page=21",
+          "kind": "primary"
         }
       ]
     },
@@ -3257,6 +4029,29 @@
         {
           "title": "Computer History Museum · Discovery of the p-n junction",
           "url": "https://www.computerhistory.org/siliconengine/discovery-of-the-p-n-junction/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ruben-kamen-carbon-14",
+      "name": "Ruben–Kamen discovery of long-lived carbon-14",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1940,
+      "date_label": "1940",
+      "era": "atomic-digital",
+      "summary": "Samuel Ruben and Martin Kamen identified long-lived radioactive carbon-14 in 1940 and characterized its beta emission and lifetime at Berkeley’s Radiation Laboratory.",
+      "novelty": "Established the isotope and decay timescale later used to date organic materials.",
+      "sources": [
+        {
+          "title": "US Department of Energy · Martin Kamen Fermi Award biography",
+          "url": "https://science.osti.gov/fermi/Award-Laureates/1990s/kamen",
           "kind": "institutional"
         }
       ]
@@ -3557,6 +4352,29 @@
       ]
     },
     {
+      "id": "nishizawa-avalanche-photodiode",
+      "name": "Nishizawa avalanche photodiode",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1952,
+      "date_label": "1952 (invention)",
+      "era": "atomic-digital",
+      "summary": "Jun-ichi Nishizawa invented the avalanche photodiode in 1952. In a reverse-biased semiconductor junction, energetic photocarriers multiply by impact ionization before the signal is read.",
+      "novelty": "Enabled internal optical signal gain in a semiconductor detector.",
+      "sources": [
+        {
+          "title": "Avalanche Photodiodes and Silicon Photomultipliers of Non-Planar Designs",
+          "url": "https://www.mdpi.com/1424-8220/23/12/5369",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "maser",
       "name": "Maser",
       "domain": "physics-instrumentation",
@@ -3575,6 +4393,29 @@
         {
           "title": "Gordon, Zeiger & Townes · Molecular microwave oscillator",
           "url": "https://doi.org/10.1103/PhysRev.95.282",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "niobium-tin-a15-superconductivity",
+      "name": "Niobium–tin A15 superconductivity",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1954,
+      "date_label": "1954",
+      "era": "atomic-digital",
+      "summary": "Matthias and collaborators discovered superconductivity in niobium–tin in 1954, with a critical temperature near 18 K. The compound later proved capable of superconducting at high magnetic fields.",
+      "novelty": "Identified the superconducting compound that made much stronger practical superconducting magnets possible.",
+      "sources": [
+        {
+          "title": "NIST · Low temperature materials and mechanisms: applications and challenges",
+          "url": "https://trc.nist.gov/cryogenics/Papers/Review/2017-Low_Temperature_Applications_and_Challenges.pdf#page=12",
           "kind": "paper"
         }
       ]
@@ -5697,6 +6538,13 @@
   ],
   "edges": [
     {
+      "from": "amici-immersion-objective",
+      "to": "abbe-diffraction-limit",
+      "type": "enables",
+      "note": "High-aperture immersion lenses exposed the dependence of resolution on collection angle and refractive index.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fresnel-wave-diffraction",
       "to": "abbe-diffraction-limit",
       "type": "requires",
@@ -5830,6 +6678,55 @@
       "confidence": "inferred"
     },
     {
+      "from": "observational-armillary-sphere",
+      "to": "al-jazari-castle-water-clock",
+      "type": "enables",
+      "note": "Astronomical models establish the celestial quantities mapped onto its zodiac and time indications.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-clock",
+      "to": "al-jazari-castle-water-clock",
+      "type": "derives-from",
+      "note": "The castle clock elaborates hydraulic timing into a coordinated display and timed mechanical events.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "achromatic-lens",
+      "to": "amici-immersion-objective",
+      "type": "enables",
+      "note": "Corrected objective lenses reduce chromatic aberration when expanding usable numerical aperture.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "INAF Arcetri Observatory · Amici’s achromatic microscope and immersion technique",
+          "url": "https://www.arcetri.inaf.it/gbamici/eng/strumenti/microscopio_acromatico.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "lister-achromatic-microscope-objective",
+      "to": "amici-immersion-objective",
+      "type": "enables",
+      "note": "Lister's rules for combining corrected lens groups helped make high-aperture objectives workable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microscope",
+      "to": "amici-immersion-objective",
+      "type": "derives-from",
+      "note": "Immersion modifies the existing microscope objective by filling the object-space gap with liquid.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "ampere-electrodynamic-force",
+      "type": "enables",
+      "note": "Quantitative force balances provide the mechanical method for comparing current-induced forces.",
+      "confidence": "inferred"
+    },
+    {
       "from": "oersted-current-magnetism",
       "to": "ampere-electrodynamic-force",
       "type": "enables",
@@ -5886,10 +6783,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "observational-armillary-sphere",
+      "from": "profatius-astrolabic-quadrant",
       "to": "astronomical-cross-staff",
       "type": "enables",
-      "note": "Angular celestial measurements motivated portable alternatives to fixed ring instruments.",
+      "note": "Portable astronomical angle measurements established the observational use case for a graduated sighting rod.",
       "confidence": "inferred"
     },
     {
@@ -5897,6 +6794,13 @@
       "to": "atmospheric-neutrino-oscillations",
       "type": "enables",
       "note": "Weak charged-current interactions distinguish muon-like and electron-like events.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pauli-fermi-neutrino-beta-decay",
+      "to": "atmospheric-neutrino-oscillations",
+      "type": "requires",
+      "note": "Identifying neutrinos and their weak interactions permits detection and flavor comparison.",
       "confidence": "inferred"
     },
     {
@@ -6047,6 +6951,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "rutherford-geiger-ionization-counter",
+      "to": "atomic-nucleus",
+      "type": "enables",
+      "note": "Counting scattered individual alpha particles allowed quantitative testing of the nuclear atom.",
+      "confidence": "inferred"
+    },
+    {
       "from": "chirped-pulse-amplification",
       "to": "attosecond-pulses",
       "type": "requires",
@@ -6061,10 +6972,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "bohr-atomic-model",
+      "to": "auger-electron-spectroscopy",
+      "type": "enables",
+      "note": "Inner-shell electronic energy levels determine the characteristic energies of emitted Auger electrons.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electron-microscope",
+      "to": "auger-electron-spectroscopy",
+      "type": "enables",
+      "note": "Electron-beam optics localize the exciting beam for surface-sensitive Auger analysis.",
+      "confidence": "inferred"
+    },
+    {
       "from": "xray-photoelectron-spectroscopy",
       "to": "auger-electron-spectroscopy",
       "type": "enables",
       "note": "Electron-energy spectroscopy and surface sensitivity provided shared analytical instrumentation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "bacon-perspectiva-optics",
+      "type": "derives-from",
+      "note": "Bacon’s optical investigations built on the medieval geometrical theory of rays and refraction.",
       "confidence": "inferred"
     },
     {
@@ -6121,6 +7053,13 @@
       "to": "berti-water-column-vacuum",
       "type": "enables",
       "note": "A glass chamber allowed the top of the liquid column to be inspected.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pressurized-wood-lead-water-pipes",
+      "to": "berti-water-column-vacuum",
+      "type": "enables",
+      "note": "Fabricated long sealed lead conduits permitted the experimental column of water and evacuated headspace.",
       "confidence": "inferred"
     },
     {
@@ -6199,6 +7138,27 @@
       ]
     },
     {
+      "from": "kepler-planetary-motion",
+      "to": "bradley-stellar-aberration",
+      "type": "enables",
+      "note": "Earth’s orbital motion supplies the changing observer velocity needed for the aberration explanation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "romer-finite-light-speed",
+      "to": "bradley-stellar-aberration",
+      "type": "enables",
+      "note": "Rømer’s astronomical result established that propagation time is finite.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "bradley-stellar-aberration",
+      "type": "requires",
+      "note": "A precision telescopic sight measures the tiny annual shifts in stellar direction.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cloud-chamber",
       "to": "bubble-chamber",
       "type": "derives-from",
@@ -6210,6 +7170,27 @@
       "to": "bubble-chamber",
       "type": "enables",
       "note": "Accelerator beams supplied collisions for track-recording detectors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "snell-refraction-law",
+      "to": "buffon-echelon-lens",
+      "type": "enables",
+      "note": "Refraction geometry permits separate refracting regions to concentrate light toward a common focus.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "burgi-cross-beat-clock",
+      "type": "enables",
+      "note": "Metalworking provides the durable pivots and accurately shaped escapement parts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-clock",
+      "to": "burgi-cross-beat-clock",
+      "type": "derives-from",
+      "note": "Bürgi’s precision movement adapts the established driven gear train and escapement.",
       "confidence": "inferred"
     },
     {
@@ -6273,6 +7254,13 @@
       "to": "chirped-pulse-amplification",
       "type": "derives-from",
       "note": "It adapts the stretched pulses that radar uses to avoid high peak power.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dalembert-wave-equation",
+      "to": "chladni-acoustic-figures",
+      "type": "enables",
+      "note": "Vibrating-string and wave equations explain stationary nodal patterns in mechanically excited objects.",
       "confidence": "inferred"
     },
     {
@@ -6360,10 +7348,52 @@
       "confidence": "projected"
     },
     {
-      "from": "ironworking",
+      "from": "han-sinan-lodestone-pointer",
       "to": "compass",
+      "type": "enables",
+      "note": "Early lodestone alignment provided the conceptual basis for south-pointing needles.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Virginia Museum of Fine Arts · Magnetic compass history",
+          "url": "https://vmfa.museum/pressroom/wp-content/uploads/sites/24/2015/01/VMFA-Magnetic-Compass-Lesson-Plan.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "song-floating-magnetic-fish",
+      "to": "compass",
+      "type": "enables",
+      "note": "The floating magnetized iron pointer was an immediate predecessor of the magnetized needle described by Shen Kuo.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Virginia Museum of Fine Arts · Magnetic compass history",
+          "url": "https://vmfa.museum/pressroom/wp-content/uploads/sites/24/2015/01/VMFA-Magnetic-Compass-Lesson-Plan.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "photoelectric-effect",
+      "to": "compton-xray-scattering",
+      "type": "enables",
+      "note": "Photon energy transfer to electrons established the quantized picture used in scattering.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "special-relativity",
+      "to": "compton-xray-scattering",
       "type": "requires",
-      "note": "The needle is a piece of iron or steel that keeps its magnetization.",
+      "note": "Relativistic electron energy and momentum conservation predict the scattered wavelength.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-crystallography",
+      "to": "compton-xray-scattering",
+      "type": "enables",
+      "note": "Crystal diffraction permitted precise measurements of the primary and scattered X-ray wavelengths.",
       "confidence": "inferred"
     },
     {
@@ -6374,10 +7404,45 @@
       "confidence": "inferred"
     },
     {
+      "from": "iams-salzberg-photomultiplier",
+      "to": "confocal-scanning-microscope",
+      "type": "enables",
+      "note": "A high-gain photosensor registers weak light transmitted through the confocal detection aperture.",
+      "confidence": "inferred"
+    },
+    {
       "from": "microscope",
       "to": "confocal-scanning-microscope",
       "type": "requires",
       "note": "Confocal scanning uses a microscope objective to focus excitation and form the selected image.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "phase-contrast-microscope",
+      "to": "confocal-scanning-microscope",
+      "type": "enables",
+      "note": "Manipulation of light in microscope conjugate planes established methods for suppressing unwanted image contributions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "analytical-mechanics",
+      "to": "coriolis-rotating-frame-dynamics",
+      "type": "enables",
+      "note": "Generalized equations of motion provide a framework for relative motion in moving coordinates.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "coriolis-rotating-frame-dynamics",
+      "type": "requires",
+      "note": "The inertial equations of motion must be transformed to a rotating reference frame.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coulomb-electrostatic-law",
+      "to": "cosmic-muon-scattering-tomography",
+      "type": "requires",
+      "note": "Multiple Coulomb scattering in matter causes material-dependent changes in the muon track direction.",
       "confidence": "inferred"
     },
     {
@@ -6556,6 +7621,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "pauli-fermi-neutrino-beta-decay",
+      "to": "delayed-neutron-emission",
+      "type": "enables",
+      "note": "Beta decay of neutron-rich fission products can leave daughter nuclei in excited states that subsequently emit neutrons.",
+      "confidence": "inferred"
+    },
+    {
       "from": "kepler-dioptrics",
       "to": "descartes-mechanical-dioptrics",
       "type": "enables",
@@ -6626,10 +7698,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "dalembert-wave-equation",
+      "to": "doppler-frequency-shift",
+      "type": "enables",
+      "note": "A propagating wave connects wavelength, speed and frequency so relative motion changes observed pitch.",
+      "confidence": "inferred"
+    },
+    {
       "from": "huygens-light-wave-theory",
       "to": "doppler-frequency-shift",
       "type": "enables",
       "note": "A wave description allows relative motion to change observed wave frequency.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "young-acoustic-wave-analysis",
+      "to": "doppler-frequency-shift",
+      "type": "enables",
+      "note": "Quantitative relations of pitch, propagation speed and frequency provide the acoustic model for motion-induced shifts.",
       "confidence": "inferred"
     },
     {
@@ -6857,6 +7943,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "bacon-perspectiva-optics",
+      "to": "eyeglasses",
+      "type": "enables",
+      "note": "Geometrical treatment of curved transparent surfaces described the optical effects exploited by spectacle lenses.",
+      "confidence": "inferred"
+    },
+    {
       "from": "glassmaking",
       "to": "eyeglasses",
       "type": "requires",
@@ -6913,11 +8006,46 @@
       "confidence": "inferred"
     },
     {
+      "from": "fabry-perot-interferometer",
+      "to": "femtosecond-mode-locked-laser",
+      "type": "enables",
+      "note": "A resonant optical cavity defines longitudinal modes that can be phase locked.",
+      "confidence": "inferred"
+    },
+    {
       "from": "laser",
       "to": "femtosecond-mode-locked-laser",
       "type": "requires",
       "note": "Phase locking of longitudinal laser modes produces the train of short pulses.",
       "confidence": "inferred"
+    },
+    {
+      "from": "bradley-stellar-aberration",
+      "to": "fizeau-toothed-wheel-light-speed",
+      "type": "enables",
+      "note": "Astronomical estimates provided an independent light-speed scale for testing a terrestrial measurement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "graham-precision-regulator",
+      "to": "fizeau-toothed-wheel-light-speed",
+      "type": "enables",
+      "note": "Precision rotational timing supports measurement of the wheel frequency.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "fizeau-toothed-wheel-light-speed",
+      "type": "requires",
+      "note": "Aligned telescopic optics send and collect the beam over the terrestrial path.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Fizeau · Sur une expérience relative à la vitesse de propagation de la lumière",
+          "url": "https://www.academie-sciences.fr/pdf/dossiers/Fizeau/Fizeau_pdf/CR1849_p90.pdf#page=3",
+          "kind": "primary"
+        }
+      ]
     },
     {
       "from": "glassblowing",
@@ -6955,10 +8083,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "newtonian-mechanics",
+      "from": "coriolis-rotating-frame-dynamics",
       "to": "foucault-earth-rotation-pendulum",
       "type": "enables",
-      "note": "Rotational dynamics explains the apparent motion of the swing plane.",
+      "note": "Rotating-frame dynamics accounts for the progressive turning of the pendulum plane relative to Earth.",
       "confidence": "inferred"
     },
     {
@@ -6969,10 +8097,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "romer-finite-light-speed",
+      "from": "fizeau-toothed-wheel-light-speed",
       "to": "foucault-rotating-mirror",
       "type": "enables",
-      "note": "Astronomical evidence of finite propagation motivated terrestrial timing measurements.",
+      "note": "Fizeau demonstrated terrestrial light-travel-time metrology immediately before rotating-mirror measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newton-reflecting-telescope",
+      "to": "foucault-rotating-mirror",
+      "type": "enables",
+      "note": "Reflecting optical systems provide controlled paths for the moving and stationary mirrors.",
       "confidence": "inferred"
     },
     {
@@ -7039,11 +8174,39 @@
       "confidence": "inferred"
     },
     {
+      "from": "buffon-echelon-lens",
+      "to": "fresnel-lighthouse-lens",
+      "type": "enables",
+      "note": "Buffon described concentric steps decades before Fresnel independently realized the principle in segmented lighthouse optics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "guinand-optical-glass",
+      "to": "fresnel-lighthouse-lens",
+      "type": "enables",
+      "note": "Homogeneous optical glass made larger accurately shaped lens segments practical.",
+      "confidence": "inferred"
+    },
+    {
       "from": "snell-refraction-law",
       "to": "fresnel-lighthouse-lens",
       "type": "requires",
       "note": "Calculating refraction allows separate annular segments to form a common beam.",
       "confidence": "inferred"
+    },
+    {
+      "from": "teulere-parabolic-lighthouse-reflector",
+      "to": "fresnel-lighthouse-lens",
+      "type": "enables",
+      "note": "Existing focused lighthouse reflectors supplied the operational problem and performance baseline for dioptric lighting.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Bibnum · Fresnel’s echelon lens and its antecedents",
+          "url": "https://www.bibnum.education.fr/sites/default/files/7-fresnel-analysis.pdf#page=4",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "huygens-light-wave-theory",
@@ -7060,6 +8223,13 @@
       ]
     },
     {
+      "from": "malus-reflection-polarization",
+      "to": "fresnel-wave-diffraction",
+      "type": "enables",
+      "note": "Polarized reflection supplied empirical constraints on Fresnel’s transverse-wave optical theory.",
+      "confidence": "inferred"
+    },
+    {
       "from": "young-optical-interference",
       "to": "fresnel-wave-diffraction",
       "type": "requires",
@@ -7071,6 +8241,13 @@
       "to": "galileo-inclined-plane-kinematics",
       "type": "enables",
       "note": "Timing and pendulum observations informed Galileo’s analysis of falling bodies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "burgi-cross-beat-clock",
+      "to": "galileo-pendulum-isochronism",
+      "type": "enables",
+      "note": "Precision clocks made the problem of stable oscillatory time regulation explicit.",
       "confidence": "inferred"
     },
     {
@@ -7088,13 +8265,6 @@
       ]
     },
     {
-      "from": "water-clock",
-      "to": "galileo-pendulum-isochronism",
-      "type": "enables",
-      "note": "Previous interval-measuring instruments supplied means of testing oscillation intervals.",
-      "confidence": "inferred"
-    },
-    {
       "from": "glassblowing",
       "to": "galileo-thermoscope",
       "type": "requires",
@@ -7102,10 +8272,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "venetian-cristallo",
+      "to": "galileo-thermoscope",
+      "type": "enables",
+      "note": "Clear worked glass made the changing liquid level in an air-expansion thermoscope readable.",
+      "confidence": "inferred"
+    },
+    {
       "from": "oersted-current-magnetism",
       "to": "galvanometer",
       "type": "requires",
       "note": "A coil multiplies the current-induced magnetic deflection that the galvanometer reads.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "galvanometer",
+      "type": "enables",
+      "note": "A steady galvanic current supplies the magnetic deflection measured by the instrument.",
       "confidence": "inferred"
     },
     {
@@ -7137,17 +8321,17 @@
       ]
     },
     {
+      "from": "rutherford-geiger-ionization-counter",
+      "to": "geiger-muller-counter",
+      "type": "derives-from",
+      "note": "The later tube generalized electrical gas-ionization counting with internally amplified pulses.",
+      "confidence": "inferred"
+    },
+    {
       "from": "geissler-mercury-pump",
       "to": "geissler-discharge-tube",
       "type": "requires",
       "note": "Mercury pumping permits the sealed glass vessel to contain rarefied gas.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "glassblowing",
-      "to": "geissler-discharge-tube",
-      "type": "requires",
-      "note": "Sealed glass vessels with electrode feedthroughs contain the rarefied gas.",
       "confidence": "inferred"
     },
     {
@@ -7172,6 +8356,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "geissler-precision-glass-lampworking",
+      "to": "geissler-mercury-pump",
+      "type": "requires",
+      "note": "Accurate glass tubes and joints allow the moving mercury column to displace gas while maintaining a seal.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mercury-barometer",
       "to": "geissler-mercury-pump",
       "type": "enables",
@@ -7183,6 +8374,27 @@
       "to": "geissler-mercury-pump",
       "type": "derives-from",
       "note": "Mercury displacement extended the experimental evacuation capability of early air pumps.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "florentine-sealed-thermometer",
+      "to": "geissler-precision-glass-lampworking",
+      "type": "enables",
+      "note": "Sealed liquid-in-glass thermometer manufacture established the craft of precise closed glass assemblies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "geissler-precision-glass-lampworking",
+      "type": "requires",
+      "note": "Shaping hollow glass vessels and narrow tubes is the basis of precision glass instrument making.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "euler-lagrange-variational-calculus",
+      "to": "general-relativity",
+      "type": "enables",
+      "note": "Free-fall paths are geodesics, found by making the spacetime interval stationary.",
       "confidence": "inferred"
     },
     {
@@ -7263,6 +8475,27 @@
       ]
     },
     {
+      "from": "achromatic-lens",
+      "to": "hale-deslandres-spectroheliograph",
+      "type": "enables",
+      "note": "Color-corrected refracting optics provide a sharp solar image at the spectrograph entrance slit.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gelatin-dry-plate",
+      "to": "hale-deslandres-spectroheliograph",
+      "type": "enables",
+      "note": "Stable photosensitive plates record the solar image as the selected spectral region is scanned.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "hale-deslandres-spectroheliograph",
+      "type": "requires",
+      "note": "Selecting a narrow spectral line is the essential operation of monochromatic solar imaging.",
+      "confidence": "inferred"
+    },
+    {
       "from": "galvanometer",
       "to": "hall-effect",
       "type": "enables",
@@ -7274,6 +8507,27 @@
       "to": "hall-effect",
       "type": "enables",
       "note": "Electromagnetic force on moving charge motivates and explains the transverse deflection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "han-sinan-lodestone-pointer",
+      "type": "enables",
+      "note": "A smooth cast and finished bronze plate provides the low-friction directional reference surface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coulomb-electrostatic-law",
+      "to": "hauy-crystal-symmetry-pyroelectricity",
+      "type": "enables",
+      "note": "Quantitative electrostatics supplied a framework for interpreting crystal charge and polarity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geometry",
+      "to": "hauy-crystal-symmetry-pyroelectricity",
+      "type": "requires",
+      "note": "Geometrical symmetry and rational orientations of crystal faces define the classification.",
       "confidence": "inferred"
     },
     {
@@ -7319,6 +8573,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "fourier-analysis",
+      "to": "helmholtz-acoustic-resonator",
+      "type": "enables",
+      "note": "Decomposing periodic waveforms into frequencies supplies the mathematical basis for harmonic analysis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "young-acoustic-wave-analysis",
+      "to": "helmholtz-acoustic-resonator",
+      "type": "enables",
+      "note": "Young’s analysis of sonorous cavities and harmonics laid an experimental precedent for selective resonance.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mercury-thermometer",
       "to": "herschel-infrared-radiation",
       "type": "enables",
@@ -7330,6 +8598,13 @@
       "to": "herschel-infrared-radiation",
       "type": "requires",
       "note": "A prism provides the spectrum beyond which heating was detected.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "scheele-radiant-heat",
+      "to": "herschel-infrared-radiation",
+      "type": "enables",
+      "note": "Experiments separating visible light from radiant heating motivated testing thermal response across optical wavelengths.",
       "confidence": "inferred"
     },
     {
@@ -7354,11 +8629,32 @@
       "confidence": "inferred"
     },
     {
-      "from": "superconductivity",
+      "from": "drawplate-wire-drawing",
+      "to": "high-field-superconducting-magnet",
+      "type": "enables",
+      "note": "Brittle niobium-tin was wound by filling a niobium tube with powder, drawing it to wire and reacting it afterwards.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "helium-liquefaction",
+      "to": "high-field-superconducting-magnet",
+      "type": "enables",
+      "note": "Liquid helium temperatures maintain the conductor in the superconducting state during magnet operation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "niobium-tin-a15-superconductivity",
       "to": "high-field-superconducting-magnet",
       "type": "requires",
-      "note": "A superconducting conductor supports sustained current with negligible electrical resistance.",
-      "confidence": "inferred"
+      "note": "Nb3Sn is the superconducting compound whose high-field current carrying capacity established the milestone.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NIST · Low temperature materials and mechanisms: applications and challenges",
+          "url": "https://trc.nist.gov/cryogenics/Papers/Review/2017-Low_Temperature_Applications_and_Challenges.pdf#page=12",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "cementation-blister-steel",
@@ -7410,6 +8706,34 @@
       ]
     },
     {
+      "from": "photoelectric-effect",
+      "to": "iams-salzberg-photomultiplier",
+      "type": "requires",
+      "note": "A photocathode converts incident light into emitted electrons before the secondary-emission stage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "iams-salzberg-photomultiplier",
+      "type": "enables",
+      "note": "Vacuum-tube electron optics and electrodes provide a controlled low-pressure electron transport path.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geometry",
+      "to": "ibn-sahl-burning-lens-optics",
+      "type": "requires",
+      "note": "The construction of mirror and lens surfaces rests on geometric analysis of ray paths.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "ibn-sahl-burning-lens-optics",
+      "type": "enables",
+      "note": "Transparent solid material provided the cylindrical and curved refracting media being analyzed.",
+      "confidence": "inferred"
+    },
+    {
       "from": "accelerator-mass-spectrometry",
       "to": "ice-core-microcarbon-radiocarbon-dating",
       "type": "requires",
@@ -7442,6 +8766,13 @@
       "to": "ice-core-paleoclimate-gas-analysis",
       "type": "enables",
       "note": "Chromatography separates carbon dioxide from the tiny air samples released by crushed ice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "keeling-co2-observatory",
+      "to": "ice-core-paleoclimate-gas-analysis",
+      "type": "enables",
+      "note": "The direct atmospheric record gives a modern reference that recent air trapped in ice can be checked against.",
       "confidence": "inferred"
     },
     {
@@ -7691,10 +9022,24 @@
       ]
     },
     {
+      "from": "doppler-frequency-shift",
+      "to": "laser-cooling",
+      "type": "requires",
+      "note": "Doppler-dependent absorption lets a detuned optical field exert a velocity-dependent force on moving atoms.",
+      "confidence": "inferred"
+    },
+    {
       "from": "laser",
       "to": "laser-cooling",
       "type": "requires",
       "note": "Finely tuned laser light pushes back on moving atoms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "laser-cooling",
+      "type": "enables",
+      "note": "Discrete atomic transition frequencies provide the selective absorption used to reduce velocity.",
       "confidence": "inferred"
     },
     {
@@ -7796,6 +9141,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "coulomb-electrostatic-law",
+      "to": "lorentz-electron-force",
+      "type": "enables",
+      "note": "Electrostatic force provides the electric component of charged-particle dynamics.",
+      "confidence": "inferred"
+    },
+    {
       "from": "maxwell-electromagnetism",
       "to": "lorentz-electron-force",
       "type": "derives-from",
@@ -7803,10 +9155,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "achromatic-lens",
+      "to": "lyot-coronagraph",
+      "type": "enables",
+      "note": "Earlier achromatic objective work advanced lens figuring and correction practices used to obtain sharp, low-scatter telescope images.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fresnel-wave-diffraction",
       "to": "lyot-coronagraph",
       "type": "requires",
       "note": "Diffraction and stray-light control are essential to distinguishing the faint corona from the occulted solar disk.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hale-deslandres-spectroheliograph",
+      "to": "lyot-coronagraph",
+      "type": "enables",
+      "note": "Narrowband solar imaging established the instrumentation problem of observing faint atmospheric structures against the photosphere.",
       "confidence": "inferred"
     },
     {
@@ -7828,6 +9194,20 @@
       "to": "magneto-optical-trap",
       "type": "requires",
       "note": "Field-dependent transition frequencies make optical scattering produce position-dependent restoring forces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "huygens-light-wave-theory",
+      "to": "malus-reflection-polarization",
+      "type": "enables",
+      "note": "Huygens examined double refraction in calcite, which served as the analyzer in Malus’s reflected-light observation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "snell-refraction-law",
+      "to": "malus-reflection-polarization",
+      "type": "enables",
+      "note": "Known reflection and refraction geometry let Malus compare intensity for different optical orientations.",
       "confidence": "inferred"
     },
     {
@@ -7950,6 +9330,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "compton-xray-scattering",
+      "to": "matter-waves",
+      "type": "enables",
+      "note": "Observed photon momentum strengthened the wave-particle correspondence extended to matter.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hamilton-jacobi-equation",
+      "to": "matter-waves",
+      "type": "enables",
+      "note": "The Hamiltonian analogy between particle paths and light rays guided de Broglie's association of waves with moving matter.",
+      "confidence": "inferred"
+    },
+    {
       "from": "photoelectric-effect",
       "to": "matter-waves",
       "type": "derives-from",
@@ -8006,6 +9400,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "al-jazari-castle-water-clock",
+      "to": "mechanical-clock",
+      "type": "enables",
+      "note": "Regulated motion and mechanically sequenced time displays illustrate earlier clockwork development.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ironworking",
       "to": "mechanical-clock",
       "type": "requires",
@@ -8013,10 +9414,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "water-clock",
+      "from": "su-song-escapement",
       "to": "mechanical-clock",
-      "type": "derives-from",
-      "note": "Clockwork took over the timekeeping and bell-ringing work of water clocks.",
+      "type": "enables",
+      "note": "Stepwise release of driven motion establishes an independently realized approach to clock regulation.",
       "confidence": "inferred"
     },
     {
@@ -8118,10 +9519,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "eyeglasses",
+      "from": "precision-spectacle-lens-grinding",
       "to": "microscope",
       "type": "requires",
-      "note": "Microscopes used lens grinding skills from spectacle making.",
+      "note": "Accurately curved polished glass lenses support magnifying objectives and compound eyepieces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "venetian-cristallo",
+      "to": "microscope",
+      "type": "enables",
+      "note": "Transparent glass with fewer inclusions improves the quality of small magnifying lenses.",
       "confidence": "inferred"
     },
     {
@@ -8300,6 +9708,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "helium-liquefaction",
+      "to": "niobium-tin-a15-superconductivity",
+      "type": "enables",
+      "note": "Cryogenic liquid helium allows testing the superconducting state and critical temperature.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "superconductivity",
+      "to": "niobium-tin-a15-superconductivity",
+      "type": "requires",
+      "note": "Zero electrical resistance below a critical temperature is the property measured in the new intermetallic compound.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photovoltaic-effect",
+      "to": "nishizawa-avalanche-photodiode",
+      "type": "enables",
+      "note": "Photocarrier generation under illumination provides the input to avalanche multiplication.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pn-junction",
+      "to": "nishizawa-avalanche-photodiode",
+      "type": "requires",
+      "note": "A reverse-biased junction creates the high electric field in which photocarriers multiply.",
+      "confidence": "inferred"
+    },
+    {
       "from": "geiger-muller-counter",
       "to": "nuclear-fission",
       "type": "enables",
@@ -8401,6 +9837,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "vacuum-tube-oscillator",
+      "to": "nuclear-spin-echo",
+      "type": "enables",
+      "note": "Radio-frequency generation supplies the timed excitation pulses and oscillatory readout.",
+      "confidence": "inferred"
+    },
+    {
       "from": "astronomical-cross-staff",
       "to": "nunes-nonius",
       "type": "enables",
@@ -8443,10 +9886,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "fourier-analysis",
+      "to": "ohm-resistance-law",
+      "type": "enables",
+      "note": "Ohm adapted the mathematical analogy of conduction and a maintained gradient from Fourier’s heat theory.",
+      "confidence": "inferred"
+    },
+    {
       "from": "galvanometer",
       "to": "ohm-resistance-law",
       "type": "enables",
       "note": "Sensitive magnetic current measurement established ways to compare current under different electrical conditions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "ohm-resistance-law",
+      "type": "enables",
+      "note": "An electrical source allows current to be compared with the applied potential across a resistive conductor.",
       "confidence": "inferred"
     },
     {
@@ -8545,6 +10002,13 @@
       "to": "optics-theory",
       "type": "enables",
       "note": "Glass and polished surfaces supplied test pieces for refraction and reflection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ibn-sahl-burning-lens-optics",
+      "to": "optics-theory",
+      "type": "enables",
+      "note": "Geometrical refraction and designed optical surfaces preceded systematic ray and vision theory.",
       "confidence": "inferred"
     },
     {
@@ -8653,6 +10117,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "neutron-discovery",
+      "to": "pauli-fermi-neutrino-beta-decay",
+      "type": "enables",
+      "note": "Identification of the massive nuclear neutron clarified the distinction between the neutron and the proposed neutrino.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "pauli-fermi-neutrino-beta-decay",
+      "type": "requires",
+      "note": "Quantum transition amplitudes describe the emission of particles in a nuclear decay.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radioactivity",
+      "to": "pauli-fermi-neutrino-beta-decay",
+      "type": "enables",
+      "note": "The continuous beta spectrum raised the question of energy and momentum conservation in decay.",
+      "confidence": "inferred"
+    },
+    {
       "from": "brass-cementation",
       "to": "pendulum-clock",
       "type": "enables",
@@ -8671,6 +10156,20 @@
       "to": "phase-contrast-microscope",
       "type": "requires",
       "note": "Abbe's direct and diffracted image-formation model identifies the optical components whose phase difference is changed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fabry-perot-interferometer",
+      "to": "phase-contrast-microscope",
+      "type": "enables",
+      "note": "Phase-sensitive interference of optical beams illustrates how relative phase controls measured intensity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "phase-contrast-microscope",
+      "type": "enables",
+      "note": "Spatial-frequency decomposition identifies the Fourier-plane components whose phase is shifted.",
       "confidence": "inferred"
     },
     {
@@ -8702,10 +10201,17 @@
       ]
     },
     {
-      "from": "leyden-jar",
+      "from": "hauy-crystal-symmetry-pyroelectricity",
       "to": "piezoelectricity",
       "type": "enables",
-      "note": "Methods for storing and comparing static charge made the small effect measurable.",
+      "note": "Crystal symmetry and known polarization on heating guided the selection of crystals for stress-induced charge experiments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thomson-quadrant-electrometer",
+      "to": "piezoelectricity",
+      "type": "enables",
+      "note": "A sensitive electrostatic measuring instrument resolves small charges generated by stressed crystals.",
       "confidence": "inferred"
     },
     {
@@ -8721,20 +10227,6 @@
       "type": "enables",
       "note": "Quantitative thermal energy accounting underlies the statistical treatment of thermal radiation.",
       "confidence": "inferred"
-    },
-    {
-      "from": "spectroscopy",
-      "to": "planck-quantum-hypothesis",
-      "type": "enables",
-      "note": "Wavelength-resolved thermal radiation measurements supplied the data requiring explanation.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "University of St Andrews · The quantum age begins",
-          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_Quantum_age_begins/",
-          "kind": "institutional"
-        }
-      ]
     },
     {
       "from": "statistical-mechanics",
@@ -8756,6 +10248,20 @@
       "type": "enables",
       "note": "Wien's displacement relation constrained the thermal spectrum that Planck sought to derive.",
       "confidence": "inferred"
+    },
+    {
+      "from": "wien-lummer-blackbody-cavity",
+      "to": "planck-quantum-hypothesis",
+      "type": "enables",
+      "note": "Precise cavity radiation spectra supplied the data whose wavelength dependence required a new distribution law.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "PTR/PTB · 125 years of metrological research",
+          "url": "https://users.df.uba.ar/dmitnik/fisica4/articulos/cuantica/Lummer.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "geometry",
@@ -8805,6 +10311,48 @@
       "type": "enables",
       "note": "A photo-generated voltage across the silicon barrier helped identify the junction.",
       "confidence": "inferred"
+    },
+    {
+      "from": "eyeglasses",
+      "to": "precision-spectacle-lens-grinding",
+      "type": "derives-from",
+      "note": "Spectacle makers refined the grinding of positive and negative lenses for vision correction.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Museo Galileo · The craft of lens-making",
+          "url": "https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50007",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "venetian-cristallo",
+      "to": "precision-spectacle-lens-grinding",
+      "type": "enables",
+      "note": "Clear glass with fewer optical defects improved lens blanks for instrument makers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "observational-armillary-sphere",
+      "to": "profatius-astrolabic-quadrant",
+      "type": "enables",
+      "note": "Graduated sighting instruments provide the altitude observations reduced by the quadrant.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "planispheric-astrolabe",
+      "to": "profatius-astrolabic-quadrant",
+      "type": "derives-from",
+      "note": "Profatius combined the astrolabe’s computational constructions with the hand quadrant.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Nothaft · Measurements of altitude and geographic latitude in Latin astronomy, 1100–1300",
+          "url": "https://link.springer.com/article/10.1007/s00407-023-00312-2",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "hertz-electromagnetic-waves",
@@ -9108,11 +10656,25 @@
       ]
     },
     {
-      "from": "radioactivity",
+      "from": "geiger-muller-counter",
+      "to": "radiocarbon-dating",
+      "type": "enables",
+      "note": "Low-rate beta-particle counting permits decay activity to be compared between dated samples.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ruben-kamen-carbon-14",
       "to": "radiocarbon-dating",
       "type": "requires",
-      "note": "Radioactive decay provides the time-dependent isotope signal.",
-      "confidence": "inferred"
+      "note": "The long-lived isotope supplies the calibrated radioactive clock for organic specimens.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "US Department of Energy · Martin Kamen Fermi Award biography",
+          "url": "https://science.osti.gov/fermi/Award-Laureates/1990s/kamen",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "periodic-table",
@@ -9150,6 +10712,20 @@
       ]
     },
     {
+      "from": "thomson-quadrant-electrometer",
+      "to": "radiochemistry",
+      "type": "enables",
+      "note": "Electrometer readings of ionisation tracked the active fractions through each chemical separation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "compton-xray-scattering",
+      "to": "raman-scattering-spectroscopy",
+      "type": "enables",
+      "note": "Inelastic photon scattering provided a precedent for measuring shifted optical frequencies.",
+      "confidence": "inferred"
+    },
+    {
       "from": "quantum-mechanics",
       "to": "raman-scattering-spectroscopy",
       "type": "enables",
@@ -9178,6 +10754,13 @@
       ]
     },
     {
+      "from": "vacuum-tube-oscillator",
+      "to": "ramsey-separated-fields",
+      "type": "enables",
+      "note": "A stable radio-frequency oscillator maintains coherent excitation across separated interaction regions.",
+      "confidence": "inferred"
+    },
+    {
       "from": "dirac-relativistic-electron",
       "to": "renormalized-qed",
       "type": "requires",
@@ -9199,10 +10782,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "ewing-milne-seismograph",
+      "from": "logarithms",
       "to": "richter-local-magnitude",
       "type": "requires",
-      "note": "Seismogram amplitudes are the input to local magnitude.",
+      "note": "A base-ten logarithm converts the corrected seismic amplitude into the magnitude scale.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wood-anderson-torsion-seismometer",
+      "to": "richter-local-magnitude",
+      "type": "requires",
+      "note": "The standard torsion seismometer provided the amplitude records on which the local-magnitude definition was based.",
       "confidence": "inferred"
     },
     {
@@ -9227,6 +10817,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "newton-prism-dispersion",
+      "to": "ritter-ultraviolet-radiation",
+      "type": "requires",
+      "note": "Prismatic separation places an invisible ultraviolet region beyond the violet end of the visible spectrum.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silver-salt-photosensitivity",
+      "to": "ritter-ultraviolet-radiation",
+      "type": "requires",
+      "note": "The darkening of silver compounds supplies the chemical detector for ultraviolet rays.",
+      "confidence": "inferred"
+    },
+    {
       "from": "pendulum-clock",
       "to": "romer-finite-light-speed",
       "type": "enables",
@@ -9241,6 +10845,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "cyclotron",
+      "to": "ruben-kamen-carbon-14",
+      "type": "enables",
+      "note": "Accelerated charged particles made the laboratory discovery and characterization of carbon-14 possible.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "US Department of Energy · Martin Kamen Fermi Award biography",
+          "url": "https://science.osti.gov/fermi/Award-Laureates/1990s/kamen",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "radioactivity",
+      "to": "ruben-kamen-carbon-14",
+      "type": "requires",
+      "note": "Measurement of radioactive decay establishes the isotope’s existence and unusually long lifetime.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electromagnetic-induction",
       "to": "ruhmkorff-induction-coil",
       "type": "requires",
@@ -9252,6 +10877,27 @@
       "to": "ruhmkorff-induction-coil",
       "type": "enables",
       "note": "Resistance and current relationships inform the design of the primary circuit and windings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geissler-discharge-tube",
+      "to": "rutherford-geiger-ionization-counter",
+      "type": "enables",
+      "note": "Controlled rarefied-gas discharge established amplification of electrical currents by gas ionization.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radioactivity",
+      "to": "rutherford-geiger-ionization-counter",
+      "type": "requires",
+      "note": "Alpha-emitting radioactive sources provide the particles whose individual passages are counted.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thomson-quadrant-electrometer",
+      "to": "rutherford-geiger-ionization-counter",
+      "type": "enables",
+      "note": "Sensitive electrostatic detection makes weak ionization signals measurable.",
       "confidence": "inferred"
     },
     {
@@ -9297,6 +10943,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "buffon-echelon-lens",
+      "to": "scheele-radiant-heat",
+      "type": "enables",
+      "note": "Earlier experiments on concentrating radiation with burning optics supplied an optical precedent for comparing radiant heating.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newton-reflecting-telescope",
+      "to": "scheele-radiant-heat",
+      "type": "enables",
+      "note": "Polished curved mirrors provide the means to focus and compare radiation from a heat source.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "iams-salzberg-photomultiplier",
+      "to": "scintillation-photomultiplier-counter",
+      "type": "requires",
+      "note": "Secondary-emission photocells convert faint scintillation flashes into electrically amplified pulses.",
+      "confidence": "inferred"
+    },
+    {
       "from": "radioactivity",
       "to": "scintillation-photomultiplier-counter",
       "type": "enables",
@@ -9308,6 +10975,20 @@
       "to": "scintillation-photomultiplier-counter",
       "type": "enables",
       "note": "Vacuum electronics enabled sensitive multiplication and processing of brief electrical pulses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electron-microscope",
+      "to": "secondary-ion-mass-spectrometry",
+      "type": "enables",
+      "note": "Focused charged-particle beam optics enable spatially localized interrogation of a surface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geissler-discharge-tube",
+      "to": "secondary-ion-mass-spectrometry",
+      "type": "enables",
+      "note": "Gas-discharge ion sources provide charged particles for generation of secondary ions.",
       "confidence": "inferred"
     },
     {
@@ -9388,10 +11069,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "pn-junction",
+      "from": "nishizawa-avalanche-photodiode",
       "to": "silicon-photomultiplier",
       "type": "requires",
-      "note": "Reverse-biased semiconductor junctions produce the avalanche signal at the sensing microcells.",
+      "note": "Arrays of avalanche photodiode microcells form the photon-counting detector.",
       "confidence": "inferred"
     },
     {
@@ -9420,6 +11101,27 @@
       "to": "snell-refraction-law",
       "type": "enables",
       "note": "Mathematical study of refraction and lenses preceded the exact sine law.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "han-sinan-lodestone-pointer",
+      "to": "song-floating-magnetic-fish",
+      "type": "enables",
+      "note": "The lodestone south pointer established magnetic alignment as a directional method before artificially magnetized floating pointers.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Virginia Museum of Fine Arts · Magnetic compass history",
+          "url": "https://vmfa.museum/pressroom/wp-content/uploads/sites/24/2015/01/VMFA-Magnetic-Compass-Lesson-Plan.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "ironworking",
+      "to": "song-floating-magnetic-fish",
+      "type": "requires",
+      "note": "A shaped iron body is the magnetic pointer described in the Song treatise.",
       "confidence": "inferred"
     },
     {
@@ -9479,6 +11181,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "municipal-coal-gas-network",
+      "to": "spectroscopy",
+      "type": "enables",
+      "note": "Piped coal gas fed the Bunsen burner, whose nearly colourless flame let faint emission lines of added salts be seen.",
+      "confidence": "inferred"
+    },
+    {
       "from": "optics-theory",
       "to": "spectroscopy",
       "type": "requires",
@@ -9497,6 +11206,27 @@
       "to": "sprengel-mercury-vacuum-pump",
       "type": "derives-from",
       "note": "Sprengel improved mercury-based evacuation using falling drops that trap gas.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mercury-barometer",
+      "to": "sprengel-mercury-vacuum-pump",
+      "type": "enables",
+      "note": "A mercury column provides liquid isolation and a measurable pressure head.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "squid-magnetometer",
+      "type": "enables",
+      "note": "Magnetic flux coupling through a superconducting loop produces the measurable interference response.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "helium-liquefaction",
+      "to": "squid-magnetometer",
+      "type": "enables",
+      "note": "Liquid helium provides the low operating temperature of the early superconducting interference device.",
       "confidence": "inferred"
     },
     {
@@ -9542,6 +11272,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "thermodynamics",
+      "to": "stefan-boltzmann-law",
+      "type": "enables",
+      "note": "Equilibrium thermodynamics provides the conceptual framework for the total radiative heat law.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bohr-atomic-model",
       "to": "stimulated-emission",
       "type": "enables",
@@ -9556,18 +11293,25 @@
       "confidence": "inferred"
     },
     {
-      "from": "water-clock",
-      "to": "su-song-escapement",
-      "type": "derives-from",
-      "note": "A steady flow of water set the rate, as in earlier water clocks.",
-      "confidence": "inferred"
-    },
-    {
       "from": "water-wheel",
       "to": "su-song-escapement",
       "type": "requires",
       "note": "The waterwheel both drove the clock and acted as its escapement.",
       "confidence": "inferred"
+    },
+    {
+      "from": "zhang-sixun-mercury-astronomical-clock",
+      "to": "su-song-escapement",
+      "type": "enables",
+      "note": "Zhang’s earlier regulated astronomical clock anticipated Su Song’s more elaborate liquid-driven mechanical timekeeper.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "A General History of Horology · China to 1900",
+          "url": "https://api.pageplace.de/preview/DT0400.9780192609366_A43749408/preview-9780192609366_A43749408.pdf#page=60",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "herschel-infrared-radiation",
@@ -9668,10 +11412,45 @@
       "confidence": "projected"
     },
     {
-      "from": "eyeglasses",
+      "from": "lyell-geological-deep-time",
+      "to": "taylor-continental-displacement",
+      "type": "enables",
+      "note": "Geological timescales provided the framework for the proposed large movements and mountain formation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "precision-spectacle-lens-grinding",
       "to": "telescope",
       "type": "requires",
-      "note": "Spectacle makers combined their lenses into telescopes.",
+      "note": "Accurately ground positive and negative lenses form the objective and eyepiece.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Museo Galileo · The craft of lens-making",
+          "url": "https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50007",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "venetian-cristallo",
+      "to": "telescope",
+      "type": "enables",
+      "note": "Clear glass reduces scattering and irregularities in images formed by the early refractors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-clock",
+      "to": "teulere-parabolic-lighthouse-reflector",
+      "type": "enables",
+      "note": "A regulated rotating movement later swept the reflector beam across the horizon.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newton-reflecting-telescope",
+      "to": "teulere-parabolic-lighthouse-reflector",
+      "type": "enables",
+      "note": "Curved reflecting optics establish the focusing geometry used in directing a lighthouse beam.",
       "confidence": "inferred"
     },
     {
@@ -9679,6 +11458,13 @@
       "to": "thermodynamics",
       "type": "enables",
       "note": "Comparative calibrated temperatures support quantitative heat theory.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "compound-steam-engine",
+      "to": "thermodynamics",
+      "type": "enables",
+      "note": "Sequential expansion of steam prompted comparison of heat-engine operation and work extraction.",
       "confidence": "inferred"
     },
     {
@@ -9693,6 +11479,34 @@
       "to": "thermodynamics",
       "type": "enables",
       "note": "Carnot studied the efficiency of steam engines like Watt’s.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coulomb-electrostatic-law",
+      "to": "thomson-quadrant-electrometer",
+      "type": "enables",
+      "note": "Electrostatic force on a charged conductor underpins the deflection response.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "leyden-jar",
+      "to": "thomson-quadrant-electrometer",
+      "type": "enables",
+      "note": "A stored electrostatic charge provides the bias for the sensitive moving vane.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Kenyon College · Quadrant electrometer",
+          "url": "https://physics.kenyon.edu/EarlyApparatus/Electrical_Measurements/Quandrant_Electrometer/Quadrant_Electrometer.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "torsion-balance",
+      "to": "thomson-quadrant-electrometer",
+      "type": "enables",
+      "note": "A torsionally suspended element converts a weak electrostatic torque into a measurable deflection.",
       "confidence": "inferred"
     },
     {
@@ -9871,6 +11685,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "pauli-fermi-neutrino-beta-decay",
+      "to": "weak-parity-violation",
+      "type": "enables",
+      "note": "The beta-decay interaction supplied the process whose symmetry under spatial inversion could be experimentally tested.",
+      "confidence": "inferred"
+    },
+    {
       "from": "scintillation-photomultiplier-counter",
       "to": "weak-parity-violation",
       "type": "enables",
@@ -9899,11 +11720,32 @@
       "confidence": "inferred"
     },
     {
+      "from": "cuvier-fossil-extinction",
+      "to": "wegener-continental-drift",
+      "type": "enables",
+      "note": "Correlating fossil assemblages across oceans supplied evidence of formerly connected land masses.",
+      "confidence": "inferred"
+    },
+    {
       "from": "lyell-geological-deep-time",
       "to": "wegener-continental-drift",
       "type": "enables",
       "note": "Geological timescales provided the context for continental displacement over hundreds of millions of years.",
       "confidence": "inferred"
+    },
+    {
+      "from": "taylor-continental-displacement",
+      "to": "wegener-continental-drift",
+      "type": "enables",
+      "note": "Taylor’s 1910 hypothesis of continental displacement and mountain building preceded Wegener’s synthesis.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "USGS · Plate-tectonic map explanation",
+          "url": "https://pubs.usgs.gov/cp/41/report.pdf#page=8",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "maxwell-electromagnetism",
@@ -9917,6 +11759,34 @@
       "to": "wien-displacement-law",
       "type": "enables",
       "note": "The integrated thermal-radiation law supplied a constraint on how spectral distributions change with temperature.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kirchhoff-thermal-radiation-law",
+      "to": "wien-lummer-blackbody-cavity",
+      "type": "enables",
+      "note": "Kirchhoff proposed the equilibrium cavity as a reproducible ideal radiation source.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "PTR/PTB · 125 years of metrological research",
+          "url": "https://users.df.uba.ar/dmitnik/fisica4/articulos/cuantica/Lummer.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "spectroscopy",
+      "to": "wien-lummer-blackbody-cavity",
+      "type": "enables",
+      "note": "Wavelength-resolved spectrometry supplies the measurements for characterizing a calibrated thermal radiation source.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wien-displacement-law",
+      "to": "wien-lummer-blackbody-cavity",
+      "type": "enables",
+      "note": "The predicted temperature-dependent spectral maximum motivated controlled-temperature cavity measurements.",
       "confidence": "inferred"
     },
     {
@@ -9938,6 +11808,41 @@
       "to": "wolter-orbital-xray-telescope",
       "type": "enables",
       "note": "Reflecting astronomical telescopes established the use of powered mirrors for focused celestial images.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ductile-tungsten-filament",
+      "to": "wood-anderson-torsion-seismometer",
+      "type": "enables",
+      "note": "Fine tungsten wire suspends the small mass and supplies the weak restoring torque.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ewing-milne-seismograph",
+      "to": "wood-anderson-torsion-seismometer",
+      "type": "derives-from",
+      "note": "Earlier recording seismographs established a continuously recorded mechanical ground-motion trace.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photography",
+      "to": "wood-anderson-torsion-seismometer",
+      "type": "requires",
+      "note": "The instrument records a light beam reflected from its small mirror onto moving photographic paper.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "torsion-balance",
+      "to": "wood-anderson-torsion-seismometer",
+      "type": "enables",
+      "note": "A torsionally suspended element turns horizontal movement into an optically amplified deflection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hauy-crystal-symmetry-pyroelectricity",
+      "to": "x-ray-crystallography",
+      "type": "enables",
+      "note": "The geometrical model of repeating crystal units supplies the structure to infer from X-ray diffraction.",
       "confidence": "inferred"
     },
     {
@@ -9990,6 +11895,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "electron-microscope",
+      "to": "xray-photoelectron-spectroscopy",
+      "type": "enables",
+      "note": "Electron-optical focusing and high-vacuum handling permit energy analysis of emitted electrons.",
+      "confidence": "inferred"
+    },
+    {
       "from": "photoelectric-effect",
       "to": "xray-photoelectron-spectroscopy",
       "type": "requires",
@@ -10004,10 +11916,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "chladni-acoustic-figures",
+      "to": "young-acoustic-wave-analysis",
+      "type": "enables",
+      "note": "Measured standing-wave nodes in plates grounded Young’s treatment of vibrational modes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dalembert-wave-equation",
+      "to": "young-acoustic-wave-analysis",
+      "type": "enables",
+      "note": "The mathematical wave model describes sound propagation and superposition.",
+      "confidence": "inferred"
+    },
+    {
       "from": "huygens-light-wave-theory",
       "to": "young-optical-interference",
       "type": "enables",
       "note": "The wavefront model supplied an optical-wave framework for superposition.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "young-acoustic-wave-analysis",
+      "to": "young-optical-interference",
+      "type": "enables",
+      "note": "Young explicitly drew on the analogy between superposing sound and light waves.",
       "confidence": "inferred"
     },
     {
@@ -10043,6 +11976,27 @@
       "to": "zhang-heng-seismoscope",
       "type": "requires",
       "note": "The instrument was a large cast-bronze vessel with moving parts inside.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "observational-armillary-sphere",
+      "to": "zhang-sixun-mercury-astronomical-clock",
+      "type": "derives-from",
+      "note": "The traditional celestial ring model became a moving mechanical display.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-clock",
+      "to": "zhang-sixun-mercury-astronomical-clock",
+      "type": "derives-from",
+      "note": "A regulated liquid-flow clock supplies the timing principle; Zhang substituted mercury for water.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "zhang-sixun-mercury-astronomical-clock",
+      "type": "enables",
+      "note": "Liquid-driven rotary wheel mechanisms provided a precedent for the mercury-powered drive.",
       "confidence": "inferred"
     }
   ]

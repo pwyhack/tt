@@ -209,6 +209,32 @@
       ]
     },
     {
+      "id": "roman-hypocaust-heating",
+      "name": "Roman hypocaust underfloor heating",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -50,
+      "date_label": "c. 50 BCE",
+      "era": "classical",
+      "summary": "Late Republican Roman bath builders circulated furnace heat beneath raised tiled floors, a construction described by Vitruvius.",
+      "novelty": "Enclosed passages distributed heat away from the furnace.",
+      "sources": [
+        {
+          "title": "Vitruvius, Ten Books on Architecture, V.10: Baths",
+          "url": "https://static1.squarespace.com/static/65a6df2546867357add67b5c/t/667c706ded18fb5bb8a26041/1719431315997/0000-Vitruvius-50BC-Ten-Books-of-Architecture.pdf#page=193",
+          "kind": "primary"
+        }
+      ],
+      "year_range": [
+        -100,
+        -15
+      ]
+    },
+    {
       "id": "water-powered-bellows",
       "name": "Water-powered bellows",
       "domain": "energy-climate",
@@ -447,6 +473,32 @@
       ]
     },
     {
+      "id": "serpentine-still-condenser",
+      "name": "Water-cooled serpentine still condenser",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1290,
+      "date_label": "c. 1290",
+      "era": "medieval",
+      "summary": "Taddeo Alderotti described a sealed alembic with a helical delivery tube immersed in flowing cold water in the late thirteenth century.",
+      "novelty": "External cooling improved vapor recovery and repeated alcohol concentration.",
+      "sources": [
+        {
+          "title": "Museo Galileo: Serpentine",
+          "url": "https://catalogue.museogalileo.it/indepth/Serpentine.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1270,
+        1295
+      ]
+    },
+    {
       "id": "gilbert-electric-attraction",
       "name": "Gilbert systematic electrostatic attraction",
       "domain": "energy-climate",
@@ -514,6 +566,32 @@
           "url": "https://www.lindahall.org/about/news/scientist-of-the-day/denis-papin/",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "coal-reverberatory-furnace",
+      "name": "Coal-fired reverberatory furnace",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1685,
+      "date_label": "1680s",
+      "era": "early-modern",
+      "summary": "British copper smelters adopted reverberatory furnaces in the 1680s, separating coal fire and ore while conducting hot gases across the hearth.",
+      "novelty": "Indirect coal heat limited contamination of the charge.",
+      "sources": [
+        {
+          "title": "Historic England: Post-Medieval and Modern Copper Smelting",
+          "url": "https://historicengland.org.uk/research/results/reports/5884/Post-MedievalandModernCopperSmelting#page=9",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1680,
+        1689
       ]
     },
     {
@@ -771,6 +849,28 @@
       ]
     },
     {
+      "id": "smeaton-waterwheel-efficiency",
+      "name": "Smeaton quantitative waterwheel efficiency",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1759,
+      "date_label": "1759",
+      "era": "early-modern",
+      "summary": "Smeaton published comparative measurements of model waterwheels and windmill sails, separating effects of water momentum and weight.",
+      "novelty": "Hydraulic designs could be judged by measured energy input and useful work.",
+      "sources": [
+        {
+          "title": "Smeaton: An experimental enquiry concerning the natural powers of water and wind",
+          "url": "https://aviation-history.com/early/An_experimental_enquiry.pdf#page=40",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "separate-condenser",
       "name": "Separate condenser",
       "domain": "energy-climate",
@@ -789,6 +889,28 @@
         {
           "title": "Science Museum · Watt’s separate condenser",
           "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "leger-flat-lamp-wick",
+      "name": "Léger flat ribbon oil-lamp wick",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1773,
+      "date_label": "1773",
+      "era": "industrial",
+      "summary": "Léger introduced a flat wick in place of the traditional round oil-lamp wick, spreading the flame along a wider edge.",
+      "novelty": "Wick geometry increased flame exposure to air.",
+      "sources": [
+        {
+          "title": "Philips: History of Lighting",
+          "url": "https://www.nyclc.info/images/Philips_History_of_Lighting_Brochure.pdf#page=8",
           "kind": "institutional"
         }
       ]
@@ -842,6 +964,33 @@
       ]
     },
     {
+      "id": "minckelers-coal-gas-distillation",
+      "name": "Minckelers coal-gas dry distillation",
+      "domain": "energy-climate",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1784,
+      "date_label": "1784",
+      "era": "industrial",
+      "summary": "Minckelers obtained combustible gas by heating coal without air in 1783 and used it to illuminate his laboratory in 1784.",
+      "novelty": "Solid coal could supply a transportable illuminating fuel.",
+      "sources": [
+        {
+          "title": "Una Europa: Jan Pieter Minckelers, pioneer of coal gas",
+          "url": "https://museum-unveiling.unibo.it/s/unveiling-the-environmental/item/162",
+          "kind": "institutional"
+        },
+        {
+          "title": "KU Leuven: Minckelers’ gas",
+          "url": "https://stories.kuleuven.be/en/stories/minckelers-gas",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "watt-parallel-motion",
       "name": "Watt double-acting beam engine linkage",
       "domain": "energy-climate",
@@ -883,6 +1032,28 @@
           "title": "Science Museum Group · Rotative steam engine by Boulton and Watt, 1788",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50948/rotative-steam-engine-by-boulton-and-watt-1788-beam-engine-steam-engine",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lavoisier-water-seal-gasometer",
+      "name": "Water-sealed gasometer",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1789,
+      "date_label": "1789",
+      "era": "industrial",
+      "summary": "Lavoisier described gasometers in his 1789 chemistry treatise that stored gas and delivered it at controlled pressure.",
+      "novelty": "Gas production could be separated from consumption.",
+      "sources": [
+        {
+          "title": "Lavoisier: Traité élémentaire de chimie",
+          "url": "https://www.isnature.org/Files/Lavoisier1789-Traite_elementaire_de_chimie.htm?trk=public_post_comment-text",
+          "kind": "primary"
         }
       ]
     },
@@ -956,6 +1127,33 @@
           "title": "Science Museum Group · Voltaic pile",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co7214/voltaic-pile-given-to-faraday-1813-1827-replica",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "cellier-continuous-rectifying-still",
+      "name": "Cellier-Blumenthal continuous rectifying still",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1813,
+      "date_label": "1813",
+      "era": "industrial",
+      "summary": "Cellier-Blumenthal's 1813 continuous still repeatedly contacted vapor with liquid, improving spirit uniformity and fuel efficiency.",
+      "novelty": "Continuous rectification integrated distillation with feed preheating.",
+      "sources": [
+        {
+          "title": "Frederick H. Smith: Volatile Spirits",
+          "url": "https://ufdcimages.uflib.ufl.edu/AA/00/02/65/65/00001/volatilespiritsh00smit.pdf#page=181",
+          "kind": "paper"
+        },
+        {
+          "title": "Archives de France: Brevet Cellier Blumenthal",
+          "url": "https://francearchives.gouv.fr/fr/facomponent/92c12d3eb682932ee4fbda0526f6ceada7a1e75e",
+          "kind": "primary"
         }
       ]
     },
@@ -1058,6 +1256,28 @@
           "title": "Science Museum · Faraday’s first electric motor",
           "url": "https://blog.sciencemuseum.org.uk/a-small-revolution-michael-faraday-and-the-origins-of-the-electric-motor/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fourier-atmospheric-heat-balance",
+      "name": "Fourier planetary heat balance",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1824,
+      "date_label": "1824",
+      "era": "industrial",
+      "summary": "Fourier published his analysis of terrestrial temperature in 1824, linking solar energy, outgoing heat and atmospheric influence.",
+      "novelty": "Planetary temperature became a problem of radiative energy balance.",
+      "sources": [
+        {
+          "title": "Fourier: Mémoire sur les températures du globe terrestre (translation)",
+          "url": "https://geosci.uchicago.edu/~rtp1/papers/Fourier1827Trans.pdf#page=2",
+          "kind": "paper"
         }
       ]
     },
@@ -1222,6 +1442,28 @@
       ]
     },
     {
+      "id": "joule-resistive-heating-law",
+      "name": "Joule electrical resistance heating law",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1841,
+      "date_label": "1841",
+      "era": "industrial",
+      "summary": "Joule published electrical heating experiments in 1841 relating heat generation to current, resistance and time.",
+      "novelty": "Electrical dissipation became a quantitatively predictable heat source.",
+      "sources": [
+        {
+          "title": "Joule: Scientific Papers, electrical heating investigations",
+          "url": "https://patrimoine.sorbonne-universite.fr/medias/04/58/a2/fe/0458a2fe-e206-430c-8d9c-c3d1dbaa757d/files/PC_000297_001_pdf.pdf#page=108",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "corliss-valve-gear",
       "name": "Corliss variable-cutoff steam valve gear",
       "domain": "energy-climate",
@@ -1273,6 +1515,28 @@
           "title": "DOE · Types of Hydropower Turbines",
           "url": "https://www.energy.gov/cmei/water/types-hydropower-turbines",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "helmholtz-electrical-double-layer",
+      "name": "Helmholtz electrical double-layer model",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1853,
+      "date_label": "1853",
+      "era": "industrial",
+      "summary": "Helmholtz described opposite charge layers at an electrode-electrolyte boundary in 1853.",
+      "novelty": "Interfacial charge storage acquired a capacitor-like physical model.",
+      "sources": [
+        {
+          "title": "University of Oxford: Fundamentals of electrochemistry",
+          "url": "https://ora.ox.ac.uk/objects/uuid%3A0260965e-2046-454e-b78f-3cf4672406ee/files/mde0e44d1ab09aef4d6f56a12cbd19733#page=24",
+          "kind": "paper"
         }
       ]
     },
@@ -1367,6 +1631,28 @@
         {
           "title": "Museums Victoria · James Harrison and mechanical refrigeration",
           "url": "https://collections.museumsvictoria.com.au/articles/2101",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "wilcox-inclined-water-tube-boiler",
+      "name": "Wilcox inclined water-tube boiler",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1856,
+      "date_label": "1856",
+      "era": "industrial",
+      "summary": "Stephen Wilcox received a patent in 1856 for an early water-tube boiler preceding the later commercial Babcock and Wilcox design.",
+      "novelty": "Water in heated tubes increased heating surface for steam generation.",
+      "sources": [
+        {
+          "title": "ASME: Stephen Wilcox",
+          "url": "https://www.asme.org/topics-resources/content/stephen-wilcox",
           "kind": "institutional"
         }
       ]
@@ -1595,6 +1881,28 @@
       ]
     },
     {
+      "id": "knight-high-head-impulse-wheel",
+      "year": 1875,
+      "name": "Knight high-head impulse waterwheel",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "date_label": "1875",
+      "era": "industrial",
+      "summary": "A Knight high-speed impulse wheel of the mature cast-iron design was installed at the Lincoln Mine in California in 1875.",
+      "novelty": "Efficient high-head water jets could drive mining machinery.",
+      "sources": [
+        {
+          "title": "ASME landmark report: Knight Foundry and Machine Shop",
+          "url": "https://www.asme.org/getmedia/d27c99a5-a45d-49f7-a418-5a6d54ba3611/182.pdf#page=3",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "carbon-arc-lamp",
       "name": "Carbon arc lamp",
       "domain": "energy-climate",
@@ -1620,6 +1928,37 @@
           "url": "https://americanhistory.si.edu/lighting/19thcent/prec19.htm",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "fryer-refuse-destructor",
+      "name": "Fryer municipal refuse destructor furnace",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1876,
+      "date_label": "1876 patent",
+      "era": "industrial",
+      "summary": "Alfred Fryer patented his refuse destructor in 1876 after earlier trials. Its sloping hearth and fire-bars supported repeated burning of town refuse.",
+      "novelty": "Mixed refuse could be burned in dedicated municipal furnace cells.",
+      "sources": [
+        {
+          "title": "The removal and disposal of town refuse: Fryer's destructor",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_removal_and_disposal_of_town_refuse_%28electronic_resource%29_%28IA_b20395103%29.pdf#page=108",
+          "kind": "primary"
+        },
+        {
+          "title": "On the contents of the world’s first patent on waste incinerator",
+          "url": "https://www.jstage.jst.go.jp/article/jsmcwm/23/0/23_157/_article/-char/en",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        1874,
+        1876
       ]
     },
     {
@@ -1701,6 +2040,28 @@
       ]
     },
     {
+      "id": "gaulard-gibbs-secondary-generator",
+      "name": "Gaulard–Gibbs AC secondary generator",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1882,
+      "date_label": "1882",
+      "era": "industrial",
+      "summary": "Gaulard and Gibbs applied for transformer patents in 1882 for transmitting alternating electrical energy.",
+      "novelty": "Early distribution transformers changed voltage through inductive coupling.",
+      "sources": [
+        {
+          "title": "Science Museum Group: Lucien Gaulard",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp81785/lucien-gaulard",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "steam-turbine",
       "name": "Steam turbine generator",
       "domain": "energy-climate",
@@ -1776,6 +2137,33 @@
           "title": "Wikipedia · Alternating current",
           "url": "https://en.wikipedia.org/wiki/Alternating_current",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "heaviside-ac-impedance",
+      "name": "Heaviside AC impedance formalism",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1886,
+      "date_label": "1886",
+      "era": "industrial",
+      "summary": "Heaviside introduced impedance in 1886 and treated AC opposition due to resistance and inductance.",
+      "novelty": "AC circuits gained a generalization of simple DC resistance.",
+      "sources": [
+        {
+          "title": "Heaviside: Electrical Papers, volume II",
+          "url": "https://dighera.com/WirelessArchive/archived_sources/deh-heaviside-1886/heaviside-electrical-papers-vol-2.pdf#page=147",
+          "kind": "paper"
+        },
+        {
+          "title": "Tallinn University of Technology: Electrical impedance",
+          "url": "https://pld.ttu.ee/cebe/files/IAB15-Mart_Min.pdf#page=2",
+          "kind": "institutional"
         }
       ]
     },
@@ -2032,6 +2420,33 @@
       ]
     },
     {
+      "id": "pollak-aluminum-electrolytic-capacitor",
+      "name": "Pollak aluminum electrolytic capacitor",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1896,
+      "date_label": "1896",
+      "era": "industrial",
+      "summary": "Pollak patented an electrolytic capacitor in Germany in 1896 using an insulating aluminum oxide film and electrolyte.",
+      "novelty": "A thin electrochemically produced dielectric permitted compact capacitance.",
+      "sources": [
+        {
+          "title": "Aluminium Electrolytic Capacitors: historical German patent reproduction",
+          "url": "https://www.psl-group.uk.com/wp-content/uploads/2020/11/Aluminium-Electrolytic-Capacitors-GEI2016_1-002.pdf#page=6",
+          "kind": "institutional"
+        },
+        {
+          "title": "Pollak: Electrolytic current rectifier and condenser, US672913A",
+          "url": "https://patents.google.com/patent/US672913A/en",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "zinc-carbon-dry-cell",
       "name": "Portable sealed zinc-carbon dry cell",
       "domain": "energy-climate",
@@ -2216,6 +2631,28 @@
       ]
     },
     {
+      "id": "stodola-turbomachine-analysis",
+      "name": "Stodola steam turbine analysis",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1903,
+      "date_label": "1903",
+      "era": "industrial",
+      "summary": "Stodola published a comprehensive steam turbine treatise in 1903 developing systematic turbine theory and discussing gas turbine prospects.",
+      "novelty": "Turbine expansion and performance became systematic engineering calculations.",
+      "sources": [
+        {
+          "title": "Stodola: Die Dampfturbinen",
+          "url": "https://link.springer.com/book/10.1007/978-3-662-36970-8",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "geothermal-power",
       "name": "Geothermal electricity",
       "domain": "energy-climate",
@@ -2240,6 +2677,28 @@
           "title": "Wikipedia · Larderello",
           "url": "https://en.wikipedia.org/wiki/Larderello",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "tafel-electrode-kinetics",
+      "name": "Tafel electrode overpotential kinetics",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1905,
+      "date_label": "1905",
+      "era": "industrial",
+      "summary": "Tafel published cathodic hydrogen evolution studies in 1905 relating overpotential approximately to the logarithm of current density.",
+      "novelty": "Electrode reaction rates could be compared quantitatively at applied potentials.",
+      "sources": [
+        {
+          "title": "Tafel: Über die Polarisation bei kathodischer Wasserstoffentwicklung",
+          "url": "https://www.degruyterbrill.com/de/document/doi/10.1515/zpch-1905-5043/html",
+          "kind": "paper"
         }
       ]
     },
@@ -2393,6 +2852,28 @@
       ]
     },
     {
+      "id": "shuman-parabolic-trough-pumping",
+      "name": "Shuman parabolic-trough solar steam plant",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1913,
+      "date_label": "1913",
+      "era": "industrial",
+      "summary": "Shuman's solar pumping installation at Maadi, Egypt, inaugurated in July 1913, concentrated sunlight along trough receivers to raise steam for irrigation.",
+      "novelty": "Line-focus solar heat powered a working installation.",
+      "sources": [
+        {
+          "title": "ARPA-E: The first large-scale parabolic trough CSP system",
+          "url": "https://arpa-e.energy.gov/sites/default/files/migrated/documents/files/Mathur.pdf#page=2",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "hyperbolic-cooling-tower",
       "name": "Natural-draft evaporative cooling tower",
       "domain": "energy-climate",
@@ -2433,6 +2914,60 @@
           "title": "GE’s Industry-Leading Portfolio of Synchronous Condensers Celebrates 100th Anniversary | GE News",
           "url": "https://www.ge.com/news/press-releases/ges-industry-leading-portfolio-of-synchronous-condensers-celebrates-100th",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "seligman-plate-heat-exchanger",
+      "name": "Seligman gasketed plate heat exchanger",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1923,
+      "date_label": "1923",
+      "era": "industrial",
+      "summary": "Richard Seligman introduced the plate heat exchanger in 1923, separating streams across closely spaced plates.",
+      "novelty": "Compact exchangers provided large heat-transfer surface and small fluid inventory.",
+      "sources": [
+        {
+          "title": "IEA: History of heat pumps",
+          "url": "https://www.osti.gov/etdeweb/servlets/purl/21381633#page=22",
+          "kind": "institutional"
+        },
+        {
+          "title": "Seligman: Heat-interchange apparatus, US1622006A",
+          "url": "https://patents.google.com/patent/US1622006A/en",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "winkler-fluidized-bed-gasifier",
+      "name": "Winkler fluidized-bed coal gasification",
+      "domain": "energy-climate",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1926,
+      "date_label": "1926",
+      "era": "industrial",
+      "summary": "The first industrial Winkler gasifier entered operation at Leuna in 1926, using a bed of fine coal suspended by reacting gases.",
+      "novelty": "Fluidization enabled continuous gas-solid conversion and vigorous heat transfer.",
+      "sources": [
+        {
+          "title": "NETL: High-temperature Winkler gasification process",
+          "url": "https://netl.doe.gov/sites/default/files/netl-file/Gtc00320.pdf#page=2",
+          "kind": "institutional"
+        },
+        {
+          "title": "Developments in fluidized bed conversion of solid fuels",
+          "url": "https://research.chalmers.se/publication/224494/file/224494_Fulltext.pdf#page=3",
+          "kind": "paper"
         }
       ]
     },
@@ -2531,6 +3066,50 @@
       ]
     },
     {
+      "id": "inhibited-oil-well-acidizing",
+      "name": "Inhibited oil-well acid stimulation",
+      "domain": "energy-climate",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1932,
+      "date_label": "1932",
+      "era": "industrial",
+      "summary": "Pure Oil and Dow Chemical revived oil-well acid treatment in 1932 with corrosion inhibition, increasing production from treated reservoir rock.",
+      "novelty": "Well stimulation became an industrial method for improving formation flow.",
+      "sources": [
+        {
+          "title": "University of Texas PETEX: Well Stimulation Treatments",
+          "url": "https://www.petex.utexas.edu/images/book_previews/Well%20Stimulation%20Treatments_previewwtrmrk.pdf#page=11",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "bennett-magnetic-pinch-theory",
+      "name": "Bennett magnetic pinch theory",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1934,
+      "date_label": "1934",
+      "era": "industrial",
+      "summary": "Bennett published a theoretical analysis of self-focusing charged-particle streams in 1934, identifying magnetic attraction.",
+      "novelty": "Current-generated magnetic confinement acquired a quantitative explanation.",
+      "sources": [
+        {
+          "title": "Bennett: Magnetically Self-Focussing Streams",
+          "url": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRev.45.890/fulltext#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "wet-limestone-flue-gas-scrubber",
       "name": "Wet limestone flue-gas desulfurization",
       "domain": "energy-climate",
@@ -2549,6 +3128,55 @@
           "title": "EPA · Sulfur Oxide Control Technology Assessment Panel",
           "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101GRW9.TXT",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "baur-preis-solid-oxide-fuel-cell",
+      "year": 1937,
+      "name": "Baur–Preis solid-electrolyte fuel cell",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "date_label": "1937",
+      "era": "industrial",
+      "summary": "Baur and Preis published tests of solid electrolytes and a fuel-cell design in 1937, adapting Nernst’s mixed-oxide conductor.",
+      "novelty": "A solid ceramic could replace troublesome molten fuel-cell electrolyte.",
+      "sources": [
+        {
+          "title": "Baur and Preis: Über Brennstoff-Ketten mit Festleitern",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/bbpc.19370430903",
+          "kind": "paper"
+        },
+        {
+          "title": "Fuel Cell Technology Handbook: History",
+          "url": "https://fsl.npre.illinois.edu/2011%20NPRE%20470/470%20Fuel%20Cell%20Handbook.pdf#page=12",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "callendar-carbon-warming-analysis",
+      "name": "Callendar observed carbon dioxide warming",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1938,
+      "date_label": "1938",
+      "era": "atomic-digital",
+      "summary": "Callendar published estimates of rising atmospheric carbon dioxide and assessed their connection with measured historical temperatures.",
+      "novelty": "Anthropogenic warming calculations were compared against observations.",
+      "sources": [
+        {
+          "title": "Callendar: The artificial production of carbon dioxide and its influence on temperature",
+          "url": "https://www.atmosp.physics.utoronto.ca/people/strong/phy392/Callendar_1938.pdf#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -2642,6 +3270,50 @@
       ]
     },
     {
+      "id": "alfven-magnetohydrodynamic-waves",
+      "name": "Alfvén magnetohydrodynamic wave theory",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1942,
+      "date_label": "1942",
+      "era": "atomic-digital",
+      "summary": "Alfvén described electromagnetic-hydrodynamic waves in conducting fluid in 1942, coupling fluid motion and magnetic dynamics.",
+      "novelty": "Magnetized conducting matter acquired a wave model applicable to plasmas.",
+      "sources": [
+        {
+          "title": "NAOJ: Introduction to MHD Simulations, facsimile of Alfvén's 1942 paper",
+          "url": "https://sci.nao.ac.jp/MEMBER/zenitani/files/MHDintro_2015.pdf#page=28",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hickling-electronic-potentiostat",
+      "name": "Hickling electronic potentiostat",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1942,
+      "date_label": "1942",
+      "era": "atomic-digital",
+      "summary": "Hickling published an electronic feedback instrument in 1942 for controlling working-electrode potential with a reference electrode.",
+      "novelty": "Electrode potential could be held constant independently of changing current.",
+      "sources": [
+        {
+          "title": "Hickling: Studies in electrode polarisation, Part IV",
+          "url": "https://knowledge.electrochem.org/estir/hist/hist-89-Hickling.pdf#page=3",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "neutron-absorbing-control-rods",
       "name": "Neutron-absorbing reactor control rods",
       "domain": "energy-climate",
@@ -2710,6 +3382,28 @@
           "title": "National Museum of Nuclear Science & History · Chicago Pile-1",
           "url": "https://ahf.nuclearmuseum.org/ahf/history/chicago-pile-1/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "luft-infrared-gas-analyzer",
+      "name": "Luft infrared absorption gas analyzer",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1943,
+      "date_label": "1943",
+      "era": "atomic-digital",
+      "summary": "Luft described a continuous infrared gas analyzer in 1943 using gas-selective absorption and a membrane detector.",
+      "novelty": "Continuous quantitative gas analysis used infrared absorption.",
+      "sources": [
+        {
+          "title": "Karlsruhe Institute of Technology: Historical development of gas analysis",
+          "url": "https://publikationen.bibliothek.kit.edu/270031330/7707360#page=13",
+          "kind": "paper"
         }
       ]
     },
@@ -2887,6 +3581,28 @@
           "title": "ASTM · Corrosion of Zirconium-Base Alloys—An Overview",
           "url": "https://store.astm.org/stp35573s.html",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "sf6-load-break-switch",
+      "name": "SF₆ gas load-break switch",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1953,
+      "date_label": "1953",
+      "era": "atomic-digital",
+      "summary": "Westinghouse developed load-break switches using sulfur hexafluoride for current interruption in 1953, preceding high-voltage fault circuit breakers.",
+      "novelty": "An insulating gas could also extinguish switching arcs.",
+      "sources": [
+        {
+          "title": "Baylor University: Power system analysis, switching equipment",
+          "url": "https://web.ecs.baylor.edu/faculty/lee/ELC4340/Lecture%20note/Chapter8_GSO5.pdf#page=4",
+          "kind": "institutional"
         }
       ]
     },
@@ -3631,6 +4347,28 @@
       ]
     },
     {
+      "id": "feher-supercritical-co2-cycle",
+      "name": "Feher supercritical CO₂ cycle analysis",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967",
+      "era": "atomic-digital",
+      "summary": "Feher proposed a closed carbon dioxide power cycle in 1967 operating above the critical pressure throughout.",
+      "novelty": "A thermodynamic cycle exploited dense carbon dioxide to reduce compression work.",
+      "sources": [
+        {
+          "title": "MIT: A Supercritical Carbon Dioxide Cycle",
+          "url": "https://web.mit.edu/22.33/www/dostal.pdf#page=34",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "geothermal-binary-cycle",
       "name": "Geothermal binary cycle",
       "domain": "energy-climate",
@@ -3799,6 +4537,33 @@
       ]
     },
     {
+      "id": "thaller-iron-chromium-flow-cell",
+      "name": "Thaller iron–chromium redox flow battery",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1974,
+      "date_label": "1974",
+      "era": "atomic-digital",
+      "summary": "Thaller described NASA's rechargeable redox flow-cell concept in 1974 using circulating soluble reactants. Iron–chromium chemistry was an early development focus.",
+      "novelty": "External liquid reactants allowed energy capacity and cell power to be sized independently.",
+      "sources": [
+        {
+          "title": "Thaller: Electrically rechargeable redox flow cells",
+          "url": "https://ntrs.nasa.gov/citations/19740013575",
+          "kind": "primary"
+        },
+        {
+          "title": "EPRI: Assessment of flow battery technologies",
+          "url": "https://restservice.epri.com/publicdownload/000000003002006915/0/Product#page=53",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "variable-frequency-drive",
       "name": "Solid-state variable-frequency drive",
       "domain": "energy-climate",
@@ -3844,6 +4609,33 @@
         {
           "title": "EPA · Exhaust emissions and fuel economy from a Volvo three-way catalyst prototype",
           "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9100X4EW.TXT",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fenton-hill-hot-dry-rock-loop",
+      "name": "Fenton Hill hot-dry-rock geothermal loop",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1977,
+      "date_label": "September 1977",
+      "era": "atomic-digital",
+      "summary": "Los Alamos operated the Fenton Hill experimental geothermal circulation loop in September 1977, extracting heat from hot rock through connected wells.",
+      "novelty": "An engineered underground flow path made heat extraction possible from rock with limited natural permeability.",
+      "sources": [
+        {
+          "title": "Los Alamos: Evaluation of the Fenton Hill hot dry rock geothermal reservoir",
+          "url": "https://digital.library.unt.edu/ark:/67531/metadc1200407/m1/4/",
+          "kind": "primary"
+        },
+        {
+          "title": "DOE: A technology roadmap for strategic development of enhanced geothermal systems",
+          "url": "https://www.energy.gov/documents/stanfordegstechnicalroadmap2013pdf#page=4",
           "kind": "institutional"
         }
       ]
@@ -4738,6 +5530,28 @@
           "title": "Lawrence Livermore National Laboratory · 2010 Annual Report",
           "url": "https://annual.llnl.gov/sites/annual/files/2020-07/2010annualreport.pdf#page=8",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "sandia-supercritical-co2-test-loop",
+      "year": 2010,
+      "name": "Sandia supercritical CO₂ Brayton test loop",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "date_label": "2010",
+      "era": "contemporary",
+      "summary": "Sandia reported experimental results from a small Brayton-cycle loop in 2010 investigating compression of carbon dioxide near its critical point.",
+      "novelty": "A circulating hardware loop tested supercritical carbon dioxide power-cycle behavior.",
+      "sources": [
+        {
+          "title": "Sandia: Operation and analysis of a supercritical CO₂ Brayton cycle",
+          "url": "https://www.sandia.gov/research/publications/details/operation-and-analysis-of-a-supercritical-co2-brayton-cycle-2010-09-01/",
+          "kind": "primary"
         }
       ]
     },
@@ -6041,10 +6855,45 @@
       "confidence": "inferred"
     },
     {
+      "from": "bessemer-steel",
+      "to": "acsr-transmission-conductor",
+      "type": "requires",
+      "note": "Steel supplies load-bearing reinforcement of aluminum strands.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electrolytic-aluminum",
       "to": "acsr-transmission-conductor",
       "type": "enables",
       "note": "Mass-produced aluminum provides the conductive strands.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "alfven-magnetohydrodynamic-waves",
+      "type": "requires",
+      "note": "Electromagnetic equations underlie conducting-fluid field interactions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "alfven-magnetohydrodynamic-waves",
+      "type": "requires",
+      "note": "Fluid acceleration and forces furnish the mechanical model.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "industrial-alkaline-electrolyzer",
+      "to": "alkaline-battery",
+      "type": "enables",
+      "note": "Industrial alkaline electrochemistry established practical handling of aqueous alkaline electrolyte.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nickel-iron-battery",
+      "to": "alkaline-battery",
+      "type": "enables",
+      "note": "Prior alkaline cells established practical alkaline electrolytes.",
       "confidence": "inferred"
     },
     {
@@ -6083,6 +6932,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "synthetic-ammonia",
+      "to": "amine-carbon-capture",
+      "type": "enables",
+      "note": "Industrial gas purification for ammonia provides CO₂ removal experience.",
+      "confidence": "inferred"
+    },
+    {
       "from": "chimney-draft-flue",
       "to": "argand-oil-lamp",
       "type": "enables",
@@ -6090,17 +6946,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "roman-ceramic-oil-lamp",
+      "from": "leger-flat-lamp-wick",
       "to": "argand-oil-lamp",
-      "type": "enables",
-      "note": "Oil reservoirs and wicks provided the underlying lighting technology.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "tallow-wax-candle",
-      "to": "argand-oil-lamp",
-      "type": "enables",
-      "note": "Wick-based lamps improved the combustion and brightness of earlier portable lighting.",
+      "type": "derives-from",
+      "note": "Argand extends the flat oil-lamp ribbon into an air-fed cylinder.",
       "confidence": "inferred"
     },
     {
@@ -6108,6 +6957,48 @@
       "to": "automatic-generation-control",
       "type": "enables",
       "note": "Remote measurement and control support automatic coordination of generator output.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pid-feedback-control",
+      "to": "automatic-generation-control",
+      "type": "enables",
+      "note": "Feedback control supports grid frequency and interchange regulation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fuel-cell",
+      "to": "baur-preis-solid-oxide-fuel-cell",
+      "type": "derives-from",
+      "note": "The earlier fuel cell provides the electrochemical conversion architecture.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nernst-doped-zirconia",
+      "to": "baur-preis-solid-oxide-fuel-cell",
+      "type": "requires",
+      "note": "The cell adaptation employs Nernst's mixed-oxide solid electrolyte.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Fuel Cell Technology Handbook: History",
+          "url": "https://fsl.npre.illinois.edu/2011%20NPRE%20470/470%20Fuel%20Cell%20Handbook.pdf#page=12",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "cathode-ray-tube",
+      "to": "bennett-magnetic-pinch-theory",
+      "type": "enables",
+      "note": "High-current electron streams in discharge tubes supplied the physical case for self-focusing by a beam's own magnetic field.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lorentz-electron-force",
+      "to": "bennett-magnetic-pinch-theory",
+      "type": "enables",
+      "note": "Electromagnetic force on moving charge underlies magnetic self-focusing.",
       "confidence": "inferred"
     },
     {
@@ -6178,6 +7069,27 @@
       "to": "brushless-dc-motor",
       "type": "enables",
       "note": "Solid-state switches allow controlled winding excitation without sliding contacts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "greenhouse-warming-theory",
+      "to": "callendar-carbon-warming-analysis",
+      "type": "derives-from",
+      "note": "Callendar revisited the calculated influence of carbon dioxide using observations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mercury-thermometer",
+      "to": "callendar-carbon-warming-analysis",
+      "type": "requires",
+      "note": "The analysis depended on decades of comparable thermometer readings from weather stations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "callendar-carbon-warming-analysis",
+      "type": "enables",
+      "note": "Measured infrared absorption bands let Callendar estimate how added carbon dioxide changes downward sky radiation.",
       "confidence": "inferred"
     },
     {
@@ -6272,10 +7184,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "serpentine-still-condenser",
+      "to": "cellier-continuous-rectifying-still",
+      "type": "enables",
+      "note": "External vapor condensation supports sustained fractionated distillation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "watt-parallel-motion",
       "to": "centrifugal-governor",
       "type": "enables",
       "note": "Rotary engines created the need for steady rotational speed control.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "windmill",
+      "to": "centrifugal-governor",
+      "type": "enables",
+      "note": "Mill speed regulation provides the mechanical governor precedent.",
       "confidence": "inferred"
     },
     {
@@ -6293,6 +7219,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "linde-air-liquefaction",
+      "to": "cfc-refrigerant",
+      "type": "enables",
+      "note": "Refrigeration and gas liquefaction research developed compression and expansion cycle knowledge.",
+      "confidence": "inferred"
+    },
+    {
       "from": "refrigeration",
       "to": "cfc-refrigerant",
       "type": "enables",
@@ -6300,10 +7233,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "controlled-fire",
+      "from": "roman-hypocaust-heating",
       "to": "chimney-draft-flue",
       "type": "enables",
-      "note": "The hearth provides the combustion that produces hot draft gases.",
+      "note": "Roman flue heating exemplifies routing furnace gases through masonry passages.",
       "confidence": "inferred"
     },
     {
@@ -6328,6 +7261,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "hickling-electronic-potentiostat",
+      "to": "co2-electroreduction-ethylene",
+      "type": "enables",
+      "note": "Controlled electrode potential supports comparison of electroreduction products.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tafel-electrode-kinetics",
+      "to": "co2-electroreduction-ethylene",
+      "type": "enables",
+      "note": "Kinetics explain potential-dependent reaction rates and competing products.",
+      "confidence": "inferred"
+    },
+    {
       "from": "controlled-fire",
       "to": "coal-fuel",
       "type": "requires",
@@ -6335,10 +7282,31 @@
       "confidence": "inferred"
     },
     {
-      "from": "distillation",
-      "to": "coffey-continuous-still",
+      "from": "chimney-draft-flue",
+      "to": "coal-reverberatory-furnace",
+      "type": "enables",
+      "note": "Draft passages carry hot gases over a separate hearth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coal-fuel",
+      "to": "coal-reverberatory-furnace",
       "type": "requires",
-      "note": "The continuous column develops vaporization and condensation into staged separation.",
+      "note": "The named furnace uses coal as fuel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cellier-continuous-rectifying-still",
+      "to": "coffey-continuous-still",
+      "type": "derives-from",
+      "note": "Continuous feed and plate contact precede Coffey's improved column.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "coffey-continuous-still",
+      "type": "enables",
+      "note": "Steam generation supports Coffey's direct steam-heated continuous still.",
       "confidence": "inferred"
     },
     {
@@ -6461,6 +7429,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "pumped-hydro-storage",
+      "to": "compressed-air-grid-storage",
+      "type": "enables",
+      "note": "Grid storage operation provides a precedent for time-shifting power.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electric-grid",
       "to": "concentrating-solar-thermal",
       "type": "requires",
@@ -6496,10 +7471,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "high-pressure-steam-engine",
+      "to": "corliss-valve-gear",
+      "type": "enables",
+      "note": "High-pressure steam machinery created demand for variable cutoff and economy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "watt-parallel-motion",
+      "to": "corliss-valve-gear",
+      "type": "enables",
+      "note": "Reciprocating engine linkage and valve control provide the machinery variable cutoff improves.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bronze-casting",
       "to": "ctesibius-force-pump",
       "type": "enables",
       "note": "Cast metal permits durable pump cylinders.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "faraday-electrolysis-laws",
+      "to": "daniell-cell",
+      "type": "enables",
+      "note": "Charge transfer principles support improved cell chemistry.",
       "confidence": "inferred"
     },
     {
@@ -6643,6 +7639,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "seligman-plate-heat-exchanger",
+      "to": "district-waste-heat-pump",
+      "type": "enables",
+      "note": "Plate units provide compact transfer between district and source loops.",
+      "confidence": "inferred"
+    },
+    {
       "from": "vapor-compression-heat-pump",
       "to": "district-waste-heat-pump",
       "type": "requires",
@@ -6654,6 +7657,13 @@
       "to": "dry-cask-spent-fuel-storage",
       "type": "enables",
       "note": "Commercial reactor operation produces spent fuel requiring interim storage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "zircaloy-reactor-cladding",
+      "to": "dry-cask-spent-fuel-storage",
+      "type": "enables",
+      "note": "Fuel cladding provides an existing spent-fuel containment barrier.",
       "confidence": "inferred"
     },
     {
@@ -6699,10 +7709,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "leyden-jar",
+      "from": "helmholtz-electrical-double-layer",
+      "to": "edlc-supercapacitor",
+      "type": "requires",
+      "note": "Double-layer charge storage is the defining capacitor mechanism.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pollak-aluminum-electrolytic-capacitor",
       "to": "edlc-supercapacitor",
       "type": "enables",
-      "note": "Capacitive storage of separated charge provides the underlying principle.",
+      "note": "Electrolyte-contact capacitors precede compact high-capacitance devices.",
       "confidence": "inferred"
     },
     {
@@ -6762,6 +7779,13 @@
       ]
     },
     {
+      "from": "oersted-current-magnetism",
+      "to": "electric-motor",
+      "type": "requires",
+      "note": "Current-induced magnetism supplies electromagnetic rotation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "voltaic-pile",
       "to": "electric-motor",
       "type": "enables",
@@ -6780,6 +7804,13 @@
       "to": "enhanced-geothermal",
       "type": "enables",
       "note": "Seismic recording locates the tiny slips that show where stimulated fractures have opened between wells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fenton-hill-hot-dry-rock-loop",
+      "to": "enhanced-geothermal",
+      "type": "derives-from",
+      "note": "Early engineered geothermal circulation established the reservoir stimulation and heat extraction concept.",
       "confidence": "inferred"
     },
     {
@@ -6867,6 +7898,13 @@
       "confidence": "projected"
     },
     {
+      "from": "electric-motor",
+      "to": "faraday-disc-generator",
+      "type": "enables",
+      "note": "Electromagnetic rotary motion supplies a reciprocal machine concept.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electromagnetic-induction",
       "to": "faraday-disc-generator",
       "type": "requires",
@@ -6884,6 +7922,48 @@
           "title": "Idaho National Laboratory · EBR-I Self-Guided Tour",
           "url": "https://inl.gov/content/uploads/2023/06/EBR-I_Self_guided_Tour_lo.pdf#page=2",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "neutron-chain-multiplication",
+      "to": "fast-breeder-reactor",
+      "type": "enables",
+      "note": "Sustained chain reactions furnish the physical basis of operating breeder reactors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gas-turbine-power",
+      "to": "feher-supercritical-co2-cycle",
+      "type": "enables",
+      "note": "Gas turbine cycles establish continuous compression and expansion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "supercritical-coal-boiler",
+      "to": "feher-supercritical-co2-cycle",
+      "type": "enables",
+      "note": "Supercritical steam power established the use of critical-region fluid properties.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geothermal-power",
+      "to": "fenton-hill-hot-dry-rock-loop",
+      "type": "enables",
+      "note": "Earlier geothermal energy recovery established surface thermal plant operation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hydraulic-fracturing",
+      "to": "fenton-hill-hot-dry-rock-loop",
+      "type": "requires",
+      "note": "The experiment used connected hydraulic fractures to circulate fluid through hot rock.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Los Alamos: Evaluation of the Fenton Hill hot dry rock geothermal reservoir",
+          "url": "https://digital.library.unt.edu/ark:/67531/metadc1200407/m1/4/",
+          "kind": "primary"
         }
       ]
     },
@@ -6930,11 +8010,32 @@
       "confidence": "inferred"
     },
     {
-      "from": "coal-fuel",
+      "from": "fluid-catalytic-cracking",
       "to": "fluidized-bed-combustion",
       "type": "enables",
-      "note": "Coal supplies the combustible feed.",
+      "note": "Commercial fluidization of solid particles supports bed hydrodynamics and solids handling.",
       "confidence": "inferred"
+    },
+    {
+      "from": "water-tube-boiler",
+      "to": "fluidized-bed-combustion",
+      "type": "enables",
+      "note": "Boiler heat-transfer surfaces recover energy released by the fuel bed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "winkler-fluidized-bed-gasifier",
+      "to": "fluidized-bed-combustion",
+      "type": "enables",
+      "note": "Winkler industrialized gas-solid fluidization before coal combustion beds.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Developments in fluidized bed conversion of solid fuels",
+          "url": "https://research.chalmers.se/publication/224494/file/224494_Fulltext.pdf#page=3",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "carbon-arc-lamp",
@@ -6958,6 +8059,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "fourier-analysis",
+      "to": "fourier-atmospheric-heat-balance",
+      "type": "enables",
+      "note": "Fourier applied his heat-conduction solutions to daily and yearly ground-temperature cycles before weighing the other heat sources of the planet.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "herschel-infrared-radiation",
+      "to": "fourier-atmospheric-heat-balance",
+      "type": "enables",
+      "note": "Invisible thermal radiation supports the concept of outgoing heat flux.",
+      "confidence": "inferred"
+    },
+    {
       "from": "euler-turbine-equation",
       "to": "fourneyron-turbine",
       "type": "enables",
@@ -6969,6 +8084,20 @@
       "to": "fourneyron-turbine",
       "type": "derives-from",
       "note": "The turbine extends mechanical water power to compact enclosed runners.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "smeaton-waterwheel-efficiency",
+      "to": "fourneyron-turbine",
+      "type": "enables",
+      "note": "Quantified wheel losses motivate effective hydraulic conversion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "euler-turbine-equation",
+      "to": "francis-turbine",
+      "type": "enables",
+      "note": "Runner momentum change relates flow and torque.",
       "confidence": "inferred"
     },
     {
@@ -6990,6 +8119,13 @@
       "to": "franklin-charge-conservation",
       "type": "enables",
       "note": "Charging and discharging jars supplied evidence for a transfer model of electricity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coal-reverberatory-furnace",
+      "to": "fryer-refuse-destructor",
+      "type": "enables",
+      "note": "Separated hearth and industrial combustion-gas passage design support waste furnaces.",
       "confidence": "inferred"
     },
     {
@@ -7102,6 +8238,27 @@
       "to": "gas-turbine-power",
       "type": "derives-from",
       "note": "Rotating turbine machinery adapted to expansion of hot combustion gas rather than steam.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stodola-turbomachine-analysis",
+      "to": "gas-turbine-power",
+      "type": "enables",
+      "note": "Turbine expansion and flow analysis apply to continuous gas turbines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "gaulard-gibbs-secondary-generator",
+      "type": "requires",
+      "note": "Induction transfers AC energy between coils.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ruhmkorff-induction-coil",
+      "to": "gaulard-gibbs-secondary-generator",
+      "type": "derives-from",
+      "note": "The secondary generator adapted the induction coil's paired windings on an open iron core to continuous alternating supply.",
       "confidence": "inferred"
     },
     {
@@ -7238,6 +8395,13 @@
       ]
     },
     {
+      "from": "pixii-commutator-magneto",
+      "to": "gramme-ring-dynamo",
+      "type": "enables",
+      "note": "Early commutator generation established rectification of induced current.",
+      "confidence": "inferred"
+    },
+    {
       "from": "hauksbee-glass-globe",
       "to": "gray-electrical-conduction",
       "type": "enables",
@@ -7249,6 +8413,13 @@
       "to": "greenhouse-warming-theory",
       "type": "enables",
       "note": "Industrial coal burning raised the question of whether people could change the amount of CO₂.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stefan-boltzmann-law",
+      "to": "greenhouse-warming-theory",
+      "type": "requires",
+      "note": "Arrhenius used the fourth-power law to convert changes in absorbed radiation into changes in surface temperature.",
       "confidence": "inferred"
     },
     {
@@ -7448,6 +8619,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "maxwell-electromagnetism",
+      "to": "heaviside-ac-impedance",
+      "type": "enables",
+      "note": "Heaviside worked from Maxwell's theory of self-induction to describe how inductance opposes a varying current.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ohm-resistance-law",
+      "to": "heaviside-ac-impedance",
+      "type": "derives-from",
+      "note": "Impedance generalizes DC resistance to time-varying circuits.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "faraday-electrolysis-laws",
+      "to": "helmholtz-electrical-double-layer",
+      "type": "enables",
+      "note": "Electrode-electrolyte processes motivate an interfacial charge model.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "leyden-jar",
+      "to": "helmholtz-electrical-double-layer",
+      "type": "enables",
+      "note": "Capacitance provides an analogy for adjacent charge layers.",
+      "confidence": "inferred"
+    },
+    {
       "from": "controlled-fire",
       "to": "hero-aeolipile",
       "type": "requires",
@@ -7455,10 +8654,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "tafel-electrode-kinetics",
+      "to": "hickling-electronic-potentiostat",
+      "type": "enables",
+      "note": "Potential-dependent kinetics motivate control of working-electrode potential.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "hickling-electronic-potentiostat",
+      "type": "requires",
+      "note": "Electronic valve control supplies the feedback circuit in the original instrument.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "separate-condenser",
+      "to": "high-pressure-steam-engine",
+      "type": "enables",
+      "note": "Improved reciprocating engine practice furnished pressure-resistant cylinders and sealing methods.",
+      "confidence": "inferred"
+    },
+    {
       "from": "steam-engine",
       "to": "high-pressure-steam-engine",
       "type": "derives-from",
       "note": "Trevithick adapted the reciprocating engine to use higher-pressure steam.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-powered-sawmill",
+      "to": "horizontal-tide-mill",
+      "type": "enables",
+      "note": "Water-driven mill mechanisms support tide-driven machinery.",
       "confidence": "inferred"
     },
     {
@@ -7511,6 +8738,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "darcy-porous-flow-law",
+      "to": "hydraulic-fracturing",
+      "type": "enables",
+      "note": "Darcy's law explains why a conductive fracture raises flow from low-permeability rock into a well.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "inhibited-oil-well-acidizing",
+      "to": "hydraulic-fracturing",
+      "type": "enables",
+      "note": "Prior well stimulation introduced treatments to improve reservoir conductivity.",
+      "confidence": "inferred"
+    },
+    {
       "from": "petroleum",
       "to": "hydraulic-fracturing",
       "type": "requires",
@@ -7522,6 +8763,20 @@
       "to": "hydraulic-surge-tank-governor",
       "type": "enables",
       "note": "Reaction turbine flow changes require management of penstock hydraulic transients.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-governor-stability",
+      "to": "hydraulic-surge-tank-governor",
+      "type": "enables",
+      "note": "Stability analysis shows when a governor acting against the inertia of water in the penstock will hunt rather than settle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stodola-turbomachine-analysis",
+      "to": "hydraulic-surge-tank-governor",
+      "type": "enables",
+      "note": "Turbine governing and stability analysis informs flow regulation.",
       "confidence": "inferred"
     },
     {
@@ -7581,6 +8836,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "industrial-alkaline-electrolyzer",
+      "to": "hydrogen-dri-pilot",
+      "type": "enables",
+      "note": "Industrial hydrogen production supplies a route to reducing gas.",
+      "confidence": "inferred"
+    },
+    {
       "from": "reinforced-concrete",
       "to": "hyperbolic-cooling-tower",
       "type": "enables",
@@ -7637,6 +8899,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "sprengel-mercury-vacuum-pump",
+      "to": "incandescent-bulb",
+      "type": "requires",
+      "note": "A carbon filament lasts only if the bulb is pumped to a high vacuum, which mercury pumps of the Sprengel type reached.",
+      "confidence": "inferred"
+    },
+    {
       "from": "chlor-alkali-process",
       "to": "industrial-alkaline-electrolyzer",
       "type": "enables",
@@ -7662,6 +8931,13 @@
       "to": "industrial-alkaline-electrolyzer",
       "type": "requires",
       "note": "Water electrolysis is the hydrogen-generating reaction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "joule-resistive-heating-law",
+      "to": "industrial-brick-heat-battery",
+      "type": "requires",
+      "note": "Resistive heating converts electrical charging energy into stored brick heat.",
       "confidence": "inferred"
     },
     {
@@ -7707,6 +8983,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "mineral-acids",
+      "to": "inhibited-oil-well-acidizing",
+      "type": "requires",
+      "note": "Acid stimulation relies on mineral-acid dissolution.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "petroleum",
+      "to": "inhibited-oil-well-acidizing",
+      "type": "requires",
+      "note": "Commercial oil wells supply the treatment setting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ohm-resistance-law",
+      "to": "joule-resistive-heating-law",
+      "type": "enables",
+      "note": "Quantified resistance supplies a variable in electrical heating.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "joule-resistive-heating-law",
+      "type": "enables",
+      "note": "Sustained currents allow controlled heating experiments.",
+      "confidence": "inferred"
+    },
+    {
       "from": "francis-turbine",
       "to": "kaplan-turbine",
       "type": "derives-from",
@@ -7735,10 +9039,45 @@
       "confidence": "inferred"
     },
     {
-      "from": "spectroscopy",
+      "from": "callendar-carbon-warming-analysis",
       "to": "keeling-co2-observatory",
       "type": "enables",
-      "note": "Quantitative gas analysis informs measurements of atmospheric carbon dioxide.",
+      "note": "The carbon dioxide warming hypothesis motivates precise repeated measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "luft-infrared-gas-analyzer",
+      "to": "keeling-co2-observatory",
+      "type": "enables",
+      "note": "Continuous infrared gas analysis supports atmospheric CO₂ measurement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hydraulic-mining-monitor",
+      "to": "knight-high-head-impulse-wheel",
+      "type": "enables",
+      "note": "High-head nozzles and pipelines from hydraulic mining supplied the jet that drives an impulse wheel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "knight-high-head-impulse-wheel",
+      "type": "derives-from",
+      "note": "Waterwheel buckets and shafts furnish the machinery improved for high-head jets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hales-pneumatic-trough",
+      "to": "lavoisier-water-seal-gasometer",
+      "type": "derives-from",
+      "note": "Water displacement and seals provide a means to collect gas away from air.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "oxygen-gas-isolation",
+      "to": "lavoisier-water-seal-gasometer",
+      "type": "enables",
+      "note": "Experiments on combustion needed oxygen stored and delivered in measured volumes.",
       "confidence": "inferred"
     },
     {
@@ -7746,6 +9085,13 @@
       "to": "lawson-fusion-criterion",
       "type": "enables",
       "note": "Fusion energy generation theory provides the reaction-rate basis for laboratory power-balance analysis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "deuterium-isolation",
+      "to": "lawson-fusion-criterion",
+      "type": "enables",
+      "note": "Identification of fusion fuel isotopes grounds plasma energy-balance considerations.",
       "confidence": "inferred"
     },
     {
@@ -7767,6 +9113,13 @@
       "to": "lead-acid-battery",
       "type": "derives-from",
       "note": "It is an electrochemical cell whose reactions can be driven in reverse.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automatic-generation-control",
+      "to": "lead-acid-grid-peak-shaving",
+      "type": "enables",
+      "note": "Generation control supports scheduling and dispatch of grid storage.",
       "confidence": "inferred"
     },
     {
@@ -7837,6 +9190,27 @@
       "to": "led",
       "type": "enables",
       "note": "LEDs came out of the same semiconductor junction research.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "loom",
+      "to": "leger-flat-lamp-wick",
+      "type": "enables",
+      "note": "Textile weaving provides flat wick stock.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-ceramic-oil-lamp",
+      "to": "leger-flat-lamp-wick",
+      "type": "derives-from",
+      "note": "Flat wicks modify the reservoir-fed oil lamp.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tallow-wax-candle",
+      "to": "leger-flat-lamp-wick",
+      "type": "enables",
+      "note": "Established capillary wicks furnish the predecessor to the modified flat wick.",
       "confidence": "inferred"
     },
     {
@@ -7928,6 +9302,13 @@
       "to": "liquid-metal-reactor-coolant",
       "type": "requires",
       "note": "The milestone is heat removal demonstrated in an operating fission reactor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "shell-tube-heat-exchanger",
+      "to": "liquid-metal-reactor-coolant",
+      "type": "enables",
+      "note": "Indirect heat-transfer equipment supports heat removal from a reactor coolant circuit.",
       "confidence": "inferred"
     },
     {
@@ -8029,10 +9410,38 @@
       "confidence": "projected"
     },
     {
-      "from": "electromagnetic-induction",
+      "from": "condenser-microphone",
+      "to": "luft-infrared-gas-analyzer",
+      "type": "enables",
+      "note": "The analyser senses pressure changes in its gas-filled detector with a thin diaphragm that forms one plate of a capacitor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "luft-infrared-gas-analyzer",
+      "type": "enables",
+      "note": "Gas-specific absorption spectroscopy supplies the analytical principle for measuring gas concentration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tyndall-greenhouse-gas-absorption",
+      "to": "luft-infrared-gas-analyzer",
+      "type": "enables",
+      "note": "Selective gas absorption provides the infrared analysis principle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alfven-magnetohydrodynamic-waves",
       "to": "magnetic-mirror-confinement",
       "type": "enables",
-      "note": "Electromagnets enable experimental charged-particle confinement.",
+      "note": "Magnetized plasma dynamics inform confinement and instability analysis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bethe-stellar-fusion",
+      "to": "magnetic-mirror-confinement",
+      "type": "enables",
+      "note": "Fusion reaction physics motivates confinement of hot ions.",
       "confidence": "inferred"
     },
     {
@@ -8054,6 +9463,27 @@
       "to": "mercury-arc-rectifier",
       "type": "enables",
       "note": "AC generation and distribution created a need for conversion to DC loads.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geissler-discharge-tube",
+      "to": "mercury-arc-rectifier",
+      "type": "enables",
+      "note": "Low-pressure discharge tubes establish conduction in ionized gas.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coal-fuel",
+      "to": "minckelers-coal-gas-distillation",
+      "type": "requires",
+      "note": "Coal is the gas-producing feedstock.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "distillation",
+      "to": "minckelers-coal-gas-distillation",
+      "type": "enables",
+      "note": "Heating a charge and recovering evolved vapors provides the retort method.",
       "confidence": "inferred"
     },
     {
@@ -8106,10 +9536,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "molten-salt-heat-transfer-loop",
+      "to": "molten-salt-solar-tower",
+      "type": "requires",
+      "note": "Molten salt loops carry and store tower receiver heat.",
+      "confidence": "inferred"
+    },
+    {
       "from": "parabolic-trough-csp",
       "to": "molten-salt-solar-tower",
       "type": "enables",
       "note": "Earlier concentrating solar power plants established solar thermal generation at grid scale.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cfc-refrigerant",
+      "to": "montreal-protocol",
+      "type": "requires",
+      "note": "Controlled ozone-depleting substances include earlier CFC refrigerants.",
       "confidence": "inferred"
     },
     {
@@ -8148,6 +9592,13 @@
       "confidence": "projected"
     },
     {
+      "from": "lavoisier-water-seal-gasometer",
+      "to": "municipal-coal-gas-network",
+      "type": "enables",
+      "note": "Variable-volume gas holders balance centralized production against changing lamp demand.",
+      "confidence": "inferred"
+    },
+    {
       "from": "murdoch-coal-gas-lighting",
       "to": "municipal-coal-gas-network",
       "type": "enables",
@@ -8155,17 +9606,31 @@
       "confidence": "inferred"
     },
     {
-      "from": "controlled-fire",
+      "from": "fryer-refuse-destructor",
       "to": "municipal-grate-incineration",
-      "type": "enables",
-      "note": "Combustion converts combustible refuse into usable heat.",
+      "type": "derives-from",
+      "note": "The refuse-fired grate furnace supplies the waste-burning stage of municipal energy recovery.",
       "confidence": "inferred"
     },
     {
-      "from": "coal-fuel",
+      "from": "water-tube-boiler",
+      "to": "municipal-grate-incineration",
+      "type": "enables",
+      "note": "Steam boilers recover combustion heat for power.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lavoisier-water-seal-gasometer",
       "to": "murdoch-coal-gas-lighting",
       "type": "enables",
-      "note": "Coal is the source material for manufactured illuminating gas.",
+      "note": "Gas holding allows delivery to be buffered.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "minckelers-coal-gas-distillation",
+      "to": "murdoch-coal-gas-lighting",
+      "type": "derives-from",
+      "note": "Murdoch's illumination uses the same coal-derived combustible gas.",
       "confidence": "inferred"
     },
     {
@@ -8190,10 +9655,24 @@
       ]
     },
     {
+      "from": "delayed-neutron-emission",
+      "to": "neutron-absorbing-control-rods",
+      "type": "enables",
+      "note": "Delayed-neutron behavior informs the need for controllable reactor operation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "neutron-chain-multiplication",
       "to": "neutron-absorbing-control-rods",
       "type": "enables",
       "note": "Understanding sustained reactor operation motivates neutron-absorbing controls.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "liquid-drop-nuclear-model",
+      "to": "neutron-chain-multiplication",
+      "type": "enables",
+      "note": "The nuclear model helps explain the fission reactions that release neutrons.",
       "confidence": "inferred"
     },
     {
@@ -8208,6 +9687,20 @@
       "to": "nickel-cadmium-battery",
       "type": "enables",
       "note": "Earlier rechargeable batteries established reusable cell construction and charging practice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nernst-electrode-equation",
+      "to": "nickel-cadmium-battery",
+      "type": "enables",
+      "note": "Electrode potentials support selection of rechargeable couples.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "davy-alkali-electrolysis",
+      "to": "nickel-iron-battery",
+      "type": "enables",
+      "note": "Alkaline metal electrochemistry provides relevant electrolyte experience.",
       "confidence": "inferred"
     },
     {
@@ -8243,6 +9736,13 @@
       "to": "nickel-metal-hydride-battery",
       "type": "enables",
       "note": "Durable nickel-electrode alkaline rechargeable systems provide a technology lineage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dewar-vacuum-flask",
+      "to": "nif-cryogenic-target-system",
+      "type": "enables",
+      "note": "Vacuum insulation preserves cryogenic temperatures.",
       "confidence": "inferred"
     },
     {
@@ -8456,6 +9956,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "steinmetz-ac-phasor",
+      "to": "oil-circuit-breaker",
+      "type": "enables",
+      "note": "AC analysis supports switchgear fault calculations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gutta-percha-cable",
+      "to": "oil-cooled-transformer",
+      "type": "enables",
+      "note": "Electrical insulation practice supports isolating transformer windings.",
+      "confidence": "inferred"
+    },
+    {
       "from": "power-transformer",
       "to": "oil-cooled-transformer",
       "type": "enables",
@@ -8474,6 +9988,13 @@
       "to": "organic-rankine-cycle",
       "type": "enables",
       "note": "Refrigerant technology provides low-boiling working fluids and heat-exchange equipment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "shell-tube-heat-exchanger",
+      "to": "organic-rankine-cycle",
+      "type": "enables",
+      "note": "Indirect exchangers transfer low-grade heat to volatile working fluids.",
       "confidence": "inferred"
     },
     {
@@ -8505,6 +10026,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "boyle-gas-law-elements",
+      "to": "papin-steam-digester",
+      "type": "enables",
+      "note": "Pressure relationships in confined gases explain operation of a closed heated vessel.",
+      "confidence": "inferred"
+    },
+    {
       "from": "controlled-fire",
       "to": "papin-steam-digester",
       "type": "requires",
@@ -8519,10 +10047,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "shuman-parabolic-trough-pumping",
+      "to": "parabolic-trough-csp",
+      "type": "derives-from",
+      "note": "Modern trough stations deploy the earlier line-focus collection principle.",
+      "confidence": "inferred"
+    },
+    {
       "from": "steam-turbine",
       "to": "parabolic-trough-csp",
       "type": "enables",
       "note": "Collected solar heat supplies a steam-driven generator.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "boiling-water-reactor",
+      "to": "passive-reactor-decay-heat",
+      "type": "enables",
+      "note": "Established reactor natural circulation supports passive heat removal.",
       "confidence": "inferred"
     },
     {
@@ -8544,6 +10086,13 @@
       "to": "pelton-wheel",
       "type": "enables",
       "note": "Jet momentum transfer to a rotating bucket determines shaft torque.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "knight-high-head-impulse-wheel",
+      "to": "pelton-wheel",
+      "type": "enables",
+      "note": "Knight's high-head jet wheel was an immediate predecessor of Pelton's improved impulse runner.",
       "confidence": "inferred"
     },
     {
@@ -8694,6 +10243,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "galvanometer",
+      "to": "photovoltaic-effect",
+      "type": "enables",
+      "note": "Sensitive current measurement reveals small photocurrents.",
+      "confidence": "inferred"
+    },
+    {
       "from": "voltaic-pile",
       "to": "photovoltaic-effect",
       "type": "requires",
@@ -8701,10 +10257,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "electromagnetic-induction",
+      "to": "pixii-commutator-magneto",
+      "type": "requires",
+      "note": "Rotating magnetic fields induce current in coils.",
+      "confidence": "inferred"
+    },
+    {
       "from": "faraday-disc-generator",
       "to": "pixii-commutator-magneto",
       "type": "enables",
       "note": "Pixii applied the electromagnetic generation principle to a rotating magnet.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electrolytic-aluminum",
+      "to": "pollak-aluminum-electrolytic-capacitor",
+      "type": "enables",
+      "note": "Commercial aluminum provides suitable capacitor electrodes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "faraday-dielectric-field",
+      "to": "pollak-aluminum-electrolytic-capacitor",
+      "type": "enables",
+      "note": "Dielectric polarization explains insulating-film capacitance.",
       "confidence": "inferred"
     },
     {
@@ -8757,6 +10334,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "gaulard-gibbs-secondary-generator",
+      "to": "power-transformer",
+      "type": "derives-from",
+      "note": "Secondary generators precede closed magnetic circuit transformers.",
+      "confidence": "inferred"
+    },
+    {
       "from": "nuclear-reactor",
       "to": "pressurized-water-reactor",
       "type": "requires",
@@ -8799,10 +10383,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "absolute-glass-fibre-air-filter",
+      "to": "purex-reprocessing",
+      "type": "enables",
+      "note": "High-efficiency glass-fibre filters remove radioactive particles from process and cell ventilation air.",
+      "confidence": "inferred"
+    },
+    {
       "from": "nuclear-reactor",
       "to": "purex-reprocessing",
       "type": "enables",
       "note": "Irradiated reactor fuel presented the industrial problem of recovering reusable materials.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "penicillin-solvent-extraction",
+      "to": "purex-reprocessing",
+      "type": "enables",
+      "note": "Prior countercurrent solvent extraction established industrial liquid-liquid separation experience.",
       "confidence": "inferred"
     },
     {
@@ -8824,6 +10422,13 @@
       "to": "reactor-graphite-moderator",
       "type": "enables",
       "note": "Reactor research evaluated materials for slowing neutrons.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "neutron-discovery",
+      "to": "reactor-graphite-moderator",
+      "type": "enables",
+      "note": "Neutron scattering studies provide the physical basis for moderation.",
       "confidence": "inferred"
     },
     {
@@ -8883,10 +10488,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "doppler-weather-radar",
+      "to": "renewable-weather-forecasting",
+      "type": "enables",
+      "note": "Weather radar supports short-term wind and solar generation forecasts.",
+      "confidence": "inferred"
+    },
+    {
       "from": "numerical-weather-prediction",
       "to": "renewable-weather-forecasting",
       "type": "requires",
       "note": "Numerical forecasts of wind and cloud are the inputs that plant models convert into expected power.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "offshore-wind-farm",
+      "to": "renewable-weather-forecasting",
+      "type": "enables",
+      "note": "Coordinated wind generation creates demand for site-level meteorological output forecasting.",
       "confidence": "inferred"
     },
     {
@@ -8901,6 +10520,20 @@
       "to": "roman-ceramic-oil-lamp",
       "type": "enables",
       "note": "Earlier fat-burning wick lamps established the basic lighting principle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "roman-hypocaust-heating",
+      "type": "requires",
+      "note": "The furnace supplies heat distributed beneath the floor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "roman-hypocaust-heating",
+      "type": "enables",
+      "note": "Fired tiles form durable floor supports and thermal passages.",
       "confidence": "inferred"
     },
     {
@@ -8939,6 +10572,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "feher-supercritical-co2-cycle",
+      "to": "sandia-supercritical-co2-test-loop",
+      "type": "enables",
+      "note": "The supercritical CO₂ cycle analysis supplies a thermodynamic framework for testing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rare-earth-magnet",
+      "to": "sandia-supercritical-co2-test-loop",
+      "type": "enables",
+      "note": "Compact permanent-magnet motor-alternators allowed small turbine and compressor wheels to run on one high-speed shaft.",
+      "confidence": "inferred"
+    },
+    {
       "from": "papin-atmospheric-piston",
       "to": "savery-steam-pump",
       "type": "enables",
@@ -8950,6 +10597,27 @@
       "to": "savery-steam-pump",
       "type": "enables",
       "note": "Pressure-vessel steam experiments preceded the use of steam pressure to lift water.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pasteurization",
+      "to": "seligman-plate-heat-exchanger",
+      "type": "enables",
+      "note": "Heating and cooling milk in a continuous, easily cleaned flow was an early use that shaped the gasketed plate design.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "seligman-plate-heat-exchanger",
+      "type": "enables",
+      "note": "Heat rejection and absorption duties create demand for compact exchangers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "savery-steam-pump",
+      "to": "separate-condenser",
+      "type": "enables",
+      "note": "Condensation pumping established vacuum generation using cooled steam.",
       "confidence": "inferred"
     },
     {
@@ -8967,10 +10635,66 @@
       ]
     },
     {
+      "from": "copper-smelting",
+      "to": "serpentine-still-condenser",
+      "type": "enables",
+      "note": "Copper offers a conductive workable condenser material.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "distillation",
+      "to": "serpentine-still-condenser",
+      "type": "derives-from",
+      "note": "A separate cooled delivery tube extends the alembic apparatus.",
+      "confidence": "inferred"
+    },
+    {
       "from": "oil-circuit-breaker",
       "to": "sf6-circuit-breaker",
       "type": "derives-from",
       "note": "Gas insulation and arc extinction offer an alternative to liquid insulation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sf6-load-break-switch",
+      "to": "sf6-circuit-breaker",
+      "type": "derives-from",
+      "note": "Gas load-break switches preceded SF₆ fault current interruption.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Westinghouse SF₆ current interruption chronology",
+          "url": "https://web.ecs.baylor.edu/faculty/lee/ELC4340/Lecture%20note/Chapter8_GSO5.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "oil-circuit-breaker",
+      "to": "sf6-load-break-switch",
+      "type": "enables",
+      "note": "High-voltage switching experience supplies contact and interruption practice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "uranium-enrichment",
+      "to": "sf6-load-break-switch",
+      "type": "enables",
+      "note": "Wartime uranium hexafluoride work built up industrial fluorine production, which made sulfur hexafluoride available in quantity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "high-pressure-steam-engine",
+      "to": "shuman-parabolic-trough-pumping",
+      "type": "enables",
+      "note": "Steam engines convert solar-generated steam into pumping work.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "teulere-parabolic-lighthouse-reflector",
+      "to": "shuman-parabolic-trough-pumping",
+      "type": "enables",
+      "note": "Parabolic lighthouse mirrors showed the shape's exchange between a focus and a parallel beam, which a solar trough uses in reverse along a line.",
       "confidence": "inferred"
     },
     {
@@ -9051,6 +10775,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "overshot-waterwheel",
+      "to": "smeaton-waterwheel-efficiency",
+      "type": "requires",
+      "note": "Overshot examples furnish a gravity-driven comparison to impulse wheels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "smeaton-waterwheel-efficiency",
+      "type": "requires",
+      "note": "Waterwheels provide machines whose output is measured.",
+      "confidence": "inferred"
+    },
+    {
       "from": "carbonaceous-lithium-anode",
       "to": "sodium-ion-battery",
       "type": "enables",
@@ -9079,10 +10817,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "transistor-switched-mode-supply",
+      "to": "solar-microinverter",
+      "type": "enables",
+      "note": "Switched converters support compact module-level inversion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "baur-preis-solid-oxide-fuel-cell",
+      "to": "solid-oxide-electrochemical-cell",
+      "type": "derives-from",
+      "note": "Solid-oxide steam electrolysis reverses the earlier ceramic fuel-cell reaction.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fuel-cell",
       "to": "solid-oxide-electrochemical-cell",
       "type": "derives-from",
       "note": "Solid oxide cells implement the fuel-cell reaction with a ceramic ion-conducting electrolyte.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nernst-doped-zirconia",
+      "to": "solid-oxide-electrochemical-cell",
+      "type": "requires",
+      "note": "Solid oxide cells depend on oxygen-ion transport through ceramic electrolyte.",
       "confidence": "inferred"
     },
     {
@@ -9146,6 +10905,13 @@
       "to": "solid-state-thin-film-lithium",
       "type": "enables",
       "note": "Solid ionic conductors provide electrical isolation and ionic transport.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tis2-lithium-intercalation",
+      "to": "solid-state-thin-film-lithium",
+      "type": "enables",
+      "note": "Intercalation chemistry supports rechargeable lithium thin-film cells.",
       "confidence": "inferred"
     },
     {
@@ -9338,6 +11104,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "argand-complex-plane",
+      "to": "steinmetz-ac-phasor",
+      "type": "requires",
+      "note": "A phasor is a point in the complex plane whose length and angle give the amplitude and phase of a sinusoid.",
+      "confidence": "inferred"
+    },
+    {
       "from": "complex-numbers",
       "to": "steinmetz-ac-phasor",
       "type": "enables",
@@ -9345,17 +11118,66 @@
       "confidence": "inferred"
     },
     {
-      "from": "electromagnetic-induction",
-      "to": "stellarator",
-      "type": "enables",
-      "note": "Electromagnetic field technology enabled experiments in controlled confinement of charged particles.",
+      "from": "euler-complex-exponential",
+      "to": "steinmetz-ac-phasor",
+      "type": "requires",
+      "note": "Euler's formula turns a sinusoid into a rotating exponential, so phase shifts and derivatives become multiplication.",
       "confidence": "inferred"
     },
     {
-      "from": "steam-engine",
+      "from": "heaviside-ac-impedance",
+      "to": "steinmetz-ac-phasor",
+      "type": "enables",
+      "note": "Impedance supplies a frequency-dependent quantity for phasor representation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alfven-magnetohydrodynamic-waves",
+      "to": "stellarator",
+      "type": "enables",
+      "note": "Magnetized-fluid theory supports plasma equilibrium and stability analysis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bethe-stellar-fusion",
+      "to": "stellarator",
+      "type": "enables",
+      "note": "Fusion reaction physics motivates confinement of hot ions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "boyle-gas-law-elements",
       "to": "stirling-engine",
-      "type": "derives-from",
-      "note": "It kept the piston engine but replaced steam with heated air, partly to avoid boiler explosions.",
+      "type": "enables",
+      "note": "Gas-pressure relations explain expansion and compression in the closed-cycle engine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "separate-condenser",
+      "to": "stirling-engine",
+      "type": "enables",
+      "note": "Thermal separation of hot and cold working spaces established an efficiency-oriented approach.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "de-laval-expansion-nozzle",
+      "to": "stodola-turbomachine-analysis",
+      "type": "enables",
+      "note": "Stodola measured pressure along convergent-divergent nozzles to explain supersonic steam flow and shocks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "de-laval-impulse-turbine",
+      "to": "stodola-turbomachine-analysis",
+      "type": "enables",
+      "note": "Impulse stages provide a turbine arrangement for analysis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-turbine",
+      "to": "stodola-turbomachine-analysis",
+      "type": "requires",
+      "note": "Practical turbines supply the design problem analyzed in the treatise.",
       "confidence": "inferred"
     },
     {
@@ -9408,6 +11230,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "sf6-circuit-breaker",
+      "to": "superconducting-fault-current-limiter",
+      "type": "enables",
+      "note": "Existing switchgear establishes grid fault protection requirements.",
+      "confidence": "inferred"
+    },
+    {
       "from": "high-temperature-superconductor",
       "to": "superconducting-transmission",
       "type": "requires",
@@ -9457,10 +11286,24 @@
       "confidence": "projected"
     },
     {
+      "from": "feher-supercritical-co2-cycle",
+      "to": "supercritical-co2-brayton-turbine",
+      "type": "derives-from",
+      "note": "Feher's cycle analysis precedes practical carbon dioxide power turbines.",
+      "confidence": "inferred"
+    },
+    {
       "from": "gas-turbine-power",
       "to": "supercritical-co2-brayton-turbine",
       "type": "enables",
       "note": "Gas turbine technology established Brayton-cycle machinery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sandia-supercritical-co2-test-loop",
+      "to": "supercritical-co2-brayton-turbine",
+      "type": "enables",
+      "note": "Experimental near-critical CO₂ circulation and compression inform larger power-cycle pilots.",
       "confidence": "inferred"
     },
     {
@@ -9513,6 +11356,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "steinmetz-ac-phasor",
+      "to": "synchronous-condenser",
+      "type": "enables",
+      "note": "Phase analysis explains reactive current compensation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "automatic-generation-control",
       "to": "synchrophasor-measurement-unit",
       "type": "enables",
@@ -9552,6 +11402,20 @@
       "to": "synchrophasor-measurement-unit",
       "type": "enables",
       "note": "Phasor analysis supplies the amplitude and phase representation used in grid measurement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nernst-electrode-equation",
+      "to": "tafel-electrode-kinetics",
+      "type": "enables",
+      "note": "Equilibrium potentials provide the reference for overpotential.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "tafel-electrode-kinetics",
+      "type": "enables",
+      "note": "Hydrogen evolution at an electrolysis cathode was the reaction whose overpotential Tafel measured.",
       "confidence": "inferred"
     },
     {
@@ -9604,10 +11468,38 @@
       "confidence": "projected"
     },
     {
+      "from": "fuel-cell",
+      "to": "thaller-iron-chromium-flow-cell",
+      "type": "enables",
+      "note": "Reactants supplied to a conversion cell provide a precedent for circulating electrolytes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-ion-exchange-resin",
+      "to": "thaller-iron-chromium-flow-cell",
+      "type": "enables",
+      "note": "Ion exchange materials support electrolyte separation while conducting ions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bethe-stellar-fusion",
+      "to": "thermonuclear-energy-release",
+      "type": "enables",
+      "note": "Fusion reaction theory establishes the scientific context of thermonuclear energy release.",
+      "confidence": "inferred"
+    },
+    {
       "from": "nuclear-fission",
       "to": "thermonuclear-energy-release",
       "type": "enables",
       "note": "Earlier nuclear research established knowledge of nuclear energy and reaction behavior.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alternating-current",
+      "to": "three-phase-transformer",
+      "type": "enables",
+      "note": "Alternating-current distribution furnishes the application for phase-offset windings.",
       "confidence": "inferred"
     },
     {
@@ -9695,6 +11587,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "stellarator",
+      "to": "tokamak-magnetic-divertor",
+      "type": "enables",
+      "note": "Earlier magnetic confinement research established magnetic exhaust concepts.",
+      "confidence": "inferred"
+    },
+    {
       "from": "tokamak",
       "to": "tokamak-magnetic-divertor",
       "type": "requires",
@@ -9706,6 +11605,13 @@
       "to": "topcon-silicon-cell",
       "type": "enables",
       "note": "Passivated-contact devices extend the surface-passivation principle beyond local contacts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermal-oxide-diffusion-mask",
+      "to": "topcon-silicon-cell",
+      "type": "enables",
+      "note": "Silicon oxide growth and interface engineering support tunnel oxide contacts.",
       "confidence": "inferred"
     },
     {
@@ -9734,6 +11640,20 @@
       "to": "triso-coated-fuel",
       "type": "enables",
       "note": "Civilian reactor development creates demand for high-temperature fuels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sintered-alumina-ceramic",
+      "to": "triso-coated-fuel",
+      "type": "enables",
+      "note": "Technical ceramic production established durable high-temperature materials.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourier-atmospheric-heat-balance",
+      "to": "tyndall-greenhouse-gas-absorption",
+      "type": "enables",
+      "note": "The atmospheric role in heat balance motivates gas absorption measurements.",
       "confidence": "inferred"
     },
     {
@@ -9772,10 +11692,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "fuel-cell",
+      "from": "synthetic-ion-exchange-resin",
       "to": "vanadium-flow-cell",
       "type": "enables",
-      "note": "Electrochemical flow cells build on separated reactant streams and electrodes.",
+      "note": "Ion-selective exchange materials support electrolyte separation while allowing ion transport.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thaller-iron-chromium-flow-cell",
+      "to": "vanadium-flow-cell",
+      "type": "derives-from",
+      "note": "Vanadium flow cells adapt the circulating-electrolyte architecture.",
       "confidence": "inferred"
     },
     {
@@ -9828,6 +11755,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "thermal-oxide-diffusion-mask",
+      "to": "vertical-power-mosfet",
+      "type": "enables",
+      "note": "Controlled oxide processing supports insulated power device gates.",
+      "confidence": "inferred"
+    },
+    {
       "from": "edlc-supercapacitor",
       "to": "virtual-synchronous-inverter",
       "type": "enables",
@@ -9867,6 +11801,13 @@
       "to": "virtual-synchronous-inverter",
       "type": "enables",
       "note": "Voltage-source power conversion enables electronic control of alternating-current voltage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gray-electrical-conduction",
+      "to": "volta-electrophorus",
+      "type": "enables",
+      "note": "Conductors and insulators support storing and transferring induced charge.",
       "confidence": "inferred"
     },
     {
@@ -9940,10 +11881,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "high-pressure-steam-engine",
+      "from": "puddling-wrought-iron",
       "to": "water-tube-boiler",
       "type": "enables",
-      "note": "Demand for higher-pressure steam encouraged more effective steam-raising equipment.",
+      "note": "Wrought iron production supplied the pressure-resistant metal stock used in early water-tube boiler construction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wilcox-inclined-water-tube-boiler",
+      "to": "water-tube-boiler",
+      "type": "derives-from",
+      "note": "The early water-tube design preceded the commercial boiler.",
       "confidence": "inferred"
     },
     {
@@ -9961,6 +11909,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "ctesibius-force-pump",
+      "to": "watt-parallel-motion",
+      "type": "enables",
+      "note": "Reciprocating pump machinery establishes need for straight piston motion.",
+      "confidence": "inferred"
+    },
+    {
       "from": "separate-condenser",
       "to": "watt-parallel-motion",
       "type": "enables",
@@ -9968,10 +11923,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "amine-carbon-capture",
+      "to": "wet-limestone-flue-gas-scrubber",
+      "type": "enables",
+      "note": "Prior industrial gas-liquid absorption established contactor engineering for removing acidic gases.",
+      "confidence": "inferred"
+    },
+    {
       "from": "water-tube-boiler",
       "to": "wet-limestone-flue-gas-scrubber",
       "type": "enables",
       "note": "Large combustion-fired steam plants produce exhaust for sulfur removal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "high-pressure-steam-engine",
+      "to": "wilcox-inclined-water-tube-boiler",
+      "type": "enables",
+      "note": "Higher steam pressure motivated safer boiler heating surfaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "multitubular-locomotive-boiler",
+      "to": "wilcox-inclined-water-tube-boiler",
+      "type": "enables",
+      "note": "Earlier tubular boilers demonstrated distributed heat-transfer surface.",
       "confidence": "inferred"
     },
     {
@@ -9996,6 +11972,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "mediterranean-lateen-sail",
+      "to": "windmill",
+      "type": "enables",
+      "note": "Sailmaking furnished aerodynamic cloth surfaces for wind-driven machinery.",
+      "confidence": "inferred"
+    },
+    {
       "from": "sailing",
       "to": "windmill",
       "type": "enables",
@@ -10010,10 +11993,31 @@
       "confidence": "inferred"
     },
     {
-      "from": "electromagnetic-induction",
+      "from": "coal-fuel",
+      "to": "winkler-fluidized-bed-gasifier",
+      "type": "requires",
+      "note": "The industrial gasifier converts finely divided coal to gas.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-ammonia",
+      "to": "winkler-fluidized-bed-gasifier",
+      "type": "enables",
+      "note": "Ammonia production at Leuna created large demand for gas made from cheap fine-grained coal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alfven-magnetohydrodynamic-waves",
       "to": "z-pinch-plasma-confinement",
       "type": "enables",
-      "note": "Electric currents and magnetic fields enable laboratory plasma confinement.",
+      "note": "Conducting-fluid theory supports pinch stability analysis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bennett-magnetic-pinch-theory",
+      "to": "z-pinch-plasma-confinement",
+      "type": "derives-from",
+      "note": "The laboratory configuration employs the self-confinement principle.",
       "confidence": "inferred"
     },
     {
@@ -10021,6 +12025,13 @@
       "to": "zinc-carbon-dry-cell",
       "type": "derives-from",
       "note": "The dry cell immobilizes electrolyte and preserves the zinc and manganese dioxide reaction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vulcanized-rubber",
+      "to": "zinc-carbon-dry-cell",
+      "type": "enables",
+      "note": "Sealing materials support portable electrolyte-containing cells.",
       "confidence": "inferred"
     },
     {
