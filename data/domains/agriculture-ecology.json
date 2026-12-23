@@ -236,6 +236,38 @@
       ]
     },
     {
+      "id": "mesolithic-fish-fermentation",
+      "name": "Fish fermentation for food preservation",
+      "domain": "agriculture-ecology",
+      "subdomain": "food",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -7250,
+      "year_range": [
+        -7350,
+        -7100
+      ],
+      "date_label": "c. 7250 BCE",
+      "era": "neolithic",
+      "summary": "At Norje Sunnansund in Sweden, a roughly 9,200-year-old installation and fish remains were interpreted as evidence of bulk fermentation for food storage.",
+      "novelty": "Fermentation preserved a seasonal fish surplus for later consumption.",
+      "sources": [
+        {
+          "title": "Something rotten in Scandinavia: The world's earliest evidence of fermentation - Lund University",
+          "url": "https://portal.research.lu.se/en/publications/something-rotten-in-scandinavia-the-worlds-earliest-evidence-of-f/",
+          "kind": "paper"
+        },
+        {
+          "title": "Boethius · Something rotten in Scandinavia",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0305440316000170",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "fermentation",
       "name": "Beverage fermentation",
       "domain": "agriculture-ecology",
@@ -504,6 +536,38 @@
       ]
     },
     {
+      "id": "managed-honeybee-hives",
+      "name": "Managed honeybee hives and crop pollination",
+      "domain": "agriculture-ecology",
+      "subdomain": "horticulture",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -950,
+      "year_range": [
+        -1000,
+        -900
+      ],
+      "date_label": "c. 950 BCE",
+      "era": "bronze-iron",
+      "summary": "Clay hives and bee remains at Tel Rehov attest organized Iron Age apiculture. Rental of managed hives for crop pollination was documented in New Jersey by 1909.",
+      "novelty": "Maintaining mobile bee colonies enabled predictable honey production and later crop pollination services.",
+      "sources": [
+        {
+          "title": "Industrial apiculture in the Jordan valley during Biblical times with Anatolian honeybees - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2895135/",
+          "kind": "paper"
+        },
+        {
+          "title": "Economic Effects and Responses to Changes in Honey Bee Health",
+          "url": "https://ers.usda.gov/sites/default/files/_laserfiche/publications/88117/ERR-246.pdf#page=11",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "rotary-quern",
       "name": "Rotary grain quern",
       "domain": "agriculture-ecology",
@@ -531,6 +595,38 @@
       ]
     },
     {
+      "id": "orchard-grafting",
+      "name": "Orchard grafting and clonal propagation",
+      "domain": "agriculture-ecology",
+      "subdomain": "horticulture",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -300,
+      "year_range": [
+        -350,
+        -280
+      ],
+      "date_label": "c. 300 BCE",
+      "era": "classical",
+      "summary": "Theophrastus described joining plant tissue to rootstocks in Greek horticulture. Roman agronomists later recorded budding and grafting techniques.",
+      "novelty": "Perennial fruit varieties could be reproduced vegetatively.",
+      "sources": [
+        {
+          "title": "HORT494-1:Grafting and Budding",
+          "url": "https://courses.cit.cornell.edu/hort494/graftage/history/HistGBLeft.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Society for Classical Studies · The Ancient Art of Grafting",
+          "url": "https://classicalstudies.org/teaching-trees-%E2%80%93-tree-teaching-ancient-art-grafting",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "noria-water-lift",
       "name": "Rotating bucket-wheel water lift",
       "domain": "agriculture-ecology",
@@ -553,6 +649,33 @@
         {
           "title": "Egyptian and Greek water cultures and hydro-technologies",
           "url": "https://www.mdpi.com/2071-1050/12/22/9760?type=check_update&version=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "animal-geared-saqiya",
+      "name": "Animal-driven geared saqiya water lift",
+      "domain": "agriculture-ecology",
+      "subdomain": "irrigation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -100,
+      "year_range": [
+        -125,
+        -50
+      ],
+      "date_label": "c. 100 BCE",
+      "era": "classical",
+      "summary": "A geared animal-powered water lift at Cosa dates to about 100 BCE. Related irrigation saqiyas were known in Egypt by the mid-first century BCE.",
+      "novelty": "Animal traction repeatedly raised water from a lower source.",
+      "sources": [
+        {
+          "title": "M. J. T. Lewis · Gearing in antiquity",
+          "url": "https://webspace.science.uu.nl/~gent0113/downloads/hs1/Lewis%20%281993%29.pdf#page=2",
           "kind": "paper"
         }
       ]
@@ -590,6 +713,33 @@
       ]
     },
     {
+      "id": "rotary-winnowing-fan",
+      "name": "Hand-cranked rotary grain winnower",
+      "domain": "agriculture-ecology",
+      "subdomain": "farm-machinery",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -100,
+      "year_range": [
+        -200,
+        -20
+      ],
+      "date_label": "c. 100 BCE",
+      "era": "classical",
+      "summary": "A Western Han pottery model from China depicts grain processing with a crank-driven winnowing fan.",
+      "novelty": "A controlled air stream separated light chaff from grain.",
+      "sources": [
+        {
+          "title": "Henan Museum · Han dynasty winnowing machinery",
+          "url": "https://english.chnmus.net/en/collection/details.html?id=418104598545729806",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "olive-wine-screw-press",
       "name": "Screw press for oil and wine",
       "domain": "agriculture-ecology",
@@ -613,6 +763,38 @@
           "title": "Olive presses in Roman Africa: technical evolution or stagnation?",
           "url": "https://iris.uniss.it/retrieve/ce5902a4-00b7-4df7-b731-98856d97f1ea/Khanoussi_M__Africa_romana_1996_2.pdf#page=13",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "long-handled-scythe",
+      "name": "Long-handled scythe and grain cradle",
+      "domain": "agriculture-ecology",
+      "subdomain": "farm-machinery",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 90,
+      "year_range": [
+        75,
+        100
+      ],
+      "date_label": "c. 90",
+      "era": "classical",
+      "summary": "A late first-century Roman iron scythe from Newstead was hafted to a long wooden shaft for hay cutting. A circa-1830 grain cradle added fingers to catch and align cut stalks.",
+      "novelty": "A standing sweeping stroke increased the area cut, and later cradles collected stems for binding.",
+      "sources": [
+        {
+          "title": "10 Roman objects found in the Scottish Borders | National Museums Scotland",
+          "url": "https://www.nms.ac.uk/discover-catalogue/10-roman-objects-found-in-the-scottish-borders",
+          "kind": "institutional"
+        },
+        {
+          "title": "The Henry Ford · Cradle Scythe, circa 1830",
+          "url": "https://www.thehenryford.org/collections/explore/artifact/8821",
+          "kind": "institutional"
         }
       ]
     },
@@ -644,6 +826,33 @@
       ]
     },
     {
+      "id": "weaver-ant-pest-control",
+      "name": "Weaver-ant orchard pest control",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-protection",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 340,
+      "year_range": [
+        304,
+        350
+      ],
+      "date_label": "c. 340",
+      "era": "classical",
+      "summary": "Early fourth-century Chinese writing records the deliberate use of weaver ants to protect citrus trees from insect pests.",
+      "novelty": "Farmers maintained living predators in orchards for pest suppression.",
+      "sources": [
+        {
+          "title": "Colony dynamics of the green tree ant (Oecophylla smaragdina Fab.) in a seasonal tropical climate",
+          "url": "https://researchonline.jcu.edu.au/24114/2/02whole.pdf#page=31",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "horse-collar",
       "name": "Shoulder-bearing horse collar",
       "domain": "agriculture-ecology",
@@ -667,6 +876,33 @@
           "title": "Science and Technology Daily · Historical development of horse harnesses",
           "url": "https://pt.china-embassy.gov.cn/chn/kjjl/202511/P020251121852583940426.pdf#page=1",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "carruca-heavy-plough",
+      "name": "Heavy wheeled mouldboard plough",
+      "domain": "agriculture-ecology",
+      "subdomain": "farm-machinery",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 825,
+      "year_range": [
+        820,
+        830
+      ],
+      "date_label": "c. 825",
+      "era": "medieval",
+      "summary": "Frankish documents from the 820s name the heavy wheeled carruca, a plough whose use expanded in western and central Europe in the early medieval period.",
+      "novelty": "A share and mouldboard turned heavy clay soils while wheels stabilized the implement.",
+      "sources": [
+        {
+          "title": "Feeding Medieval England: A Long Agricultural Revolution",
+          "url": "https://ora.ox.ac.uk/objects/uuid%3A2f0be14f-9f3f-4665-bb64-d75086515109/files/rdv13zw08c#page=169",
+          "kind": "paper"
         }
       ]
     },
@@ -736,6 +972,57 @@
       ]
     },
     {
+      "id": "botanical-herbarium",
+      "name": "Dried botanical specimen herbarium",
+      "domain": "agriculture-ecology",
+      "subdomain": "botany",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1545,
+      "date_label": "1545",
+      "era": "early-modern",
+      "summary": "Around 1545 Luca Ghini and fellow early modern botanists prepared collections of pressed and dried plant specimens for study.",
+      "novelty": "Physical vouchers preserved plant characters for comparison across places and seasons.",
+      "sources": [
+        {
+          "title": "New light on a so far neglected heirloom of sixteenth century botany | Rendiconti Lincei. Scienze Fisiche e Naturali | Springer Nature Link",
+          "url": "https://link.springer.com/article/10.1007/s12210-026-01408-x",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "botanical-living-collections",
+      "name": "Botanical gardens and plant acclimatization",
+      "domain": "agriculture-ecology",
+      "subdomain": "botany",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1545,
+      "date_label": "1545",
+      "era": "early-modern",
+      "summary": "Padua's university garden was established to cultivate medicinal plants for identification and teaching in 1545. Kew's botanical garden followed in 1759.",
+      "novelty": "Living collections supported comparison and cultivation of plants under managed conditions.",
+      "sources": [
+        {
+          "title": "History - Orto Botanico di Padova",
+          "url": "https://ortobotanico1545.it/en/insights/history/",
+          "kind": "institutional"
+        },
+        {
+          "title": "History of Kew | Kew",
+          "url": "https://www.kew.org/about-us/history-of-kew",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "columbian-staple-diffusion",
       "name": "Transoceanic diffusion of maize and potatoes",
       "domain": "agriculture-ecology",
@@ -759,6 +1046,70 @@
           "title": "Nunn and Qian · The Columbian Exchange",
           "url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.24.2.163#page=2",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "three-roller-cane-mill",
+      "name": "Three-roller sugarcane crushing mill",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1620,
+      "year_range": [
+        1600,
+        1630
+      ],
+      "date_label": "c. 1620",
+      "era": "early-modern",
+      "summary": "Vertical three-roller mills spread in early seventeenth-century Brazilian sugar manufacture, displacing older edge-runner mills.",
+      "novelty": "Continuous paired crushing surfaces extracted cane juice efficiently.",
+      "sources": [
+        {
+          "title": "Sugar Machines: Picturing Industrialized Slavery",
+          "url": "https://new.millsarchive.org/plus2/uploads/libraryattachments/229.pdf#page=11",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "stone-underdrainage",
+      "name": "Ridge-and-furrow and buried field drainage",
+      "domain": "agriculture-ecology",
+      "subdomain": "irrigation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1650,
+      "year_range": [
+        1600,
+        1699
+      ],
+      "date_label": "c. 1650",
+      "era": "early-modern",
+      "summary": "Medieval ridge-and-furrow cultivation improved surface drainage. Seventeenth-century covered trenches filled with stone, brick or other permeable material carried excess water below fields.",
+      "novelty": "A subsurface drainage network lowered waterlogging while leaving the field surface cultivable.",
+      "sources": [
+        {
+          "title": "Cox · Field drainage in Scotland",
+          "url": "https://www.tafac.org.uk/wp-content/uploads/2017/05/178-184.pdf#page=3",
+          "kind": "paper"
+        },
+        {
+          "title": "Feeding Medieval England: A Long Agricultural Revolution",
+          "url": "https://ora.ox.ac.uk/objects/uuid%3A2f0be14f-9f3f-4665-bb64-d75086515109/files/rdv13zw08c#page=169",
+          "kind": "paper"
+        },
+        {
+          "title": "UK Environment Agency · Managed rural land and drainage",
+          "url": "https://assets.publishing.service.gov.uk/media/602cee90d3bf7f0316f8f00c/Appendix_C_Current_state_of_managed_rural_land_and_migration_.pdf#page=23",
+          "kind": "institutional"
         }
       ]
     },
@@ -790,6 +1141,34 @@
       ]
     },
     {
+      "id": "plant-sexual-fertilization",
+      "name": "Experimental pollen-dependent plant fertilization",
+      "domain": "agriculture-ecology",
+      "subdomain": "botany",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1694,
+      "date_label": "1694",
+      "era": "early-modern",
+      "summary": "Rudolf Jakob Camerarius reported experiments demonstrating that pollen was necessary for viable seed formation in flowering plants in 1694.",
+      "novelty": "Sexual reproduction became an experimentally established botanical mechanism.",
+      "sources": [
+        {
+          "title": "Deutsche Biographie - Camerarius, Rudolf",
+          "url": "https://www.deutsche-biographie.de/pnd118666762.html?language=en",
+          "kind": "institutional"
+        },
+        {
+          "title": "Germanisches Nationalmuseum · Kräuter und Blumen",
+          "url": "https://books.ub.uni-heidelberg.de/arthistoricum/catalog/view/412/595/82320#page=66",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "seed-drill",
       "name": "Horse-drawn row drill",
       "domain": "agriculture-ecology",
@@ -812,6 +1191,90 @@
         {
           "title": "Science Museum Group · Model of Tull’s drill",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co39077/14-scale-model-of-jethro-tulls-seed-drill",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "sustained-yield-forestry",
+      "name": "Sustained-yield scientific forestry",
+      "domain": "agriculture-ecology",
+      "subdomain": "forestry",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1713,
+      "date_label": "1713",
+      "era": "early-modern",
+      "summary": "Carlowitz's 1713 forestry treatise advocated balancing timber cutting with regrowth. Faustmann's 1849 formula later formalized discounted value across recurring rotations.",
+      "novelty": "Harvest planning linked future timber supply to regeneration.",
+      "sources": [
+        {
+          "title": "Historical development - German forestry - 300 yrs of sustainability campaign",
+          "url": "https://www.forstwirtschaft-in-deutschland.de/index.php?L=1&id=79",
+          "kind": "institutional"
+        },
+        {
+          "title": "Faustmann and the Forestry Tradition of Outcome-Based Performance Measures",
+          "url": "https://research.fs.usda.gov/download/treesearch/9082.pdf#page=26",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "hales-plant-water-relations",
+      "name": "Quantitative plant transpiration and sap pressure",
+      "domain": "agriculture-ecology",
+      "subdomain": "botany",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1727,
+      "date_label": "1727",
+      "era": "early-modern",
+      "summary": "Hales published experiments on plant water uptake, root pressure and transpiration in Vegetable Staticks.",
+      "novelty": "Plant water movement became a measurable physical process.",
+      "sources": [
+        {
+          "title": "Stephen Hales · Vegetable Staticks (1727)",
+          "url": "https://www.biodiversitylibrary.org/item/10333",
+          "kind": "primary"
+        },
+        {
+          "title": "HALES, Stephen (1677-1761). Vegetable Staticks: or, an Account of some Statical Experiments on the Sap in Vegetables: Being an Essay towards",
+          "url": "https://www.christies.com/en/lot/lot-6179972",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "marggraf-beet-sucrose",
+      "name": "Identification of sucrose in beet roots",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1747,
+      "date_label": "1747",
+      "era": "early-modern",
+      "summary": "Andreas Marggraf reported extracting and identifying crystalline sugar from beet roots in 1747.",
+      "novelty": "Beet became a demonstrated alternative botanical source of sucrose.",
+      "sources": [
+        {
+          "title": "Development of Sugar Beet",
+          "url": "https://api.pageplace.de/preview/DT0400.9781405173360_A23990477/preview-9781405173360_A23990477.pdf#page=35",
+          "kind": "paper"
+        },
+        {
+          "title": "The Sugar Association · History of Sugar",
+          "url": "https://www.sugar.org/sugar/history/",
           "kind": "institutional"
         }
       ]
@@ -922,6 +1385,29 @@
       ]
     },
     {
+      "id": "light-dependent-photosynthesis",
+      "name": "Light-dependent oxygen evolution in plants",
+      "domain": "agriculture-ecology",
+      "subdomain": "botany",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1779,
+      "date_label": "1779",
+      "era": "industrial",
+      "summary": "Ingenhousz's Experiments upon Vegetables described how green plant parts improve air in sunlight and how plants alter it in darkness.",
+      "novelty": "Light and green tissues were identified as necessary to oxygen-producing plant activity.",
+      "sources": [
+        {
+          "title": "Experiments upon vegetables - Biodiversity Heritage Library",
+          "url": "https://www.biodiversitylibrary.org/item/127139",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "beet-sugar-extraction",
       "name": "Industrial beet sugar extraction",
       "domain": "agriculture-ecology",
@@ -977,6 +1463,34 @@
       ]
     },
     {
+      "id": "humboldt-plant-geography",
+      "name": "Plant geography and climatic elevation zones",
+      "domain": "agriculture-ecology",
+      "subdomain": "ecology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1805,
+      "date_label": "1805",
+      "era": "industrial",
+      "summary": "Humboldt's 1805 diagram related plant distributions on Andean mountains to elevation and environmental measurements. He later mapped equal-temperature zones with isotherms in 1817.",
+      "novelty": "Vegetation patterns were interpreted through measurable climate and geography.",
+      "sources": [
+        {
+          "title": "Humboldt and Latin America (1799-1804) – History of Science in Latin America and the Caribbean",
+          "url": "https://sites.usnh.edu/hoslac/humboldt-and-latin-america-1799-1804/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Library of Congress · The First Isothermic World Maps",
+          "url": "https://blogs.loc.gov/maps/2018/04/the-first-isothermic-world-maps/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "appert-glass-heat-preservation",
       "name": "Heat preservation in sealed glass vessels",
       "domain": "agriculture-ecology",
@@ -1023,6 +1537,29 @@
         {
           "title": "US National Agricultural Library · Canning timeline",
           "url": "https://www.nal.usda.gov/exhibits/ipd/canning/timeline-table",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "vacuum-sugar-pan",
+      "name": "Howard vacuum-pan sugar refining",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1813,
+      "date_label": "1813",
+      "era": "industrial",
+      "summary": "Edward Charles Howard introduced vacuum evaporation for sugar refining in 1813.",
+      "novelty": "Reducing boiling pressure allowed concentrated sugar solutions to be processed at lower temperatures.",
+      "sources": [
+        {
+          "title": "The Sugar Association · History of Sugar",
+          "url": "https://www.sugar.org/sugar/history/",
           "kind": "institutional"
         }
       ]
@@ -1294,6 +1831,29 @@
       ]
     },
     {
+      "id": "artificial-salmon-hatchery",
+      "name": "Artificial salmon hatchery propagation",
+      "domain": "agriculture-ecology",
+      "subdomain": "fisheries",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1853,
+      "date_label": "1853",
+      "era": "industrial",
+      "summary": "The Stormontfield experiments on Scotland's River Tay began in 1853, artificially fertilizing and incubating salmon eggs and rearing young fish for release.",
+      "novelty": "Fish reproduction could be managed through hatchery incubation.",
+      "sources": [
+        {
+          "title": "The Stormontfield Piscicultural Experiments, 1853-1866",
+          "url": "https://darwin-online.org.uk/converted/pdf/1866_Buist_Stormontfield_A3665.pdf#page=36",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "vacuum-condensed-milk",
       "name": "Vacuum concentration of milk",
       "domain": "agriculture-ecology",
@@ -1469,6 +2029,29 @@
       ]
     },
     {
+      "id": "national-park-conservation",
+      "name": "National park protected-area management",
+      "domain": "agriculture-ecology",
+      "subdomain": "conservation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1872,
+      "date_label": "1872",
+      "era": "industrial",
+      "summary": "The Yellowstone National Park Act reserved a large public landscape under federal management in 1872.",
+      "novelty": "A legally protected tract and management institution preserved natural features at landscape scale.",
+      "sources": [
+        {
+          "title": "Act Establishing Yellowstone National Park (1872) | National Archives",
+          "url": "https://www.archives.gov/milestone-documents/act-establishing-yellowstone-national-park",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "barbed-wire-fencing",
       "name": "Barbed-wire livestock fencing",
       "domain": "agriculture-ecology",
@@ -1520,6 +2103,29 @@
           "title": "Linde · From refrigeration to industry",
           "url": "https://www.linde-gas.cz/cs/images/epoch1_e_tcm79-9854.pdf#page=4",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "biocenosis-community",
+      "name": "Biocenosis ecological community concept",
+      "domain": "agriculture-ecology",
+      "subdomain": "ecology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1877,
+      "date_label": "1877",
+      "era": "industrial",
+      "summary": "Karl Möbius introduced biocenosis in his study of oyster beds in 1877, describing organisms associated in a shared habitat.",
+      "novelty": "A community became a defined unit of ecological study.",
+      "sources": [
+        {
+          "title": "NOAA library · The Ecology of Marine Communities",
+          "url": "https://repository.library.noaa.gov/view/noaa/5646/noaa_5646_DS1.pdf#page=13",
+          "kind": "paper"
         }
       ]
     },
@@ -1593,6 +2199,29 @@
       ]
     },
     {
+      "id": "darwin-plant-phototropism",
+      "name": "Experimental plant phototropism",
+      "domain": "agriculture-ecology",
+      "subdomain": "botany",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1880,
+      "date_label": "1880",
+      "era": "industrial",
+      "summary": "Charles and Francis Darwin's plant movement experiments showed that shoot tips perceive directional light and influence bending elsewhere.",
+      "novelty": "A growth signal linking light perception and elongation was inferred from experiments.",
+      "sources": [
+        {
+          "title": "Power of movement in plants | Darwin Correspondence Project",
+          "url": "https://www.darwinproject.ac.uk/learning/universities/getting-know-darwins-science/power-movement-plants",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "refrigerated-shipping",
       "name": "Intercontinental frozen meat shipping",
       "domain": "agriculture-ecology",
@@ -1611,6 +2240,29 @@
         {
           "title": "New Zealand History · The Dunedin voyage",
           "url": "https://nzhistory.govt.nz/page/first-shipment-frozen-meat-leaves-nz",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "riley-transcontinental-biocontrol",
+      "name": "Transcontinental natural-enemy pest introduction",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-protection",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1883,
+      "date_label": "1883",
+      "era": "industrial",
+      "summary": "Riley organized importation of a cabbageworm parasitoid from England to the United States in 1883, after an earlier experimental transfer of a predatory mite to France in 1873. The parasitoid established.",
+      "novelty": "Natural enemies of invasive pests could be deliberately transferred between continents and established in new habitats.",
+      "sources": [
+        {
+          "title": "IOBC · History of biological control in North America",
+          "url": "https://www.iobc-global.org/download/IOBC_InternetBookBiCoVersion6Spring2012.pdf#page=37",
           "kind": "institutional"
         }
       ]
@@ -1758,6 +2410,29 @@
         {
           "title": "Exploiting Biological Nitrogen Fixation",
           "url": "https://www.mdpi.com/2223-7747/9/8/1011",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "defined-dairy-starters",
+      "name": "Defined lactic-acid dairy starter cultures",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1890,
+      "date_label": "1890",
+      "era": "industrial",
+      "summary": "Viggo Storch reported cultivated lactic-acid bacteria for controlled cream ripening in 1890, accelerating adoption of standardized starter cultures.",
+      "novelty": "Defined bacterial inocula made dairy fermentation reproducible.",
+      "sources": [
+        {
+          "title": "Henriksen · To the taste and fancy",
+          "url": "https://files.ehs.org.uk/wp-content/uploads/2020/11/29060808/HenriksenFullPaperIIG.pdf#page=17",
           "kind": "paper"
         }
       ]
@@ -1924,6 +2599,39 @@
       ]
     },
     {
+      "id": "mechanical-oilseed-extraction",
+      "name": "Roller preparation and continuous oilseed pressing",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1907,
+      "date_label": "1907",
+      "era": "industrial",
+      "summary": "Nineteenth-century oil mills crushed seeds between rollers before pressing. Anderson’s continuous screw expeller entered international oilseed processing by 1907.",
+      "novelty": "Mechanized crushing prepared oilseed for pressing, and the continuous expeller replaced repeated batch oil separation.",
+      "sources": [
+        {
+          "title": "Our History - Anderson International Corp",
+          "url": "https://www.andersonintl.com/about-us/our-history/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Historical technical account · Oils and fats",
+          "url": "https://www.e-rara.ch/download/pdf/12238367.pdf#page=4",
+          "kind": "primary"
+        },
+        {
+          "title": "AOCS · Expanding and Expelling",
+          "url": "https://www.aocs.org/resource/expanding-and-expelling/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "inbred-maize-heterosis",
       "name": "Inbred-line maize hybrid vigor",
       "domain": "agriculture-ecology",
@@ -2012,6 +2720,29 @@
           "title": "Library of Congress · Quick freezing",
           "url": "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-invented-frozen-food/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lotka-volterra-dynamics",
+      "name": "Lotka–Volterra predator-prey dynamics",
+      "domain": "agriculture-ecology",
+      "subdomain": "ecology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1925,
+      "date_label": "1925",
+      "era": "industrial",
+      "summary": "Lotka's Elements of Physical Biology developed coupled population models for predator and prey in 1925. Volterra independently analyzed related models in 1926.",
+      "novelty": "Coupled equations represented feedback between interacting populations.",
+      "sources": [
+        {
+          "title": "Alfred J. Lotka and the origins of theoretical population ecology - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4534218/",
+          "kind": "paper"
         }
       ]
     },
@@ -2116,6 +2847,33 @@
       ]
     },
     {
+      "id": "greenhouse-parasitoid-release",
+      "name": "Greenhouse parasitoid wasp releases",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-protection",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1927,
+      "year_range": [
+        1926,
+        1929
+      ],
+      "date_label": "c. 1927",
+      "era": "industrial",
+      "summary": "Encarsia formosa began to be used commercially against greenhouse whitefly in the 1920s.",
+      "novelty": "Repeated release of a parasitoid provided biological suppression in protected cropping.",
+      "sources": [
+        {
+          "title": "Biological Control of Insects and Other Pests of Greenhouse Crops (NCR581)",
+          "url": "https://barron.extension.wisc.edu/files/2023/02/Biological-Control-of-Insects-and-Other-Pests-of-Greenhouse-Crops.pdf#page=80",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "plant-auxin-growth-regulation",
       "name": "Diffusible plant auxin growth regulation",
       "domain": "agriculture-ecology",
@@ -2167,6 +2925,29 @@
       ]
     },
     {
+      "id": "contour-farming",
+      "name": "Contour farming for erosion control",
+      "domain": "agriculture-ecology",
+      "subdomain": "soils",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1933,
+      "date_label": "1933",
+      "era": "industrial",
+      "summary": "The 1933 Coon Creek watershed demonstration promoted soil-conservation practices including contour farming on erosion-prone slopes.",
+      "novelty": "Aligning cultivation with contour lines interrupted runoff and reduced erosion.",
+      "sources": [
+        {
+          "title": "The First Demonstration Project: Coon Creek Watershed | Natural Resources Conservation Service",
+          "url": "https://www.nrcs.usda.gov/our-agency/news/the-first-demonstration-project-coon-creek-watershed",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "impact-sprinkler",
       "name": "Rotating impact sprinkler head",
       "domain": "agriculture-ecology",
@@ -2190,6 +2971,34 @@
       ]
     },
     {
+      "id": "scientific-game-management",
+      "name": "Scientific game population management",
+      "domain": "agriculture-ecology",
+      "subdomain": "conservation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1933,
+      "date_label": "1933",
+      "era": "industrial",
+      "summary": "The University of Wisconsin established a game management chair for Aldo Leopold in 1933, the year of his Game Management book.",
+      "novelty": "Wildlife harvest and habitat management became a formal applied discipline.",
+      "sources": [
+        {
+          "title": "About the Department – Forest and Wildlife Ecology",
+          "url": "https://forestandwildlifeecology.wisc.edu/about-the-department/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Oklahoma Department of Wildlife Conservation · White-tailed deer timeline",
+          "url": "https://wildlifedepartment.com/hunting/resources/deer/timeline",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "plant-excised-root-culture",
       "name": "Continuous excised plant tissue culture",
       "domain": "agriculture-ecology",
@@ -2208,6 +3017,80 @@
         {
           "title": "Plant Tissue Culture Concepts and Laboratory Exercises",
           "url": "https://api.pageplace.de/preview/DT0400.9781351424042_A37412525/preview-9781351424042_A37412525.pdf#page=31",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "regulated-archery-harvest",
+      "name": "Regulated archery deer harvest",
+      "domain": "agriculture-ecology",
+      "subdomain": "conservation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1934,
+      "date_label": "1934",
+      "era": "industrial",
+      "summary": "Wisconsin established a dedicated archery deer season in 1934 after advocacy by Roy Case, Aldo Leopold and other bowhunters.",
+      "novelty": "Licensed, seasonal archery provided a managed method of deer harvest.",
+      "sources": [
+        {
+          "title": "About Us",
+          "url": "https://www.wisconsinbowhunters.org/about-us",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wisconsin DNR · Council on Forestry Deer Impacts hunting chronology",
+          "url": "https://councilonforestry.wi.gov/Pages/DeerImpacts/HuntingChronology.aspx",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "solvent-oilseed-extraction",
+      "name": "Continuous hexane oilseed extraction",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1934,
+      "date_label": "1934",
+      "era": "industrial",
+      "summary": "ADM operated a continuous hexane soybean oil extractor in Chicago in 1934, after earlier US continuous solvent extraction trials in 1924.",
+      "novelty": "Solvent extraction recovered oil that remained difficult to remove by pressing alone.",
+      "sources": [
+        {
+          "title": "History of International Trade in Soybeans, Soy Oil and Soybean Meal, Plus Trade Policy (1859-2021)",
+          "url": "https://www.soyinfocenter.com/pdf/258/Trad.pdf#page=412",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "ecosystem-concept",
+      "name": "Ecosystem concept",
+      "domain": "agriculture-ecology",
+      "subdomain": "ecology",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "date_label": "1935",
+      "era": "industrial",
+      "summary": "Arthur Tansley introduced the ecosystem concept in 1935, treating organisms and their physical environment as interacting parts of one system.",
+      "novelty": "Ecological analysis expanded to include exchanges between biotic and abiotic components.",
+      "sources": [
+        {
+          "title": "History of Ecological Sciences, Part 59: Niches, Biomes, Ecosystems, and Systems - Egerton - 2017 - The Bulletin of the Ecological Society o",
+          "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/bes2.1337",
           "kind": "paper"
         }
       ]
@@ -2259,6 +3142,80 @@
           "title": "How a Gene from Japan Revolutionized the World of Wheat",
           "url": "https://link.springer.com/chapter/10.1007/978-4-431-55675-6_2",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "prairie-shelterbelts",
+      "name": "Farm shelterbelt windbreak networks",
+      "domain": "agriculture-ecology",
+      "subdomain": "forestry",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "date_label": "1935",
+      "era": "industrial",
+      "summary": "The Prairie States Forestry Project planted its first tree in March 1935, establishing coordinated windbreaks across Great Plains farms.",
+      "novelty": "Rows of trees reduced damaging winds and wind-driven soil erosion.",
+      "sources": [
+        {
+          "title": "USDA Forest Service · The First Century",
+          "url": "https://www.fs.usda.gov/sites/default/files/media/2015/06/The_USDA_Forest_Service_TheFirstCentury.pdf#page=78",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "probiotic-fermented-milk",
+      "name": "Probiotic live-culture fermented milk",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "date_label": "1935",
+      "era": "industrial",
+      "summary": "Minoru Shirota began selling a fermented milk beverage containing a selected live bacterial strain in Japan in 1935, intended to deliver beneficial bacteria to the intestinal microbiota.",
+      "novelty": "A defined live microbial strain became a distributed fermented food ingredient.",
+      "sources": [
+        {
+          "title": "Yakult History and TImeline - Yakult Australia",
+          "url": "https://www.yakult.com.au/our-story/yakult-history-and-timeline/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Institute of Medicine · Manipulating Host-Microbe Interactions",
+          "url": "https://www.nationalacademies.org/read/11669/chapter/8",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "deep-water-hydroponics",
+      "name": "Tank hydroponic crop culture",
+      "domain": "agriculture-ecology",
+      "subdomain": "horticulture",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1937,
+      "date_label": "1937",
+      "era": "industrial",
+      "summary": "Gericke's Berkeley work grew food crops with roots in nutrient-treated tank water and was publicly described as hydroponics in 1937.",
+      "novelty": "Solution culture was adapted from mineral-nutrition research to crop production.",
+      "sources": [
+        {
+          "title": "Science: Hydroponics",
+          "url": "https://time.com/archive/6756606/science-hydroponics/",
+          "kind": "primary"
         }
       ]
     },
@@ -2503,6 +3460,29 @@
       ]
     },
     {
+      "id": "sterile-insect-technique",
+      "name": "Sterile insect pest eradication",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-protection",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1954,
+      "date_label": "1954",
+      "era": "atomic-digital",
+      "summary": "A coordinated 1954–55 Curaçao campaign demonstrated elimination of screwworm through releases of sterilized insects.",
+      "novelty": "Reproductive interference could suppress a pest population without persistent broad-spectrum insecticides.",
+      "sources": [
+        {
+          "title": "1953-1955 · STOP Screwworms: Selections from the Screwworm Eradication Collection ·",
+          "url": "https://www.nal.usda.gov/exhibits/speccoll/exhibits/show/stop-screwworms--selections-fr/1953-1955",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "aquaculture-biofilter",
       "name": "Nitrifying biofilter for fish culture",
       "domain": "agriculture-ecology",
@@ -2558,6 +3538,29 @@
           "title": "FAO · World symposium on warm-water pond fish culture",
           "url": "https://www.fao.org/4/66573t/66573T26.htm",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "aeroponic-root-mist",
+      "name": "Aeroponic root-mist cultivation",
+      "domain": "agriculture-ecology",
+      "subdomain": "horticulture",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1957,
+      "date_label": "1957",
+      "era": "atomic-digital",
+      "summary": "Went's 1957 plant cultivation work is associated with roots grown in air and periodically supplied with nutrient mist.",
+      "novelty": "Roots received nutrients with direct exposure to air and without solid rooting media.",
+      "sources": [
+        {
+          "title": "Potato production in aeroponics: An emerging food growing system in sustainable agriculture forfood security",
+          "url": "https://www.scielo.cl/scielo.php?pid=S0718-58392020000100118&script=sci_arttext",
+          "kind": "paper"
         }
       ]
     },
@@ -2627,6 +3630,29 @@
           "title": "Stern et al. · Integrated control concept and subsequent development",
           "url": "https://garfield.library.upenn.edu/classics1985/A1985ASA4600002.pdf#page=1",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "marine-protected-area",
+      "name": "Marine protected-area management",
+      "domain": "agriculture-ecology",
+      "subdomain": "conservation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1960,
+      "date_label": "1960",
+      "era": "atomic-digital",
+      "summary": "John Pennekamp Coral Reef State Park in Florida was designated in 1960 as a protected marine area independent of a terrestrial park.",
+      "novelty": "Protected-area management was extended to submerged marine habitats.",
+      "sources": [
+        {
+          "title": "Learning from the Past to Protect the Future | Earth Is Blue Magazine | Office of National Marine Sanctuaries",
+          "url": "https://sanctuaries.noaa.gov/magazine/1/learning-from-the-past-to-protect-the-future/",
+          "kind": "institutional"
         }
       ]
     },
@@ -2807,6 +3833,29 @@
       ]
     },
     {
+      "id": "hfcs-enzyme-isomerization",
+      "name": "Enzymatic high-fructose corn syrup production",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967",
+      "era": "atomic-digital",
+      "summary": "The first US commercial shipment of enzyme-isomerized high-fructose corn syrup occurred in 1967.",
+      "novelty": "Enzymatic processing converted corn-derived glucose into a fructose-containing sweetener.",
+      "sources": [
+        {
+          "title": "NREL · Corn wet milling industry historical timeline",
+          "url": "https://www.nrel.gov/docs/fy06osti/34895.pdf#page=11",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "glyphosate-herbicide",
       "name": "Systemic glyphosate herbicide",
       "domain": "agriculture-ecology",
@@ -2849,6 +3898,29 @@
           "title": "Innovation in the Norwegian aquaculture industry",
           "url": "https://onlinelibrary.wiley.com/doi/10.1111/raq.12755",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "textured-plant-protein",
+      "name": "Extrusion-textured plant protein",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1970,
+      "date_label": "1970",
+      "era": "atomic-digital",
+      "summary": "A 1964 process made spongy soy flour particles and Atkinson's 1970 patent disclosed continuous cooking extrusion to produce textured soy protein.",
+      "novelty": "A continuous thermal-mechanical process made plant protein into textured food ingredients.",
+      "sources": [
+        {
+          "title": "Technology of production of edible flours and protein products from soybeans. Chapter 7.",
+          "url": "https://www.fao.org/4/t0532e/t0532e08.htm",
+          "kind": "institutional"
         }
       ]
     },
@@ -3006,6 +4078,29 @@
       ]
     },
     {
+      "id": "pheromone-mating-disruption",
+      "name": "Insect pheromone mating disruption",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-protection",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1975,
+      "date_label": "1975",
+      "era": "atomic-digital",
+      "summary": "European field experiments began in 1975 using insect pheromones to disrupt mating of orchard pests.",
+      "novelty": "Species-specific behavioral interference offered a way to reduce reproduction.",
+      "sources": [
+        {
+          "title": "British Crop Protection Council · Mating Disruption",
+          "url": "https://www.bcpc.org/wp-content/uploads/2021/12/Insect-Pheromones-And-Other-Behaviour-Modifying-Chemicals-Session-1-and-2.pdf#page=19",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "recirculating-aquaculture",
       "name": "Recirculating aquaculture with biofiltration",
       "domain": "agriculture-ecology",
@@ -3030,6 +4125,57 @@
           "title": "FAO · Building an ecosystem approach to aquaculture",
           "url": "https://www.fao.org/4/i0339e/i0339e.pdf#page=228",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "pressure-compensating-drip",
+      "name": "Pressure-compensating drip emitter",
+      "domain": "agriculture-ecology",
+      "subdomain": "irrigation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1978,
+      "date_label": "1978",
+      "era": "atomic-digital",
+      "summary": "Netafim introduced pressure-compensating drippers in 1978.",
+      "novelty": "Emitters maintained more uniform water delivery across lines with varying pressure.",
+      "sources": [
+        {
+          "title": "Netafim · Drippers and driplines agriculture catalog",
+          "url": "https://www.netafim.com/globalassets/products/drippers-and-dripperlines/240408-drippers-and-driplines-agriculture-catalog.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "tdr-soil-moisture",
+      "name": "Electrical soil-moisture sensing and telemetry",
+      "domain": "agriculture-ecology",
+      "subdomain": "irrigation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1980,
+      "date_label": "1980",
+      "era": "atomic-digital",
+      "summary": "Topp, Davis and Annan calibrated time-domain reflectometry for soil water content in 1980. By 2015 a USDA field sensor network transmitted moisture and weather observations for irrigation scheduling.",
+      "novelty": "Soil water content became measurable electrically and could later be reported remotely for irrigation decisions.",
+      "sources": [
+        {
+          "title": "Reviewing classical studies in soil physics “Electromagnetic Determination of Soil Water Content: Measurements in Coaxial Transmission Lines",
+          "url": "https://www.jstage.jst.go.jp/article/jssoilphysics/108/0/108_99/_article/-char/en",
+          "kind": "paper"
+        },
+        {
+          "title": "USDA ARS · Wireless sensor network for irrigation scheduling",
+          "url": "https://www.ars.usda.gov/ARSUserFiles/60663500/Publications/Sui/2015/Sui_Baggard_2015_AEA_31-2-193-200.pdf#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -3081,6 +4227,29 @@
           "title": "Industrial Microbiology · Food-grade glucose as mycoprotein fermentation substrate",
           "url": "https://eclass.upatras.gr/modules/document/file.php/CHEM2049/Industrial_Microbiology_An_Introduction.pdf#page=240",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "fishery-catch-shares",
+      "name": "Individual transferable fishery catch quotas",
+      "domain": "agriculture-ecology",
+      "subdomain": "fisheries",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1986,
+      "date_label": "1986",
+      "era": "atomic-digital",
+      "summary": "New Zealand's 1986 quota management system established individual quotas for major commercial fish species and areas.",
+      "novelty": "Harvest rights and total allowable catches were allocated within a managed fishery.",
+      "sources": [
+        {
+          "title": "Use of Property Rights in Fisheries Management - WHAT ARE PROPERTY RIGHTS? - Chairman: Peter Millington, Fisheries Western Australia, Perth",
+          "url": "https://www.fao.org/4/X8985E/x8985e04.htm",
+          "kind": "institutional"
         }
       ]
     },
@@ -3315,6 +4484,29 @@
       ]
     },
     {
+      "id": "agricultural-spray-uav",
+      "name": "Uncrewed agricultural spray helicopter",
+      "domain": "agriculture-ecology",
+      "subdomain": "farm-machinery",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1997,
+      "date_label": "1997",
+      "era": "contemporary",
+      "summary": "Yamaha released its RMAX agricultural unmanned helicopter in 1997; unmanned aircraft were subsequently used over extensive Japanese farmland.",
+      "novelty": "A remotely operated aircraft applied crop treatments without carrying a pilot.",
+      "sources": [
+        {
+          "title": "Yamaha Autonomous-flight Unmanned Helicopter deployed for observation illegal dumping around Mt. Fuji - News releases | Yamaha Motor Co., Lt",
+          "url": "https://global.yamaha-motor.com/news/2002/0206/sky.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "ecosystem-eddy-covariance-flux",
       "name": "Coordinated ecosystem eddy-covariance flux monitoring",
       "domain": "agriculture-ecology",
@@ -3361,6 +4553,34 @@
       ]
     },
     {
+      "id": "genomic-selection-values",
+      "name": "Genome-wide livestock breeding-value prediction",
+      "domain": "agriculture-ecology",
+      "subdomain": "breeding",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2001,
+      "date_label": "2001",
+      "era": "contemporary",
+      "summary": "Meuwissen, Hayes and Goddard published genome-wide marker prediction of genetic merit in 2001, validated by simulation. Official USDA genomic dairy evaluations followed in 2009.",
+      "novelty": "Genome-wide marker data could estimate breeding value for selection.",
+      "sources": [
+        {
+          "title": "Meuwissen, Hayes and Goddard · Prediction of total genetic value using genome-wide dense marker maps",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11290733/?otool=icznmelib",
+          "kind": "paper"
+        },
+        {
+          "title": "USDA ARS · Genomic evaluation of dairy cattle",
+          "url": "https://www.ars.usda.gov/ARSUserFiles/80420530/Publications/Scientific/Conferences/2011/MN_Dairy_Health_grw_29.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "satellite-steering",
       "name": "Satellite-guided tractor steering",
       "domain": "agriculture-ecology",
@@ -3380,6 +4600,34 @@
           "title": "John Deere · Mannheim tractor timeline",
           "url": "https://www.deere.com/r2-homepage/our-company/news/john-deere-marks-two-million-mannheim-tractor--110846",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "biochar-soil-amendment",
+      "name": "Biochar soil carbon amendment",
+      "domain": "agriculture-ecology",
+      "subdomain": "soils",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2007,
+      "date_label": "2007",
+      "era": "contemporary",
+      "summary": "Colombian crop and soil trials from 2002–2006 and Lehmann’s 2007 analysis documented the emerging application of pyrolyzed biomass to soil for carbon storage and agronomic benefits.",
+      "novelty": "Carbon-rich biomass residues could be deliberately incorporated into agricultural soil.",
+      "sources": [
+        {
+          "title": "Lehmann · A handful of carbon",
+          "url": "https://sswm.info/sites/default/files/reference_attachments/LEHMANN%202007%20A%20handful%20of%20carbon.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "Cornell · Biochar field and greenhouse projects",
+          "url": "https://css.cornell.edu/faculty/lehmann/research/biochar/biocharproject.html",
+          "kind": "institutional"
         }
       ]
     },
@@ -3476,6 +4724,34 @@
       ]
     },
     {
+      "id": "microalgae-photobioreactor",
+      "name": "Enclosed microalgal photobioreactor cultivation",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2009,
+      "date_label": "2009",
+      "era": "contemporary",
+      "summary": "Commercial Chlorella culture began in Japan in the early 1960s. By 2009, reviews documented closed light-exposed bioreactors, including tubular systems for mass cultivation of Spirulina.",
+      "novelty": "Controlled light-exposed culture systems reduced contamination and improved environmental control.",
+      "sources": [
+        {
+          "title": "Microalgal bioreactors: Challenges and opportunities - Xu - 2009 - Engineering in Life Sciences - Wiley Online Library",
+          "url": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/elsc.200800111",
+          "kind": "paper"
+        },
+        {
+          "title": "Flocculation based harvesting processes for microalgae biomass production",
+          "url": "https://www.vliz.be/imisdocs/publications/254002.pdf#page=37",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "managed-deer-harvest",
       "name": "Suburban deer management by archery",
       "domain": "agriculture-ecology",
@@ -3494,6 +4770,75 @@
         {
           "title": "Fairfax County · Deer management programme",
           "url": "https://www.fairfaxcounty.gov/wildlife/deer-management-frequently-asked-questions",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "cultivated-meat-demonstration",
+      "name": "Cultivated animal-cell meat demonstration",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2013,
+      "date_label": "2013",
+      "era": "contemporary",
+      "summary": "A Maastricht University team presented a burger made from cultured bovine muscle cells for human consumption in 2013.",
+      "novelty": "Edible animal muscle tissue was produced by cell culture.",
+      "sources": [
+        {
+          "title": "Cell-Cultivated Meat: An Overview",
+          "url": "https://www.everycrsreport.com/files/2023-09-19_R47697_9e09da4d6799307dc1670a21868aac47f7e5a914.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mangrove-blue-carbon",
+      "name": "Community mangrove blue-carbon restoration",
+      "domain": "agriculture-ecology",
+      "subdomain": "conservation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2013,
+      "date_label": "2013",
+      "era": "contemporary",
+      "summary": "Mikoko Pamoja began in 2013 in Gazi Bay, Kenya, financing community mangrove conservation and planting through carbon credits.",
+      "novelty": "Carbon-based financing supported coordinated coastal vegetation restoration.",
+      "sources": [
+        {
+          "title": "Mikoko Pamoja – Equator Initiative",
+          "url": "https://www.equatorinitiative.org/2017/06/28/mikoko-pamoja/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "vertical-led-crop-farm",
+      "name": "Stacked LED indoor crop farm",
+      "domain": "agriculture-ecology",
+      "subdomain": "horticulture",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2014,
+      "date_label": "2014",
+      "era": "contemporary",
+      "summary": "A former semiconductor factory in Miyagi, Japan, was converted into a multi-tier indoor lettuce farm using crop-specific LED lights in 2014.",
+      "novelty": "Stacked controlled-environment growing units increased production per floor area.",
+      "sources": [
+        {
+          "title": "Lettuce See the Future: LED Lighting Helps Farming Go High-Tech In Japan | GE News",
+          "url": "https://www.ge.com/news/reports/lettuce-see-the-future-led-lighting-helps-farming",
           "kind": "institutional"
         }
       ]
@@ -3584,6 +4929,44 @@
       ]
     },
     {
+      "id": "precision-fermented-dairy",
+      "name": "Precision-fermented dairy and heme proteins",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2019,
+      "date_label": "2019",
+      "era": "contemporary",
+      "summary": "Fermentation-derived soy leghemoglobin entered the Impossible Burger in 2016. Perfect Day sold ice cream containing microbial dairy proteins in 2019, the date of this dairy milestone.",
+      "novelty": "Food-grade microbial production extended to animal-free milk proteins and heme-containing ingredients.",
+      "sources": [
+        {
+          "title": "Fermentation Creates Milk-less Ice Cream | Food Processing",
+          "url": "https://www.foodprocessing.com/ingredients/dairy-cheese-eggs/news/11309129/fermentation-creates-milk-less-ice-cream",
+          "kind": "institutional"
+        },
+        {
+          "title": "GRAS Notice (GRN) No.863, beta-lactoglobulin produced by Trichoderma reesei",
+          "url": "https://www.fda.gov/media/136754/download#page=4",
+          "kind": "primary"
+        },
+        {
+          "title": "Impossible Foods Receives Approval for Its Color Additive Petition From Us Food and Drug Administration | Impossible Foods",
+          "url": "https://impossiblefoods.com/gb-en/media/news-releases/2019/07/fda-color-additive-approval",
+          "kind": "primary"
+        },
+        {
+          "title": "GRAS Notice 737, Soy leghemoglobin",
+          "url": "https://www.fda.gov/files/food/published/GRAS-Notice-GRN-737-Part3.pdf#page=308",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "reef-restoration",
       "name": "Coordinated coral reef restoration",
       "domain": "agriculture-ecology",
@@ -3612,6 +4995,29 @@
       ]
     },
     {
+      "id": "forest-acoustic-sensor-network",
+      "name": "Rainforest acoustic biodiversity monitoring",
+      "domain": "agriculture-ecology",
+      "subdomain": "conservation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2020,
+      "date_label": "2020",
+      "era": "contemporary",
+      "summary": "The SAFE Acoustics project reported an open-source real-time network recording soundscapes in Borneo's tropical rainforests in 2020.",
+      "novelty": "Distributed autonomous recorders enabled sustained monitoring of animal vocal activity.",
+      "sources": [
+        {
+          "title": "SAFE Acoustics: An open‐source, real‐time eco‐acoustic monitoring network in the tropical rainforests of Borneo - Sethi - 2020 - Methods in",
+          "url": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13438",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "microwave-preservation",
       "name": "Industrial microwave preservation of meals",
       "domain": "agriculture-ecology",
@@ -3631,6 +5037,52 @@
           "title": "Washington State University · Preserving packaged meals in India",
           "url": "https://news.wsu.edu/news/2020/03/31/india-partnership-deploys-new-wsu-microwave-technologies-safer-meals/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "seagrass-carbon-restoration",
+      "name": "Large-scale seagrass carbon restoration",
+      "domain": "agriculture-ecology",
+      "subdomain": "conservation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2020,
+      "date_label": "2020",
+      "era": "contemporary",
+      "summary": "A 2020 report described widespread recovery of Virginia coastal eelgrass meadows following seed restoration initiated in 1999, with carbon and nitrogen accumulation.",
+      "novelty": "Active coastal habitat reconstruction restored multiple ecosystem services.",
+      "sources": [
+        {
+          "title": "Restoration Of Seagrass Habitat Leads To Rapid Recovery Of Coastal Ecosystem Services",
+          "url": "https://repository.library.noaa.gov/view/noaa/37491",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "seaweed-methane-feed",
+      "name": "Red-seaweed methane-reducing cattle feed",
+      "domain": "agriculture-ecology",
+      "subdomain": "livestock",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2020,
+      "date_label": "2020",
+      "era": "contemporary",
+      "summary": "A controlled beef cattle feeding study in 2020 reported strong enteric methane reductions from Asparagopsis red seaweed supplementation.",
+      "novelty": "Dietary marine biomass demonstrated selective suppression of methane production in the rumen.",
+      "sources": [
+        {
+          "title": "Mitigating the carbon footprint and improving productivity of ruminant livestock agriculture using a red seaweed - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0959652620308830",
+          "kind": "paper"
         }
       ]
     },
@@ -3658,6 +5110,67 @@
         {
           "title": "USDA FAS · Japan determines genome-edited tomato will not be regulated as GE",
           "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Japan+Determines+Genome+Edited+Tomato+Will+Not+be+Regulated+as+GE_Tokyo_Japan_12-10-2020#page=2",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "insect-waste-feed-bioconversion",
+      "name": "Black soldier fly waste-to-feed bioconversion",
+      "domain": "agriculture-ecology",
+      "subdomain": "food-processing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2021,
+      "date_label": "2021",
+      "era": "contemporary",
+      "summary": "Following 2009 waste-conversion trials, a 2021 study raised black soldier fly larvae on seven food-waste streams and assessed recovered larval protein and lipid as potential feed materials.",
+      "novelty": "Insect biomass recovered nutrients from organic waste for feed.",
+      "sources": [
+        {
+          "title": "Conversion of organic material by black soldier fly larvae: establishing optimal feeding rates - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19502252/",
+          "kind": "paper"
+        },
+        {
+          "title": "Magee et al. · Valorisation of organic waste by black soldier fly",
+          "url": "https://www.mdpi.com/2071-1050/13/15/8345",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "radar-forest-disturbance-alerts",
+      "name": "Radar satellite forest disturbance alerts",
+      "domain": "agriculture-ecology",
+      "subdomain": "forestry",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2021,
+      "date_label": "2021",
+      "era": "contemporary",
+      "summary": "After Brazil established annual forest-loss monitoring with PRODES in 1988, RADD radar alerts were introduced for tropical African forests through Wageningen and Global Forest Watch in 2021.",
+      "novelty": "Radar-based repeated observation detected forest disturbances despite clouds.",
+      "sources": [
+        {
+          "title": "RADD Forest Disturbance Alert | WUR",
+          "url": "https://www.wur.nl/en/research/products-services/radd-forest-disturbance-alert",
+          "kind": "institutional"
+        },
+        {
+          "title": "New radar-based deforestation alert to improve African rainforests monitoring",
+          "url": "https://www.fao.org/gfoi/news-and-events/news/news-detail/New-radar-based-deforestation-alert-to-improve-African-rainforests-monitoring-/en",
+          "kind": "institutional"
+        },
+        {
+          "title": "Prodes – BIG – BiomasBR",
+          "url": "https://data.inpe.br/biomasbr/en/prodes-annual-monitoring-of-native-vegetation-suppression/",
           "kind": "institutional"
         }
       ]
@@ -3755,6 +5268,52 @@
         {
           "title": "EFSA · Safety and efficacy of 3-nitrooxypropanol",
           "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2021.6905",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "rnai-crop-pest-spray",
+      "name": "Sprayable RNA interference crop protection",
+      "domain": "agriculture-ecology",
+      "subdomain": "crop-protection",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2023,
+      "date_label": "2023",
+      "era": "contemporary",
+      "summary": "EPA registered Ledprona, a sprayable double-stranded RNA product targeting Colorado potato beetle, in December 2023.",
+      "novelty": "RNA-based insect control became an approved agricultural crop-protection product.",
+      "sources": [
+        {
+          "title": "EPA Registers Novel Pesticide Technology for Potato Crops | US EPA",
+          "url": "https://www.epa.gov/pesticides/epa-registers-novel-pesticide-technology-potato-crops?trk=public_post_comment-text",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "cropland-enhanced-weathering",
+      "name": "Enhanced silicate weathering on cropland",
+      "domain": "agriculture-ecology",
+      "subdomain": "soils",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2024,
+      "date_label": "2024",
+      "era": "contemporary",
+      "summary": "A four-year replicated US Corn Belt field trial published in 2024 measured carbon removal and agronomic effects from crushed basalt applied to maize-soybean rotations.",
+      "novelty": "Cropland became a tested site for accelerating mineral weathering and carbon uptake.",
+      "sources": [
+        {
+          "title": "Beerling et al. · Enhanced weathering in the US Corn Belt",
+          "url": "https://reinhard.gatech.edu/uploads/5/4/1/0/54106417/beerling-et-al-pnas-2024.pdf#page=1",
           "kind": "paper"
         }
       ]
@@ -4250,6 +5809,20 @@
   ],
   "edges": [
     {
+      "from": "deep-water-hydroponics",
+      "to": "aeroponic-root-mist",
+      "type": "enables",
+      "note": "Soilless nutrient delivery provided the preceding cultivation method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-pest-management",
+      "to": "agricultural-spray-uav",
+      "type": "enables",
+      "note": "Crop protection provided the application for aerial treatment machinery.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bread-baking",
       "to": "agriculture",
       "type": "enables",
@@ -4299,6 +5872,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "domestication",
+      "to": "animal-geared-saqiya",
+      "type": "requires",
+      "note": "Draft animals supplied the motive power for geared animal-driven water lifts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "noria-water-lift",
+      "to": "animal-geared-saqiya",
+      "type": "enables",
+      "note": "Rotating water lifts provided the mechanism adapted to animal-powered gearing.",
+      "confidence": "inferred"
+    },
+    {
       "from": "glassblowing",
       "to": "appert-glass-heat-preservation",
       "type": "requires",
@@ -4331,6 +5918,13 @@
       "to": "aquaculture-biofilter",
       "type": "enables",
       "note": "A wetted bed provides a large surface where attached microbes can process waste from recirculating fish tanks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "domestication",
+      "to": "artificial-salmon-hatchery",
+      "type": "enables",
+      "note": "Managed animal reproduction supplied a general precedent for hatchery propagation.",
       "confidence": "inferred"
     },
     {
@@ -4376,10 +5970,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "agricultural-spray-uav",
+      "to": "autonomous-grain-harvest",
+      "type": "enables",
+      "note": "Uncrewed farm machinery established experience with remote agricultural operations.",
+      "confidence": "projected"
+    },
+    {
       "from": "autonomous-tillage",
       "to": "autonomous-grain-harvest",
       "type": "enables",
       "note": "Driverless tillage tests vehicle supervision under field conditions.",
+      "confidence": "projected"
+    },
+    {
+      "from": "rtk-gnss-surveying",
+      "to": "autonomous-grain-harvest",
+      "type": "enables",
+      "note": "Centimetre-level relative positioning would help a moving cart stay under a combine's unloading auger.",
       "confidence": "projected"
     },
     {
@@ -4411,6 +6019,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "rtk-gnss-surveying",
+      "to": "autonomous-tillage",
+      "type": "enables",
+      "note": "Carrier-phase corrections let a tractor follow closely spaced passes with little overlap or unworked ground.",
+      "confidence": "inferred"
+    },
+    {
       "from": "satellite-steering",
       "to": "autonomous-tillage",
       "type": "derives-from",
@@ -4425,6 +6040,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "drawplate-wire-drawing",
+      "to": "barbed-wire-fencing",
+      "type": "enables",
+      "note": "Drawing produced long lengths of uniform wire that machines could twist together to trap the barbs.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ironworking",
       "to": "barbed-wire-fencing",
       "type": "enables",
@@ -4432,10 +6054,38 @@
       "confidence": "inferred"
     },
     {
-      "from": "agriculture",
+      "from": "marggraf-beet-sucrose",
       "to": "beet-sugar-extraction",
       "type": "requires",
-      "note": "A crop of selected beet roots provides the sucrose-bearing material.",
+      "note": "Marggraf's finding of sucrose in beet roots preceded Achard's industrial extraction.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Development of Sugar Beet",
+          "url": "https://api.pageplace.de/preview/DT0400.9781405173360_A23990477/preview-9781405173360_A23990477.pdf#page=35",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "humboldt-plant-geography",
+      "to": "biocenosis-community",
+      "type": "enables",
+      "note": "Distribution of organisms in shared environmental conditions supported the community concept.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "charcoal-making",
+      "to": "biochar-soil-amendment",
+      "type": "enables",
+      "note": "Pyrolysis of biomass provided the carbon-rich amendment studied in modern field trials.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "long-term-field-trials",
+      "to": "biochar-soil-amendment",
+      "type": "enables",
+      "note": "Controlled soil amendment comparisons supplied methods for evaluating charcoal effects.",
       "confidence": "inferred"
     },
     {
@@ -4450,6 +6100,34 @@
       "to": "bordeaux-mixture",
       "type": "enables",
       "note": "Identifying the organism causing plant disease supplied a basis for targeted crop protection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "botanical-living-collections",
+      "to": "botanical-herbarium",
+      "type": "enables",
+      "note": "Comparative botany benefited from preserving material from its living collections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agriculture",
+      "to": "botanical-living-collections",
+      "type": "requires",
+      "note": "Living botanical collections depend on the ability to cultivate plants under managed conditions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dioscorides-materia-medica",
+      "to": "botanical-living-collections",
+      "type": "enables",
+      "note": "The garden let students compare living specimens with descriptions of medicinal plants in the materia medica.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "orchard-grafting",
+      "to": "botanical-living-collections",
+      "type": "enables",
+      "note": "Vegetative propagation helped multiply selected specimens for living collections.",
       "confidence": "inferred"
     },
     {
@@ -4544,6 +6222,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "mouldboard-plough",
+      "to": "carruca-heavy-plough",
+      "type": "enables",
+      "note": "Soil-turning plough geometry was developed into heavy wheeled implements.",
+      "confidence": "inferred"
+    },
+    {
       "from": "impact-sprinkler",
       "to": "center-pivot-irrigation",
       "type": "enables",
@@ -4607,11 +6292,18 @@
       "confidence": "inferred"
     },
     {
-      "from": "agriculture",
+      "from": "riley-transcontinental-biocontrol",
       "to": "classical-biological-pest-control",
-      "type": "enables",
-      "note": "Crop pest outbreaks provided targets for imported compatible natural enemies.",
-      "confidence": "inferred"
+      "type": "derives-from",
+      "note": "Riley organized the 1883 parasitoid shipment and subsequently supported the successful vedalia introduction in California.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IOBC · History of biological control in North America",
+          "url": "https://www.iobc-global.org/download/IOBC_InternetBookBiCoVersion6Spring2012.pdf#page=37",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "controlled-environment-agriculture",
@@ -4705,6 +6397,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "rotary-winnowing-fan",
+      "to": "combine-harvester",
+      "type": "enables",
+      "note": "Controlled air separation was a core grain-cleaning operation integrated into combines.",
+      "confidence": "inferred"
+    },
+    {
       "from": "tractor",
       "to": "combine-harvester",
       "type": "enables",
@@ -4726,10 +6425,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "hillside-terracing",
+      "from": "contour-farming",
       "to": "conservation-no-till",
       "type": "enables",
-      "note": "Terracing and contouring control erosion on sloping land and complement later conservation tillage.",
+      "note": "Contouring and other soil-conservation practices prepared the agronomic context for conservation tillage.",
       "confidence": "inferred"
     },
     {
@@ -4759,6 +6458,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "hillside-terracing",
+      "to": "contour-farming",
+      "type": "enables",
+      "note": "Slope-aware agricultural earthworks established erosion-control principles.",
+      "confidence": "inferred"
     },
     {
       "from": "agriculture",
@@ -4831,10 +6537,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "agriculture",
+      "from": "botanical-living-collections",
+      "to": "controlled-plant-crossing",
+      "type": "enables",
+      "note": "Living collections provided a setting for comparing parent plants and conducting crosses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "plant-sexual-fertilization",
       "to": "controlled-plant-crossing",
       "type": "requires",
-      "note": "Cultivated plants provided reproducible parent populations for controlled pollination.",
+      "note": "Experimentally established pollen-mediated fertilization supported controlled interspecific hybridization.",
       "confidence": "inferred"
     },
     {
@@ -4863,6 +6576,13 @@
       "to": "crispr-edited-crops",
       "type": "enables",
       "note": "Prior induced-variant breeding provided experience evaluating heritable crop alterations and selecting improved traits.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "botanical-herbarium",
+      "to": "crop-germplasm-collection",
+      "type": "enables",
+      "note": "Specimen collection and identification helped establish systematic collection practice.",
       "confidence": "inferred"
     },
     {
@@ -4943,6 +6663,48 @@
       "confidence": "inferred"
     },
     {
+      "from": "biochar-soil-amendment",
+      "to": "cropland-enhanced-weathering",
+      "type": "enables",
+      "note": "Agricultural carbon amendments established methods for evaluating soil-based carbon removal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "domestication",
+      "to": "cultivated-meat-demonstration",
+      "type": "enables",
+      "note": "Livestock supplied animal tissue from which muscle-cell cultures could be established.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "viral-tissue-culture",
+      "to": "cultivated-meat-demonstration",
+      "type": "enables",
+      "note": "Methods for maintaining animal tissues outside the organism established the laboratory capability used in cultured muscle production.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "light-dependent-photosynthesis",
+      "to": "darwin-plant-phototropism",
+      "type": "enables",
+      "note": "Established light-dependent plant physiology motivated experiments on responses to light.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "solution-culture",
+      "to": "deep-water-hydroponics",
+      "type": "requires",
+      "note": "Defined mineral solutions made soil-free crop cultivation feasible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pasteurization",
+      "to": "defined-dairy-starters",
+      "type": "enables",
+      "note": "Heat-treated cream could be reinoculated with selected cultures.",
+      "confidence": "inferred"
+    },
+    {
       "from": "agriculture",
       "to": "domestication",
       "type": "enables",
@@ -4961,6 +6723,13 @@
       "to": "double-cross-maize",
       "type": "enables",
       "note": "The vigor of crossed inbreds motivated Jones's four-parent crossing method for producing vigorous hybrids.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "animal-geared-saqiya",
+      "to": "drip-irrigation",
+      "type": "enables",
+      "note": "Repeated lifting of irrigation water from wells established an agricultural water-supply capability.",
       "confidence": "inferred"
     },
     {
@@ -4992,6 +6761,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "biocenosis-community",
+      "to": "ecosystem-concept",
+      "type": "enables",
+      "note": "The ecological community concept provided the biological grouping extended to the physical environment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ecosystem-concept",
+      "to": "ecosystem-eddy-covariance-flux",
+      "type": "enables",
+      "note": "The ecosystem framework motivated measuring exchange of water, energy and carbon across ecosystem boundaries.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electronic-computer",
       "to": "ecosystem-eddy-covariance-flux",
       "type": "enables",
@@ -5003,6 +6786,13 @@
       "to": "ecosystem-eddy-covariance-flux",
       "type": "enables",
       "note": "Infrared absorption gives rapid measurements of carbon dioxide concentration that can be paired with vertical wind speeds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tyndall-greenhouse-gas-absorption",
+      "to": "ecosystem-eddy-covariance-flux",
+      "type": "enables",
+      "note": "Infrared absorption gives tower instruments rapid readings of carbon dioxide concentration to pair with vertical wind measurements.",
       "confidence": "inferred"
     },
     {
@@ -5125,10 +6915,10 @@
       ]
     },
     {
-      "from": "pottery",
+      "from": "stone-underdrainage",
       "to": "farm-tile-drainage",
-      "type": "enables",
-      "note": "Fired clay manufacturing supplied durable underground drainage conduits.",
+      "type": "derives-from",
+      "note": "Buried drains established field underdrainage before machine-made clay conduits lowered installation costs.",
       "confidence": "inferred"
     },
     {
@@ -5151,6 +6941,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "scientific-game-management",
+      "to": "fishery-catch-shares",
+      "type": "enables",
+      "note": "Population-based harvest regulation provided a conceptual precedent for stock quotas.",
+      "confidence": "inferred"
     },
     {
       "from": "crop-qtl-marker-mapping",
@@ -5195,6 +6992,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "mesolithic-fish-fermentation",
+      "to": "food-curing",
+      "type": "enables",
+      "note": "Fermenting and curing fish both extended the storage life of seasonal catches.",
+      "confidence": "inferred"
+    },
+    {
       "from": "frozen-food",
       "to": "food-freeze-drying",
       "type": "enables",
@@ -5207,6 +7011,32 @@
       "type": "requires",
       "note": "Reduced pressure permits ice to sublime at low temperature.",
       "confidence": "inferred"
+    },
+    {
+      "from": "biocenosis-community",
+      "to": "forest-acoustic-sensor-network",
+      "type": "enables",
+      "note": "Monitoring ecological communities created a use for distributed species observations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "condenser-microphone",
+      "to": "forest-acoustic-sensor-network",
+      "type": "enables",
+      "note": "A condenser capsule in each recorder's lapel microphone converted rainforest sounds into electrical signals.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Raspberry Pi · Listening posts in the Borneo rainforest",
+          "url": "https://www.raspberrypi.com/news/raspberry-pi-listening-posts-hear-the-borneo-rainforest/",
+          "kind": "institutional"
+        },
+        {
+          "title": "RØDE · smartLav+ condenser microphone",
+          "url": "https://rode.com/en-gb/products/smartlav-plus",
+          "kind": "primary"
+        }
+      ]
     },
     {
       "from": "land-imaging",
@@ -5227,6 +7057,13 @@
       "to": "forest-payments",
       "type": "enables",
       "note": "Vegetation-index time series can track persistent canopy changes across contracted land.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "prairie-shelterbelts",
+      "to": "forest-payments",
+      "type": "enables",
+      "note": "Coordinated tree establishment demonstrated landscape-scale forestry with conservation benefits.",
       "confidence": "inferred"
     },
     {
@@ -5384,6 +7221,34 @@
       "confidence": "projected"
     },
     {
+      "from": "sterile-insect-technique",
+      "to": "gene-drive-vector-control",
+      "type": "enables",
+      "note": "Field eradication through reproductive suppression demonstrated a population-level pest-control approach.",
+      "confidence": "projected"
+    },
+    {
+      "to": "genomic-selection-values",
+      "type": "enables",
+      "note": "Marker linkage to quantitative traits supplied an empirical basis for genome-wide genetic merit prediction.",
+      "confidence": "inferred",
+      "from": "crop-qtl-marker-mapping"
+    },
+    {
+      "from": "dna-sequencing",
+      "to": "genomic-selection-values",
+      "type": "enables",
+      "note": "Dense genetic marker measurements provided data for estimating genome-wide breeding values.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mendelian-inheritance",
+      "to": "genomic-selection-values",
+      "type": "enables",
+      "note": "Predictable inheritance supplied the basis for estimating genetic merit across generations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "agriculture",
       "to": "glass-forcing-house",
       "type": "requires",
@@ -5447,6 +7312,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "geographic-information-system",
+      "to": "gps-precision-agriculture",
+      "type": "enables",
+      "note": "Mapping each harvest measurement at its field coordinates lets growers compare yield patterns with soil and treatment maps.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ndvi-crop-monitoring",
       "to": "gps-precision-agriculture",
       "type": "enables",
@@ -5466,6 +7338,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "tdr-soil-moisture",
+      "to": "gps-precision-agriculture",
+      "type": "enables",
+      "note": "Electronic soil-water measurements provided a field-sensing capability complementary to georeferenced crop management.",
+      "confidence": "inferred"
     },
     {
       "from": "sickle-harvesting",
@@ -5496,6 +7375,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "classical-biological-pest-control",
+      "to": "greenhouse-parasitoid-release",
+      "type": "enables",
+      "note": "Successful use of introduced natural enemies established biological control practice.",
+      "confidence": "inferred"
+    },
+    {
       "from": "agriculture",
       "to": "guano-fertilizer-trade",
       "type": "enables",
@@ -5507,6 +7393,13 @@
       "to": "guano-fertilizer-trade",
       "type": "enables",
       "note": "Ocean transport made concentrated imported nutrients economical to distribute in bulk.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glass-forcing-house",
+      "to": "hales-plant-water-relations",
+      "type": "enables",
+      "note": "Cultivated plants in controlled conditions permitted repeated growth and water measurements.",
       "confidence": "inferred"
     },
     {
@@ -5522,6 +7415,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "marggraf-beet-sucrose",
+      "to": "hfcs-enzyme-isomerization",
+      "type": "enables",
+      "note": "Alternative botanical sweeteners established a market for industrial sugar processing.",
+      "confidence": "inferred"
     },
     {
       "from": "crop-rotation",
@@ -5580,6 +7480,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "botanical-herbarium",
+      "to": "humboldt-plant-geography",
+      "type": "enables",
+      "note": "Identifiable specimens enabled comparison of plant distribution across climates.",
+      "confidence": "inferred"
+    },
+    {
       "from": "double-cross-maize",
       "to": "hybrid-maize",
       "type": "requires",
@@ -5619,6 +7526,13 @@
       "to": "inbred-maize-heterosis",
       "type": "enables",
       "note": "Segregation and inheritance theory framed the genetic study of inbreeding and crossing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pelleted-fish-feed",
+      "to": "insect-waste-feed-bioconversion",
+      "type": "enables",
+      "note": "Formulated feed production established demand for interchangeable protein ingredients.",
       "confidence": "inferred"
     },
     {
@@ -5818,6 +7732,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "hales-plant-water-relations",
+      "to": "light-dependent-photosynthesis",
+      "type": "enables",
+      "note": "Quantitative plant physiology supported investigation of plants' exchanges with their surroundings.",
+      "confidence": "inferred"
+    },
+    {
       "from": "registered-livestock-pedigrees",
       "to": "livestock-artificial-insemination",
       "type": "enables",
@@ -5836,6 +7757,13 @@
       "to": "livestock-pedigree-recording",
       "type": "requires",
       "note": "Controlled herds make assignment and tracking of parents and their offspring possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sickle-harvesting",
+      "to": "long-handled-scythe",
+      "type": "enables",
+      "note": "The curved cutting blade and haft provided the earlier harvesting principle.",
       "confidence": "inferred"
     },
     {
@@ -5867,6 +7795,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "biocenosis-community",
+      "to": "lotka-volterra-dynamics",
+      "type": "enables",
+      "note": "Ecological communities supplied the biological context for modeling interactions.",
+      "confidence": "inferred"
+    },
+    {
       "from": "domestication",
       "to": "low-methane-dairy",
       "type": "requires",
@@ -5878,6 +7813,13 @@
       "to": "low-methane-dairy",
       "type": "enables",
       "note": "Semen banking supports dissemination of selected herd genetics across farms.",
+      "confidence": "projected"
+    },
+    {
+      "from": "genomic-selection-values",
+      "to": "low-methane-dairy",
+      "type": "enables",
+      "note": "Genomic breeding values can support selection for livestock traits associated with emissions.",
       "confidence": "projected"
     },
     {
@@ -5944,18 +7886,60 @@
       "confidence": "projected"
     },
     {
-      "from": "bow-and-arrow",
+      "from": "regulated-archery-harvest",
       "to": "managed-deer-harvest",
       "type": "requires",
-      "note": "The park programme relies on trained archers.",
+      "note": "The suburban deer program uses regulated archery as its harvest method.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "Fairfax County · Deer management programme",
+          "title": "Fairfax County · Deer management frequently asked questions",
           "url": "https://www.fairfaxcounty.gov/wildlife/deer-management-frequently-asked-questions",
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "scientific-game-management",
+      "to": "managed-deer-harvest",
+      "type": "enables",
+      "note": "Population and habitat management supplied the rationale for coordinated deer harvest.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agriculture",
+      "to": "managed-honeybee-hives",
+      "type": "enables",
+      "note": "Settled cultivation supported maintaining managed colonies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "forest-payments",
+      "to": "mangrove-blue-carbon",
+      "type": "enables",
+      "note": "Conservation payments supplied an institutional model for financing restoration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agriculture",
+      "to": "marggraf-beet-sucrose",
+      "type": "requires",
+      "note": "Cultivated beet roots provided the plant material in which Marggraf identified sucrose.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "three-roller-cane-mill",
+      "to": "marggraf-beet-sucrose",
+      "type": "enables",
+      "note": "Existing sugar manufacture supplied a known product for chemical comparison.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "national-park-conservation",
+      "to": "marine-protected-area",
+      "type": "enables",
+      "note": "Public protected-area institutions supplied the management model.",
+      "confidence": "inferred"
     },
     {
       "from": "assembly-line",
@@ -5969,6 +7953,13 @@
       "to": "mass-produced-farm-tractor",
       "type": "derives-from",
       "note": "Lightweight tractors refined the earlier self-propelled gasoline tractor into a widely accessible machine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "olive-wine-screw-press",
+      "to": "mechanical-oilseed-extraction",
+      "type": "enables",
+      "note": "Earlier plant-oil presses established mechanical oil separation.",
       "confidence": "inferred"
     },
     {
@@ -5986,17 +7977,17 @@
       "confidence": "inferred"
     },
     {
+      "from": "long-handled-scythe",
+      "to": "mechanical-reaper",
+      "type": "enables",
+      "note": "Long-bladed harvesting and grain collecting established operations later mechanized by reapers.",
+      "confidence": "inferred"
+    },
+    {
       "from": "seed-drill",
       "to": "mechanical-reaper",
       "type": "enables",
       "note": "Regular rows eased a machine’s passage through standing grain.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "sickle-harvesting",
-      "to": "mechanical-reaper",
-      "type": "enables",
-      "note": "Cutting standing cereal stalks was the operation generalized to mechanized cutting.",
       "confidence": "inferred"
     },
     {
@@ -6021,6 +8012,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "hearth-cooking",
+      "to": "mesolithic-fish-fermentation",
+      "type": "enables",
+      "note": "Preserving harvested fish extended the food-processing repertoire beyond immediate cooking.",
+      "confidence": "inferred"
+    },
+    {
       "from": "domestication",
       "to": "methane-inhibiting-feed",
       "type": "requires",
@@ -6032,6 +8030,13 @@
       "to": "methane-inhibiting-feed",
       "type": "enables",
       "note": "Rumen fermentation physiology identified microbial pathways that interact with methanogenesis and animal energy supply.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "light-dependent-photosynthesis",
+      "to": "microalgae-photobioreactor",
+      "type": "requires",
+      "note": "Understanding light-driven growth supplied the biological foundation for cultivating photosynthetic microorganisms.",
       "confidence": "inferred"
     },
     {
@@ -6070,25 +8075,25 @@
       "confidence": "inferred"
     },
     {
+      "from": "cavity-magnetron",
+      "to": "microwave-oven",
+      "type": "requires",
+      "note": "The Radarange fed microwaves from a water-cooled magnetron into a metal cooking chamber.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE Spectrum · A History of the Microwave Oven",
+          "url": "https://spectrum.ieee.org/a-history-of-the-microwave-oven",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "electric-grid",
       "to": "microwave-oven",
       "type": "enables",
       "note": "Commercial kitchens could power the oven from mains electricity.",
       "confidence": "inferred"
-    },
-    {
-      "from": "radar",
-      "to": "microwave-oven",
-      "type": "derives-from",
-      "note": "Radar work supplied the microwave source that Raytheon adapted for cooking.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "IEEE Spectrum · The history of microwave cooking",
-          "url": "https://spectrum.ieee.org/microwave-oven",
-          "kind": "institutional"
-        }
-      ]
     },
     {
       "from": "aseptic-uht-milk-packaging",
@@ -6231,6 +8236,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "sustained-yield-forestry",
+      "to": "national-park-conservation",
+      "type": "enables",
+      "note": "Managed natural resources provided a precedent for public land stewardship.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "herschel-infrared-radiation",
+      "to": "ndvi-crop-monitoring",
+      "type": "requires",
+      "note": "NDVI compares near-infrared light scattered by leaves with red light absorbed by their pigments.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "USGS · Landsat Normalized Difference Vegetation Index",
+          "url": "https://www.usgs.gov/landsat-missions/landsat-normalized-difference-vegetation-index",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "land-imaging",
       "to": "ndvi-crop-monitoring",
       "type": "requires",
@@ -6336,6 +8362,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "deep-water-hydroponics",
+      "to": "nutrient-film-hydroponics",
+      "type": "enables",
+      "note": "Tank culture established soilless nutrient delivery before thin-film recirculation methods.",
+      "confidence": "inferred"
+    },
+    {
       "from": "glass-forcing-house",
       "to": "nutrient-film-hydroponics",
       "type": "enables",
@@ -6397,6 +8430,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "agriculture",
+      "to": "orchard-grafting",
+      "type": "enables",
+      "note": "Cultivated fruit trees provided stocks and scions.",
+      "confidence": "inferred"
     },
     {
       "from": "bordeaux-mixture",
@@ -6462,6 +8502,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "artificial-salmon-hatchery",
+      "to": "pelleted-fish-feed",
+      "type": "enables",
+      "note": "Hatchery rearing created demand for consistent formulated diets for cultured fish.",
+      "confidence": "inferred"
+    },
+    {
       "from": "domestication",
       "to": "pelleted-fish-feed",
       "type": "enables",
@@ -6490,6 +8537,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "integrated-pest-management",
+      "to": "pheromone-mating-disruption",
+      "type": "enables",
+      "note": "Integrated management provided a framework for selective nonchemical control.",
+      "confidence": "inferred"
+    },
+    {
       "from": "organophosphate-insecticides",
       "to": "photostable-pyrethroid-insecticides",
       "type": "enables",
@@ -6497,11 +8551,18 @@
       "confidence": "inferred"
     },
     {
-      "from": "agriculture",
+      "from": "darwin-plant-phototropism",
       "to": "plant-auxin-growth-regulation",
       "type": "enables",
-      "note": "Cultivated seedlings provided material for repeated growth and elongation experiments.",
-      "confidence": "inferred"
+      "note": "Shoot-tip light responses gave researchers an experimental system for studying diffusible growth signals.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Power of movement in plants | Darwin Correspondence Project",
+          "url": "https://www.darwinproject.ac.uk/learning/universities/getting-know-darwins-science/power-movement-plants",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "cell-theory",
@@ -6546,6 +8607,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "light-dependent-photosynthesis",
+      "to": "plant-mineral-uptake",
+      "type": "enables",
+      "note": "Plant gas exchange experiments established a basis for quantitative studies of carbon uptake.",
+      "confidence": "inferred"
+    },
+    {
       "from": "oxygen-chemistry",
       "to": "plant-mineral-uptake",
       "type": "enables",
@@ -6574,6 +8642,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "botanical-living-collections",
+      "to": "plant-sexual-fertilization",
+      "type": "requires",
+      "note": "Camerarius used cultivated specimens for comparative experiments on reproduction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "managed-honeybee-hives",
+      "to": "plant-sexual-fertilization",
+      "type": "enables",
+      "note": "Managed bee colonies made insect visits to flowers a part of horticultural observation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "agriculture",
       "to": "plough",
       "type": "requires",
@@ -6585,6 +8667,55 @@
       "to": "plough",
       "type": "requires",
       "note": "Oxen pulled early ploughs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sustained-yield-forestry",
+      "to": "prairie-shelterbelts",
+      "type": "enables",
+      "note": "Planned establishment and management of tree stands supplied the forestry practice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hfcs-enzyme-isomerization",
+      "to": "precision-fermented-dairy",
+      "type": "enables",
+      "note": "Industrial food enzyme processing developed markets for biotechnology-derived food ingredients.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probiotic-fermented-milk",
+      "to": "precision-fermented-dairy",
+      "type": "enables",
+      "note": "Commercial live-culture foods established a precedent for food-grade microbial production.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recombinant-chymosin",
+      "to": "precision-fermented-dairy",
+      "type": "enables",
+      "note": "Recombinant food enzymes demonstrated food-grade microbial protein manufacture.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "textured-plant-protein",
+      "to": "precision-fermented-dairy",
+      "type": "enables",
+      "note": "Soy-based meat analogues provided a setting for fermentation-derived heme flavor ingredients.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "drip-irrigation",
+      "to": "pressure-compensating-drip",
+      "type": "enables",
+      "note": "Drip systems supplied the application for improved emitter regulation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "defined-dairy-starters",
+      "to": "probiotic-fermented-milk",
+      "type": "enables",
+      "note": "Cultivating defined lactic-acid bacteria enabled reproducible live-culture dairy products.",
       "confidence": "inferred"
     },
     {
@@ -6607,6 +8738,32 @@
       "type": "enables",
       "note": "Flexible resilient teat-cup liners and seals support repeated suction cycles.",
       "confidence": "inferred"
+    },
+    {
+      "from": "land-imaging",
+      "to": "radar-forest-disturbance-alerts",
+      "type": "enables",
+      "note": "Repeated satellite observations provided the spatial record required for forest disturbance detection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-aperture-radar",
+      "to": "radar-forest-disturbance-alerts",
+      "type": "requires",
+      "note": "RADD compares successive Sentinel-1 radar images for changes in backscatter from forest canopies even under cloud cover.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Wageningen University & Research · RADD and Sentinel-1 forest monitoring",
+          "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
+          "kind": "institutional"
+        },
+        {
+          "title": "ESA · Sentinel-1’s radar",
+          "url": "https://www.esa.int/media/sentinel-1-s-radar",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "mendelian-inheritance",
@@ -6679,6 +8836,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "defined-dairy-starters",
+      "to": "recombinant-chymosin",
+      "type": "enables",
+      "note": "Standardized microbial starter manufacturing established food-grade fermentation practice.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mycoprotein-fermentation",
       "to": "recombinant-chymosin",
       "type": "enables",
@@ -6707,10 +8871,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "fishery-catch-shares",
+      "to": "reef-restoration",
+      "type": "enables",
+      "note": "Managed fishery harvest can reduce fishing pressure in ecosystems undergoing reef restoration.",
+      "confidence": "inferred"
+    },
+    {
       "from": "land-imaging",
       "to": "reef-restoration",
       "type": "enables",
       "note": "Regional satellite imagery helps teams map shallow reef habitats.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "marine-protected-area",
+      "to": "reef-restoration",
+      "type": "enables",
+      "note": "Marine habitat management supported coordinated protection and restoration of reef systems.",
       "confidence": "inferred"
     },
     {
@@ -6774,6 +8952,20 @@
       "to": "registered-livestock-pedigrees",
       "type": "requires",
       "note": "A durable written register preserved links between named animals and their recorded parents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bow-and-arrow",
+      "to": "regulated-archery-harvest",
+      "type": "requires",
+      "note": "Archery equipment is necessary for the regulated bowhunting method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "scientific-game-management",
+      "to": "regulated-archery-harvest",
+      "type": "enables",
+      "note": "Wildlife management framed hunting as a regulated population-management measure.",
       "confidence": "inferred"
     },
     {
@@ -6854,6 +9046,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "weaver-ant-pest-control",
+      "to": "riley-transcontinental-biocontrol",
+      "type": "enables",
+      "note": "Earlier orchard predator management demonstrated the use of living natural enemies against agricultural pests.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pheromone-mating-disruption",
+      "to": "rnai-crop-pest-spray",
+      "type": "enables",
+      "note": "Species-specific crop protection established demand for alternatives to broad-spectrum pest control.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rna-interference",
+      "to": "rnai-crop-pest-spray",
+      "type": "requires",
+      "note": "RNA interference provided the sequence-specific biological mechanism for sprayable dsRNA pest-control products.",
+      "confidence": "inferred"
+    },
+    {
       "from": "computer-controlled-arm",
       "to": "robotic-milking",
       "type": "enables",
@@ -6917,6 +9130,13 @@
       ]
     },
     {
+      "from": "grain-grinding",
+      "to": "rotary-winnowing-fan",
+      "type": "enables",
+      "note": "Processing harvested grain created demand for reliable cleaning before milling.",
+      "confidence": "inferred"
+    },
+    {
       "from": "domestication",
       "to": "rumen-volatile-fatty-acids",
       "type": "requires",
@@ -6928,6 +9148,13 @@
       "to": "rumen-volatile-fatty-acids",
       "type": "enables",
       "note": "Microbial fermentation research supplied concepts for understanding conversion of feed in the rumen.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-salmon-hatchery",
+      "to": "salmon-net-pen",
+      "type": "enables",
+      "note": "Hatcheries supplied juveniles for rearing in marine enclosures.",
       "confidence": "inferred"
     },
     {
@@ -6963,6 +9190,27 @@
       "to": "satellite-steering",
       "type": "requires",
       "note": "The steering controller actuates the tractor’s wheels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lotka-volterra-dynamics",
+      "to": "scientific-game-management",
+      "type": "enables",
+      "note": "Population models gave a quantitative context for managing animal abundance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "marine-protected-area",
+      "to": "seagrass-carbon-restoration",
+      "type": "enables",
+      "note": "Coastal habitat management provided a setting for organized restoration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rumen-volatile-fatty-acids",
+      "to": "seaweed-methane-feed",
+      "type": "enables",
+      "note": "Knowledge of rumen fermentation supplied the basis for dietary methane interventions.",
       "confidence": "inferred"
     },
     {
@@ -7204,6 +9452,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "mechanical-oilseed-extraction",
+      "to": "solvent-oilseed-extraction",
+      "type": "enables",
+      "note": "Existing industrial oilseed preparation and separation supplied the feedstock and processing context.",
+      "confidence": "inferred"
+    },
+    {
       "from": "controlled-environment-agriculture",
       "to": "space-crop-lighting",
       "type": "enables",
@@ -7260,10 +9515,59 @@
       "confidence": "inferred"
     },
     {
+      "from": "scientific-game-management",
+      "to": "sterile-insect-technique",
+      "type": "enables",
+      "note": "Population management supplied the concept of suppressing recruitment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "carruca-heavy-plough",
+      "to": "stone-underdrainage",
+      "type": "enables",
+      "note": "Raised furrows created by heavy ploughs helped manage runoff and waterlogged soils.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "stone-underdrainage",
+      "type": "enables",
+      "note": "Fired brick provided a durable material for some covered field drainage channels.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mineral-plant-nutrition",
       "to": "superphosphate-fertilizer",
       "type": "enables",
       "note": "Recognition of mineral nutrient requirements provided a scientific rationale for phosphate supplementation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agriculture",
+      "to": "sustained-yield-forestry",
+      "type": "enables",
+      "note": "Managed biological production provided the basis for deliberate renewal of timber stands.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "irrigation",
+      "to": "tdr-soil-moisture",
+      "type": "enables",
+      "note": "Managing crop water made soil moisture measurement operationally useful.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pressure-compensating-drip",
+      "to": "tdr-soil-moisture",
+      "type": "enables",
+      "note": "Uniform micro-irrigation provided a practical application for measuring and scheduling crop water delivery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "solvent-oilseed-extraction",
+      "to": "textured-plant-protein",
+      "type": "enables",
+      "note": "Defatted soybean flour and meal supplied material for protein texturization.",
       "confidence": "inferred"
     },
     {
@@ -7274,10 +9578,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "carruca-heavy-plough",
+      "to": "three-field-rotation",
+      "type": "enables",
+      "note": "Heavy ploughs supported cultivation of clayland fields in medieval rotations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mouldboard-plough",
       "to": "three-field-rotation",
       "type": "enables",
       "note": "Furrow inversion prepares fallow ground for successive autumn and spring plantings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "olive-wine-screw-press",
+      "to": "three-roller-cane-mill",
+      "type": "enables",
+      "note": "Mechanical extraction of plant liquids established the pressing tradition.",
       "confidence": "inferred"
     },
     {
@@ -7323,6 +9641,62 @@
       "confidence": "inferred"
     },
     {
+      "from": "vacuum-sugar-pan",
+      "to": "vacuum-condensed-milk",
+      "type": "enables",
+      "note": "Vacuum evaporation of concentrated sugar solutions established a process applicable to milk concentration.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "beet-sugar-extraction",
+      "to": "vacuum-sugar-pan",
+      "type": "enables",
+      "note": "Industrial sucrose extraction created a refining application for evaporation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-pump",
+      "to": "vacuum-sugar-pan",
+      "type": "requires",
+      "note": "Reduced-pressure apparatus enabled low-temperature evaporation during refining.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "aeroponic-root-mist",
+      "to": "vertical-led-crop-farm",
+      "type": "enables",
+      "note": "Root-mist culture demonstrated an alternative soil-free technique for vertically arranged indoor cultivation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-environment-agriculture",
+      "to": "vertical-led-crop-farm",
+      "type": "enables",
+      "note": "Controlled chambers established environmental crop production.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gan-blue-led",
+      "to": "vertical-led-crop-farm",
+      "type": "requires",
+      "note": "Efficient spectrum-selective LED lighting supplies illumination for stacked indoor growing tiers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "greenhouse-parasitoid-release",
+      "to": "vertical-led-crop-farm",
+      "type": "enables",
+      "note": "Greenhouse parasitoid release supplied a selective insect control technique for protected horticulture.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microalgae-photobioreactor",
+      "to": "vertical-led-crop-farm",
+      "type": "enables",
+      "note": "Light-exposed enclosed culture established methods for controlled photosynthetic production indoors.",
+      "confidence": "inferred"
+    },
+    {
       "from": "conservation-no-till",
       "to": "water-efficient-maize",
       "type": "enables",
@@ -7363,6 +9737,20 @@
       "type": "enables",
       "note": "Repeated vegetation maps could flag uneven crop growth during irrigation trials.",
       "confidence": "projected"
+    },
+    {
+      "from": "orchard-grafting",
+      "to": "weaver-ant-pest-control",
+      "type": "enables",
+      "note": "Organized orchard cultivation provided a habitat for deliberate predator management.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "national-park-conservation",
+      "to": "wolf-restoration",
+      "type": "enables",
+      "note": "Protected landscapes provided an institutional and ecological setting for predator restoration.",
+      "confidence": "inferred"
     },
     {
       "from": "powered-flight",

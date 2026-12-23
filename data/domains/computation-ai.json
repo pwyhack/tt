@@ -106,6 +106,39 @@
       ]
     },
     {
+      "id": "schickard-calculating-clock",
+      "name": "Napier rods and Schickard calculating clock",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1623,
+      "date_label": "1617 rods; 1623 calculating clock",
+      "era": "early-modern",
+      "summary": "Napier published numbered calculating rods in 1617. Schickard described a geared four-operation machine in 1623 combining those rods with a mechanical adder and carry mechanism.",
+      "novelty": "Combines multiplication aids with mechanically carried addition and subtraction.",
+      "sources": [
+        {
+          "title": "Schickard's Calculator and The Pascaline",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/47",
+          "kind": "institutional"
+        },
+        {
+          "title": "History of computing: sixteenth to eighteenth century developments",
+          "url": "https://intranet.csc.liv.ac.uk/~ped/teachadmin/histsci/htmlform/histsci_temp/av.pdf",
+          "kind": "institutional"
+        },
+        {
+          "title": "Napier's bones – National Museums Scotland",
+          "url": "https://www.nms.ac.uk/discover-catalogue/napiers-bones-the-logarithmic-genius-who-revolutionised-calculations",
+          "kind": "institutional"
+        }
+      ],
+      "rediscovery": "Kepler correspondence and drawings rediscovered in the 1930s and 1950s led to working reconstructions after the design had been forgotten."
+    },
+    {
       "id": "pascaline",
       "name": "Mechanical calculator",
       "domain": "computation-ai",
@@ -124,6 +157,94 @@
         {
           "title": "Computer History Museum · Pascal’s calculator drawings",
           "url": "https://www.computerhistory.org/revolution/calculators/1/47/196",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "leibniz-stepped-reckoner",
+      "name": "Leibniz stepped reckoner",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1673,
+      "date_label": "1673 · early calculating machine",
+      "era": "early-modern",
+      "summary": "Leibniz built a mechanical calculating machine with a stepped drum to support the four arithmetic operations; several versions followed.",
+      "novelty": "A variable-engagement drum mechanizes repeated arithmetic operations.",
+      "sources": [
+        {
+          "title": "A Leibniz Stepped Reckoner calculator",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/49/198",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "arithmometer",
+      "name": "Thomas de Colmar arithmometer",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1820,
+      "date_label": "1820 · first model",
+      "era": "industrial",
+      "summary": "Thomas de Colmar introduced a four-operation mechanical calculator using Leibniz's stepped drum; later manufacture made mechanical calculation a commercial business.",
+      "novelty": "Reliable, mass-produced desk calculation for business and science.",
+      "sources": [
+        {
+          "title": "The Arithmometer",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/52",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor-temperature-effect",
+      "name": "Semiconductor temperature-dependent conductivity",
+      "domain": "computation-ai",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1833,
+      "date_label": "1833 · Faraday experiment",
+      "era": "industrial",
+      "summary": "Faraday observed that silver sulfide became more conductive as its temperature increased, the reverse of ordinary metallic conduction.",
+      "novelty": "Identifies a characteristic electrical response of semiconducting materials.",
+      "sources": [
+        {
+          "title": "1833: First Semiconductor Effect is Recorded",
+          "url": "https://www.computerhistory.org/siliconengine/first-semiconductor-effect-is-recorded/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "electromagnetic-relay",
+      "name": "Electromagnetic relay switching",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1835,
+      "date_label": "1835 · Henry demonstration",
+      "era": "industrial",
+      "summary": "Joseph Henry demonstrated one electromagnet controlling a second electrical circuit. Relay contacts subsequently served as repeaters in telegraph networks and as computing switches.",
+      "novelty": "A weak electrical signal controls an independent circuit.",
+      "sources": [
+        {
+          "title": "Joseph Henry Demonstrates Primitive Relay Telegraph",
+          "url": "https://collections.si.edu/search/detail/edanmdm:siris_sic_12484",
           "kind": "institutional"
         }
       ]
@@ -152,6 +273,33 @@
           "title": "Computer History Museum · The Analytical Engine",
           "url": "https://www.computerhistory.org/babbage/engines/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mechanical-tide-predictor",
+      "name": "Kelvin mechanical harmonic tide predictor",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1872,
+      "date_label": "1872 · working machine",
+      "era": "industrial",
+      "summary": "William Thomson's machine combined ten periodic components to draw tidal curves. In 1876 the Thomsons published mechanical integration schemes for differential equations.",
+      "novelty": "Mechanizes continuous mathematical functions using coupled moving parts.",
+      "sources": [
+        {
+          "title": "William Thomson's Tide Predicting Machine, 1872",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53901",
+          "kind": "institutional"
+        },
+        {
+          "title": "Kelvin and Bush: their contributions to today’s system modelling and simulation methods",
+          "url": "https://eprints.gla.ac.uk/345660/",
+          "kind": "paper"
         }
       ]
     },
@@ -382,6 +530,60 @@
       ]
     },
     {
+      "id": "zuse-z1",
+      "name": "Zuse Z1 mechanical binary programmable computer",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1938,
+      "date_label": "1938 · Z1 prototype",
+      "era": "atomic-digital",
+      "summary": "Zuse built a mechanical programmable floating-point calculator with punched tape instructions and separate memory. His subsequent Z2 pilot replaced the arithmetic mechanism with electromagnetic relays.",
+      "novelty": "Tests binary program control, memory and arithmetic in a unified mechanical computing architecture.",
+      "sources": [
+        {
+          "title": "The Z1: Architecture and Algorithms of Konrad Zuse's First Computer",
+          "url": "https://www.mi.fu-berlin.de/inf/groups/ag-ki/publications/Z1-Architecture/index.html",
+          "kind": "paper"
+        },
+        {
+          "title": "Computer Pioneers: Konrad Zuse",
+          "url": "https://history.computer.org/pioneers/zuse.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "stibitz-complex-relay-calculator",
+      "name": "Stibitz complex-number relay calculator",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1939,
+      "date_label": "1939 · Bell Labs Model I",
+      "era": "atomic-digital",
+      "summary": "George Stibitz's Bell Labs calculator used telephone relays to perform complex-number arithmetic, later accepting remote input from a teletype.",
+      "novelty": "Electrical relays automate arithmetic on complex numbers.",
+      "sources": [
+        {
+          "title": "Computers timeline",
+          "url": "https://www.computerhistory.org/timeline/computers/?pStoreID=contenttest",
+          "kind": "institutional"
+        },
+        {
+          "title": "Bell Telephone Laboratories Model I Complex Calculator",
+          "url": "https://tcm.computerhistory.org/reports/ReportCompilation.pdf#page=59",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "zuse-z3",
       "name": "Z3 relay-controlled floating-point computer",
       "domain": "computation-ai",
@@ -415,6 +617,33 @@
       ]
     },
     {
+      "id": "atanasoff-berry-computer",
+      "name": "Atanasoff–Berry electronic binary computer",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1942,
+      "date_label": "1942 · prototype",
+      "era": "atomic-digital",
+      "summary": "Atanasoff and Berry built a special-purpose digital equation solver using electronic binary arithmetic and regenerative capacitor storage.",
+      "novelty": "Separates electronic arithmetic from refreshing stored binary data.",
+      "sources": [
+        {
+          "title": "Computers timeline",
+          "url": "https://www.computerhistory.org/timeline/computers/?pStoreID=contenttest",
+          "kind": "institutional"
+        },
+        {
+          "title": "1942: Atanasoff–Berry Computer",
+          "url": "https://www.computerhistory.org/timeline/1942/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "colossus-computer",
       "name": "Colossus electronic programmable logic computer",
       "domain": "computation-ai",
@@ -434,6 +663,60 @@
           "title": "National Museum of Computing · Colossus",
           "url": "https://www.tnmoc.org/colossus",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "harvard-mark-i",
+      "name": "Harvard Mark I sequence-controlled calculator",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1944,
+      "date_label": "1944 · ASCC operation",
+      "era": "atomic-digital",
+      "summary": "IBM and Howard Aiken's Automatic Sequence Controlled Calculator operated at Harvard with electromechanical arithmetic driven by instructions read from punched tape.",
+      "novelty": "Long numerical calculations execute as automatic sequences.",
+      "sources": [
+        {
+          "title": "Computers timeline",
+          "url": "https://www.computerhistory.org/timeline/computers/?pStoreID=contenttest",
+          "kind": "institutional"
+        },
+        {
+          "title": "The Pioneer Computers",
+          "url": "https://tcm.computerhistory.org/reports/ReportCompilation.pdf#page=71",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "edvac-stored-program-report",
+      "name": "EDVAC stored-program architecture report",
+      "domain": "computation-ai",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1945,
+      "date_label": "1945 · First Draft report",
+      "era": "atomic-digital",
+      "summary": "Von Neumann's First Draft of a Report on the EDVAC described a digital computing architecture with instructions and data held in internal memory.",
+      "novelty": "Sets out a reproducible stored-program architecture for electronic computing.",
+      "sources": [
+        {
+          "title": "First draft of a report on the EDVAC",
+          "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/88/359",
+          "kind": "institutional"
+        },
+        {
+          "title": "First Draft of a Report on the EDVAC",
+          "url": "https://archive.computerhistory.org/resources/text/Knuth_Don_X4100/PDF_index/k-8-pdf/k-8-u2593-Draft-EDVAC.pdf",
+          "kind": "primary"
         }
       ]
     },
@@ -697,6 +980,28 @@
       ]
     },
     {
+      "id": "whirlwind-real-time-computer",
+      "name": "Whirlwind real-time interactive computer",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1951,
+      "date_label": "1951 · machine completed",
+      "era": "atomic-digital",
+      "summary": "MIT's Whirlwind computer was completed as a high-speed real-time digital computer; its interactive display and subsequent core memory work supported real-time control.",
+      "novelty": "Computes and responds interactively within operational deadlines.",
+      "sources": [
+        {
+          "title": "Computers timeline",
+          "url": "https://www.computerhistory.org/timeline/computers/?pStoreID=contenttest",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "compiler",
       "name": "Compiler",
       "domain": "computation-ai",
@@ -721,6 +1026,28 @@
           "title": "Wikipedia · A-0 System",
           "url": "https://en.wikipedia.org/wiki/A-0_System",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "computer-magnetic-tape",
+      "name": "Computer magnetic tape storage",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1952,
+      "date_label": "1952 · IBM 726",
+      "era": "atomic-digital",
+      "summary": "IBM introduced the 726 magnetic tape unit for its 701 computer, using inexpensive coated plastic tape to record digital information.",
+      "novelty": "Reusable sequential digital mass storage replaces large batches of punched cards.",
+      "sources": [
+        {
+          "title": "IBM 726 magnetic tape drive",
+          "url": "https://www.computerhistory.org/revolution/memory-storage/8/258/1032",
+          "kind": "institutional"
         }
       ]
     },
@@ -869,6 +1196,60 @@
           "title": "Rosenblatt · The perceptron",
           "url": "https://doi.org/10.1037/h0042519",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "algol-block-structure",
+      "name": "ALGOL 60 block structure and BNF grammar",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1960,
+      "date_label": "1960 · ALGOL report",
+      "era": "atomic-digital",
+      "summary": "ALGOL 60 specified block-structured procedural programming and described its syntax in Backus–Naur form.",
+      "novelty": "Nested lexical scopes and a formal language grammar support portable compiler implementation.",
+      "sources": [
+        {
+          "title": "Revised Report on the Algorithmic Language ALGOL 60",
+          "url": "https://www.masswerk.at/algol60/report.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "cobol-compiler",
+      "name": "COBOL business programming compiler",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1960,
+      "date_label": "1960 · cross-platform demonstration",
+      "era": "atomic-digital",
+      "summary": "Following Hopper's 1952 A-0 compiler work, COBOL was specified in 1959 and demonstrated on different computer systems in 1960.",
+      "novelty": "Readable record-oriented business programs can be compiled on different computers.",
+      "sources": [
+        {
+          "title": "Software and Languages timeline",
+          "url": "https://www.computerhistory.org/timeline/software-languages/?pStoreID=hp_education%2F1000%27%5B0%5D",
+          "kind": "institutional"
+        },
+        {
+          "title": "Grace Murray Hopper",
+          "url": "https://computerhistory.org/profile/grace-murray-hopper/?alias=bio&person=grace-murray-hopper",
+          "kind": "institutional"
+        },
+        {
+          "title": "Computer Science: Reflections on the Field",
+          "url": "https://www.nationalacademies.org/read/11106/chapter/7",
+          "kind": "institutional"
         }
       ]
     },
@@ -1104,6 +1485,28 @@
       ]
     },
     {
+      "id": "automatic-interaction-detection",
+      "name": "Automatic interaction detection regression trees",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1964,
+      "date_label": "1964 · program completed",
+      "era": "atomic-digital",
+      "summary": "Morgan and Sonquist proposed sequential detection of interactions in survey data in 1963, and a large-scale implementation followed in 1964.",
+      "novelty": "Recursively partitions data into subgroups to locate predictive interactions.",
+      "sources": [
+        {
+          "title": "Finding variables that work",
+          "url": "https://cdn.isr.umich.edu/pubFiles/historicPublications/Findingvariablesthatwork_2587_.PDF",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "static-ram",
       "name": "Static semiconductor RAM",
       "domain": "computation-ai",
@@ -1219,6 +1622,28 @@
         {
           "title": "CHM · Pioneers of semiconductor non-volatile memory",
           "url": "https://computerhistory.org/blog/pioneers-of-semiconductor-non-volatile-memory-nvm-the-first-four-decades/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "simula-object-oriented",
+      "name": "Simula classes and inheritance",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967 · Simula 67",
+      "era": "atomic-digital",
+      "summary": "Simula 67 extended ALGOL-style programs with classes, objects and inheritance for simulation and related programming.",
+      "novelty": "Reusable data and behavior are combined as instantiated objects.",
+      "sources": [
+        {
+          "title": "Software and Languages timeline",
+          "url": "https://www.computerhistory.org/timeline/software-languages/?pStoreID=hp_education%2F1000%27%5B0%5D",
           "kind": "institutional"
         }
       ]
@@ -1344,6 +1769,28 @@
       ]
     },
     {
+      "id": "regular-expression-search",
+      "name": "Compiled regular-expression text matching",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1968,
+      "date_label": "1968 · Thompson paper",
+      "era": "atomic-digital",
+      "summary": "Ken Thompson described compiling regular expressions into efficient matching programs, later underpinning pattern-based Unix editing and search.",
+      "novelty": "Converts a pattern language into executable text-recognition logic.",
+      "sources": [
+        {
+          "title": "Regular expression search algorithm",
+          "url": "https://www.jmeiners.com/efficient-programming-with-components/papers/regular-expressions.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "silicon-gate-mosfet",
       "name": "Self-aligned silicon-gate MOS transistor",
       "domain": "computation-ai",
@@ -1386,6 +1833,28 @@
           "title": "Computer History Museum · MOS dynamic RAM competes with core memory",
           "url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hidden-markov-speech",
+      "name": "Hidden Markov model sequence inference",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1970,
+      "date_label": "1970 · Baum reestimation paper",
+      "era": "atomic-digital",
+      "summary": "The Viterbi algorithm and Baum–Welch parameter reestimation enabled inference and learning over hidden-state sequences, later widely adopted in speech recognition.",
+      "novelty": "Infers latent states and learns transition and emission distributions from observations.",
+      "sources": [
+        {
+          "title": "A tutorial on hidden Markov models and selected applications in speech recognition",
+          "url": "https://www.ee.columbia.edu/~dpwe/e6820/papers/Rabiner89-hmm.pdf",
+          "kind": "paper"
         }
       ]
     },
@@ -1634,6 +2103,50 @@
       ]
     },
     {
+      "id": "xerox-alto-workstation",
+      "name": "Xerox Alto bitmapped workstation",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 8,
+      "year": 1973,
+      "date_label": "1973 · early Alto",
+      "era": "atomic-digital",
+      "summary": "The Alto paired a full-page raster display, mouse and local computing with a network interface; Bravo later provided WYSIWYG text editing.",
+      "novelty": "Integrates direct manipulation and document editing on a personal graphical workstation.",
+      "sources": [
+        {
+          "title": "Xerox Alto Source Code",
+          "url": "https://computerhistory.org/blog/xerox-alto-source-code/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "z-buffer-rasterization",
+      "name": "Z-buffer hidden-surface raster rendering",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1974,
+      "date_label": "1974 · Catmull dissertation",
+      "era": "atomic-digital",
+      "summary": "Catmull developed a raster rendering method that compares interpolated depth against stored pixel depth to resolve visibility.",
+      "novelty": "Stores the nearest visible surface at each pixel during rasterization.",
+      "sources": [
+        {
+          "title": "Computer graphics course notes: visibility algorithms",
+          "url": "https://www.sci.utah.edu/~csilva/papers/course4.pdf",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "personal-computer",
       "name": "Personal computer",
       "domain": "computation-ai",
@@ -1653,6 +2166,28 @@
           "title": "Computer History Museum · Computers timeline",
           "url": "https://www.computerhistory.org/timeline/computers/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "structured-exception-handling",
+      "name": "Structured exception handling",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1975,
+      "date_label": "1975 · Goodenough paper",
+      "era": "atomic-digital",
+      "summary": "Goodenough analyzed language constructs for signaling and handling exceptional conditions in a structured programming context.",
+      "novelty": "Separates failure handling from ordinary control flow through designated handlers.",
+      "sources": [
+        {
+          "title": "Exception handling: issues and a proposed notation",
+          "url": "https://web.eecs.umich.edu/~weimerw/2006-655/reading/goodenough-exceptions.pdf",
+          "kind": "paper"
         }
       ]
     },
@@ -1685,6 +2220,28 @@
       ]
     },
     {
+      "id": "expectation-maximization",
+      "name": "Expectation-maximization for latent-variable models",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1977,
+      "date_label": "1977 · Dempster–Laird–Rubin",
+      "era": "atomic-digital",
+      "summary": "Dempster, Laird and Rubin generalized iterative maximum-likelihood estimation with incomplete data, including finite mixture models.",
+      "novelty": "Alternates expected latent sufficient statistics with parameter maximization.",
+      "sources": [
+        {
+          "title": "Maximum Likelihood from Incomplete Data via the EM Algorithm",
+          "url": "https://doi.org/10.1111/j.2517-6161.1977.tb01600.x",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "write-ahead-transaction-log",
       "name": "Transactional write-ahead logging and recovery",
       "domain": "computation-ai",
@@ -1703,6 +2260,72 @@
         {
           "title": "Gray · Notes on Data Base Operating Systems",
           "url": "https://jimgray.azurewebsites.net/papers/DBOS.pdf?from=https%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fgray%2Fpapers%2FDBOS.pdf&type=path#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "merkle-hash-tree",
+      "name": "Merkle cryptographic hash tree",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1979,
+      "date_label": "1979 · manuscript",
+      "era": "atomic-digital",
+      "summary": "Merkle's 1979 manuscript described tree authentication for a vector of data items using a compact authenticated root and hashes of subtrees.",
+      "novelty": "Hierarchical hashed authentication supports efficient integrity proofs and content addressing.",
+      "sources": [
+        {
+          "title": "A Certified Digital Signature (1979 manuscript)",
+          "url": "https://studylib.net/doc/29040493/ralf-merkle--certified1979",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "digital-signal-processor",
+      "name": "Programmable single-chip digital signal processor",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1980,
+      "date_label": "1980 · NEC μPD7720",
+      "era": "atomic-digital",
+      "summary": "NEC developed the commercial μPD7720 with a hardware multiplier and specialized architecture; Texas Instruments followed with the TMS320 family.",
+      "novelty": "Dedicated instruction and arithmetic hardware enables real-time digital filtering.",
+      "sources": [
+        {
+          "title": "IEEE Milestone: First Commercial Digital Signal Processor Chip",
+          "url": "https://ieee-jp.org/section/tokyo/adm/info/bulletin/No.127eng.pdf",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "recursive-ray-tracing",
+      "name": "Recursive ray tracing for shaded display",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1980,
+      "date_label": "1980 · Whitted publication",
+      "era": "atomic-digital",
+      "summary": "Turner Whitted published a shading model tracing rays through reflections, refractions and shadows to compute pixel intensities.",
+      "novelty": "Recursively models multiple optical paths through a scene.",
+      "sources": [
+        {
+          "title": "An improved illumination model for shaded display",
+          "url": "https://openurl.ebsco.com/contentitem/doi%3A10.1145/358876.358882?id=ebsco%3Adoi%3A10.1145%2F358876.358882&sid=ebsco%3Aplink%3Acrawler",
           "kind": "paper"
         }
       ]
@@ -1764,6 +2387,28 @@
       ]
     },
     {
+      "id": "formal-model-checking",
+      "name": "Automated temporal-logic model checking",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1981,
+      "date_label": "1981 · model checking results",
+      "era": "atomic-digital",
+      "summary": "Clarke and Emerson and independently Queille and Sifakis introduced state-space verification of finite-state systems against temporal properties.",
+      "novelty": "Algorithmically checks system models for property violations and counterexamples.",
+      "sources": [
+        {
+          "title": "ACM Turing Award honors founders of automatic verification",
+          "url": "https://www.cs.utexas.edu/news/2008/acm-turing-award-honors-founders-automatic-verification-technology-enables-faster-more",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "hopfield-network",
       "name": "Hopfield recurrent associative memory",
       "domain": "computation-ai",
@@ -1783,6 +2428,28 @@
           "title": "Hopfield · Neural networks and physical systems with emergent collective computational abilities",
           "url": "https://www.pnas.org/doi/10.1073/pnas.79.8.2554",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "bsd-sockets",
+      "name": "BSD sockets network programming interface",
+      "domain": "computation-ai",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1983,
+      "date_label": "1983 · 4.2BSD",
+      "era": "atomic-digital",
+      "summary": "Berkeley Unix 4.2BSD exposed a socket interface for network communication, including TCP/IP sockets.",
+      "novelty": "Portable endpoint abstractions let applications communicate over a packet network.",
+      "sources": [
+        {
+          "title": "Sockets overview",
+          "url": "https://docs.oracle.com/cd/E19504-01/802-5886/6i9k5sgsk/index.html",
+          "kind": "primary"
         }
       ]
     },
@@ -1856,6 +2523,28 @@
       ]
     },
     {
+      "id": "bayesian-belief-networks",
+      "name": "Bayesian belief networks",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1985,
+      "date_label": "1985 · Pearl belief networks",
+      "era": "atomic-digital",
+      "summary": "Pearl presented probabilistic inference using graphical dependency representations and local belief propagation.",
+      "novelty": "Factorizes joint probabilities using conditional dependencies between variables.",
+      "sources": [
+        {
+          "title": "Bayesian networks: A model of self-activated memory for evidential reasoning",
+          "url": "https://ftp.cs.ucla.edu/tech-report/198_-reports/850021.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "boltzmann-machine",
       "name": "Stochastic Boltzmann machine learning",
       "domain": "computation-ai",
@@ -1875,6 +2564,28 @@
           "title": "Ackley, Hinton and Sejnowski · A learning algorithm for Boltzmann machines",
           "url": "https://www.cs.toronto.edu/~hinton/absps/cogscibm.pdf",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "field-programmable-gate-array",
+      "name": "Field-programmable gate array",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1985,
+      "date_label": "1985 · Xilinx XC2064",
+      "era": "atomic-digital",
+      "summary": "Ross Freeman's configurable logic and routing architecture was commercialized by Xilinx in the XC2064, enabling circuit functions after fabrication.",
+      "novelty": "Reconfigurable on-chip logic and wiring replace custom mask fabrication for many circuits.",
+      "sources": [
+        {
+          "title": "The FPGA Chip Is an IEEE Milestone",
+          "url": "https://spectrum.ieee.org/fpga-chip-ieee-milestone",
+          "kind": "institutional"
         }
       ]
     },
@@ -2078,6 +2789,28 @@
       ]
     },
     {
+      "id": "truetype-outline-fonts",
+      "name": "TrueType hinted outline typography",
+      "domain": "computation-ai",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1991,
+      "date_label": "1991 · Macintosh System 7",
+      "era": "contemporary",
+      "summary": "TrueType, developed by Apple and licensed to Microsoft, provided scalable outline fonts with programmable hinting for screen and print.",
+      "novelty": "Resolution-independent character outlines with size-specific rasterization hints.",
+      "sources": [
+        {
+          "title": "A brief history of TrueType",
+          "url": "https://learn.microsoft.com/en-us/typography/truetype/history",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "kernel-trick-classifier",
       "name": "Kernel-trick nonlinear margin classification",
       "domain": "computation-ai",
@@ -2097,6 +2830,33 @@
           "title": "Boser, Guyon and Vapnik · A training algorithm for optimal margin classifiers",
           "url": "https://web.engr.oregonstate.edu/~huanlian/teaching/ML/2020spring/extra/boser-1992.pdf#page=1",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "reinforce-policy-gradient",
+      "name": "REINFORCE policy-gradient learning",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1992,
+      "date_label": "1992 · Williams paper",
+      "era": "contemporary",
+      "summary": "Bellman formalized Markov decision processes in 1957. Williams introduced REINFORCE in 1992, learning stochastic policies by gradient following to maximize expected reinforcement.",
+      "novelty": "Estimates policy-parameter gradients from sampled actions and rewards.",
+      "sources": [
+        {
+          "title": "Simple statistical gradient-following algorithms for connectionist reinforcement learning",
+          "url": "https://link.springer.com/article/10.1007/BF00992696",
+          "kind": "paper"
+        },
+        {
+          "title": "Reinforcement Learning: An Introduction",
+          "url": "https://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf",
+          "kind": "institutional"
         }
       ]
     },
@@ -2147,6 +2907,28 @@
         {
           "title": "Shor · Algorithms for quantum computation",
           "url": "https://doi.org/10.1109/SFCS.1994.365700",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "adaboost",
+      "name": "AdaBoost adaptive ensemble training",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1995,
+      "date_label": "1995 · boosting algorithm",
+      "era": "contemporary",
+      "summary": "Freund and Schapire presented an adaptive boosting algorithm that reweights training examples to combine weak classifiers into a stronger predictor.",
+      "novelty": "Sequentially emphasizes difficult examples and aggregates weighted learners.",
+      "sources": [
+        {
+          "title": "A decision-theoretic generalization of on-line learning and an application to boosting",
+          "url": "https://www.ee.columbia.edu/~sfchang/course/spr-F05/papers/freund95decisiontheoretic-adaboost.pdf",
           "kind": "paper"
         }
       ]
@@ -2291,6 +3073,28 @@
         {
           "title": "Microsoft Research · Z3: an efficient SMT solver",
           "url": "https://www.microsoft.com/en-us/research/publication/z3-an-efficient-smt-solver/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "gmr-disk-read-head",
+      "name": "Giant magnetoresistance disk read head",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1997,
+      "date_label": "1997 · IBM Deskstar",
+      "era": "contemporary",
+      "summary": "Following Fert and Grünberg's 1988 discovery, IBM shipped a spin-valve GMR head for high-density magnetic hard disks in 1997.",
+      "novelty": "Thin magnetic multilayers amplify weak magnetic readback signals.",
+      "sources": [
+        {
+          "title": "Magnetoresistive read-head HDD introduced",
+          "url": "https://www.computerhistory.org/storageengine/magnetoresistive-read-head-hdd-introduced/",
           "kind": "institutional"
         }
       ]
@@ -2459,6 +3263,28 @@
       ]
     },
     {
+      "id": "programmable-gpu-shaders",
+      "name": "Programmable GPU vertex and pixel shaders",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2001,
+      "date_label": "2001 · DirectX 8 GPU generation",
+      "era": "contemporary",
+      "summary": "The 2001 generation exposed programmable vertex operations and configurable pixel shaders. DirectX 9-era GPUs added fuller pixel programmability in 2002.",
+      "novelty": "Graphics calculations become user-programmable on parallel hardware.",
+      "sources": [
+        {
+          "title": "Cg Tutorial: Graphics Pipeline",
+          "url": "https://download.nvidia.com/developer/cg/Cg_Tutorial/Chapter_1.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "tree-ensemble-learning",
       "name": "Random forests and gradient boosting",
       "domain": "computation-ai",
@@ -2483,6 +3309,28 @@
           "title": "Friedman · Greedy Function Approximation: A Gradient Boosting Machine",
           "url": "https://www.cmi.ac.in/~madhavan/courses/dmml2025/literature/Friedman-Gradient-Boosting-Machine-2001.pdf#page=1",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "pcie-serial-interconnect",
+      "name": "PCI Express serial peripheral interconnect",
+      "domain": "computation-ai",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2002,
+      "date_label": "2002 · draft specification",
+      "era": "contemporary",
+      "summary": "PCI-SIG received the completed 3GIO draft under the PCI Express name, defining scalable serial connectivity for graphics and other peripheral interfaces.",
+      "novelty": "High-speed serial links replace shared parallel expansion buses.",
+      "sources": [
+        {
+          "title": "PCI-SIG Introduces PCI Express",
+          "url": "https://www.intel.com/pressroom/archive/releases/2002/20020417net.htm",
+          "kind": "primary"
         }
       ]
     },
@@ -2612,6 +3460,65 @@
       ]
     },
     {
+      "id": "differential-privacy",
+      "name": "Differential privacy for statistical queries",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2006,
+      "date_label": "2006 · calibrated noise paper",
+      "era": "contemporary",
+      "summary": "Dwork and collaborators formalized a privacy guarantee based on bounding the output distribution change when a dataset differs in one individual.",
+      "novelty": "Calibrated randomized mechanisms bound disclosure about individuals.",
+      "sources": [
+        {
+          "title": "Calibrating Noise to Sensitivity in Private Data Analysis",
+          "url": "https://systems.cs.columbia.edu/private-systems-class/papers/Dwork2006Calibrating.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "distributed-file-table-storage",
+      "name": "Distributed file and LSM-style table storage",
+      "domain": "computation-ai",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2006,
+      "date_label": "2006 · Bigtable paper",
+      "era": "contemporary",
+      "summary": "GFS (2003) and Hadoop HDFS provide distributed file storage. Bigtable (2006) layered scalable sorted key-value storage on GFS with memory tables and immutable sorted tables, using LSM-style compaction.",
+      "novelty": "Separately operated servers cooperate on fault-tolerant files and partitioned structured records.",
+      "sources": [
+        {
+          "title": "Bigtable: A Distributed Storage System for Structured Data",
+          "url": "https://research.google/pubs/bigtable-a-distributed-storage-system-for-structured-data/",
+          "kind": "paper"
+        },
+        {
+          "title": "The Google File System",
+          "url": "https://research.google/pubs/the-google-file-system/",
+          "kind": "paper"
+        },
+        {
+          "title": "HDFS architecture",
+          "url": "https://hadoop.apache.org/docs/r3.4.3/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html",
+          "kind": "primary"
+        },
+        {
+          "title": "Log-structured merge tree slides",
+          "url": "https://www.usenix.org/sites/default/files/conference/protected-files/hotstorage19_slides_ahn.pdf",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "gpu-computing",
       "name": "General-purpose GPU computing",
       "domain": "computation-ai",
@@ -2663,6 +3570,28 @@
       ]
     },
     {
+      "id": "secure-shell-protocol",
+      "name": "Secure Shell authenticated remote access",
+      "domain": "computation-ai",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2006,
+      "date_label": "2006 · SSH-2 architecture RFC",
+      "era": "contemporary",
+      "summary": "The IETF standardized the SSH protocol architecture for encrypted authenticated remote login and multiplexed channels, following SSH's emergence in the 1990s.",
+      "novelty": "Secures interactive remote administration over untrusted networks.",
+      "sources": [
+        {
+          "title": "RFC 4251: The Secure Shell (SSH) Protocol Architecture",
+          "url": "https://www.rfc-editor.org/rfc/rfc4251",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
       "id": "cuda-programming",
       "name": "CUDA parallel GPU programming",
       "domain": "computation-ai",
@@ -2710,6 +3639,50 @@
           "title": "Koch et al. · Charge insensitive qubit design derived from the Cooper pair box",
           "url": "https://arxiv.org/abs/cond-mat/0703002",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "flash-ssd-wear-leveling",
+      "name": "Flash SSD controller and wear leveling",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2008,
+      "date_label": "2008 · flash storage research",
+      "era": "contemporary",
+      "summary": "Flash storage controllers map logical sectors to physical NAND pages and erase blocks, distributing program-erase cycles to extend usable lifetime; documented in 2008 research.",
+      "novelty": "Emulates rewritable block storage and spreads limited flash endurance across cells.",
+      "sources": [
+        {
+          "title": "BPLRU: A Buffer Management Scheme for Improving Random Writes in Flash Storage",
+          "url": "https://www.usenix.org/legacy/event/fast08/tech/full_papers/kim/kim_html/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "v8-browser-jit-sandbox",
+      "name": "V8 browser JavaScript execution engine",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2008,
+      "date_label": "2008 · Chrome launch",
+      "era": "contemporary",
+      "summary": "Chrome introduced V8, a JavaScript engine compiling scripts to machine code and running inside the browser's sandboxed renderer process.",
+      "novelty": "Accelerates web applications while browser process isolation constrains untrusted code.",
+      "sources": [
+        {
+          "title": "Chromium Blog: 2008 V8 and sandbox announcements",
+          "url": "https://blog.chromium.org/2008/?version=published",
+          "kind": "primary"
         }
       ]
     },
@@ -2811,6 +3784,28 @@
         {
           "title": "Vijay et al. · Observation of quantum jumps, full paper",
           "url": "https://arxiv.org/pdf/1009.2969#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "spark-in-memory-dataflow",
+      "name": "Spark in-memory distributed dataflow",
+      "domain": "computation-ai",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2010,
+      "date_label": "2010 · Spark paper",
+      "era": "contemporary",
+      "summary": "Spark introduced resilient distributed datasets for reusing working sets across parallel operations, extending distributed batch dataflow to iterative analytics.",
+      "novelty": "Cached distributed data and lineage-based recomputation accelerate repeated computations.",
+      "sources": [
+        {
+          "title": "Spark: Cluster Computing with Working Sets",
+          "url": "https://www.usenix.org/legacy/event/hotcloud10/tech/full_papers/Zaharia.pdf",
           "kind": "paper"
         }
       ]
@@ -3094,6 +4089,33 @@
       ]
     },
     {
+      "id": "kubernetes-container-orchestration",
+      "name": "Declarative container orchestration",
+      "domain": "computation-ai",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2014,
+      "date_label": "2014 · Kubernetes project unveiled",
+      "era": "contemporary",
+      "summary": "Docker introduced packaged application images in 2013; Kubernetes launched in 2014 to reconcile workloads across clusters. OCI (2015) later standardized container image and runtime formats.",
+      "novelty": "Application deployment and recovery follow declared desired state across machines.",
+      "sources": [
+        {
+          "title": "10 Years of Kubernetes",
+          "url": "https://kubernetes.io/blog/2024/06/06/10-years-of-kubernetes/",
+          "kind": "primary"
+        },
+        {
+          "title": "About the Open Container Initiative",
+          "url": "https://opencontainers.org/about/overview/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "neuromorphic-chip",
       "name": "Neuromorphic chip",
       "domain": "computation-ai",
@@ -3306,6 +4328,114 @@
       ]
     },
     {
+      "id": "trusted-execution-enclave",
+      "name": "Hardware-enforced trusted execution enclaves",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2015,
+      "date_label": "2015 · Intel SGX processors",
+      "era": "contemporary",
+      "summary": "Intel SGX introduced hardware-protected application enclaves on commercial processors, following protected execution architectures such as Arm TrustZone.",
+      "novelty": "Isolates selected code and data from privileged host software.",
+      "sources": [
+        {
+          "title": "Intel Software Guard Extensions",
+          "url": "https://www.intel.com/content/www/us/en/developer/tools/software-guard-extensions/overview.html",
+          "kind": "primary"
+        },
+        {
+          "title": "An Analysis of Intel's Software Guard Extensions",
+          "url": "https://people.csail.mit.edu/devadas/pubs/part_2.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "unet-image-segmentation",
+      "name": "U-Net pixelwise image segmentation",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2015,
+      "date_label": "2015 · U-Net paper",
+      "era": "contemporary",
+      "summary": "Ronneberger and colleagues introduced a convolutional encoder-decoder with skip connections for biomedical image segmentation.",
+      "novelty": "Combines contextual recognition with precise spatial localization.",
+      "sources": [
+        {
+          "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+          "url": "https://arxiv.org/abs/1505.04597",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "yolo-object-detection",
+      "name": "Real-time neural object detection",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2015,
+      "date_label": "2015 · YOLO and Faster R-CNN",
+      "era": "contemporary",
+      "summary": "YOLO and Faster R-CNN introduced architectures for detecting and localizing objects rapidly using convolutional features, with direct prediction or learned region proposals.",
+      "novelty": "Joint classification and localization in a tractable inference pipeline.",
+      "sources": [
+        {
+          "title": "You Only Look Once: Unified, Real-Time Object Detection",
+          "url": "https://arxiv.org/abs/1506.02640",
+          "kind": "paper"
+        },
+        {
+          "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+          "url": "https://arxiv.org/abs/1506.01497",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "graph-neural-message-passing",
+      "name": "Graph neural network message passing",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2016,
+      "date_label": "2016 · graph convolutional networks",
+      "era": "contemporary",
+      "summary": "Early graph neural networks (Scarselli 2009) exchanged node information. Kipf and Welling (2016) introduced graph convolution for semi-supervised node classification.",
+      "novelty": "Learns node representations using features propagated from graph neighborhoods.",
+      "sources": [
+        {
+          "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+          "url": "https://arxiv.org/abs/1609.02907",
+          "kind": "paper"
+        },
+        {
+          "title": "Inference in Probabilistic Graphical Models by Graph Neural Networks",
+          "url": "https://openreview.net/pdf?id=rkN1pF1vz",
+          "kind": "paper"
+        },
+        {
+          "title": "Neural Message Passing for Quantum Chemistry",
+          "url": "https://arxiv.org/abs/1704.01212",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "layer-normalization",
       "name": "Per-example layer normalization",
       "domain": "computation-ai",
@@ -3324,6 +4454,50 @@
         {
           "title": "Ba et al. · Layer Normalization",
           "url": "https://arxiv.org/abs/1607.06450",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "nvlink-gpu-fabric",
+      "name": "NVLink high-speed GPU interconnect fabric",
+      "domain": "computation-ai",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2016,
+      "date_label": "2016 · Pascal NVLink",
+      "era": "contemporary",
+      "summary": "NVIDIA introduced NVLink in Pascal-based systems for high-bandwidth GPU-to-GPU data movement and access between accelerators.",
+      "novelty": "Multiple accelerator devices cooperate through dedicated high-throughput links.",
+      "sources": [
+        {
+          "title": "How NVLink Will Enable Faster, Easier Multi-GPU Computing",
+          "url": "https://developer.nvidia.com/blog/?p=4058",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "tpu-systolic-matrix-processor",
+      "name": "TPU systolic array matrix accelerator",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2016,
+      "date_label": "2016 · TPU disclosed",
+      "era": "contemporary",
+      "summary": "Google disclosed its first TPU in 2016. A large systolic matrix multiply unit accelerated neural inference; its datacenter performance was detailed in 2017.",
+      "novelty": "Regular dataflow through a multiply-accumulate array accelerates low-precision matrix operations.",
+      "sources": [
+        {
+          "title": "In-Datacenter Performance Analysis of a Tensor Processing Unit",
+          "url": "https://arxiv.org/abs/1704.04760",
           "kind": "paper"
         }
       ]
@@ -3459,6 +4633,50 @@
       ]
     },
     {
+      "id": "bert-masked-language-model",
+      "name": "BERT masked bidirectional pretraining",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2018,
+      "date_label": "2018 · BERT paper",
+      "era": "contemporary",
+      "summary": "BERT introduced bidirectional Transformer pretraining with masked tokens, followed by task-specific fine-tuning for language understanding.",
+      "novelty": "Learns contextual representations using both preceding and following tokens.",
+      "sources": [
+        {
+          "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "url": "https://arxiv.org/abs/1810.04805",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "hardware-ray-tracing",
+      "name": "Real-time hardware ray tracing cores",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2018,
+      "date_label": "2018 · NVIDIA Turing",
+      "era": "contemporary",
+      "summary": "Turing GPUs introduced dedicated RT cores for accelerated bounding-volume traversal and ray intersection, supporting interactive ray-traced graphics.",
+      "novelty": "Dedicated hardware offloads ray intersection calculations from programmable shaders.",
+      "sources": [
+        {
+          "title": "NVIDIA Turing Architecture In-Depth",
+          "url": "https://developer.nvidia.com/blog/nvidia-turing-architecture-in-depth/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "rydberg-atom-array",
       "name": "Rydberg neutral-atom qubit arrays",
       "domain": "computation-ai",
@@ -3510,6 +4728,28 @@
       ]
     },
     {
+      "id": "wafer-scale-ai-chip",
+      "name": "Wafer-scale integrated AI processor",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2019,
+      "date_label": "2019 · Cerebras WSE",
+      "era": "contemporary",
+      "summary": "Cerebras unveiled a wafer-scale engine integrating 1.2 trillion transistors, a cross-reticle mesh, compute cores and local memory.",
+      "novelty": "Computing and communication span nearly an entire wafer as a single processor.",
+      "sources": [
+        {
+          "title": "Cerebras Systems Unveils the Industry's First Trillion Transistor Chip",
+          "url": "https://www.cerebras.ai/press-release/cerebras-systems-unveils-the-industrys-first-trillion-transistor-chip?_sp=d84fda11-cdca-4aae-8144-992288bccfc4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "large-language-model",
       "name": "Few-shot language model",
       "domain": "computation-ai",
@@ -3556,6 +4796,28 @@
         {
           "title": "Hoffmann et al. · Training Compute-Optimal Large Language Models",
           "url": "https://arxiv.org/abs/2203.15556",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "retrieval-augmented-generation",
+      "name": "Retrieval-augmented language generation",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2020,
+      "date_label": "2020 · RAG paper",
+      "era": "contemporary",
+      "summary": "Lewis and colleagues combined neural generation with an external document index and learned retrieval for knowledge-intensive tasks.",
+      "novelty": "Generation conditions on retrieved evidence alongside learned parameters.",
+      "sources": [
+        {
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "url": "https://arxiv.org/abs/2005.11401",
           "kind": "paper"
         }
       ]
@@ -3727,6 +4989,77 @@
       ]
     },
     {
+      "id": "whisper-speech-recognition",
+      "name": "Whisper weakly supervised speech recognition",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2022,
+      "date_label": "2022 · Whisper released",
+      "era": "contemporary",
+      "summary": "Whisper trained a speech recognition and translation model on large-scale weakly supervised multilingual audio-text pairs.",
+      "novelty": "Broadly robust zero-shot speech transcription from diverse audio.",
+      "sources": [
+        {
+          "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+          "url": "https://arxiv.org/abs/2212.04356",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "agentic-tool-execution",
+      "name": "Language-model tool-use reasoning loops",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2023,
+      "date_label": "2023 · ReAct publication",
+      "era": "contemporary",
+      "summary": "ReAct paired reasoning with actions and observations. AutoGen (2023) extended agent conversations to tool calls, code execution and feedback.",
+      "novelty": "Model outputs trigger external actions whose results condition subsequent reasoning.",
+      "sources": [
+        {
+          "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+          "url": "https://arxiv.org/abs/2210.03629",
+          "kind": "paper"
+        },
+        {
+          "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+          "url": "https://arxiv.org/abs/2308.08155",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "diffusion-transformer",
+      "name": "Diffusion transformer image generation",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2023,
+      "date_label": "2023 · DiT publication",
+      "era": "contemporary",
+      "summary": "Peebles and Xie replaced the conventional diffusion backbone with a Transformer operating on latent image patches, benchmarking larger models and more compute.",
+      "novelty": "Applies scalable Transformer architectures to denoising-based generation.",
+      "sources": [
+        {
+          "title": "Scalable Diffusion Models with Transformers",
+          "url": "https://arxiv.org/abs/2212.09748",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "direct-preference-optimization",
       "name": "Direct preference optimization (DPO)",
       "domain": "computation-ai",
@@ -3746,6 +5079,77 @@
           "title": "Rafailov et al. · Direct Preference Optimization",
           "url": "https://arxiv.org/abs/2305.18290",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "learned-radiance-field-rendering",
+      "name": "NeRF and 3D Gaussian splatting",
+      "domain": "computation-ai",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2023,
+      "date_label": "2023 · 3D Gaussian splatting",
+      "era": "contemporary",
+      "summary": "NeRF (2020) learned continuous scene radiance fields from posed images; 3D Gaussian splatting (2023) optimized explicit volumetric primitives for real-time view synthesis.",
+      "novelty": "Reconstructs appearance from photographs for novel-view rendering.",
+      "sources": [
+        {
+          "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+          "url": "https://arxiv.org/abs/2308.04079",
+          "kind": "paper"
+        },
+        {
+          "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+          "url": "https://arxiv.org/abs/2003.08934",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "webgpu",
+      "name": "WebGPU browser graphics and compute API",
+      "domain": "computation-ai",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2023,
+      "date_label": "2023 · Chrome 113",
+      "era": "contemporary",
+      "summary": "Chrome 113 shipped WebGPU, an API exposing modern GPU graphics and general compute capabilities through browser validation and isolation.",
+      "novelty": "Browser applications gain portable programmable GPU computation and rendering.",
+      "sources": [
+        {
+          "title": "WebGPU: Unlocking modern GPU access in the browser",
+          "url": "https://developer.chrome.com/blog/webgpu-io2023/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "olympiad-neurosymbolic-proving",
+      "name": "Neuro-symbolic mathematical olympiad proving",
+      "domain": "computation-ai",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2024,
+      "date_label": "2024 · IMO problem evaluation",
+      "era": "contemporary",
+      "summary": "AlphaProof and AlphaGeometry 2 solved four of six 2024 IMO problems in an evaluation scored by mathematicians at silver-medal standard.",
+      "novelty": "Combines learned search with symbolic mathematical reasoning to construct solutions.",
+      "sources": [
+        {
+          "title": "AI achieves silver-medal standard solving International Mathematical Olympiad problems",
+          "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
+          "kind": "primary"
         }
       ]
     },
@@ -4442,6 +5846,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "cart-decision-trees",
+      "to": "adaboost",
+      "type": "enables",
+      "note": "Weak decision trees provide convenient base classifiers for boosting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probability-theory",
+      "to": "adaboost",
+      "type": "enables",
+      "note": "Learning-theoretic bounds motivate combining weak hypotheses into a stronger classifier.",
+      "confidence": "inferred"
+    },
+    {
       "from": "backpropagation",
       "to": "adam-optimizer",
       "type": "enables",
@@ -4477,6 +5895,13 @@
       ]
     },
     {
+      "from": "large-language-model",
+      "to": "agentic-tool-execution",
+      "type": "requires",
+      "note": "A prompt-conditioned language model produces actions and interprets their observations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "chip-design-automation",
       "to": "ai-accelerator",
       "type": "requires",
@@ -4491,10 +5916,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "digital-signal-processor",
+      "to": "ai-accelerator",
+      "type": "enables",
+      "note": "Dedicated numeric datapaths and multiply-accumulate hardware provide a precedent for specialized neural chips.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "field-programmable-gate-array",
+      "to": "ai-accelerator",
+      "type": "enables",
+      "note": "Reconfigurable circuits permit rapid prototyping of specialized neural processing architectures.",
+      "confidence": "inferred"
+    },
+    {
       "from": "matrix-algebra",
       "to": "ai-accelerator",
       "type": "enables",
       "note": "Its core is a grid of units that multiplies matrices.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "compiler",
+      "to": "algol-block-structure",
+      "type": "enables",
+      "note": "Automatic translation of high-level programs made formal syntax and nested block structure practical.",
       "confidence": "inferred"
     },
     {
@@ -4526,6 +5972,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "precision-metal-planer",
+      "to": "analytical-engine",
+      "type": "enables",
+      "note": "Joseph Clement's planing and turning tools made the accurate flat parts for Babbage's engines, showing such mechanisms could be built.",
+      "confidence": "inferred"
+    },
+    {
       "from": "geometry",
       "to": "antikythera-mechanism",
       "type": "enables",
@@ -4547,6 +6000,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "leibniz-stepped-reckoner",
+      "to": "arithmometer",
+      "type": "derives-from",
+      "note": "De Colmar adapted the stepped drum to a practical commercial calculator.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Mass-Produced Calculators",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/52",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "stored-program",
       "to": "assembler",
       "type": "requires",
@@ -4561,6 +6028,34 @@
       ]
     },
     {
+      "from": "gaussian-elimination",
+      "to": "atanasoff-berry-computer",
+      "type": "requires",
+      "note": "The machine solved linear systems by repeatedly eliminating one variable between pairs of equations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "atanasoff-berry-computer",
+      "type": "requires",
+      "note": "Electronic switching implements the binary arithmetic circuitry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "least-squares",
+      "to": "automatic-interaction-detection",
+      "type": "enables",
+      "note": "The method selects partitions using a variance-reduction criterion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probability-theory",
+      "to": "automatic-interaction-detection",
+      "type": "enables",
+      "note": "Statistical comparison of group means identifies informative survey splits.",
+      "confidence": "inferred"
+    },
+    {
       "from": "chip-design-automation",
       "to": "autonomous-chip-design",
       "type": "requires",
@@ -4572,6 +6067,13 @@
       "to": "autonomous-chip-design",
       "type": "requires",
       "note": "Language models translate a specification into hardware description code.",
+      "confidence": "projected"
+    },
+    {
+      "from": "agentic-tool-execution",
+      "to": "autonomous-research-agent",
+      "type": "enables",
+      "note": "Iterative tool use offers a mechanism for running experiments and incorporating external results.",
       "confidence": "projected"
     },
     {
@@ -4652,6 +6154,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "reverse-mode-differentiation",
+      "to": "backpropagation",
+      "type": "enables",
+      "note": "Backpropagation is reverse-mode differentiation applied to network weights, though its 1986 authors reached it separately.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "computer-magnetic-tape",
+      "to": "batch-monitor",
+      "type": "enables",
+      "note": "Sequential machine-readable job storage supports automated batch processing.",
+      "confidence": "inferred"
+    },
+    {
       "from": "stored-program",
       "to": "batch-monitor",
       "type": "requires",
@@ -4663,6 +6179,20 @@
       "to": "batch-normalization",
       "type": "requires",
       "note": "Neural training provides mini-batch activation statistics and gradients for learned affine parameters.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probability-theory",
+      "to": "bayesian-belief-networks",
+      "type": "requires",
+      "note": "Bayesian inference represents conditional probability and updates beliefs using observations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transformer",
+      "to": "bert-masked-language-model",
+      "type": "requires",
+      "note": "BERT uses a bidirectional stack of Transformer encoders.",
       "confidence": "inferred"
     },
     {
@@ -4684,6 +6214,13 @@
       "to": "bipolar-junction-transistor",
       "type": "requires",
       "note": "The device is two p-n junctions placed back to back around a thin base.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "teal-little-crystal-pulling",
+      "to": "bipolar-junction-transistor",
+      "type": "requires",
+      "note": "Grown junctions were formed by changing the doping while a germanium crystal was pulled from the melt.",
       "confidence": "inferred"
     },
     {
@@ -4778,6 +6315,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "tcp-ip",
+      "to": "bsd-sockets",
+      "type": "enables",
+      "note": "The TCP/IP protocol suite supplies network transports exposed through sockets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "unix",
+      "to": "bsd-sockets",
+      "type": "requires",
+      "note": "BSD extends the Unix operating system with a network communication interface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "algol-block-structure",
+      "to": "c-programming-language",
+      "type": "enables",
+      "note": "Block-structured procedural languages supplied established syntax and scoping concepts for subsequent systems languages.",
+      "confidence": "inferred"
+    },
+    {
       "from": "compiler",
       "to": "c-programming-language",
       "type": "enables",
@@ -4799,17 +6357,10 @@
       ]
     },
     {
-      "from": "least-squares",
+      "from": "automatic-interaction-detection",
       "to": "cart-decision-trees",
       "type": "enables",
-      "note": "Squared-error regression loss scores partitions for continuous targets.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "probability-theory",
-      "to": "cart-decision-trees",
-      "type": "enables",
-      "note": "Class proportions and impurity estimates score candidate splits from a training sample.",
+      "note": "Sequential data partitioning established a practical statistical approach to decision tree induction.",
       "confidence": "inferred"
     },
     {
@@ -4956,6 +6507,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "interactive-geometric-cad",
+      "to": "chip-design-automation",
+      "type": "enables",
+      "note": "Graphical geometric editing supports interactive circuit layout.",
+      "confidence": "inferred"
+    },
+    {
       "from": "matrix-algebra",
       "to": "chip-design-automation",
       "type": "enables",
@@ -4974,6 +6532,13 @@
       "to": "chiplet-interposer",
       "type": "enables",
       "note": "Partitioning and routing large circuits across dies requires layout design tools.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "flip-chip-c4-solder-bumps",
+      "to": "chiplet-interposer",
+      "type": "requires",
+      "note": "Dies sit face-down on the interposer through fine-pitch solder microbumps, a shrunken form of the C4 joint.",
       "confidence": "inferred"
     },
     {
@@ -5110,6 +6675,13 @@
       ]
     },
     {
+      "from": "compiler",
+      "to": "cobol-compiler",
+      "type": "requires",
+      "note": "Compiler methods translate business-oriented programs into executable machine instructions.",
+      "confidence": "inferred"
+    },
+    {
       "from": "switching-logic",
       "to": "colossus-computer",
       "type": "enables",
@@ -5131,10 +6703,31 @@
       "confidence": "inferred"
     },
     {
+      "to": "compiler",
+      "type": "enables",
+      "note": "Grace Hopper gained programming experience working with Aiken at Harvard before developing early electronic computer compilers.",
+      "confidence": "documented",
+      "from": "harvard-mark-i",
+      "sources": [
+        {
+          "title": "Grace Murray Hopper",
+          "url": "https://computerhistory.org/profile/grace-murray-hopper/?alias=bio&person=grace-murray-hopper",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "stored-program",
       "to": "compiler",
       "type": "requires",
       "note": "Programs that write programs need stored, modifiable code.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "magnetic-tape-recording",
+      "to": "computer-magnetic-tape",
+      "type": "requires",
+      "note": "A reusable coated magnetic ribbon provides the medium for encoded data.",
       "confidence": "inferred"
     },
     {
@@ -5166,10 +6759,10 @@
       ]
     },
     {
-      "from": "voltaic-pile",
+      "from": "semiconductor-temperature-effect",
       "to": "crystal-rectifier",
       "type": "enables",
-      "note": "A steady voltage source made asymmetric crystal current measurable.",
+      "note": "Experiments established that crystalline materials can exhibit electrical behavior unlike metallic conductors.",
       "confidence": "inferred"
     },
     {
@@ -5292,6 +6885,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "reinforce-policy-gradient",
+      "to": "deep-reinforcement-learning",
+      "type": "enables",
+      "note": "Direct optimization of stochastic policies provides a foundation for neural policy-gradient methods.",
+      "confidence": "inferred"
+    },
+    {
       "from": "calculus",
       "to": "differential-analyzer",
       "type": "requires",
@@ -5303,6 +6903,34 @@
       "to": "differential-analyzer",
       "type": "enables",
       "note": "Electric motors turned the long shafts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-tide-predictor",
+      "to": "differential-analyzer",
+      "type": "enables",
+      "note": "Kelvin's later mechanical integration proposals helped establish continuous mechanical equation solving.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Kelvin and Bush: their contributions to today’s system modelling and simulation methods",
+          "url": "https://eprints.gla.ac.uk/345660/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "probability-theory",
+      "to": "differential-privacy",
+      "type": "requires",
+      "note": "Randomized privacy mechanisms are defined by probability distributions over outputs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "relational-database",
+      "to": "differential-privacy",
+      "type": "enables",
+      "note": "Statistical database queries supply an application for randomized disclosure controls.",
       "confidence": "inferred"
     },
     {
@@ -5334,6 +6962,13 @@
       ]
     },
     {
+      "from": "markov-dependent-chains",
+      "to": "diffusion-model",
+      "type": "requires",
+      "note": "Noise is added, and its removal learned, as the steps of a Markov chain.",
+      "confidence": "inferred"
+    },
+    {
       "from": "statistical-mechanics",
       "to": "diffusion-model",
       "type": "enables",
@@ -5355,10 +6990,66 @@
       ]
     },
     {
+      "from": "diffusion-model",
+      "to": "diffusion-transformer",
+      "type": "requires",
+      "note": "The method learns denoising transitions in a generative diffusion process.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transformer",
+      "to": "diffusion-transformer",
+      "type": "requires",
+      "note": "Transformer blocks act as the learned denoising backbone.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fast-fourier-transform",
+      "to": "digital-signal-processor",
+      "type": "enables",
+      "note": "Efficient frequency-domain algorithms motivate dedicated multiply-accumulate processing hardware.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microprocessor",
+      "to": "digital-signal-processor",
+      "type": "enables",
+      "note": "Single-chip programmable processors made dedicated signal-processing instruction sets practical.",
+      "confidence": "inferred"
+    },
+    {
       "from": "instruction-tuning-rlhf",
       "to": "direct-preference-optimization",
       "type": "derives-from",
       "note": "DPO rewrites the preference-alignment objective used in RLHF as a direct policy loss.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "b-tree-index",
+      "to": "distributed-file-table-storage",
+      "type": "enables",
+      "note": "Sorted indexing methods established efficient lookup and range access to ordered stored records.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gmr-disk-read-head",
+      "to": "distributed-file-table-storage",
+      "type": "enables",
+      "note": "High-density disk recording makes large replicated storage collections more economical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "linux",
+      "to": "distributed-file-table-storage",
+      "type": "enables",
+      "note": "Commodity Linux servers provide a platform for large distributed storage clusters.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mapreduce",
+      "to": "distributed-file-table-storage",
+      "type": "enables",
+      "note": "Distributed batch processing supports large-scale ingestion and transformation of structured data.",
       "confidence": "inferred"
     },
     {
@@ -5432,6 +7123,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "turing-machine",
+      "to": "edvac-stored-program-report",
+      "type": "enables",
+      "note": "Universal computation establishes the theoretical basis for a machine executing encoded instructions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "electromagnetic-relay",
+      "type": "enables",
+      "note": "Electromagnetic experimentation established control of mechanical motion by electrical circuits.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "atanasoff-berry-computer",
+      "to": "electronic-computer",
+      "type": "enables",
+      "note": "ENIAC co-designer John Mauchly saw the ABC after it became functional, exposing him to electronic binary calculation.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "1942: Atanasoff–Berry Computer",
+          "url": "https://www.computerhistory.org/timeline/1942/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "bistable-flip-flop",
       "to": "electronic-computer",
       "type": "enables",
@@ -5479,6 +7198,20 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "hidden-markov-speech",
+      "to": "expectation-maximization",
+      "type": "derives-from",
+      "note": "Baum-Welch reestimation is an earlier case of iterative maximum likelihood with hidden variables.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probability-theory",
+      "to": "expectation-maximization",
+      "type": "requires",
+      "note": "Expectation and likelihood are computed from probabilistic models of observations and hidden data.",
+      "confidence": "inferred"
     },
     {
       "from": "lisp-garbage-collection",
@@ -5537,10 +7270,31 @@
       "confidence": "projected"
     },
     {
+      "from": "chip-design-automation",
+      "to": "field-programmable-gate-array",
+      "type": "enables",
+      "note": "Synthesis and placement tools convert circuit descriptions into configurable hardware.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "field-programmable-gate-array",
+      "type": "requires",
+      "note": "Integrated configurable logic blocks and interconnect are fabricated on one chip.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cmos-logic",
       "to": "finfet",
       "type": "enables",
       "note": "Complementary digital scaling motivated low-leakage multigate MOS transistors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "epitaxial-silicon-on-insulator",
+      "to": "finfet",
+      "type": "enables",
+      "note": "Early FinFETs were etched from silicon-on-insulator films, whose insulating base isolates each fin and stops the etch.",
       "confidence": "inferred"
     },
     {
@@ -5579,6 +7333,13 @@
       ]
     },
     {
+      "from": "flash-memory",
+      "to": "flash-ssd-wear-leveling",
+      "type": "requires",
+      "note": "Flash translation maps writes around the erase-before-write and endurance constraints of flash memory.",
+      "confidence": "inferred"
+    },
+    {
       "from": "gpu-tensor-cores",
       "to": "flashattention",
       "type": "enables",
@@ -5612,6 +7373,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "predicate-logic",
+      "to": "formal-model-checking",
+      "type": "enables",
+      "note": "Formal logical specifications provide a language for expressing verifiable properties.",
+      "confidence": "inferred"
     },
     {
       "from": "assembler",
@@ -5677,6 +7445,13 @@
       ]
     },
     {
+      "from": "hafnium-high-k-dielectric",
+      "to": "gate-all-around-fet",
+      "type": "enables",
+      "note": "High-permittivity gate insulators wrap each thin channel without the leakage of an equally capacitive oxide layer.",
+      "confidence": "inferred"
+    },
+    {
       "from": "deep-learning",
       "to": "generative-adversarial-network",
       "type": "requires",
@@ -5712,10 +7487,31 @@
       ]
     },
     {
+      "from": "merkle-hash-tree",
+      "to": "git-version-control",
+      "type": "enables",
+      "note": "A hash-linked hierarchy supports identifying and validating versioned content.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hard-disk",
+      "to": "gmr-disk-read-head",
+      "type": "enables",
+      "note": "Magnetic recording drives provide the application for high-sensitivity read heads.",
+      "confidence": "inferred"
+    },
+    {
       "from": "compiler",
       "to": "gpu-computing",
       "type": "requires",
       "note": "CUDA extends a compiled language so that code can target the GPU.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "copper-dual-damascene",
+      "to": "gpu-computing",
+      "type": "enables",
+      "note": "Low-resistance copper wiring let large graphics chips connect many parallel processors.",
       "confidence": "inferred"
     },
     {
@@ -5733,6 +7529,20 @@
       ]
     },
     {
+      "from": "pcie-serial-interconnect",
+      "to": "gpu-computing",
+      "type": "enables",
+      "note": "Fast host-device links support movement of computation data and GPU results.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "programmable-gpu-shaders",
+      "to": "gpu-computing",
+      "type": "enables",
+      "note": "Programmable shading establishes execution of application-specified computations on GPUs.",
+      "confidence": "inferred"
+    },
+    {
       "from": "vector-register-processing",
       "to": "gpu-computing",
       "type": "enables",
@@ -5744,6 +7554,13 @@
       "to": "gpu-tensor-cores",
       "type": "enables",
       "note": "Matrix engines for neural workloads demonstrated the value of dedicated multiply-accumulate datapaths.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cowos-chip-on-wafer-substrate",
+      "to": "gpu-tensor-cores",
+      "type": "enables",
+      "note": "Volta mounted its large GPU die and HBM2 stacks on a CoWoS interposer, feeding the tensor cores enough memory bandwidth.",
       "confidence": "inferred"
     },
     {
@@ -5761,10 +7578,24 @@
       "confidence": "inferred"
     },
     {
-      "from": "bitmap-framebuffer",
-      "to": "graphics-processor",
+      "from": "tpu-systolic-matrix-processor",
+      "to": "gpu-tensor-cores",
       "type": "enables",
-      "note": "Raster graphics processors accelerate drawing operations on memory-resident images.",
+      "note": "Special-purpose matrix units demonstrate the efficiency of low-precision neural computation.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "graph-neural-message-passing",
+      "type": "enables",
+      "note": "Belief propagation supplies a precedent for local message exchange when learning and reasoning on graphical structures.",
+      "confidence": "inferred",
+      "from": "bayesian-belief-networks"
+    },
+    {
+      "from": "convolutional-network",
+      "to": "graph-neural-message-passing",
+      "type": "enables",
+      "note": "Convolution generalizes to neighborhood aggregation on graph-structured data.",
       "confidence": "inferred"
     },
     {
@@ -5810,6 +7641,13 @@
       ]
     },
     {
+      "from": "z-buffer-rasterization",
+      "to": "graphics-processor",
+      "type": "enables",
+      "note": "Per-pixel visibility tests are a workload implemented in raster graphics hardware.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bitmap-framebuffer",
       "to": "gui",
       "type": "requires",
@@ -5831,6 +7669,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "interactive-geometric-cad",
+      "to": "gui",
+      "type": "enables",
+      "note": "Interactive drafting demonstrates direct manipulation of screen objects.",
+      "confidence": "inferred"
+    },
+    {
       "from": "smalltalk",
       "to": "gui",
       "type": "enables",
@@ -5843,6 +7688,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "computer-magnetic-tape",
+      "to": "hard-disk",
+      "type": "enables",
+      "note": "Computer tape storage established storage subsystems and the need for faster random access.",
+      "confidence": "inferred"
     },
     {
       "from": "electromagnetic-induction",
@@ -5891,6 +7743,62 @@
       "to": "hardware-cache-memory",
       "type": "enables",
       "note": "Fast static semiconductor storage made a small automatically managed CPU cache practical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "programmable-gpu-shaders",
+      "to": "hardware-ray-tracing",
+      "type": "enables",
+      "note": "Programmable shaders perform ray-hit shading and combine results with raster graphics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quasi-monte-carlo",
+      "to": "hardware-ray-tracing",
+      "type": "enables",
+      "note": "Low-discrepancy sampling spreads a few rays per pixel evenly, cutting noise enough for real-time ray budgets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recursive-ray-tracing",
+      "to": "hardware-ray-tracing",
+      "type": "enables",
+      "note": "Ray tracing supplies the traversal and intersection operations accelerated by RT cores.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "analytical-engine",
+      "to": "harvard-mark-i",
+      "type": "enables",
+      "note": "Babbage's programmable mechanical arithmetic inspired Aiken's automated calculator.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-relay",
+      "to": "harvard-mark-i",
+      "type": "enables",
+      "note": "Relay controls support electromechanical sequencing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tabulating-machine",
+      "to": "harvard-mark-i",
+      "type": "enables",
+      "note": "IBM's punched-media equipment provided experience with automatically controlled calculating machinery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dynamic-programming",
+      "to": "hidden-markov-speech",
+      "type": "requires",
+      "note": "The Viterbi recurrence uses dynamic programming to decode a most likely state path.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "markov-dependent-chains",
+      "to": "hidden-markov-speech",
+      "type": "requires",
+      "note": "Hidden Markov models describe a probabilistic sequence of latent Markov states.",
       "confidence": "inferred"
     },
     {
@@ -5989,6 +7897,13 @@
       "to": "imagenet",
       "type": "enables",
       "note": "Low-cost digital camera sensors enlarged the pool of photographs available for visual datasets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "jpeg-compression",
+      "to": "imagenet",
+      "type": "enables",
+      "note": "Web photographs were stored and shared as JPEG files, which made millions of images practical to collect.",
       "confidence": "inferred"
     },
     {
@@ -6111,6 +8026,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "hilbert-function-space",
+      "to": "kernel-trick-classifier",
+      "type": "enables",
+      "note": "A positive-definite kernel acts as an inner product in a Hilbert space that is never computed explicitly.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kkt-constrained-optimality",
+      "to": "kernel-trick-classifier",
+      "type": "requires",
+      "note": "Optimality conditions pick out the few training points with nonzero multipliers that define the margin.",
+      "confidence": "inferred"
+    },
+    {
       "from": "matrix-algebra",
       "to": "kernel-trick-classifier",
       "type": "requires",
@@ -6130,6 +8059,27 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "cloud-computing",
+      "to": "kubernetes-container-orchestration",
+      "type": "enables",
+      "note": "Large clusters of commodity machines provide a setting for declarative container management.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "linux-containers",
+      "to": "kubernetes-container-orchestration",
+      "type": "requires",
+      "note": "Container isolation and resource controls are needed to run packaged workloads across cluster hosts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "secure-shell-protocol",
+      "to": "kubernetes-container-orchestration",
+      "type": "enables",
+      "note": "Authenticated remote administration assists provisioning and managing cluster hosts.",
+      "confidence": "inferred"
     },
     {
       "from": "information-theory",
@@ -6174,6 +8124,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "flash-ssd-wear-leveling",
+      "to": "large-language-model",
+      "type": "enables",
+      "note": "High-throughput solid-state storage helps serve large datasets and checkpoints.",
+      "confidence": "inferred"
+    },
+    {
       "from": "information-theory",
       "to": "large-language-model",
       "type": "enables",
@@ -6185,6 +8142,13 @@
       "to": "large-language-model",
       "type": "enables",
       "note": "Measured compute, model and data scaling relationships guided large training runs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nvlink-gpu-fabric",
+      "to": "large-language-model",
+      "type": "enables",
+      "note": "High-bandwidth accelerator connections reduce communication overhead in distributed model training.",
       "confidence": "inferred"
     },
     {
@@ -6237,6 +8201,34 @@
       ]
     },
     {
+      "from": "gpu-computing",
+      "to": "learned-radiance-field-rendering",
+      "type": "enables",
+      "note": "Parallel computation accelerates optimization and rendering of reconstructed scenes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "recursive-ray-tracing",
+      "to": "learned-radiance-field-rendering",
+      "type": "enables",
+      "note": "Ray-based rendering provides the geometric basis for synthesizing views of learned scenes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "topographic-photogrammetry",
+      "to": "learned-radiance-field-rendering",
+      "type": "enables",
+      "note": "Photogrammetric triangulation recovers the camera poses, and the sparse points, from which scene optimization starts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pascaline",
+      "to": "leibniz-stepped-reckoner",
+      "type": "enables",
+      "note": "Mechanical registers and carrying mechanisms provided a basis for improved geared arithmetic.",
+      "confidence": "inferred"
+    },
+    {
       "from": "quantum-entanglement-distribution",
       "to": "linear-optical-quantum-gate",
       "type": "enables",
@@ -6248,6 +8240,13 @@
       "to": "linear-optical-quantum-gate",
       "type": "requires",
       "note": "Measurement and interference of photonic quantum states implement effective nonlinear gate operations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bsd-sockets",
+      "to": "linux",
+      "type": "enables",
+      "note": "The BSD sockets API provided a model for network programming in Unix-compatible kernels.",
       "confidence": "inferred"
     },
     {
@@ -6384,6 +8383,13 @@
       ]
     },
     {
+      "from": "svd-pca-numerical-reduction",
+      "to": "low-rank-adaptation",
+      "type": "derives-from",
+      "note": "LoRA stores a weight update as the product of two thin matrices, the low-rank form that truncated SVD made standard.",
+      "confidence": "inferred"
+    },
+    {
       "from": "backpropagation",
       "to": "lstm",
       "type": "requires",
@@ -6402,6 +8408,13 @@
       "to": "magnetic-core-memory",
       "type": "requires",
       "note": "Reversal of magnetic flux induces a pulse in the sense wire.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "soft-ferrite-ceramic",
+      "to": "magnetic-core-memory",
+      "type": "enables",
+      "note": "Insulating ferrite ceramics suppress eddy currents, letting tiny pressed cores switch magnetization in microseconds.",
       "confidence": "inferred"
     },
     {
@@ -6440,6 +8453,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "fourier-analysis",
+      "to": "mechanical-tide-predictor",
+      "type": "requires",
+      "note": "Harmonic analysis supplies the periodic components combined by the machine.",
+      "confidence": "inferred"
+    },
+    {
       "from": "radar",
       "to": "mercury-delay-line-memory",
       "type": "enables",
@@ -6458,6 +8478,13 @@
       "to": "mercury-delay-line-memory",
       "type": "enables",
       "note": "EDSAC used circulating memory to retain executable instructions and working values.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "merkle-hash-tree",
+      "type": "enables",
+      "note": "Cryptographic authentication motivates compact verification of many data items.",
       "confidence": "inferred"
     },
     {
@@ -6528,6 +8555,13 @@
       "to": "microprocessor",
       "type": "enables",
       "note": "Logic design made it possible to express computing functions as networks of switches.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ultrasonic-semiconductor-wirebond",
+      "to": "microprocessor",
+      "type": "enables",
+      "note": "Fine ultrasonic wire bonds connect the die's perimeter pads to package leads without melting the chip metallization.",
       "confidence": "inferred"
     },
     {
@@ -6692,6 +8726,27 @@
       "confidence": "projected"
     },
     {
+      "from": "gpu-computing",
+      "to": "nvlink-gpu-fabric",
+      "type": "requires",
+      "note": "The connected devices execute parallel GPU workloads and exchange intermediate values.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "proof-assistant",
+      "to": "olympiad-neurosymbolic-proving",
+      "type": "enables",
+      "note": "Formal proof systems check intermediate mathematical reasoning and complete proofs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transformer",
+      "to": "olympiad-neurosymbolic-proving",
+      "type": "enables",
+      "note": "Learned language model search can guide construction of mathematical proofs.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mosfet",
       "to": "one-transistor-dram-cell",
       "type": "requires",
@@ -6769,6 +8824,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "interrupt-dma-channel",
+      "to": "pcie-serial-interconnect",
+      "type": "enables",
+      "note": "Peripheral data movement mechanisms motivate a fast scalable host-device interconnect.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electronic-computer",
       "to": "perceptron",
       "type": "enables",
@@ -6825,10 +8887,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "xerox-alto-workstation",
+      "to": "personal-computer",
+      "type": "enables",
+      "note": "Alto prototypes established the practical design of a personal graphical workstation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ai-accelerator",
       "to": "photonic-ai-accelerator",
       "type": "derives-from",
       "note": "It copies the matrix grid of digital accelerators and replaces wires with light.",
+      "confidence": "projected"
+    },
+    {
+      "from": "copper-hybrid-wafer-bonding",
+      "to": "photonic-ai-accelerator",
+      "type": "enables",
+      "note": "Dense direct copper bonds can join photonic and electronic dies with little parasitic capacitance between modulator and driver.",
       "confidence": "projected"
     },
     {
@@ -6837,6 +8913,13 @@
       "type": "requires",
       "note": "The light paths and modulators are made with silicon photonics.",
       "confidence": "projected"
+    },
+    {
+      "from": "graphics-processor",
+      "to": "programmable-gpu-shaders",
+      "type": "requires",
+      "note": "Programmable shaders execute on the graphics processing architecture.",
+      "confidence": "inferred"
     },
     {
       "from": "dynamic-programming",
@@ -6853,10 +8936,24 @@
       ]
     },
     {
+      "from": "markov-dependent-chains",
+      "to": "q-learning",
+      "type": "requires",
+      "note": "The convergence argument models the environment as a Markov process whose next state depends on the current state and action.",
+      "confidence": "inferred"
+    },
+    {
       "from": "probability-theory",
       "to": "q-learning",
       "type": "enables",
       "note": "Stochastic transition and reward models formalize the value-learning problem.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bell-inequality-test",
+      "to": "quantum-algorithm",
+      "type": "enables",
+      "note": "Bell tests gave physical evidence for entanglement, which quantum algorithms create between registers.",
       "confidence": "inferred"
     },
     {
@@ -6979,6 +9076,41 @@
       ]
     },
     {
+      "from": "matrix-algebra",
+      "to": "recursive-ray-tracing",
+      "type": "enables",
+      "note": "Vector and matrix operations support the ray and surface intersection calculations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "compiler",
+      "to": "regular-expression-search",
+      "type": "requires",
+      "note": "Pattern compilation transforms a regular expression into machine instructions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dynamic-programming",
+      "to": "reinforce-policy-gradient",
+      "type": "enables",
+      "note": "Markov decision process optimization establishes the sequential decision setting for policy learning.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probability-theory",
+      "to": "reinforce-policy-gradient",
+      "type": "requires",
+      "note": "Stochastic gradient-following relies on expected rewards and action probabilities.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "relational-database",
+      "type": "enables",
+      "note": "Large-scale business record processing established demand for structured data management and more flexible querying.",
+      "confidence": "inferred",
+      "from": "cobol-compiler"
+    },
+    {
       "from": "hard-disk",
       "to": "relational-database",
       "type": "enables",
@@ -7012,6 +9144,20 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "bert-masked-language-model",
+      "to": "retrieval-augmented-generation",
+      "type": "enables",
+      "note": "Pretrained contextual encoders enable neural document retrieval and matching.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transformer",
+      "to": "retrieval-augmented-generation",
+      "type": "requires",
+      "note": "RAG uses pretrained sequence generation and learned retrieval models.",
+      "confidence": "inferred"
     },
     {
       "from": "fortran-compiler",
@@ -7091,6 +9237,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "differential-privacy",
+      "to": "scalable-ai-oversight",
+      "type": "enables",
+      "note": "Private aggregation can protect individual observations while reporting oversight metrics.",
+      "confidence": "projected"
+    },
+    {
       "from": "direct-preference-optimization",
       "to": "scalable-ai-oversight",
       "type": "enables",
@@ -7133,6 +9286,48 @@
       "confidence": "projected"
     },
     {
+      "from": "mechanical-clock",
+      "to": "schickard-calculating-clock",
+      "type": "enables",
+      "note": "Clockmaking supplies precision gearing used in the calculating mechanism.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "place-value-zero",
+      "to": "schickard-calculating-clock",
+      "type": "requires",
+      "note": "The numbered rods and geared registers use positional decimal arithmetic.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bsd-sockets",
+      "to": "secure-shell-protocol",
+      "type": "enables",
+      "note": "Socket interfaces offer applications access to the network transport used by SSH implementations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "secure-shell-protocol",
+      "type": "requires",
+      "note": "Public-key authentication and key exchange secure remote sessions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ohm-resistance-law",
+      "to": "semiconductor-temperature-effect",
+      "type": "enables",
+      "note": "Resistance measurements allow conductivity changes under heating to be observed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "semiconductor-temperature-effect",
+      "type": "requires",
+      "note": "Faraday used a voltaic battery to measure current through the material.",
+      "confidence": "inferred"
+    },
+    {
       "from": "deep-learning",
       "to": "sequence-attention",
       "type": "requires",
@@ -7165,6 +9360,13 @@
       "to": "silicon-gate-mosfet",
       "type": "requires",
       "note": "A silicon-gate device preserves the insulated field-effect gate while aligning it to the junctions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "epitaxial-silicon-on-insulator",
+      "to": "silicon-photonics",
+      "type": "enables",
+      "note": "A silicon film on a lower-index insulator confines light in the waveguide core; later wafers used buried oxide instead of sapphire.",
       "confidence": "inferred"
     },
     {
@@ -7210,6 +9412,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "algol-block-structure",
+      "to": "simula-object-oriented",
+      "type": "derives-from",
+      "note": "Simula extends the ALGOL 60 language with object-oriented simulation constructs.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Software and Languages timeline",
+          "url": "https://www.computerhistory.org/timeline/software-languages/?pStoreID=hp_education%2F1000%27%5B0%5D",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "logarithms",
       "to": "slide-rule",
       "type": "requires",
@@ -7231,6 +9447,13 @@
       ]
     },
     {
+      "from": "simula-object-oriented",
+      "to": "smalltalk",
+      "type": "enables",
+      "note": "Class-based object programming supplies an earlier model for reusable objects and messages.",
+      "confidence": "inferred"
+    },
+    {
       "from": "time-sharing",
       "to": "smalltalk",
       "type": "enables",
@@ -7243,6 +9466,20 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "distributed-file-table-storage",
+      "to": "spark-in-memory-dataflow",
+      "type": "enables",
+      "note": "Distributed storage supplies parallel access to large datasets for processing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mapreduce",
+      "to": "spark-in-memory-dataflow",
+      "type": "derives-from",
+      "note": "Spark extends fault-tolerant parallel batch execution to iterative operations using reusable datasets.",
+      "confidence": "inferred"
     },
     {
       "from": "deep-learning",
@@ -7294,6 +9531,20 @@
       ]
     },
     {
+      "from": "electromagnetic-relay",
+      "to": "stibitz-complex-relay-calculator",
+      "type": "requires",
+      "note": "Telephone relays implement the calculator's arithmetic circuits.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Bell Telephone Laboratories Model I Complex Calculator",
+          "url": "https://tcm.computerhistory.org/reports/ReportCompilation.pdf#page=59",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "analytical-engine",
       "to": "stored-program",
       "type": "enables",
@@ -7313,6 +9564,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "edvac-stored-program-report",
+      "to": "stored-program",
+      "type": "enables",
+      "note": "The EDVAC report circulated an architecture for storing instructions with data.",
+      "confidence": "inferred"
     },
     {
       "from": "electronic-computer",
@@ -7341,6 +9599,20 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "algol-block-structure",
+      "to": "structured-exception-handling",
+      "type": "enables",
+      "note": "Nested blocks provide scopes within which handlers can be defined.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "helium-dilution-refrigerator",
+      "to": "superconducting-qubit",
+      "type": "requires",
+      "note": "Millikelvin cooling keeps thermal energy from exciting the circuit out of its quantum states.",
+      "confidence": "inferred"
     },
     {
       "from": "josephson-junction",
@@ -7455,6 +9727,13 @@
       ]
     },
     {
+      "from": "de-morgan-formal-logic",
+      "to": "switching-logic",
+      "type": "enables",
+      "note": "De Morgan duality converts series relay contacts into parallel ones, giving the rules for inverting and simplifying circuits.",
+      "confidence": "inferred"
+    },
+    {
       "from": "differential-analyzer",
       "to": "switching-logic",
       "type": "enables",
@@ -7462,10 +9741,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "telephone",
+      "from": "electromagnetic-relay",
       "to": "switching-logic",
       "type": "enables",
-      "note": "Telephone exchanges were the large relay networks that needed a design method.",
+      "note": "Relay contacts embody the binary switching circuits that Shannon analyzed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "arithmometer",
+      "to": "tabulating-machine",
+      "type": "enables",
+      "note": "Commercial mechanical arithmetic established demand for automated numerical business processing.",
       "confidence": "inferred"
     },
     {
@@ -7557,6 +9843,13 @@
       "to": "touchscreen",
       "type": "enables",
       "note": "It was proposed for air traffic control, where operators worked at radar screens.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ai-accelerator",
+      "to": "tpu-systolic-matrix-processor",
+      "type": "derives-from",
+      "note": "The TPU specializes machine-learning acceleration in a matrix multiplication array.",
       "confidence": "inferred"
     },
     {
@@ -7686,6 +9979,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "ramsey-separated-fields",
+      "to": "transmon-qubit",
+      "type": "enables",
+      "note": "Two separated microwave pulses reveal phase drift, the Ramsey measurement used to test a transmon's protected coherence.",
+      "confidence": "inferred"
+    },
+    {
       "from": "superconducting-qubit",
       "to": "transmon-qubit",
       "type": "requires",
@@ -7698,6 +9998,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "electromagnetic-ion-trap",
+      "to": "trapped-ion-quantum-gate",
+      "type": "requires",
+      "note": "The trap holds the ion whose internal and motional states carry the quantum logic.",
+      "confidence": "inferred"
     },
     {
       "from": "laser-cooling",
@@ -7735,6 +10042,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "adaboost",
+      "to": "tree-ensemble-learning",
+      "type": "enables",
+      "note": "Sequential boosting established a major approach for training ensembles of decision trees.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bootstrap-resampling",
+      "to": "tree-ensemble-learning",
+      "type": "requires",
+      "note": "Random forests train each tree on a bootstrap sample, so averaging the trees cancels much of their variance.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cart-decision-trees",
       "to": "tree-ensemble-learning",
       "type": "requires",
@@ -7749,32 +10070,25 @@
       ]
     },
     {
-      "from": "least-squares",
-      "to": "tree-ensemble-learning",
+      "from": "postscript-page-description",
+      "to": "truetype-outline-fonts",
       "type": "enables",
-      "note": "Gradient boosting generalizes stagewise fitting including squared-error regression.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Friedman · Greedy Function Approximation: A Gradient Boosting Machine",
-          "url": "https://www.cmi.ac.in/~madhavan/courses/dmml2025/literature/Friedman-Gradient-Boosting-Machine-2001.pdf#page=1",
-          "kind": "paper"
-        }
-      ]
+      "note": "Outline typography helps establish the demand for scalable fonts and compatible rendering.",
+      "confidence": "inferred"
     },
     {
-      "from": "probability-theory",
-      "to": "tree-ensemble-learning",
+      "from": "public-key-crypto",
+      "to": "trusted-execution-enclave",
       "type": "enables",
-      "note": "Random sampling and generalization analysis underpin randomized tree aggregation.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Breiman · Random Forests",
-          "url": "https://www.stat.berkeley.edu/~breiman/randomforest2001.pdf",
-          "kind": "paper"
-        }
-      ]
+      "note": "Cryptographic attestations allow remote clients to verify a protected execution environment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "virtual-memory",
+      "to": "trusted-execution-enclave",
+      "type": "enables",
+      "note": "Hardware memory protection provides a foundation for stronger per-enclave isolation.",
+      "confidence": "inferred"
     },
     {
       "from": "godel-incompleteness",
@@ -7788,6 +10102,13 @@
       "to": "turing-machine",
       "type": "requires",
       "note": "Turing answered a question about whether statements of formal logic can be decided.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "deep-learning",
+      "to": "unet-image-segmentation",
+      "type": "requires",
+      "note": "Deep feature learning supplies the encoder-decoder representation.",
       "confidence": "inferred"
     },
     {
@@ -7810,6 +10131,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "regular-expression-search",
+      "to": "unix",
+      "type": "enables",
+      "note": "Pattern matching supports text-processing tools in the Unix environment.",
+      "confidence": "inferred"
     },
     {
       "from": "time-sharing",
@@ -7838,6 +10166,41 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "adaptive-jit-compilation",
+      "to": "v8-browser-jit-sandbox",
+      "type": "enables",
+      "note": "Run-time compilation accelerates execution of dynamic JavaScript programs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lisp-garbage-collection",
+      "to": "v8-browser-jit-sandbox",
+      "type": "enables",
+      "note": "Automatic memory reclamation supports managed JavaScript object lifetimes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "structured-exception-handling",
+      "to": "v8-browser-jit-sandbox",
+      "type": "enables",
+      "note": "Language exception semantics give JavaScript programs controlled recovery from exceptional execution.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "truetype-outline-fonts",
+      "to": "v8-browser-jit-sandbox",
+      "type": "enables",
+      "note": "Scalable font rendering enables resolution-independent web page display.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "virtual-memory",
+      "to": "v8-browser-jit-sandbox",
+      "type": "enables",
+      "note": "Protected process address spaces isolate browser renderer execution.",
+      "confidence": "inferred"
     },
     {
       "from": "thermionic-emission",
@@ -7889,6 +10252,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "expectation-maximization",
+      "to": "variational-autoencoder",
+      "type": "enables",
+      "note": "Latent-variable likelihood estimation provides a statistical basis for learning with unobserved variables.",
+      "confidence": "inferred"
+    },
+    {
       "from": "probability-theory",
       "to": "variational-autoencoder",
       "type": "requires",
@@ -7914,6 +10284,20 @@
       "to": "vector-register-processing",
       "type": "enables",
       "note": "Vector and matrix calculations supply workloads that reuse an arithmetic operation across arrays.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "plated-through-hole-pcb",
+      "to": "vector-register-processing",
+      "type": "enables",
+      "note": "The Cray-1 packed its fast logic on multilayer boards whose plated holes carry signals and power between layers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "formal-model-checking",
+      "to": "verified-kernel",
+      "type": "enables",
+      "note": "Automated state-space verification provides tools for analyzing system behavior and finding counterexamples.",
       "confidence": "inferred"
     },
     {
@@ -8043,6 +10427,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "ai-accelerator",
+      "to": "wafer-scale-ai-chip",
+      "type": "requires",
+      "note": "Wafer-scale integration combines many neural computing cores and local memories.",
+      "confidence": "inferred"
+    },
+    {
       "from": "adaptive-jit-compilation",
       "to": "webassembly",
       "type": "enables",
@@ -8071,6 +10462,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "v8-browser-jit-sandbox",
+      "to": "webassembly",
+      "type": "enables",
+      "note": "Browser script engines provide an execution environment for portable compiled modules.",
+      "confidence": "inferred"
+    },
+    {
       "from": "world-wide-web",
       "to": "webassembly",
       "type": "requires",
@@ -8083,6 +10481,48 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "v8-browser-jit-sandbox",
+      "to": "webgpu",
+      "type": "enables",
+      "note": "Browser process isolation and validation provide a controlled interface to GPU workloads.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cathode-ray-tube",
+      "to": "whirlwind-real-time-computer",
+      "type": "enables",
+      "note": "Cathode-ray displays make the real-time computational results visible to operators.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stibitz-complex-relay-calculator",
+      "to": "whirlwind-real-time-computer",
+      "type": "enables",
+      "note": "Remote relay-calculator operation demonstrated interactive input and output over communication links.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stored-program",
+      "to": "whirlwind-real-time-computer",
+      "type": "requires",
+      "note": "Stored instructions permit rapid interactive changes to calculation and control tasks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hidden-markov-speech",
+      "to": "whisper-speech-recognition",
+      "type": "enables",
+      "note": "Statistical speech recognition established sequence transcription and evaluation methods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transformer",
+      "to": "whisper-speech-recognition",
+      "type": "requires",
+      "note": "Whisper uses an encoder-decoder Transformer for speech transcription.",
+      "confidence": "inferred"
     },
     {
       "from": "deep-learning",
@@ -8169,6 +10609,34 @@
       ]
     },
     {
+      "from": "bitmap-framebuffer",
+      "to": "xerox-alto-workstation",
+      "type": "requires",
+      "note": "Raster memory stores the full-page graphical display.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "computer-mouse",
+      "to": "xerox-alto-workstation",
+      "type": "requires",
+      "note": "The mouse provides direct pointing input for graphical applications.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "deep-learning",
+      "to": "yolo-object-detection",
+      "type": "requires",
+      "note": "Deep convolutional feature learning supplies the detector's learned image representations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bitmap-framebuffer",
+      "to": "z-buffer-rasterization",
+      "type": "enables",
+      "note": "Raster graphics memory provides a per-pixel grid for storing color and depth.",
+      "confidence": "inferred"
+    },
+    {
       "from": "probability-theory",
       "to": "zero-knowledge-proofs",
       "type": "requires",
@@ -8180,6 +10648,20 @@
       "to": "zero-knowledge-proofs",
       "type": "enables",
       "note": "Cryptographic hardness problems supplied early examples of knowledge-limited proofs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "elliptic-curve-cryptography",
+      "to": "zk-snark",
+      "type": "requires",
+      "note": "Pinocchio encodes its short proofs as elliptic-curve points and checks them with pairings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "merkle-hash-tree",
+      "to": "zk-snark",
+      "type": "enables",
+      "note": "Merkle commitments enable proofs about committed collections of data.",
       "confidence": "inferred"
     },
     {
@@ -8197,109 +10679,46 @@
       "confidence": "inferred"
     },
     {
+      "from": "binary-arithmetic",
+      "to": "zuse-z1",
+      "type": "requires",
+      "note": "The Z1 represented and added numbers in binary, so each sliding metal part needed only two positions.",
+      "confidence": "inferred"
+    },
+    {
       "from": "place-value-zero",
+      "to": "zuse-z1",
+      "type": "enables",
+      "note": "A positional binary representation supports separate mantissa and exponent arithmetic.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tabulating-machine",
+      "to": "zuse-z1",
+      "type": "enables",
+      "note": "Punched media and mechanical registers established precedents for automatic numerical processing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-relay",
       "to": "zuse-z3",
-      "type": "enables",
-      "note": "Positional notation supplies the basis for encoding binary significands and scaled exponents.",
+      "type": "requires",
+      "note": "The Z3 performs arithmetic and control through electromechanical relay switching.",
       "confidence": "inferred"
     },
     {
-      "from": "telephone",
+      "from": "zuse-z1",
       "to": "zuse-z3",
-      "type": "enables",
-      "note": "Electromechanical telephone relays supplied the switching components needed for binary registers and arithmetic.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "reverse-mode-differentiation",
-      "to": "backpropagation",
-      "type": "enables",
-      "note": "Backpropagation is reverse-mode differentiation applied to network weights, though its 1986 authors reached it separately.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "hafnium-high-k-dielectric",
-      "to": "gate-all-around-fet",
-      "type": "enables",
-      "note": "High-permittivity gate insulators wrap each thin channel without the leakage of an equally capacitive oxide layer.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "bell-inequality-test",
-      "to": "quantum-algorithm",
-      "type": "enables",
-      "note": "Bell tests gave physical evidence for entanglement, which quantum algorithms create between registers.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "jpeg-compression",
-      "to": "imagenet",
-      "type": "enables",
-      "note": "Web photographs were stored and shared as JPEG files, which made millions of images practical to collect.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "copper-dual-damascene",
-      "to": "gpu-computing",
-      "type": "enables",
-      "note": "Low-resistance copper wiring let large graphics chips connect many parallel processors.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electromagnetic-ion-trap",
-      "to": "trapped-ion-quantum-gate",
-      "type": "requires",
-      "note": "The trap holds the ion whose internal and motional states carry the quantum logic.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "helium-dilution-refrigerator",
-      "to": "superconducting-qubit",
-      "type": "requires",
-      "note": "Millikelvin cooling keeps thermal energy from exciting the circuit out of its quantum states.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "teal-little-crystal-pulling",
-      "to": "bipolar-junction-transistor",
-      "type": "requires",
-      "note": "Grown junctions were formed by changing the doping while a germanium crystal was pulled from the melt.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "kkt-constrained-optimality",
-      "to": "kernel-trick-classifier",
-      "type": "requires",
-      "note": "Optimality conditions pick out the few training points with nonzero multipliers that define the margin.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "hilbert-function-space",
-      "to": "kernel-trick-classifier",
-      "type": "enables",
-      "note": "A positive-definite kernel acts as an inner product in a Hilbert space that is never computed explicitly.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "markov-dependent-chains",
-      "to": "q-learning",
-      "type": "requires",
-      "note": "The convergence argument models the environment as a Markov process whose next state depends on the current state and action.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "markov-dependent-chains",
-      "to": "diffusion-model",
-      "type": "requires",
-      "note": "Noise is added, and its removal learned, as the steps of a Markov chain.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "elliptic-curve-cryptography",
-      "to": "zk-snark",
-      "type": "requires",
-      "note": "Pinocchio encodes its short proofs as elliptic-curve points and checks them with pairings.",
-      "confidence": "inferred"
+      "type": "derives-from",
+      "note": "Zuse converted the Z1 architecture to relay operation using experience from the intermediate Z2 pilot.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Computer Pioneers: Konrad Zuse",
+          "url": "https://history.computer.org/pioneers/zuse.html",
+          "kind": "primary"
+        }
+      ]
     }
   ]
 }

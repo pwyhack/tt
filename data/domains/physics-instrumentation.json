@@ -10,6 +10,34 @@
   "roots": [],
   "nodes": [
     {
+      "id": "shadow-clock-sundial",
+      "name": "Shadow clock and sundial",
+      "domain": "physics-instrumentation",
+      "subdomain": "timekeeping",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1500,
+      "date_label": "c. 1500 BCE",
+      "era": "bronze-iron",
+      "summary": "Egyptian and Babylonian shadow clocks used a cast shadow moving across marked divisions to measure daytime. A surviving Egyptian example dates to around 1500 BCE.",
+      "novelty": "Solar position became a readable measure of daytime rather than an informal estimate.",
+      "sources": [
+        {
+          "title": "NIST · A walk through time: early clocks",
+          "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks",
+          "kind": "institutional"
+        },
+        {
+          "title": "Halim Museum · Egyptian sundial",
+          "url": "https://www.halimmuseum.org/archive/egyptian-sundial",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "water-clock",
       "name": "Water clock",
       "domain": "physics-instrumentation",
@@ -42,6 +70,33 @@
       ]
     },
     {
+      "id": "planispheric-astrolabe",
+      "name": "Planispheric astronomical astrolabe",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 100,
+      "date_label": "By c. 100 CE",
+      "era": "classical",
+      "summary": "An adjustable stereographic sky map gives stellar altitude and time. Its underlying projection is associated with Hipparchus in the second century BCE; the instrument was known by the first century CE.",
+      "novelty": "A portable geometric instrument converted observations into celestial coordinates and time.",
+      "sources": [
+        {
+          "title": "Oxford History of Science Museum · Astrolabe",
+          "url": "https://www.mhs.ox.ac.uk/epact/article.php?ArticleID=2",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -150,
+        100
+      ]
+    },
+    {
       "id": "zhang-heng-seismoscope",
       "name": "Zhang Heng’s seismoscope",
       "domain": "physics-instrumentation",
@@ -61,6 +116,29 @@
         {
           "title": "Science Museum Group · Model of the Zhang Heng seismoscope",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co54055/model-of-the-zhang-heng-seismoscope",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "observational-armillary-sphere",
+      "name": "Graduated observational armillary sphere",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 150,
+      "date_label": "c. 150 CE",
+      "era": "classical",
+      "summary": "Ptolemy described a ring assembly in the Almagest around 150 CE which measured the ecliptic coordinates of celestial bodies.",
+      "novelty": "The celestial coordinate grid became a physical instrument for angular observation.",
+      "sources": [
+        {
+          "title": "Oxford History of Science Museum · Armillary sphere",
+          "url": "https://www.mhs.ox.ac.uk/epact/article.php?ArticleID=1",
           "kind": "institutional"
         }
       ]
@@ -244,6 +322,130 @@
       ]
     },
     {
+      "id": "astronomical-cross-staff",
+      "name": "Graduated astronomical cross-staff",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1342,
+      "date_label": "c. 1342",
+      "era": "medieval",
+      "summary": "Levi ben Gerson described a graduated rod with a sliding transverse vane around 1342, for measuring the separation of sight lines to celestial or surveyed objects.",
+      "novelty": "A sliding linear scale made angular observations portable.",
+      "sources": [
+        {
+          "title": "Oxford History of Science Museum · Cross-staff",
+          "url": "https://www.mhs.ox.ac.uk/epact/article.php?ArticleID=5",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "nunes-nonius",
+      "name": "Nunes concentric graduated nonius",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1542,
+      "date_label": "1542",
+      "era": "early-modern",
+      "summary": "Pedro Nunes published the nonius in De crepusculis: concentric angular scales with differing numbers of divisions allowed fractions of a degree to be resolved.",
+      "novelty": "Subdivisions of an angular graduation became readable using multiple scales.",
+      "sources": [
+        {
+          "title": "Portuguese Navy · Revista da Armada, Nónio",
+          "url": "https://www.marinha.pt/conteudos_externos/Revista_Armada/PDF/2002/RA2002.pdf#page=109",
+          "kind": "institutional"
+        },
+        {
+          "title": "Museo Galileo · Nonius (vernier)",
+          "url": "https://catalogue.museogalileo.it/indepth/NoniusVernier.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "tycho-mural-quadrant",
+      "name": "Tycho Brahe precision mural quadrant",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1582,
+      "date_label": "1582",
+      "era": "early-modern",
+      "summary": "Brahe installed a large fixed quadrant at Uraniborg in 1582, using improved sights, clock readings and corrections for atmospheric refraction to measure stellar positions.",
+      "novelty": "Systematic naked-eye observations approached arcminute precision.",
+      "sources": [
+        {
+          "title": "UNESCO Astronomy Heritage · Uraniborg",
+          "url": "https://web.astronomicalheritage.net/show-entity?identity=000100",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "galileo-thermoscope",
+      "name": "Galileo air-expansion thermoscope",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1597,
+      "date_label": "c. 1597",
+      "era": "early-modern",
+      "summary": "In Padua Galileo used the rise or fall of water in a narrow tube connected to an air-filled bulb to indicate heating and cooling. Viviani dated the design to 1597.",
+      "novelty": "Temperature differences could be observed remotely through thermal expansion of air.",
+      "sources": [
+        {
+          "title": "Museo Galileo · Thermoscope",
+          "url": "https://catalogue.museogalileo.it/object/Thermoscope.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1592,
+        1603
+      ]
+    },
+    {
+      "id": "galileo-pendulum-isochronism",
+      "name": "Galileo pendulum isochronism",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1602,
+      "date_label": "1602",
+      "era": "early-modern",
+      "summary": "Galileo reported the near equality of pendulum oscillation periods in a letter in 1602, an approximation best at small swing angles. In 1641 he proposed controlling a mechanical clock with a pendulum.",
+      "novelty": "An oscillator could provide a reproducible interval for timing experiments.",
+      "sources": [
+        {
+          "title": "Rice University · The Galileo Project: Pendulum clock",
+          "url": "https://galileo.library.rice.edu/sci/instruments/pendulum.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "telescope",
       "name": "Telescope",
       "domain": "physics-instrumentation",
@@ -268,6 +470,80 @@
           "title": "Wikipedia · Telescope",
           "url": "https://en.wikipedia.org/wiki/Telescope",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "kepler-planetary-motion",
+      "name": "Kepler laws of planetary motion",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1609,
+      "date_label": "1609",
+      "era": "early-modern",
+      "summary": "In 1609 Kepler published elliptical orbits and equal areas in equal times using Tycho Brahe’s observations of Mars. His period–distance law followed in 1619.",
+      "novelty": "Planetary motion became a quantitatively predictive mathematical system.",
+      "sources": [
+        {
+          "title": "NASA Earth Observatory · Planetary motion",
+          "url": "https://science.nasa.gov/earth/earth-observatory/planetary-motion/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "kepler-dioptrics",
+      "name": "Kepler geometrical dioptrics",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1611,
+      "date_label": "1611",
+      "era": "early-modern",
+      "summary": "Kepler’s Dioptrice of 1611 explained refractive lenses and ray paths in telescopes, extending his earlier analysis of vision and imaging.",
+      "novelty": "Compound lens systems gained a mathematical account of their optical operation.",
+      "sources": [
+        {
+          "title": "University of Oklahoma Libraries · Optics of lenses",
+          "url": "https://galileo.ou.edu/exhibits/optics-lenses.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "santorio-scaled-thermoscope",
+      "name": "Santorio graduated clinical thermoscope",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1612,
+      "date_label": "1612",
+      "era": "early-modern",
+      "summary": "Santorio reported a heat-measuring instrument in 1612 and applied graduated thermoscopes to clinical observations, allowing the magnitudes of thermal changes to be estimated.",
+      "novelty": "Heat measurements became comparative readings useful in medicine.",
+      "sources": [
+        {
+          "title": "Springer · Santorio Santori and the emergence of a quantitative approach to medicine",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-030-79587-0_1",
+          "kind": "paper"
+        },
+        {
+          "title": "National Physical Laboratory · Historical temperature measurement",
+          "url": "https://eprintspublications.npl.co.uk/10161/1/eid10161.pdf#page=4",
+          "kind": "paper"
         }
       ]
     },
@@ -350,6 +626,84 @@
       ]
     },
     {
+      "id": "descartes-mechanical-dioptrics",
+      "name": "Descartes mechanical theory of refraction",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1637,
+      "date_label": "1637",
+      "era": "early-modern",
+      "summary": "Descartes published his Dioptrics in 1637, deriving reflection and refraction through mechanistic analogies and analyzing vision and optical devices.",
+      "novelty": "Refraction became part of a systematic mathematical and mechanical account of nature.",
+      "sources": [
+        {
+          "title": "Cambridge Descartes Lexicon · Dioptrics",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-descartes-lexicon/dioptrics/7AC5021751C7CCDA288835C0F8ADC259",
+          "kind": "paper"
+        },
+        {
+          "title": "Cambridge Descartes Lexicon · Kepler and Descartes",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-descartes-lexicon/kepler-johannes-15711630/F2114238513C4C216EC508A7DB8CE16F",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "galileo-inclined-plane-kinematics",
+      "name": "Galileo inclined-plane kinematics",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1638,
+      "date_label": "1638",
+      "era": "early-modern",
+      "summary": "Galileo’s Two New Sciences (1638) presented the mathematical study of uniformly accelerated motion, using the reduced acceleration of motion down inclined planes.",
+      "novelty": "Free fall and acceleration could be studied with reproducible distance and time measurements.",
+      "sources": [
+        {
+          "title": "University of St Andrews · Galileo Galilei",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/?vm=r",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "berti-water-column-vacuum",
+      "name": "Berti water-column vacuum experiment",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1641,
+      "date_label": "c. 1641",
+      "era": "early-modern",
+      "summary": "Gasparo Berti tested the maximum height of a water column in a closed pipe around 1640–1643, leaving an evacuated space above the water.",
+      "novelty": "A sustained low-pressure space was produced and tested using a hydrostatic column before the mercury barometer.",
+      "sources": [
+        {
+          "title": "Roma Tre University · Berti experiment",
+          "url": "https://ls-osa.uniroma3.it/esperimenti/f46/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1640,
+        1643
+      ]
+    },
+    {
       "id": "mercury-barometer",
       "name": "Mercury barometer",
       "domain": "physics-instrumentation",
@@ -373,6 +727,57 @@
         {
           "title": "Museo Galileo · Torricelli's barometric experiment",
           "url": "https://catalogue.museogalileo.it/multimedia/TorricellisBarometricExperimentBis.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "pascal-hydrostatic-pressure",
+      "name": "Pascal barometric and vacuum experiments",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1648,
+      "date_label": "1648",
+      "era": "early-modern",
+      "summary": "Pascal investigated the vacuum above liquid columns in 1647–1648. In 1648 Florin Périer measured lower mercury-column height atop the Puy de Dôme at Pascal’s request.",
+      "novelty": "Atmospheric pressure could be experimentally shown to decrease with altitude.",
+      "sources": [
+        {
+          "title": "Museo Galileo · Pascal experiment",
+          "url": "https://catalogo.museogalileo.it/multimedia/EsperimentoPascalBis.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "florentine-sealed-thermometer",
+      "name": "Sealed liquid-in-glass thermometry",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1654,
+      "date_label": "1654",
+      "era": "early-modern",
+      "summary": "In 1654 Ferdinand II de’ Medici used sealed glass tubes partially filled with alcohol, allowing liquid expansion to indicate thermal changes without being directly exposed to atmospheric pressure.",
+      "novelty": "Sealing separated thermal indication from changes in ambient pressure.",
+      "sources": [
+        {
+          "title": "National Physical Laboratory · Historical temperature measurement",
+          "url": "https://eprintspublications.npl.co.uk/10161/1/eid10161.pdf#page=4",
+          "kind": "paper"
+        },
+        {
+          "title": "Museo Galileo · Florentine vial thermometers",
+          "url": "https://catalogo.museogalileo.it/oggetto/TermometriFiala.html",
           "kind": "institutional"
         }
       ]
@@ -433,6 +838,126 @@
       ]
     },
     {
+      "id": "boyle-hooke-pneumatic-experiments",
+      "name": "Boyle–Hooke precision pneumatic experiments",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1660,
+      "date_label": "1660",
+      "era": "early-modern",
+      "summary": "Boyle published controlled experiments with Hooke’s glass-receiver air pump in 1660, observing substances inside the evacuated chamber. Papin later refined Boyle’s pump with a double-cylinder design in 1676.",
+      "novelty": "Controlled pressure and evacuation became adjustable experimental conditions.",
+      "sources": [
+        {
+          "title": "Birkbeck Boyle Project · Robert Boyle and experimental methods",
+          "url": "https://boyle.bbk.ac.uk/media/pdf/lesson07.pdf#page=4",
+          "kind": "institutional"
+        },
+        {
+          "title": "Royal Society · Denis Papin double airpump",
+          "url": "https://pictures.royalsociety.org/image-rs-15231",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "newton-reflecting-telescope",
+      "name": "Newton reflecting telescope",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1668,
+      "date_label": "1668",
+      "era": "early-modern",
+      "summary": "Newton built a working reflecting telescope in 1668, using a concave mirror as the primary optical element and a small secondary mirror to direct the image to the observer.",
+      "novelty": "A mirror objective avoided the chromatic aberration of a single refractive objective.",
+      "sources": [
+        {
+          "title": "Royal Society · Newton reflecting telescope",
+          "url": "https://pictures.royalsociety.org/image-rs-8461",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "newton-prism-dispersion",
+      "name": "Newton prism dispersion and spectrum",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1672,
+      "date_label": "1672",
+      "era": "early-modern",
+      "summary": "Newton reported prism experiments in 1672 in which differently colored rays showed different refraction, and their combined spectrum could be recombined.",
+      "novelty": "White light was resolved into components with distinct optical properties.",
+      "sources": [
+        {
+          "title": "Royal Society · Newton prism experiment",
+          "url": "https://pictures.royalsociety.org/image-rs-15003",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "huygens-balance-spring",
+      "name": "Huygens spiral balance-spring watch",
+      "domain": "physics-instrumentation",
+      "subdomain": "timekeeping",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1675,
+      "date_label": "1675",
+      "era": "early-modern",
+      "summary": "Huygens introduced the use of a spiral spring with a balance wheel in 1675, establishing a restoring oscillator for portable watches.",
+      "novelty": "Portable mechanical clocks gained a regular oscillator usable while moving.",
+      "sources": [
+        {
+          "title": "Seiko Museum · Invention of the balance wheel",
+          "url": "https://museum.seiko.co.jp/en/knowledge/MechanicalTimepieces04/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "romer-finite-light-speed",
+      "name": "Rømer astronomical finite light speed",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1676,
+      "date_label": "1676",
+      "era": "early-modern",
+      "summary": "Rømer interpreted systematic variations in the observed timing of Io’s eclipses in 1676 as light travel-time differences arising from Earth’s changing distance from Jupiter.",
+      "novelty": "Celestial timing established that light propagates at finite speed.",
+      "sources": [
+        {
+          "title": "Carnegie Science · Rømer measures the speed of light",
+          "url": "https://cosmology.carnegiescience.edu/timeline/1676.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "huygens-light-wave-theory",
       "name": "Huygens wavefront theory of light",
       "domain": "physics-instrumentation",
@@ -479,6 +1004,34 @@
       ]
     },
     {
+      "id": "shore-tuning-fork",
+      "name": "Shore steel tuning fork",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1711,
+      "date_label": "1711",
+      "era": "early-modern",
+      "summary": "John Shore introduced a fork-shaped metal resonator in 1711 to tune musical instruments using its repeatable pitch. The same form later served as a frequency reference in laboratories.",
+      "novelty": "A compact mechanical resonator supplied a portable reference tone.",
+      "sources": [
+        {
+          "title": "Acoustical Society of America · Acoustics Today, history of the tuning fork",
+          "url": "https://acousticstoday.org/issues/2020AT/Summer2020/files/basic-html/page48.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Kenyon College · Tuning forks",
+          "url": "https://physics.kenyon.edu/EarlyApparatus/Acoustics/Tuning_Fork/Tuning_Fork.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "mercury-thermometer",
       "name": "Mercury thermometer",
       "domain": "physics-instrumentation",
@@ -507,6 +1060,84 @@
           "title": "Wikipedia · Mercury-in-glass thermometer",
           "url": "https://en.wikipedia.org/wiki/Mercury-in-glass_thermometer",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "fahrenheit-temperature-scale",
+      "name": "Fahrenheit fixed-point temperature scale",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "standard",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1724,
+      "date_label": "1724",
+      "era": "early-modern",
+      "summary": "Fahrenheit published his scale in 1724, based on reproducible reference temperatures following his development of liquid-in-glass thermometers. Water freezing and boiling later anchored the familiar scale.",
+      "novelty": "Independent instruments could share a defined numerical temperature scale.",
+      "sources": [
+        {
+          "title": "NIST · Kelvin history",
+          "url": "https://www.nist.gov/si-redefinition/kelvin/kelvin-history",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "graham-precision-regulator",
+      "name": "Graham deadbeat and temperature-compensated clock",
+      "domain": "physics-instrumentation",
+      "subdomain": "timekeeping",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1725,
+      "date_label": "c. 1725",
+      "era": "early-modern",
+      "summary": "George Graham introduced a deadbeat escapement in 1715 and experimented with mercury-filled pendulum bobs before 1726 to compensate for changes in suspension length with temperature.",
+      "novelty": "Reduced recoil and thermal drift enabled stable astronomical regulator clocks.",
+      "sources": [
+        {
+          "title": "Metropolitan Museum · European clocks and watches, longcase clock",
+          "url": "https://resources.metmuseum.org/resources/metpublications/pdf/European_Clocks_and_Watches_in_the_Metropolitan_Museum_of_Art.pdf#page=158",
+          "kind": "institutional"
+        },
+        {
+          "title": "Institute of Physics · Precision clock escapements",
+          "url": "https://www.iop.org/sites/default/files/2020-06/HP-issue14-spring2001.pdf#page=32",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1715,
+        1725
+      ]
+    },
+    {
+      "id": "celsius-centigrade-scale",
+      "name": "Celsius centigrade temperature scale",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "standard",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1742,
+      "date_label": "1742",
+      "era": "early-modern",
+      "summary": "Anders Celsius proposed a hundred-degree interval between the freezing and boiling points of water in 1742. Its orientation was subsequently reversed to the modern convention.",
+      "novelty": "Water’s phase changes provided a convenient decimal thermal scale.",
+      "sources": [
+        {
+          "title": "NIST · Kelvin history",
+          "url": "https://www.nist.gov/si-redefinition/kelvin/kelvin-history",
+          "kind": "institutional"
         }
       ]
     },
@@ -580,6 +1211,29 @@
       ]
     },
     {
+      "id": "chladni-acoustic-figures",
+      "name": "Chladni acoustic nodal figures",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1787,
+      "date_label": "1787",
+      "era": "industrial",
+      "summary": "Chladni published a method for revealing the vibration modes of plates using sand which gathers along stationary nodal lines in 1787.",
+      "novelty": "Mechanical resonance became visible as spatial patterns of nodes.",
+      "sources": [
+        {
+          "title": "Exploratorium · Chladni singing",
+          "url": "https://www.exploratorium.edu/exhibits/chladni-singing",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "torsion-balance",
       "name": "Precision torsion balance",
       "domain": "physics-instrumentation",
@@ -598,6 +1252,52 @@
         {
           "title": "University of Toronto · The Cavendish Experiment",
           "url": "https://www.physics.utoronto.ca/~phy224_324/LabManuals/OLD_CavendishExperiment.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "herschel-infrared-radiation",
+      "name": "Herschel discovery of infrared radiation",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1800,
+      "date_label": "1800",
+      "era": "industrial",
+      "summary": "Herschel placed thermometers across a solar spectrum and detected heating beyond the visible red region in 1800.",
+      "novelty": "Radiation outside the range of human vision became experimentally observable.",
+      "sources": [
+        {
+          "title": "Caltech Cool Cosmos · Herschel’s experiment",
+          "url": "https://coolcosmos.ipac.caltech.edu/page/herschel_experiment?theme=flame_nebula",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ritter-ultraviolet-radiation",
+      "name": "Ritter discovery of ultraviolet radiation",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1801,
+      "date_label": "1801",
+      "era": "industrial",
+      "summary": "Johann Wilhelm Ritter found in 1801 that silver salts darkened especially strongly beyond the violet end of a prism spectrum.",
+      "novelty": "Chemically active invisible radiation at short wavelengths became detectable.",
+      "sources": [
+        {
+          "title": "Caltech Cool Cosmos · The Ritter experiment",
+          "url": "https://coolcosmos.ipac.caltech.edu/page/lesson_ritter_experiment?theme=galactic_center",
           "kind": "institutional"
         }
       ]
@@ -723,6 +1423,34 @@
       ]
     },
     {
+      "id": "fresnel-lighthouse-lens",
+      "name": "Fresnel stepped lighthouse lens",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1822,
+      "date_label": "1822",
+      "era": "industrial",
+      "summary": "Fresnel tested an annular dioptric lighthouse lens in 1822 and installed it at Cordouan in 1823. He subsequently added reflecting prisms to form a catadioptric assembly.",
+      "novelty": "Large-aperture beam-forming optics became much lighter than a solid lens of the same diameter.",
+      "sources": [
+        {
+          "title": "National Park Service · Cape Hatteras lighthouse historic structure report",
+          "url": "https://irma.nps.gov/DataStore/FileSource/Get/2233841?filename=CAHA+LH+FINAL+HSR+Text.pdf#page=46",
+          "kind": "institutional"
+        },
+        {
+          "title": "École Polytechnique · Augustin Fresnel and modern lighthouses",
+          "url": "https://www.polytechnique.edu/bibliotheque/evenements/augustin-fresnel-1788-1827-et-linvention-des-phares-modernes",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "thermodynamics",
       "name": "Heat engine theory",
       "domain": "physics-instrumentation",
@@ -843,6 +1571,29 @@
       ]
     },
     {
+      "id": "doppler-frequency-shift",
+      "name": "Doppler frequency-shift principle",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1842,
+      "date_label": "1842",
+      "era": "industrial",
+      "summary": "Christian Doppler published the relation between motion of a wave source or observer and its measured frequency in 1842. The effect applies to acoustic and electromagnetic waves.",
+      "novelty": "Wave frequency became a means of measuring relative motion.",
+      "sources": [
+        {
+          "title": "Christian Doppler Knowledge Platform · Doppler effect",
+          "url": "https://www.christian-doppler.net/en/doppler-effect/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "mechanical-equivalent-of-heat",
       "name": "Mechanical equivalent of heat",
       "domain": "physics-instrumentation",
@@ -862,6 +1613,52 @@
           "title": "Joule · On the Mechanical Equivalent of Heat (1850)",
           "url": "https://www2.lawrence.edu/fast/STONEKIM/COURSES/Joule_1850.pdf#page=4",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "foucault-rotating-mirror",
+      "name": "Foucault rotating-mirror light-speed measurement",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1850,
+      "date_label": "1850",
+      "era": "industrial",
+      "summary": "Foucault compared light propagation in air and water in 1850 using a rotating mirror; light travelled more slowly in water. He subsequently refined the method for absolute measurements.",
+      "novelty": "Fast processes could be timed optically in a laboratory.",
+      "sources": [
+        {
+          "title": "University of Canterbury · Léon Foucault",
+          "url": "https://spcs.canterbury.ac.nz/~wjt23/foucault20031008.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "foucault-earth-rotation-pendulum",
+      "name": "Foucault Earth-rotation pendulum",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1851,
+      "date_label": "1851",
+      "era": "industrial",
+      "summary": "In 1851 Foucault demonstrated the rotation of Earth with a long freely swinging pendulum in the Panthéon, observing its swing plane rotate relative to the floor.",
+      "novelty": "Earth’s rotation became directly measurable through local inertial motion.",
+      "sources": [
+        {
+          "title": "University of Canterbury · Léon Foucault",
+          "url": "https://spcs.canterbury.ac.nz/~wjt23/foucault20031008.html",
+          "kind": "institutional"
         }
       ]
     },
@@ -977,6 +1774,29 @@
           "title": "Kirchhoff & Bunsen · Chemische Analyse durch Spectralbeobachtungen",
           "url": "https://doi.org/10.1002/andp.18601860602",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "helmholtz-acoustic-resonator",
+      "name": "Helmholtz acoustic resonator analyzer",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1863,
+      "date_label": "1863",
+      "era": "industrial",
+      "summary": "Helmholtz used tuned cavities to isolate individual frequency components of complex sounds; his work on the sensations of tone appeared in the early 1860s.",
+      "novelty": "Complex tones could be experimentally decomposed into their constituent harmonics.",
+      "sources": [
+        {
+          "title": "Kenyon College · Helmholtz resonator",
+          "url": "https://physics.kenyon.edu/EarlyApparatus/Rudolf_Koenig_Apparatus/Helmholtz_Resonator/Helmholtz_Resonator.html",
+          "kind": "institutional"
         }
       ]
     },
@@ -1118,6 +1938,34 @@
         {
           "title": "Müller — A history of thermodynamics, radiation thermodynamics",
           "url": "https://www.perplex.ethz.ch/thermo_course/various_thermodynamics_texts/Muller%202007%20A%20history%20of%20thermodynamics.pdf#page=207",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ewing-milne-seismograph",
+      "name": "Ewing–Milne recording seismography",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1880,
+      "date_label": "1880",
+      "era": "industrial",
+      "summary": "Ewing’s 1880 instrument recorded three components of ground vibration. In Japan, Ewing, Gray and Milne developed seismographs, culminating in Milne’s horizontal-pendulum instrument for recording distant earthquakes in 1896.",
+      "novelty": "Earthquake motion became a continuous instrumental record.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Ewing three-component seismograph, 1880",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53912/ewing-three-component-seismograph-1880",
+          "kind": "institutional"
+        },
+        {
+          "title": "Science Museum Group · John Milne",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37579",
           "kind": "institutional"
         }
       ]
@@ -1519,6 +2367,29 @@
       ]
     },
     {
+      "id": "wegener-continental-drift",
+      "name": "Wegener continental drift hypothesis",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1912,
+      "date_label": "1912",
+      "era": "industrial",
+      "summary": "Wegener publicly proposed continental drift in 1912, suggesting that today’s separated continental masses once formed a single supercontinent.",
+      "novelty": "Continental displacement became an explicit geological hypothesis later tested by geophysical measurements.",
+      "sources": [
+        {
+          "title": "University of Barcelona · Centenary of continental drift",
+          "url": "https://web.ub.edu/en/web/actualitat/w/the-centenary-of-the-continental-drift-theory-alfred-wegenerm-in-the-opening-ceremony-of-the-faculty-of-geology-academic-year",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "bohr-atomic-model",
       "name": "Bohr atomic model",
       "domain": "physics-instrumentation",
@@ -1593,6 +2464,29 @@
       ]
     },
     {
+      "id": "langevin-piezoelectric-sonar",
+      "name": "Langevin piezoelectric active sonar",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1917,
+      "date_label": "1917",
+      "era": "industrial",
+      "summary": "Langevin developed a practical ultrasonic transducer by 1917 using piezoelectric quartz, demonstrating that sound transmitted into water could be reflected by objects.",
+      "novelty": "Underwater objects could be detected with transmitted ultrasound and returned echoes.",
+      "sources": [
+        {
+          "title": "Royal Society · Making waves",
+          "url": "https://royalsociety.org/blog/2024/11/making-waves/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "stimulated-emission",
       "name": "Stimulated emission",
       "domain": "physics-instrumentation",
@@ -1657,6 +2551,34 @@
         {
           "title": "Science Museum Group · Aston's first mass spectrograph",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co5659/astons-first-mass-spectrograph-c-1919-mass-spectrograph",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "acoustic-echo-sounding",
+      "name": "Acoustic deep-ocean echo sounding",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1922,
+      "date_label": "1922",
+      "era": "industrial",
+      "summary": "During its 1922 passage across the Atlantic, USS Stewart used an acoustic depth finder to record hundreds of soundings, including water depths of several kilometers.",
+      "novelty": "Shipboard repeated acoustic measurements made continuous bathymetric profiling practical.",
+      "sources": [
+        {
+          "title": "Naval Research Laboratory · 100 science and engineering contributions",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D210-PURL-gpo247841/pdf/GOVPUB-D210-PURL-gpo247841.pdf#page=20",
+          "kind": "institutional"
+        },
+        {
+          "title": "U.S. Naval Research Laboratory · 100 S&E Contributions, operational depth finder",
+          "url": "https://www.nrl.navy.mil/Portals/38/NRL%20100%20Contributions_508_reduced_1.pdf#page=20",
           "kind": "institutional"
         }
       ]
@@ -1855,6 +2777,57 @@
         {
           "title": "Europa-Universität Flensburg · Geiger Müller counter tube",
           "url": "https://www.uni-flensburg.de/en/working-group-physics/histolab/thematical-subsections/particle-physics-and-radioactivity/geiger-mueller-counter-tube",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "raman-scattering-spectroscopy",
+      "name": "Raman inelastic light-scattering spectroscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1928,
+      "date_label": "1928",
+      "era": "industrial",
+      "summary": "Raman and Krishnan measured wavelength shifts in scattered light and published the quantitative results in 1928, after replacing visual observations with a spectroscope and quartz spectrograph.",
+      "novelty": "Vibrational and rotational information became accessible through inelastic light scattering.",
+      "sources": [
+        {
+          "title": "ACS · Raman effect national historic chemical landmark",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/ramaneffect.html?src=IC001_ST0003R_T006921_acsjnl_0725_KAC_ACS_Fall_2025",
+          "kind": "institutional"
+        },
+        {
+          "title": "Nobel Prize · Raman lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/raman-lecture.pdf#page=4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "weather-balloon-radiosonde",
+      "name": "Balloon-borne radiosonde weather telemetry",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1929,
+      "date_label": "1929",
+      "era": "industrial",
+      "summary": "Robert Bureau flew an early radiosonde in 1929, transmitting measurements by radio from a balloon. Later instruments combined pressure, humidity and temperature observations.",
+      "novelty": "Upper-air measurements could be received on the ground during flight.",
+      "sources": [
+        {
+          "title": "NIST · Tuning into weather forecasting",
+          "url": "https://www.nist.gov/nist-museum/tuning-weather-forecasting",
           "kind": "institutional"
         }
       ]
@@ -2095,6 +3068,29 @@
       ]
     },
     {
+      "id": "richter-local-magnitude",
+      "name": "Richter logarithmic earthquake magnitude",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "standard",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "date_label": "1935",
+      "era": "industrial",
+      "summary": "Charles Richter introduced local magnitude in 1935, relating the maximum recorded seismic amplitude to the distance of an earthquake from the measuring instrument.",
+      "novelty": "Instrumental earthquake records could be converted to comparable logarithmic magnitudes.",
+      "sources": [
+        {
+          "title": "USGS · Earthquake magnitude, energy release and shaking intensity",
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "yukawa-meson-force",
       "name": "Yukawa finite-range meson exchange theory",
       "domain": "physics-instrumentation",
@@ -2266,6 +3262,34 @@
       ]
     },
     {
+      "id": "superconducting-transition-edge-bolometer",
+      "name": "Superconducting transition-edge bolometer",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1942,
+      "date_label": "1942",
+      "era": "atomic-digital",
+      "summary": "Andrews and colleagues reported a tantalum infrared detector operated near its superconducting transition in 1942. Irwin and colleagues demonstrated electrothermal-feedback TES microcalorimetry in 1995.",
+      "novelty": "A steep superconducting transition enabled sensitive cryogenic radiation detection.",
+      "sources": [
+        {
+          "title": "Fermilab · Vintage transition edge sensor",
+          "url": "https://detectors.fnal.gov/wp-content/uploads/2017/09/Chang.pdf#page=10",
+          "kind": "institutional"
+        },
+        {
+          "title": "NIST · 1995 electrothermal-feedback transition-edge sensor",
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir5774.pdf#page=14",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "synchrotron-principle",
       "name": "Synchrotron phase-stability principle",
       "domain": "physics-instrumentation",
@@ -2413,6 +3437,57 @@
       ]
     },
     {
+      "id": "radiocarbon-dating",
+      "name": "Radiocarbon decay dating",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1949,
+      "date_label": "1949",
+      "era": "atomic-digital",
+      "summary": "Libby and collaborators published tests of radiocarbon dating against samples of known age in 1949, quantifying radioactive carbon in once-living material.",
+      "novelty": "Organic remains could be assigned absolute ages using radioactive decay.",
+      "sources": [
+        {
+          "title": "University of Chicago · What is carbon dating?",
+          "url": "https://news.uchicago.edu/explainer/what-is-carbon-14-dating",
+          "kind": "institutional"
+        },
+        {
+          "title": "ACS · Radiocarbon dating",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/radiocarbon-dating.html?trk=public_post_reshare-text",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ramsey-separated-fields",
+      "name": "Ramsey separated oscillatory fields spectroscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "quantum-sensing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1949,
+      "date_label": "1949",
+      "era": "atomic-digital",
+      "summary": "Ramsey proposed separating two coherent interaction regions along an atomic or molecular beam in 1949, creating narrow interference fringes with precise frequency discrimination.",
+      "novelty": "Atomic resonance frequencies could be measured with greatly improved resolution.",
+      "sources": [
+        {
+          "title": "Nobel Prize · Norman Ramsey lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ramsey-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "nuclear-spin-echo",
       "name": "Hahn nuclear magnetic resonance spin echo",
       "domain": "physics-instrumentation",
@@ -2431,6 +3506,29 @@
         {
           "title": "Hahn — Spin Echoes",
           "url": "https://ece-classes.usc.edu/ee591/library/Hahn-SpinEchoes.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-aperture-radar",
+      "name": "Synthetic aperture radar imaging",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1951,
+      "date_label": "1951",
+      "era": "atomic-digital",
+      "summary": "Carl Wiley formulated a Doppler-based radar imaging principle in 1951, exploiting movement of the radar platform to combine returns into a longer effective aperture.",
+      "novelty": "Fine along-track radar resolution became possible with a modest physical antenna.",
+      "sources": [
+        {
+          "title": "University of California Davis · SAR history in Hawkins thesis",
+          "url": "https://www.math.ucdavis.edu/~saito/data/sonar/Hawkins_thesis.pdf#page=22",
           "kind": "paper"
         }
       ]
@@ -2505,6 +3603,29 @@
       ]
     },
     {
+      "id": "doppler-weather-radar",
+      "name": "Doppler weather radar",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1956,
+      "date_label": "1956",
+      "era": "atomic-digital",
+      "summary": "Cornell Aeronautical Laboratory developed a continuous-wave Doppler radar for weather research in 1956; the Doppler shifts of precipitation echoes measured storm motion.",
+      "novelty": "Radar could measure winds and motion within storms as well as precipitation location.",
+      "sources": [
+        {
+          "title": "NOAA NSSL · History of weather radar research",
+          "url": "https://www.nssl.noaa.gov/about/history/nwrt-decommission/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "confocal-scanning-microscope",
       "name": "Confocal point-scanning microscopy",
       "domain": "physics-instrumentation",
@@ -2547,6 +3668,34 @@
           "title": "National Bureau of Standards — Annual report for fiscal year 1957",
           "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/MP/nbsmiscellaneouspub223.pdf#page=33",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "xray-photoelectron-spectroscopy",
+      "name": "X-ray photoelectron spectroscopy (XPS)",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1957,
+      "date_label": "1957",
+      "era": "atomic-digital",
+      "summary": "Nordling, Sokolowski and Siegbahn published a high-resolution X-ray photoelectron spectrum in 1957 that allowed accurate atomic electron binding energies to be measured. Later work identified shifts characteristic of chemical states.",
+      "novelty": "Surface elemental composition and chemical states became accessible from electron energy spectra.",
+      "sources": [
+        {
+          "title": "Uppsala University · Kai Siegbahn and electron spectroscopy",
+          "url": "https://www.uu.se/en/about-uu/history/famous-people/kai-siegbahn",
+          "kind": "institutional"
+        },
+        {
+          "title": "Frontiers in Analytical Science · Perspective on the development of XPS",
+          "url": "https://www.frontiersin.org/journals/analytical-science/articles/10.3389/frans.2024.1509438/full",
+          "kind": "paper"
         }
       ]
     },
@@ -2603,6 +3752,29 @@
           "title": "Max Planck Institute — Design of a negative ion beam apparatus, historical introduction",
           "url": "https://pure.mpg.de/rest/items/item_965646_6/component/file_965645/content#page=14",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "hydrogen-maser-clock",
+      "name": "Hydrogen maser frequency standard",
+      "domain": "physics-instrumentation",
+      "subdomain": "timekeeping",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1960,
+      "date_label": "1960",
+      "era": "atomic-digital",
+      "summary": "Kleppner, Goldenberg and Ramsey developed a hydrogen maser in 1960 that used an atomic hyperfine transition as a stable microwave frequency reference.",
+      "novelty": "Continuous atomic oscillation gave exceptionally stable short-term timing.",
+      "sources": [
+        {
+          "title": "Nobel Prize · Norman Ramsey lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ramsey-lecture.pdf#page=1",
+          "kind": "primary"
         }
       ]
     },
@@ -2736,6 +3908,57 @@
       ]
     },
     {
+      "id": "secondary-ion-mass-spectrometry",
+      "name": "Secondary-ion mass spectrometry (SIMS)",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962",
+      "era": "atomic-digital",
+      "summary": "Castaing and Slodzian developed an ion microscope in 1962, analyzing the masses of secondary ions sputtered from a specimen surface.",
+      "novelty": "Sensitive elemental and isotope maps could be obtained from solid surfaces.",
+      "sources": [
+        {
+          "title": "Comptes Rendus Physique · Raymond Castaing and microanalysis",
+          "url": "https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2018.12.001.pdf#page=5",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "marine-magnetic-stripe-tectonics",
+      "name": "Marine magnetic stripes and seafloor spreading",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1963,
+      "date_label": "1963",
+      "era": "atomic-digital",
+      "summary": "Vine and Matthews published their interpretation of oceanic magnetic anomalies in 1963: new crust at spreading ridges records reversals of Earth’s magnetic field. Morley independently devised the hypothesis.",
+      "novelty": "Magnetic surveys supplied a testable record of seafloor spreading and continental motion.",
+      "sources": [
+        {
+          "title": "Vine and Matthews · Magnetic anomalies over oceanic ridges",
+          "url": "https://courses.washington.edu/ess502/Vine_Matthews.pdf#page=1",
+          "kind": "primary"
+        },
+        {
+          "title": "Geological Society · Vine and Matthews",
+          "url": "https://www.geolsoc.org.uk/Plate-Tectonics/Chap1-Pioneers-of-Plate-Tectonics/Vine-and-Matthews.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "ring-laser-gyroscope",
       "name": "Ring laser gyroscope",
       "domain": "physics-instrumentation",
@@ -2846,6 +4069,29 @@
         {
           "title": "Ernst and Anderson — Application of Fourier transform spectroscopy to magnetic resonance",
           "url": "https://mri-q.com/uploads/3/4/5/7/34572113/ernst_and_anderson.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "auger-electron-spectroscopy",
+      "name": "Auger electron surface spectroscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967",
+      "era": "atomic-digital",
+      "summary": "Lawrence Harris demonstrated Auger electron emission as a means of identifying trace contaminants on solid surfaces in 1967.",
+      "novelty": "Electron energies offered surface-sensitive elemental identification at submonolayer levels.",
+      "sources": [
+        {
+          "title": "Physics Today · Auger electron emission can identify surface impurities",
+          "url": "https://physicstoday.aip.org/news/auger-electron-emission-can-identify-surface-impurities",
           "kind": "paper"
         }
       ]
@@ -3040,6 +4286,39 @@
       ]
     },
     {
+      "id": "laser-remote-sounding-altimetry",
+      "name": "Laser atmospheric sounding and orbital altimetry",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1972,
+      "date_label": "1972",
+      "era": "atomic-digital",
+      "summary": "Laser backscatter profiled atmospheric layers in 1963; Apollo 15 acquired lunar altitude profiles in 1971. A 1972 airborne lidar used a Fresnel receiving lens for stratospheric aerosol profiling.",
+      "novelty": "Time-resolved optical echoes measured atmospheric structure and surface elevations remotely.",
+      "sources": [
+        {
+          "title": "NASA · The use of lidar for stratospheric measurements",
+          "url": "https://ntrs.nasa.gov/api/citations/19770026554/downloads/19770026554.pdf#page=3",
+          "kind": "paper"
+        },
+        {
+          "title": "NASA · Apollo 15 mission report",
+          "url": "https://an.rsl.wustl.edu/apollo/data/A15/resources/A15_MissionReport.pdf#page=50",
+          "kind": "primary"
+        },
+        {
+          "title": "Photonics · Laser radar with lightweight diffractive lens receiver",
+          "url": "https://www.mdpi.com/2304-6732/12/1/86",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "qcd-asymptotic-freedom",
       "name": "Quantum chromodynamics and asymptotic freedom",
       "domain": "physics-instrumentation",
@@ -3081,6 +4360,52 @@
         {
           "title": "Smith — Astronomical imaging applications for CCDs (1976)",
           "url": "https://ntrs.nasa.gov/citations/19770010339",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "accelerator-mass-spectrometry",
+      "name": "Accelerator mass spectrometry radiocarbon dating",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1977,
+      "date_label": "1977",
+      "era": "atomic-digital",
+      "summary": "In 1977 laboratories demonstrated radiocarbon analysis using high-energy accelerators to separate and count rare carbon isotope ions.",
+      "novelty": "Direct isotope counting enabled dating samples far smaller than decay-counting methods required.",
+      "sources": [
+        {
+          "title": "NIST · The remarkable metrological history of radiocarbon dating",
+          "url": "https://nvlpubs.nist.gov/nistpubs/jres/109/2/j92cur.pdf#page=15",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "wolter-orbital-xray-telescope",
+      "name": "Wolter focusing orbital X-ray telescope",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1978,
+      "date_label": "1978",
+      "era": "atomic-digital",
+      "summary": "The 1978 Einstein Observatory placed a focusing grazing-incidence X-ray telescope in orbit, building on Wolter’s 1952 optical design and earlier non-imaging satellites such as Uhuru. Chandra extended this approach in 1999.",
+      "novelty": "Celestial X-ray sources could be resolved into images rather than measured only as counts in broad fields.",
+      "sources": [
+        {
+          "title": "NASA · High-resolution X-ray telescopes",
+          "url": "https://asd.gsfc.nasa.gov/archive/ixo/resources/Published_Papers/HighResolutionXrayTelescopes2010.pdf#page=2",
           "kind": "paper"
         }
       ]
@@ -3205,6 +4530,34 @@
       ]
     },
     {
+      "id": "cryogenic-infrared-space-telescope",
+      "name": "Cryogenic infrared space telescope",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1983,
+      "date_label": "1983",
+      "era": "atomic-digital",
+      "summary": "IRAS launched a helium-cooled infrared sky survey telescope in 1983. Spitzer expanded cryogenic infrared imaging and spectroscopy in 2003; the 2021 launch of JWST extended this observational lineage.",
+      "novelty": "Cooling and orbital observing suppressed thermal backgrounds and opened otherwise obscured wavelengths.",
+      "sources": [
+        {
+          "title": "Caltech · Spitzer’s heritage",
+          "url": "https://www.spitzer.caltech.edu/mission/spitzers-heritage",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · Webb telescope launches, scientific successor to Spitzer",
+          "url": "https://science.nasa.gov/missions/webb/nasas-webb-telescope-launches-to-see-first-galaxies-distant-worlds/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "chirped-pulse-amplification",
       "name": "Chirped pulse amplification",
       "domain": "physics-instrumentation",
@@ -3297,6 +4650,39 @@
       ]
     },
     {
+      "id": "ice-core-paleoclimate-gas-analysis",
+      "name": "Ice-core paleoclimate and ancient air analysis",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1987,
+      "date_label": "1987",
+      "era": "atomic-digital",
+      "summary": "The 1966 Camp Century deep ice core enabled isotope-based climate reconstruction. Vostok analyses in 1987 extended direct records of atmospheric carbon dioxide to roughly 160,000 years.",
+      "novelty": "Ice strata and trapped atmospheric gases became quantitative archives of past climates.",
+      "sources": [
+        {
+          "title": "NOAA NCEI · Vostok carbon dioxide data",
+          "url": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/noaa-icecore-2442/html",
+          "kind": "institutional"
+        },
+        {
+          "title": "The Cryosphere · Scientific history of Camp Century subglacial material",
+          "url": "https://tc.copernicus.org/articles/18/4029/2024/index.html",
+          "kind": "paper"
+        },
+        {
+          "title": "Dansgaard et al. · One thousand centuries of climatic record from Camp Century",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17796550/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "magneto-optical-trap",
       "name": "Magneto-optical trap for neutral atoms",
       "domain": "physics-instrumentation",
@@ -3384,6 +4770,29 @@
         {
           "title": "Kasevich & Chu · Atomic interferometry using Raman transitions",
           "url": "https://doi.org/10.1103/PhysRevLett.67.181",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "insar-ground-deformation",
+      "name": "Interferometric SAR ground deformation mapping",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1993,
+      "date_label": "1993",
+      "era": "contemporary",
+      "summary": "Massonnet and colleagues published a map of displacement from the 1992 Landers earthquake using phase differences between ERS-1 radar images acquired before and after it.",
+      "novelty": "Surface movement could be measured remotely over a wide area with dense spatial sampling.",
+      "sources": [
+        {
+          "title": "Southern California Earthquake Center · Landers displacement field",
+          "url": "https://central.scec.org/node/45045",
           "kind": "paper"
         }
       ]
@@ -3697,6 +5106,57 @@
         {
           "title": "Abbott et al. · Observation of gravitational waves",
           "url": "https://doi.org/10.1103/PhysRevLett.116.061102",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "ice-core-microcarbon-radiocarbon-dating",
+      "name": "Microcarbon radiocarbon dating of glacier ice",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2016,
+      "date_label": "2016",
+      "era": "contemporary",
+      "summary": "In 2016 researchers validated accelerator radiocarbon dating of minute organic carbon residues in glacier ice against independently dated samples, extending a method first applied to Alpine cores in 2009.",
+      "novelty": "Deep mountain glacier ice could receive absolute age constraints even where annual layers could no longer be counted.",
+      "sources": [
+        {
+          "title": "Uglietti et al. · Radiocarbon dating of glacier ice: validation and potential",
+          "url": "https://tc.copernicus.org/articles/10/3091/2016/tc-10-3091-2016.html",
+          "kind": "primary"
+        },
+        {
+          "title": "Jenk et al. · Novel radiocarbon dating technique for an Alpine ice core",
+          "url": "https://boris-portal.unibe.ch/bitstreams/840d4ca4-0b9c-48b8-b66f-20e07696d0c9/download#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "event-horizon-telescope",
+      "name": "Event Horizon Telescope black-hole imaging",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 0,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2019,
+      "date_label": "2019",
+      "era": "contemporary",
+      "summary": "The Event Horizon Telescope collaboration published reconstructed images of the M87 black-hole shadow in 2019 using coordinated observations at 1.3 mm from widely separated radio telescopes.",
+      "novelty": "A planet-scale interferometric aperture resolved emission surrounding a supermassive black hole.",
+      "sources": [
+        {
+          "title": "Event Horizon Telescope Collaboration · First M87 results I",
+          "url": "https://arxiv.org/abs/1906.11238",
           "kind": "paper"
         }
       ]
@@ -4251,6 +5711,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "cockcroft-walton-accelerator",
+      "to": "accelerator-mass-spectrometry",
+      "type": "enables",
+      "note": "Accelerator techniques allow high-energy isotope separation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mass-spectrometry",
+      "to": "accelerator-mass-spectrometry",
+      "type": "requires",
+      "note": "Mass separation and ion measurement are central to the accelerator instrument.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radiocarbon-dating",
+      "to": "accelerator-mass-spectrometry",
+      "type": "derives-from",
+      "note": "Direct isotope counting extends the established carbon dating method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "secondary-ion-mass-spectrometry",
+      "to": "accelerator-mass-spectrometry",
+      "type": "enables",
+      "note": "Sputter ion sources and isotope-selective mass analysis supported accelerator measurements.",
+      "confidence": "inferred"
+    },
+    {
       "from": "artificial-satellite",
       "to": "accretion-powered-xray-pulsar",
       "type": "requires",
@@ -4269,6 +5757,13 @@
       "to": "achromatic-lens",
       "type": "requires",
       "note": "Different optical glasses supply contrasting dispersion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ravenscroft-lead-crystal",
+      "to": "achromatic-lens",
+      "type": "requires",
+      "note": "High-dispersion lead flint glass offsets the colour spread of the crown element.",
       "confidence": "inferred"
     },
     {
@@ -4293,6 +5788,20 @@
       ]
     },
     {
+      "from": "holland-petrol-electric-submarine",
+      "to": "acoustic-echo-sounding",
+      "type": "enables",
+      "note": "Submerged vessels stimulated demand for underwater ranging and navigation equipment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "langevin-piezoelectric-sonar",
+      "to": "acoustic-echo-sounding",
+      "type": "enables",
+      "note": "Acoustic pulse echoes furnish the ranging principle for underwater depth.",
+      "confidence": "inferred"
+    },
+    {
       "from": "astronomical-ccd-imaging",
       "to": "adaptive-optics",
       "type": "enables",
@@ -4304,6 +5813,13 @@
       "to": "adaptive-optics",
       "type": "enables",
       "note": "Fast electronic imaging supplies wavefront measurements for closed-loop correction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pzt-piezoceramic",
+      "to": "adaptive-optics",
+      "type": "enables",
+      "note": "Piezoceramic actuators push the deformable mirror into a new corrective shape many times each second.",
       "confidence": "inferred"
     },
     {
@@ -4367,6 +5883,13 @@
       "to": "astronomical-ccd-imaging",
       "type": "requires",
       "note": "A telescope delivers the focused celestial image to a calibrated electronic detector.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "observational-armillary-sphere",
+      "to": "astronomical-cross-staff",
+      "type": "enables",
+      "note": "Angular celestial measurements motivated portable alternatives to fixed ring instruments.",
       "confidence": "inferred"
     },
     {
@@ -4461,6 +5984,13 @@
       ]
     },
     {
+      "from": "ramsey-separated-fields",
+      "to": "atomic-clock",
+      "type": "enables",
+      "note": "Separated-field interrogation sharpens the clock transition resonance.",
+      "confidence": "inferred"
+    },
+    {
       "from": "piezoelectricity",
       "to": "atomic-force-microscope",
       "type": "requires",
@@ -4480,6 +6010,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "silicon-bulk-micromachining",
+      "to": "atomic-force-microscope",
+      "type": "enables",
+      "note": "Etched silicon tooling made sharp, compliant cantilevers reproducible, replacing the first hand-built probes.",
+      "confidence": "inferred"
     },
     {
       "from": "torsion-balance",
@@ -4524,6 +6061,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "xray-photoelectron-spectroscopy",
+      "to": "auger-electron-spectroscopy",
+      "type": "enables",
+      "note": "Electron-energy spectroscopy and surface sensitivity provided shared analytical instrumentation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "hall-effect",
       "to": "band-theory-solids",
       "type": "enables",
@@ -4563,6 +6107,20 @@
       "to": "bell-inequality-test",
       "type": "enables",
       "note": "Sensitive photon counting enables coincidence measurements of correlated optical signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "archimedean-statics",
+      "to": "berti-water-column-vacuum",
+      "type": "enables",
+      "note": "Hydrostatic equilibrium explains the supported column.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "berti-water-column-vacuum",
+      "type": "enables",
+      "note": "A glass chamber allowed the top of the liquid column to be inspected.",
       "confidence": "inferred"
     },
     {
@@ -4622,6 +6180,25 @@
       "confidence": "inferred"
     },
     {
+      "from": "vacuum-pump",
+      "to": "boyle-hooke-pneumatic-experiments",
+      "type": "requires",
+      "note": "A pump evacuates the experimental receiver.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Birkbeck Boyle Project · Robert Boyle and experimental methods",
+          "url": "https://boyle.bbk.ac.uk/media/pdf/lesson07.pdf#page=4",
+          "kind": "institutional"
+        },
+        {
+          "title": "Royal Society · Denis Papin double airpump",
+          "url": "https://pictures.royalsociety.org/image-rs-15231",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "from": "cloud-chamber",
       "to": "bubble-chamber",
       "type": "derives-from",
@@ -4671,6 +6248,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "fahrenheit-temperature-scale",
+      "to": "celsius-centigrade-scale",
+      "type": "enables",
+      "note": "Earlier fixed-point temperature scales established the calibration approach.",
+      "confidence": "inferred"
+    },
+    {
       "from": "femtosecond-mode-locked-laser",
       "to": "chirped-pulse-amplification",
       "type": "enables",
@@ -4689,6 +6273,13 @@
       "to": "chirped-pulse-amplification",
       "type": "derives-from",
       "note": "It adapts the stretched pulses that radar uses to avoid high peak power.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "shore-tuning-fork",
+      "to": "chladni-acoustic-figures",
+      "type": "enables",
+      "note": "Repeatable acoustic resonance provides a comparison for vibration modes.",
       "confidence": "inferred"
     },
     {
@@ -4832,6 +6423,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "direct-detector-cryo-em",
+      "to": "cryo-electron-microscopy",
+      "type": "enables",
+      "note": "Direct electron counting and motion correction recovered the fine detail needed for near-atomic structures.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electron-microscope",
       "to": "cryo-electron-microscopy",
       "type": "requires",
@@ -4846,6 +6444,13 @@
       ]
     },
     {
+      "from": "expectation-maximization",
+      "to": "cryo-electron-microscopy",
+      "type": "enables",
+      "note": "Iterative likelihood refinement treats each particle's unknown orientation as missing data and sharpens the 3D map.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fast-fourier-transform",
       "to": "cryo-electron-microscopy",
       "type": "enables",
@@ -4857,6 +6462,41 @@
       "to": "cryo-electron-microscopy",
       "type": "enables",
       "note": "Phase-contrast microscopy demonstrated that weakly absorbing structures can be imaged by converting phase changes to intensity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "cryogenic-infrared-space-telescope",
+      "type": "requires",
+      "note": "An orbital telescope avoids atmospheric absorption.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "helium-liquefaction",
+      "to": "cryogenic-infrared-space-telescope",
+      "type": "requires",
+      "note": "IRAS used a tank of superfluid helium to chill its optics and detectors below their own infrared glow.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "herschel-infrared-radiation",
+      "to": "cryogenic-infrared-space-telescope",
+      "type": "requires",
+      "note": "Infrared radiation is the physical signal observed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "momentum-exchange-attitude-control",
+      "to": "cryogenic-infrared-space-telescope",
+      "type": "enables",
+      "note": "Reaction wheels scan and point the telescope without thruster exhaust that could contaminate cold optics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "superconducting-transition-edge-bolometer",
+      "to": "cryogenic-infrared-space-telescope",
+      "type": "enables",
+      "note": "Sensitive cryogenic radiation detectors advanced low-background infrared instrumentation.",
       "confidence": "inferred"
     },
     {
@@ -4895,6 +6535,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "klystron-microwave-tube",
+      "to": "deep-inelastic-scattering",
+      "type": "requires",
+      "note": "High-power klystrons drove the two-mile linac that gave electrons enough energy to resolve structure inside protons.",
+      "confidence": "inferred"
+    },
+    {
       "from": "quark-model",
       "to": "deep-inelastic-scattering",
       "type": "enables",
@@ -4906,6 +6553,27 @@
       "to": "delayed-neutron-emission",
       "type": "requires",
       "note": "Delayed neutrons were identified as radiation originating from fission products.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kepler-dioptrics",
+      "to": "descartes-mechanical-dioptrics",
+      "type": "enables",
+      "note": "Descartes acknowledged Kepler’s optics as a foundation for his own lens analysis.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Cambridge Descartes Lexicon · Kepler and Descartes",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-descartes-lexicon/kepler-johannes-15711630/F2114238513C4C216EC508A7DB8CE16F",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "snell-refraction-law",
+      "to": "descartes-mechanical-dioptrics",
+      "type": "enables",
+      "note": "Descartes published the refraction relation and a mechanical account of it.",
       "confidence": "inferred"
     },
     {
@@ -4955,6 +6623,34 @@
       "to": "dirac-relativistic-electron",
       "type": "requires",
       "note": "Relativistic energy, momentum and covariance constrain Dirac's electron equation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "huygens-light-wave-theory",
+      "to": "doppler-frequency-shift",
+      "type": "enables",
+      "note": "A wave description allows relative motion to change observed wave frequency.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "doppler-frequency-shift",
+      "to": "doppler-weather-radar",
+      "type": "requires",
+      "note": "Frequency shifts measure the radial velocity of precipitation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "doppler-weather-radar",
+      "type": "requires",
+      "note": "Conventional radar supplies the echo-ranging instrument.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "weather-balloon-radiosonde",
+      "to": "doppler-weather-radar",
+      "type": "enables",
+      "note": "Upper-air weather observations supplied context for interpreting radar-detected storms.",
       "confidence": "inferred"
     },
     {
@@ -5035,6 +6731,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "ductile-tungsten-filament",
+      "to": "electron-microscope",
+      "type": "enables",
+      "note": "A drawn tungsten hairpin gives a small, durable thermionic source for the electron beam.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electron-discovery",
       "to": "electron-microscope",
       "type": "requires",
@@ -5056,6 +6759,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "noether-symmetry-conservation",
+      "to": "electroweak-higgs-unification",
+      "type": "enables",
+      "note": "Noether linked continuous and local symmetries to conserved currents, the basis on which gauge theories are built.",
+      "confidence": "inferred"
+    },
+    {
       "from": "renormalized-qed",
       "to": "electroweak-higgs-unification",
       "type": "enables",
@@ -5067,6 +6777,83 @@
       "to": "electroweak-higgs-unification",
       "type": "enables",
       "note": "Observed parity violation constrained the chiral structure of the weak interaction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cryogenic-infrared-space-telescope",
+      "to": "event-horizon-telescope",
+      "type": "enables",
+      "note": "Spitzer infrared imaging supplied wider-field context for the M87 black hole and its jets.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · The giant galaxy around the giant black hole",
+          "url": "https://www.nasa.gov/missions/spitzer/the-giant-galaxy-around-the-giant-black-hole/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "field-programmable-gate-array",
+      "to": "event-horizon-telescope",
+      "type": "enables",
+      "note": "FPGA backends digitized and channelized gigahertz-wide signals at each site before recording.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "general-relativity",
+      "to": "event-horizon-telescope",
+      "type": "enables",
+      "note": "Relativistic predictions motivate the expected black-hole shadow geometry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microwave-waveguide-horn",
+      "to": "event-horizon-telescope",
+      "type": "requires",
+      "note": "Feed horns gather each dish's focused 1.3 mm waves into the waveguide of its cooled receiver.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vlbi",
+      "to": "event-horizon-telescope",
+      "type": "requires",
+      "note": "The independently operated telescopes form a very-long-baseline array.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Event Horizon Telescope Collaboration · First M87 results I",
+          "url": "https://arxiv.org/abs/1906.11238",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "wolter-orbital-xray-telescope",
+      "to": "event-horizon-telescope",
+      "type": "enables",
+      "note": "Chandra coordinated X-ray observations with EHT in 2017, supplying jet and accretion context for its M87 results.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · Black hole image makes history; NASA telescopes coordinated observations",
+          "url": "https://www.nasa.gov/universe/black-hole-image-makes-history-nasa-telescopes-coordinated-observations/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "foucault-earth-rotation-pendulum",
+      "to": "ewing-milne-seismograph",
+      "type": "enables",
+      "note": "Inertial pendulums can indicate movement of the supporting ground.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "zhang-heng-seismoscope",
+      "to": "ewing-milne-seismograph",
+      "type": "enables",
+      "note": "Seismoscopy preceded continuous recording of seismic motion.",
       "confidence": "inferred"
     },
     {
@@ -5098,6 +6885,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "mercury-thermometer",
+      "to": "fahrenheit-temperature-scale",
+      "type": "enables",
+      "note": "Reproducible thermometers enabled fixed-point scale realization.",
+      "confidence": "inferred"
+    },
+    {
       "from": "coulomb-electrostatic-law",
       "to": "faraday-dielectric-field",
       "type": "enables",
@@ -5126,6 +6920,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "glassblowing",
+      "to": "florentine-sealed-thermometer",
+      "type": "requires",
+      "note": "Manufacture of sealed glass bulbs and tubes was necessary.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "santorio-scaled-thermoscope",
+      "to": "florentine-sealed-thermometer",
+      "type": "enables",
+      "note": "Graduated liquid indications supplied an established measurement form.",
+      "confidence": "inferred"
+    },
+    {
       "from": "abbe-diffraction-limit",
       "to": "fluorescence-microscope",
       "type": "enables",
@@ -5137,6 +6945,34 @@
       "to": "fluorescence-microscope",
       "type": "requires",
       "note": "A microscope objective forms the spatial image of light emitted by the specimen.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ritter-ultraviolet-radiation",
+      "to": "fluorescence-microscope",
+      "type": "enables",
+      "note": "Ultraviolet excitation supplies shorter-wavelength radiation for fluorescence.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "foucault-earth-rotation-pendulum",
+      "type": "enables",
+      "note": "Rotational dynamics explains the apparent motion of the swing plane.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pendulum-clock",
+      "to": "foucault-earth-rotation-pendulum",
+      "type": "enables",
+      "note": "The clock pendulum supplied a mature experimental oscillating mechanism.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "romer-finite-light-speed",
+      "to": "foucault-rotating-mirror",
+      "type": "enables",
+      "note": "Astronomical evidence of finite propagation motivated terrestrial timing measurements.",
       "confidence": "inferred"
     },
     {
@@ -5168,6 +7004,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "guinand-optical-glass",
+      "to": "fraunhofer-spectrometer",
+      "type": "enables",
+      "note": "Guinand's stirred melts gave Fraunhofer streak-free prisms and lenses that kept fine dark lines sharp.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newton-prism-dispersion",
+      "to": "fraunhofer-spectrometer",
+      "type": "enables",
+      "note": "Dispersion makes wavelength-resolved optical measurements possible.",
+      "confidence": "inferred"
+    },
+    {
       "from": "telescope",
       "to": "fraunhofer-spectrometer",
       "type": "enables",
@@ -5189,6 +7039,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "snell-refraction-law",
+      "to": "fresnel-lighthouse-lens",
+      "type": "requires",
+      "note": "Calculating refraction allows separate annular segments to form a common beam.",
+      "confidence": "inferred"
+    },
+    {
       "from": "huygens-light-wave-theory",
       "to": "fresnel-wave-diffraction",
       "type": "requires",
@@ -5207,6 +7064,41 @@
       "to": "fresnel-wave-diffraction",
       "type": "requires",
       "note": "Fresnel computed diffraction through interference of contributions from multiple portions of a wavefront.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galileo-pendulum-isochronism",
+      "to": "galileo-inclined-plane-kinematics",
+      "type": "enables",
+      "note": "Timing and pendulum observations informed Galileo’s analysis of falling bodies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-clock",
+      "to": "galileo-pendulum-isochronism",
+      "type": "enables",
+      "note": "Existing mechanical clock regulation motivated Galileo’s later proposal to use the pendulum as its regular time base.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Rice University · The Galileo Project: Pendulum clock",
+          "url": "https://galileo.library.rice.edu/sci/instruments/pendulum.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "water-clock",
+      "to": "galileo-pendulum-isochronism",
+      "type": "enables",
+      "note": "Previous interval-measuring instruments supplied means of testing oscillation intervals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "galileo-thermoscope",
+      "type": "requires",
+      "note": "An enclosed bulb and narrow glass tube provide the variable liquid indication.",
       "confidence": "inferred"
     },
     {
@@ -5273,6 +7165,13 @@
       ]
     },
     {
+      "from": "boyle-hooke-pneumatic-experiments",
+      "to": "geissler-mercury-pump",
+      "type": "enables",
+      "note": "Controlled low-pressure experiments drove continued improvements in vacuum instrumentation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mercury-barometer",
       "to": "geissler-mercury-pump",
       "type": "enables",
@@ -5287,6 +7186,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "riemann-manifold-metric",
+      "to": "general-relativity",
+      "type": "requires",
+      "note": "The spacetime metric extends the position-dependent line element that Riemann introduced.",
+      "confidence": "inferred"
+    },
+    {
       "from": "special-relativity",
       "to": "general-relativity",
       "type": "requires",
@@ -5298,6 +7204,13 @@
       "to": "general-relativity",
       "type": "requires",
       "note": "Field equations that hold in any coordinates are written with tensors on curved space.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pendulum-clock",
+      "to": "graham-precision-regulator",
+      "type": "derives-from",
+      "note": "Graham improved the escapement and addressed pendulum thermal drift.",
       "confidence": "inferred"
     },
     {
@@ -5364,10 +7277,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "hilbert-function-space",
+      "to": "heisenberg-uncertainty-principle",
+      "type": "enables",
+      "note": "In function-space form, the bound follows from an inner-product inequality for non-commuting operators.",
+      "confidence": "inferred"
+    },
+    {
       "from": "quantum-mechanics",
       "to": "heisenberg-uncertainty-principle",
       "type": "requires",
       "note": "Noncommuting quantum observables produce the uncertainty relation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "helium-liquefaction",
+      "to": "helium-dilution-refrigerator",
+      "type": "requires",
+      "note": "Liquid helium precools and condenses the circulating mixture before dilution can take it to millikelvin temperatures.",
       "confidence": "inferred"
     },
     {
@@ -5382,6 +7309,27 @@
       "to": "helium-dilution-refrigerator",
       "type": "derives-from",
       "note": "Continuous refrigeration principles are extended to phase mixing of helium isotopes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chladni-acoustic-figures",
+      "to": "helmholtz-acoustic-resonator",
+      "type": "enables",
+      "note": "Spatial vibration patterns established systematic analysis of resonant modes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mercury-thermometer",
+      "to": "herschel-infrared-radiation",
+      "type": "enables",
+      "note": "Temperature readings revealed heating outside visible light.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newton-prism-dispersion",
+      "to": "herschel-infrared-radiation",
+      "type": "requires",
+      "note": "A prism provides the spectrum beyond which heating was detected.",
       "confidence": "inferred"
     },
     {
@@ -5413,10 +7361,94 @@
       "confidence": "inferred"
     },
     {
+      "from": "cementation-blister-steel",
+      "to": "huygens-balance-spring",
+      "type": "enables",
+      "note": "Carburized steel could be hardened and tempered into a thin spiral that returned elastically on every swing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-clock",
+      "to": "huygens-balance-spring",
+      "type": "derives-from",
+      "note": "The balance spring improved the regulator of a portable mechanical clock.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "descartes-mechanical-dioptrics",
+      "to": "huygens-light-wave-theory",
+      "type": "enables",
+      "note": "Mechanical accounts of light framed later attempts to explain propagation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "snell-refraction-law",
       "to": "huygens-light-wave-theory",
       "type": "enables",
       "note": "The quantitative refraction law was a target explained by Huygens' wavefront construction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maser",
+      "to": "hydrogen-maser-clock",
+      "type": "requires",
+      "note": "Stimulated microwave emission supplies the continuous oscillation reference.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ramsey-separated-fields",
+      "to": "hydrogen-maser-clock",
+      "type": "enables",
+      "note": "Ramsey’s resonance work led to atomic storage and maser frequency standards.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Nobel Prize · Norman Ramsey lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ramsey-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "accelerator-mass-spectrometry",
+      "to": "ice-core-microcarbon-radiocarbon-dating",
+      "type": "requires",
+      "note": "Accelerator-based isotope counting makes radiocarbon measurements of the minute carbon fractions possible.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Jenk et al. · Novel radiocarbon dating technique for an Alpine ice core",
+          "url": "https://boris-portal.unibe.ch/bitstreams/840d4ca4-0b9c-48b8-b66f-20e07696d0c9/download#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "ice-core-paleoclimate-gas-analysis",
+      "to": "ice-core-microcarbon-radiocarbon-dating",
+      "type": "enables",
+      "note": "Ice-core paleoclimate reconstruction depends on chronology; the new method extends dating to deformed deep glacier ice.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Uglietti et al. · Radiocarbon dating of glacier ice: validation and potential",
+          "url": "https://tc.copernicus.org/articles/10/3091/2016/tc-10-3091-2016.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "gas-liquid-chromatography",
+      "to": "ice-core-paleoclimate-gas-analysis",
+      "type": "enables",
+      "note": "Chromatography separates carbon dioxide from the tiny air samples released by crushed ice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mass-spectrometry",
+      "to": "ice-core-paleoclimate-gas-analysis",
+      "type": "enables",
+      "note": "Isotopic composition of ice and gases is measurable through mass separation.",
       "confidence": "inferred"
     },
     {
@@ -5491,6 +7523,41 @@
       ]
     },
     {
+      "from": "laser-remote-sounding-altimetry",
+      "to": "insar-ground-deformation",
+      "type": "enables",
+      "note": "Remote topography measurements supply elevation information for separating terrain and ground displacement effects in interferometric radar data.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "marine-magnetic-stripe-tectonics",
+      "to": "insar-ground-deformation",
+      "type": "enables",
+      "note": "The plate tectonic framework informs interpretation of measured crustal motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "richter-local-magnitude",
+      "to": "insar-ground-deformation",
+      "type": "enables",
+      "note": "Earthquake magnitude records supply event context for interpreting mapped displacement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-aperture-radar",
+      "to": "insar-ground-deformation",
+      "type": "requires",
+      "note": "Coherent SAR images provide the phase data for deformation interferograms.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Southern California Earthquake Center · Landers displacement field",
+          "url": "https://central.scec.org/node/45045",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "from": "quantum-mechanics",
       "to": "josephson-junction",
       "type": "requires",
@@ -5503,6 +7570,34 @@
       "type": "requires",
       "note": "The junction depends on superconducting condensates with well-defined relative phase.",
       "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "kepler-dioptrics",
+      "type": "enables",
+      "note": "Kepler extended medieval geometrical optical analysis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "kepler-dioptrics",
+      "type": "enables",
+      "note": "The telescope gave Kepler the compound-lens system to explain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tycho-mural-quadrant",
+      "to": "kepler-planetary-motion",
+      "type": "enables",
+      "note": "Kepler used Brahe’s precise Mars observations to establish the orbit law.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA Earth Observatory · Planetary motion",
+          "url": "https://science.nasa.gov/earth/earth-observatory/planetary-motion/",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "fraunhofer-spectrometer",
@@ -5538,6 +7633,27 @@
       "type": "enables",
       "note": "Radiofrequency-driven transitions in atomic beams established techniques for resolving small level differences.",
       "confidence": "inferred"
+    },
+    {
+      "from": "helmholtz-acoustic-resonator",
+      "to": "langevin-piezoelectric-sonar",
+      "type": "enables",
+      "note": "Acoustic resonance enables frequency-selective sound generation and reception.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "piezoelectricity",
+      "to": "langevin-piezoelectric-sonar",
+      "type": "requires",
+      "note": "Quartz converts electrical energy into ultrasound and vice versa.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Royal Society · Making waves",
+          "url": "https://royalsociety.org/blog/2024/11/making-waves/",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "fabry-perot-interferometer",
@@ -5579,6 +7695,48 @@
       "to": "laser-cooling",
       "type": "requires",
       "note": "Finely tuned laser light pushes back on moving atoms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "laser-remote-sounding-altimetry",
+      "type": "enables",
+      "note": "Orbital equipment supplied a stable trajectory for surface profiling.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "doppler-weather-radar",
+      "to": "laser-remote-sounding-altimetry",
+      "type": "enables",
+      "note": "Radar-based atmospheric echo profiling preceded optical radar methods for studying atmospheric layers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fresnel-lighthouse-lens",
+      "to": "laser-remote-sounding-altimetry",
+      "type": "enables",
+      "note": "An airborne laser radar in 1972 used a lightweight Fresnel lens to collect returned atmospheric light.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Photonics · Laser radar with lightweight diffractive lens receiver",
+          "url": "https://www.mdpi.com/2304-6732/12/1/86",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "lidar",
+      "to": "laser-remote-sounding-altimetry",
+      "type": "derives-from",
+      "note": "Laser range-resolved backscatter is applied to atmospheric layers and terrain profiling.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "raman-scattering-spectroscopy",
+      "to": "laser-remote-sounding-altimetry",
+      "type": "enables",
+      "note": "Wavelength-shifted molecular scattering supports Raman lidar retrievals of atmospheric composition.",
       "confidence": "inferred"
     },
     {
@@ -5687,6 +7845,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "graham-precision-regulator",
+      "to": "marine-chronometer",
+      "type": "enables",
+      "note": "Precision clock regulation and compensation for thermal drift informed accurate timekeepers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "huygens-balance-spring",
+      "to": "marine-chronometer",
+      "type": "enables",
+      "note": "A spring-controlled balance was central to Harrison’s portable chronometer.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mechanical-clock",
       "to": "marine-chronometer",
       "type": "derives-from",
@@ -5698,6 +7870,27 @@
       "to": "marine-chronometer",
       "type": "enables",
       "note": "Precision oscillator design informed the pursuit of portable time standards.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "acoustic-echo-sounding",
+      "to": "marine-magnetic-stripe-tectonics",
+      "type": "enables",
+      "note": "Bathymetric ridge profiles gave spatial context to shipboard magnetic anomaly measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wegener-continental-drift",
+      "to": "marine-magnetic-stripe-tectonics",
+      "type": "enables",
+      "note": "Magnetic evidence of spreading gave a physical test of continental motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microwave-waveguide-horn",
+      "to": "maser",
+      "type": "requires",
+      "note": "Waveguides carried the 24 GHz signal into and out of the resonant cavity crossed by excited ammonia.",
       "confidence": "inferred"
     },
     {
@@ -5869,6 +8062,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "silicon-bulk-micromachining",
+      "to": "mems-accelerometer",
+      "type": "requires",
+      "note": "Crystal-dependent wet etching carved the thin silicon beam and suspended mass from a wafer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "berti-water-column-vacuum",
+      "to": "mercury-barometer",
+      "type": "derives-from",
+      "note": "The water-column experiment preceded Torricelli’s substitution of mercury.",
+      "confidence": "inferred"
+    },
+    {
       "from": "glassblowing",
       "to": "mercury-barometer",
       "type": "requires",
@@ -5876,10 +8083,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "glassblowing",
+      "from": "florentine-sealed-thermometer",
       "to": "mercury-thermometer",
       "type": "requires",
-      "note": "The instrument is a sealed glass bulb and fine glass tube.",
+      "note": "Sealed liquid-in-glass construction underlies the mercury instrument.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "foucault-rotating-mirror",
+      "to": "michelson-interferometer",
+      "type": "enables",
+      "note": "Precision optical propagation experiments advanced terrestrial optical metrology.",
       "confidence": "inferred"
     },
     {
@@ -5988,6 +8202,13 @@
       "confidence": "projected"
     },
     {
+      "from": "silicon-microstrip-vertex-detector",
+      "to": "muon-collider",
+      "type": "enables",
+      "note": "Fine silicon tracking is needed to separate short-lived particles from the background of decaying muons.",
+      "confidence": "projected"
+    },
+    {
       "from": "artificial-nuclear-transmutation",
       "to": "neutron-discovery",
       "type": "enables",
@@ -6030,6 +8251,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "snell-refraction-law",
+      "to": "newton-prism-dispersion",
+      "type": "enables",
+      "note": "Refraction provides the angular separation of different colors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "newton-reflecting-telescope",
+      "type": "derives-from",
+      "note": "Reflecting optics replace the conventional telescope objective.",
+      "confidence": "inferred"
+    },
+    {
       "from": "calculus",
       "to": "newtonian-mechanics",
       "type": "enables",
@@ -6037,10 +8272,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "galileo-inclined-plane-kinematics",
+      "to": "newtonian-mechanics",
+      "type": "enables",
+      "note": "Galileo’s laws of accelerated motion gave a basis for Newton’s dynamics.",
+      "confidence": "inferred"
+    },
+    {
       "from": "geometry",
       "to": "newtonian-mechanics",
       "type": "requires",
       "note": "The Principia argues largely through geometric proofs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kepler-planetary-motion",
+      "to": "newtonian-mechanics",
+      "type": "enables",
+      "note": "Kepler’s orbital laws motivated Newton’s dynamical explanation.",
       "confidence": "inferred"
     },
     {
@@ -6149,6 +8398,34 @@
       "to": "nuclear-spin-echo",
       "type": "requires",
       "note": "Echoes depend on coherent radiofrequency control of nuclear spin precession.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "astronomical-cross-staff",
+      "to": "nunes-nonius",
+      "type": "enables",
+      "note": "The need for finer direct angular readings motivated fractional scales.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geometry",
+      "to": "nunes-nonius",
+      "type": "requires",
+      "note": "The concentric divisions depend on mathematical subdivision of angles.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geometry",
+      "to": "observational-armillary-sphere",
+      "type": "requires",
+      "note": "Angular coordinates require geometric graduations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "planispheric-astrolabe",
+      "to": "observational-armillary-sphere",
+      "type": "enables",
+      "note": "Both model celestial coordinates physically; the armillary implements the sphere in three dimensions.",
       "confidence": "inferred"
     },
     {
@@ -6348,6 +8625,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "mercury-barometer",
+      "to": "pascal-hydrostatic-pressure",
+      "type": "requires",
+      "note": "The barometer permitted comparative readings at different elevations.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Museo Galileo · Pascal experiment",
+          "url": "https://catalogo.museogalileo.it/multimedia/EsperimentoPascalBis.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "bohr-atomic-model",
       "to": "pauli-exclusion-principle",
       "type": "enables",
@@ -6369,18 +8660,11 @@
       "confidence": "inferred"
     },
     {
-      "from": "mechanical-clock",
+      "from": "galileo-pendulum-isochronism",
       "to": "pendulum-clock",
-      "type": "derives-from",
-      "note": "Huygens adapted the existing verge escapement to be governed by a pendulum.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Science Museum Group · Early pendulum clock by Salomon Coster",
-          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co1031",
-          "kind": "institutional"
-        }
-      ]
+      "type": "requires",
+      "note": "The pendulum serves as the regular time base.",
+      "confidence": "inferred"
     },
     {
       "from": "abbe-diffraction-limit",
@@ -6471,6 +8755,20 @@
       "to": "planck-quantum-hypothesis",
       "type": "enables",
       "note": "Wien's displacement relation constrained the thermal spectrum that Planck sought to derive.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geometry",
+      "to": "planispheric-astrolabe",
+      "type": "requires",
+      "note": "Stereographic projection requires geometric construction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "shadow-clock-sundial",
+      "to": "planispheric-astrolabe",
+      "type": "enables",
+      "note": "Both derive time from the position of celestial objects.",
       "confidence": "inferred"
     },
     {
@@ -6565,6 +8863,13 @@
       "confidence": "projected"
     },
     {
+      "from": "insar-ground-deformation",
+      "to": "quantum-gravity-survey",
+      "type": "enables",
+      "note": "Measured ground deformation provides geodetic context and an independent check for interpreting gravity survey changes.",
+      "confidence": "projected"
+    },
+    {
       "from": "band-theory-solids",
       "to": "quantum-hall-resistance",
       "type": "enables",
@@ -6642,6 +8947,13 @@
       "confidence": "projected"
     },
     {
+      "from": "submarine-inertial-navigation",
+      "to": "quantum-inertial-navigation",
+      "type": "enables",
+      "note": "Submarine systems supply the stabilized platforms and drift models that cold-atom sensors are meant to correct.",
+      "confidence": "projected"
+    },
+    {
       "from": "analytical-mechanics",
       "to": "quantum-mechanics",
       "type": "enables",
@@ -6691,6 +9003,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "galois-group-theory",
+      "to": "quark-model",
+      "type": "enables",
+      "note": "Group theory, later extended to continuous symmetries, sorted hadrons into the families that quarks explain.",
+      "confidence": "inferred"
+    },
+    {
       "from": "yukawa-meson-force",
       "to": "quark-model",
       "type": "enables",
@@ -6698,10 +9017,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "helmholtz-acoustic-resonator",
+      "to": "quartz-clock",
+      "type": "enables",
+      "note": "Frequency-selective mechanical resonance is applicable to stable crystal oscillators.",
+      "confidence": "inferred"
+    },
+    {
       "from": "piezoelectricity",
       "to": "quartz-clock",
       "type": "requires",
       "note": "The crystal’s piezoelectric response keeps the electrical oscillator in step.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "shore-tuning-fork",
+      "to": "quartz-clock",
+      "type": "enables",
+      "note": "Mechanical frequency references pioneered the use of resonant vibration to calibrate time bases.",
       "confidence": "inferred"
     },
     {
@@ -6775,6 +9108,13 @@
       ]
     },
     {
+      "from": "radioactivity",
+      "to": "radiocarbon-dating",
+      "type": "requires",
+      "note": "Radioactive decay provides the time-dependent isotope signal.",
+      "confidence": "inferred"
+    },
+    {
       "from": "periodic-table",
       "to": "radiochemistry",
       "type": "enables",
@@ -6810,6 +9150,34 @@
       ]
     },
     {
+      "from": "quantum-mechanics",
+      "to": "raman-scattering-spectroscopy",
+      "type": "enables",
+      "note": "Quantization explains shifts associated with vibrational energy transitions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "raman-scattering-spectroscopy",
+      "type": "requires",
+      "note": "Wavelength-resolved measurement identifies the shifted scattered component.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "molecular-beam-resonance",
+      "to": "ramsey-separated-fields",
+      "type": "derives-from",
+      "note": "Ramsey extended beam resonance by separating the coherent interactions.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Nobel Prize · Norman Ramsey lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ramsey-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "from": "dirac-relativistic-electron",
       "to": "renormalized-qed",
       "type": "requires",
@@ -6831,6 +9199,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "ewing-milne-seismograph",
+      "to": "richter-local-magnitude",
+      "type": "requires",
+      "note": "Seismogram amplitudes are the input to local magnitude.",
+      "confidence": "inferred"
+    },
+    {
       "from": "laser",
       "to": "ring-laser-gyroscope",
       "type": "requires",
@@ -6842,6 +9217,27 @@
       "to": "ring-laser-gyroscope",
       "type": "enables",
       "note": "Interferometric optical-path measurement provides a precedent for sensing phase shifts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "herschel-infrared-radiation",
+      "to": "ritter-ultraviolet-radiation",
+      "type": "enables",
+      "note": "Discovery of invisible radiation at one end of the spectrum prompted tests beyond the other.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pendulum-clock",
+      "to": "romer-finite-light-speed",
+      "type": "enables",
+      "note": "Regular clock timing makes deviations in repeated eclipse events measurable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "romer-finite-light-speed",
+      "type": "requires",
+      "note": "A telescope allows the timing of eclipses of Jupiter’s satellites.",
       "confidence": "inferred"
     },
     {
@@ -6859,6 +9255,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "galileo-thermoscope",
+      "to": "santorio-scaled-thermoscope",
+      "type": "derives-from",
+      "note": "A related thermal-indicating device became graduated and clinically applied.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "auger-electron-spectroscopy",
+      "to": "scanning-tunneling-microscope",
+      "type": "enables",
+      "note": "Surface electron analysis established sample-characterization techniques later integrated into ultrahigh-vacuum scanning probe systems.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electron-microscope",
       "to": "scanning-tunneling-microscope",
       "type": "enables",
@@ -6870,6 +9280,13 @@
       "to": "scanning-tunneling-microscope",
       "type": "requires",
       "note": "Piezoelectric drives move the tip by less than the width of an atom.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pzt-piezoceramic",
+      "to": "scanning-tunneling-microscope",
+      "type": "enables",
+      "note": "Piezoceramic drives move the tip through sub-angstrom steps at modest voltages.",
       "confidence": "inferred"
     },
     {
@@ -6894,6 +9311,48 @@
       "confidence": "inferred"
     },
     {
+      "from": "mass-spectrometry",
+      "to": "secondary-ion-mass-spectrometry",
+      "type": "requires",
+      "note": "Secondary ions are separated and measured according to mass-to-charge ratio.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tally-marks",
+      "to": "shadow-clock-sundial",
+      "type": "enables",
+      "note": "Graduated marks let observers read the position of a moving shadow.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galileo-pendulum-isochronism",
+      "to": "shore-tuning-fork",
+      "type": "enables",
+      "note": "Stable periodic mechanical oscillation provided a general basis for frequency comparison.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "shore-tuning-fork",
+      "type": "enables",
+      "note": "Elastic metal can sustain a stable mechanical resonant tone.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mersenne-string-acoustics",
+      "to": "shore-tuning-fork",
+      "type": "enables",
+      "note": "Quantitative study of vibration made reproducible pitch references valuable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "float-zone-silicon",
+      "to": "silicon-microstrip-vertex-detector",
+      "type": "enables",
+      "note": "Float-zone crystals are pure enough to be depleted through the full thickness of a detector.",
+      "confidence": "inferred"
+    },
+    {
       "from": "multiwire-proportional-chamber",
       "to": "silicon-microstrip-vertex-detector",
       "type": "enables",
@@ -6905,6 +9364,13 @@
       "to": "silicon-microstrip-vertex-detector",
       "type": "requires",
       "note": "Lithographic patterning defines closely spaced independent strip electrodes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "planar-process",
+      "to": "silicon-microstrip-vertex-detector",
+      "type": "enables",
+      "note": "Oxide-passivated planar processing allowed many low-leakage diode strips on one silicon wafer.",
       "confidence": "inferred"
     },
     {
@@ -6950,10 +9416,10 @@
       "confidence": "projected"
     },
     {
-      "from": "optics-theory",
+      "from": "kepler-dioptrics",
       "to": "snell-refraction-law",
       "type": "enables",
-      "note": "Earlier geometrical optics established refraction as an experimentally measurable change of ray direction.",
+      "note": "Mathematical study of refraction and lenses preceded the exact sine law.",
       "confidence": "inferred"
     },
     {
@@ -6969,6 +9435,20 @@
       "type": "requires",
       "note": "Ground detectors proved that laser interferometry can register the waves.",
       "confidence": "projected"
+    },
+    {
+      "from": "optical-intersatellite-relay",
+      "to": "space-gravitational-wave-observatory",
+      "type": "enables",
+      "note": "Relay satellites proved laser acquisition and fine pointing between moving spacecraft, which the observatory needs at longer range.",
+      "confidence": "projected"
+    },
+    {
+      "from": "foucault-rotating-mirror",
+      "to": "special-relativity",
+      "type": "enables",
+      "note": "Accurate laboratory light-speed measurement established quantitative optical propagation.",
+      "confidence": "inferred"
     },
     {
       "from": "maxwell-electromagnetism",
@@ -7090,6 +9570,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "herschel-infrared-radiation",
+      "to": "superconducting-transition-edge-bolometer",
+      "type": "enables",
+      "note": "Infrared detection provided a scientific use for sensitive thermal radiation sensors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "superconductivity",
+      "to": "superconducting-transition-edge-bolometer",
+      "type": "requires",
+      "note": "The superconducting transition supplies the steep electrical response.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fabry-perot-interferometer",
       "to": "suspended-fabry-perot-interferometer",
       "type": "requires",
@@ -7153,6 +9647,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "doppler-frequency-shift",
+      "to": "synthetic-aperture-radar",
+      "type": "requires",
+      "note": "Platform-dependent Doppler return shifts underlie along-track synthesis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radar",
+      "to": "synthetic-aperture-radar",
+      "type": "requires",
+      "note": "Radar provides the transmitted and received coherent microwave signals.",
+      "confidence": "inferred"
+    },
+    {
       "from": "attosecond-pulses",
       "to": "tabletop-attosecond-metrology",
       "type": "requires",
@@ -7164,6 +9672,13 @@
       "to": "telescope",
       "type": "requires",
       "note": "Spectacle makers combined their lenses into telescopes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "celsius-centigrade-scale",
+      "to": "thermodynamics",
+      "type": "enables",
+      "note": "Comparative calibrated temperatures support quantitative heat theory.",
       "confidence": "inferred"
     },
     {
@@ -7209,6 +9724,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "hooke-linear-elasticity",
+      "to": "torsion-balance",
+      "type": "requires",
+      "note": "Reading force from twist relies on the fibre's restoring torque growing in proportion to its deflection.",
+      "confidence": "inferred"
+    },
+    {
       "from": "newtonian-mechanics",
       "to": "torsion-balance",
       "type": "requires",
@@ -7220,6 +9742,20 @@
       "to": "torsion-balance",
       "type": "enables",
       "note": "Fine angular graduation supports reading small mechanical deflections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nunes-nonius",
+      "to": "tycho-mural-quadrant",
+      "type": "enables",
+      "note": "Brahe used fine subdivisions including the nonius in his angular instruments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "observational-armillary-sphere",
+      "to": "tycho-mural-quadrant",
+      "type": "enables",
+      "note": "Brahe extended precision measurement with large graduated angular instruments.",
       "confidence": "inferred"
     },
     {
@@ -7244,10 +9780,31 @@
       "confidence": "inferred"
     },
     {
-      "from": "geometry",
+      "from": "pascal-hydrostatic-pressure",
+      "to": "vacuum-pump",
+      "type": "enables",
+      "note": "The experiments established pressure and vacuum as experimentally manageable conditions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nunes-nonius",
       "to": "vernier-scale",
-      "type": "requires",
-      "note": "Two graduated scales use geometric subdivision of an angle or length.",
+      "type": "derives-from",
+      "note": "Vernier redesigned the auxiliary fractional-scale instrument first described by Nunes.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Museo Galileo · Nonius (vernier)",
+          "url": "https://catalogue.museogalileo.it/indepth/NoniusVernier.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "tycho-mural-quadrant",
+      "to": "vernier-scale",
+      "type": "enables",
+      "note": "Precision quadrant observations created demand for finer readable angular subdivisions.",
       "confidence": "inferred"
     },
     {
@@ -7255,6 +9812,20 @@
       "to": "vlbi",
       "type": "requires",
       "note": "Independent frequency standards allow coherent correlation of signals recorded at separate stations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hydrogen-maser-clock",
+      "to": "vlbi",
+      "type": "enables",
+      "note": "Stable independent frequency references enable coherent long-baseline correlations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "magnetic-tape-recording",
+      "to": "vlbi",
+      "type": "requires",
+      "note": "Each observatory recorded its signal on tape so that the records could be correlated later.",
       "confidence": "inferred"
     },
     {
@@ -7286,6 +9857,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "shadow-clock-sundial",
+      "to": "water-clock",
+      "type": "enables",
+      "note": "Dividing the day into hours supplied a reference for calibrating water-flow clocks.",
+      "confidence": "inferred"
+    },
+    {
       "from": "induced-radioactivity",
       "to": "weak-parity-violation",
       "type": "enables",
@@ -7297,6 +9875,34 @@
       "to": "weak-parity-violation",
       "type": "enables",
       "note": "Sensitive electronic radiation counting enabled the directional beta-gamma measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hydrogen-gas-balloon",
+      "to": "weather-balloon-radiosonde",
+      "type": "requires",
+      "note": "A hydrogen-filled balloon lifted the instruments and transmitter through the atmosphere.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mercury-thermometer",
+      "to": "weather-balloon-radiosonde",
+      "type": "enables",
+      "note": "Calibrated temperature sensing supplied a basis for upper-air meteorological instruments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "weather-balloon-radiosonde",
+      "type": "requires",
+      "note": "Radio transmission relays measurements from a balloon to ground.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lyell-geological-deep-time",
+      "to": "wegener-continental-drift",
+      "type": "enables",
+      "note": "Geological timescales provided the context for continental displacement over hundreds of millions of years.",
       "confidence": "inferred"
     },
     {
@@ -7314,10 +9920,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "accretion-powered-xray-pulsar",
+      "to": "wolter-orbital-xray-telescope",
+      "type": "enables",
+      "note": "Early orbital X-ray detection motivated imaging observatories.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "wolter-orbital-xray-telescope",
+      "type": "requires",
+      "note": "Space operation is needed because the atmosphere absorbs celestial X-rays.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newton-reflecting-telescope",
+      "to": "wolter-orbital-xray-telescope",
+      "type": "enables",
+      "note": "Reflecting astronomical telescopes established the use of powered mirrors for focused celestial images.",
+      "confidence": "inferred"
+    },
+    {
       "from": "x-ray-imaging",
       "to": "x-ray-crystallography",
       "type": "requires",
       "note": "The method uses X-ray tubes, developed after Röntgen’s discovery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "klystron-microwave-tube",
+      "to": "x-ray-free-electron-laser",
+      "type": "requires",
+      "note": "Klystrons power the linac that accelerates electrons to the billions of electronvolts needed for X-ray lasing.",
       "confidence": "inferred"
     },
     {
@@ -7353,6 +9987,20 @@
       "to": "x-ray-free-electron-laser",
       "type": "enables",
       "note": "Demand for sharper structural images helped justify the machine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photoelectric-effect",
+      "to": "xray-photoelectron-spectroscopy",
+      "type": "requires",
+      "note": "The photoelectric effect relates photon and electron energy to binding energy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "xray-photoelectron-spectroscopy",
+      "type": "enables",
+      "note": "Energy-resolved spectra provide chemical-state discrimination.",
       "confidence": "inferred"
     },
     {
@@ -7395,69 +10043,6 @@
       "to": "zhang-heng-seismoscope",
       "type": "requires",
       "note": "The instrument was a large cast-bronze vessel with moving parts inside.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "riemann-manifold-metric",
-      "to": "general-relativity",
-      "type": "requires",
-      "note": "The spacetime metric extends the position-dependent line element that Riemann introduced.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "hilbert-function-space",
-      "to": "heisenberg-uncertainty-principle",
-      "type": "enables",
-      "note": "In function-space form, the bound follows from an inner-product inequality for non-commuting operators.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "noether-symmetry-conservation",
-      "to": "electroweak-higgs-unification",
-      "type": "enables",
-      "note": "Noether linked continuous and local symmetries to conserved currents, the basis on which gauge theories are built.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "galois-group-theory",
-      "to": "quark-model",
-      "type": "enables",
-      "note": "Group theory, later extended to continuous symmetries, sorted hadrons into the families that quarks explain.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "planar-process",
-      "to": "silicon-microstrip-vertex-detector",
-      "type": "enables",
-      "note": "Oxide-passivated planar processing allowed many low-leakage diode strips on one silicon wafer.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "float-zone-silicon",
-      "to": "silicon-microstrip-vertex-detector",
-      "type": "enables",
-      "note": "Float-zone crystals are pure enough to be depleted through the full thickness of a detector.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "silicon-microstrip-vertex-detector",
-      "to": "muon-collider",
-      "type": "enables",
-      "note": "Fine silicon tracking is needed to separate short-lived particles from the background of decaying muons.",
-      "confidence": "projected"
-    },
-    {
-      "from": "magnetic-tape-recording",
-      "to": "vlbi",
-      "type": "requires",
-      "note": "Each observatory recorded its signal on tape so that the records could be correlated later.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "direct-detector-cryo-em",
-      "to": "cryo-electron-microscopy",
-      "type": "enables",
-      "note": "Direct electron counting and motion correction recovered the fine detail needed for near-atomic structures.",
       "confidence": "inferred"
     }
   ]

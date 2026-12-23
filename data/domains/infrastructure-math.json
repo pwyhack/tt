@@ -170,6 +170,43 @@
       ]
     },
     {
+      "id": "standardized-cubit-weights",
+      "name": "Standardized cubits and balance weights",
+      "domain": "infrastructure-math",
+      "subdomain": "metrology",
+      "kind": "standard",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1450,
+      "date_label": "c. 1450 BCE",
+      "era": "bronze-iron",
+      "summary": "The royal cubit rod from the tomb of Kha exemplifies a shared Egyptian length unit; calibrated weights in Mesopotamia similarly enabled comparisons of mass.",
+      "novelty": "Agreed reference measures made dimensions and quantities reproducible.",
+      "sources": [
+        {
+          "title": "Museo Egizio · Royal cubit rod",
+          "url": "https://collezioni.museoegizio.it/en-GB/material/S_8647",
+          "kind": "institutional"
+        },
+        {
+          "title": "Chambon and Otto · Weights and Measures as a Window on Ancient Economies",
+          "url": "https://www.vorderas-archaeologie.uni-muenchen.de/personen/professoren/otto/publikationen/chambon_otto_maao_9_2023.pdf#page=18",
+          "kind": "paper"
+        },
+        {
+          "title": "UCL Digital Egypt · Length in Ancient Egypt",
+          "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/weights/lenght.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -2000,
+        -1400
+      ]
+    },
+    {
       "id": "qanat",
       "name": "Qanat",
       "domain": "infrastructure-math",
@@ -316,6 +353,29 @@
       ]
     },
     {
+      "id": "chorobates-level",
+      "name": "Chorobates water-level surveying instrument",
+      "domain": "infrastructure-math",
+      "subdomain": "surveying",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -25,
+      "date_label": "c. 25 BCE",
+      "era": "classical",
+      "summary": "Vitruvius described a long level with plumb lines and a channel of water for checking horizontal alignment even in windy conditions.",
+      "novelty": "Water surfaces provided a gravity-defined reference for shallow gradients.",
+      "sources": [
+        {
+          "title": "Vitruvius · The Ten Books on Architecture, book VIII",
+          "url": "https://www.mlahanas.de/Greeks/PDF/Vitruvius.pdf#page=100",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "piled-cofferdam",
       "name": "Piled foundations and cofferdams",
       "domain": "infrastructure-math",
@@ -366,6 +426,29 @@
       ]
     },
     {
+      "id": "roman-inverted-siphon-aqueduct",
+      "name": "Roman pressure-siphon aqueduct",
+      "domain": "infrastructure-math",
+      "subdomain": "water",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -25,
+      "date_label": "c. 25 BCE",
+      "era": "classical",
+      "summary": "Vitruvius described pressure pipes of lead or earthenware and provisions for carrying aqueduct water down and back up across a valley.",
+      "novelty": "An aqueduct could descend and ascend across a valley under hydraulic head.",
+      "sources": [
+        {
+          "title": "Vitruvius · The Ten Books on Architecture, book VIII",
+          "url": "https://www.mlahanas.de/Greeks/PDF/Vitruvius.pdf#page=100",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "roman-surveying",
       "name": "Groma and dioptra surveying",
       "domain": "infrastructure-math",
@@ -389,6 +472,34 @@
         {
           "title": "Dioptra — Surveying in Early America",
           "url": "https://ucincinnatipress.manifoldapp.org/projects/surveying-in-early-america/resource-collection/photographs-from-surveying-in-early-america/resource/k-dioptra",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "coffered-concrete-dome",
+      "name": "Roman coffered unreinforced concrete dome",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 126,
+      "date_label": "126 CE",
+      "era": "classical",
+      "summary": "The rebuilt Pantheon in Rome used a vast unreinforced concrete dome with coffers, a central oculus and progressively lighter aggregate toward the crown.",
+      "novelty": "A continuous masonry-concrete shell spanned a monumental interior.",
+      "sources": [
+        {
+          "title": "University of Washington · The Engineering and Influence of the Pantheon",
+          "url": "https://engineeringrome.org/the-engineering-and-influence-of-the-pantheon/",
+          "kind": "institutional"
+        },
+        {
+          "title": "University of Washington · Engineering for Resilience: The Roman Pantheon",
+          "url": "https://engineeringrome.org/engineering-for-resilience-the-roman-pantheon/",
           "kind": "institutional"
         }
       ]
@@ -440,6 +551,39 @@
           "title": "MacTutor · Aryabhata I",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "zhaozhou-segmental-arch",
+      "name": "Open-spandrel segmental arch bridge",
+      "domain": "infrastructure-math",
+      "subdomain": "bridges",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 605,
+      "date_label": "605 CE",
+      "era": "medieval",
+      "summary": "Timber centering held stone voussoirs during masonry arch construction. Li Chun's Zhaozhou Bridge of 605 used a shallow segmental stone arch and open spandrels for flood relief.",
+      "novelty": "A low-rise masonry span combined load-bearing geometry with flood relief.",
+      "sources": [
+        {
+          "title": "ASCE · Zhaozhou Bridge",
+          "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/zhaozhou-bridge",
+          "kind": "institutional"
+        },
+        {
+          "title": "Roman Engineering · Arch centering and bridge construction",
+          "url": "https://www.cedengineering.ca/userfiles/B03-014%20%E2%80%93%20Roman%20Engineering%20-%20CA%20-%20R1.pdf#page=15",
+          "kind": "institutional"
+        },
+        {
+          "title": "Cross-Rudkin · Centres for Large Span Masonry Arch Bridges",
+          "url": "https://www.arct.cam.ac.uk/system/files/documents/vol-1-887-902-cross-rudkin.pdf#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -559,6 +703,34 @@
       ]
     },
     {
+      "id": "khayyam-parallel-postulate",
+      "name": "Khayyam parallel-postulate quadrilateral analysis",
+      "domain": "infrastructure-math",
+      "subdomain": "geometry",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1077,
+      "date_label": "1077 CE",
+      "era": "medieval",
+      "summary": "Omar Khayyam completed a commentary on Euclid in 1077, investigating the summit angles of a quadrilateral with equal perpendicular sides.",
+      "novelty": "Examining right, acute and obtuse summit-angle hypotheses exposed alternatives implicit in Euclid's fifth postulate.",
+      "sources": [
+        {
+          "title": "Vahabzadeh · Khayyam as mathematician",
+          "url": "https://www.iranicaonline.org/articles/khayyam-omar/khayyam-omar-xiv-as-mathematician/",
+          "kind": "encyclopedia"
+        },
+        {
+          "title": "A. Walker · The Parallel Postulate, history of mathematics lectures",
+          "url": "https://awwalker.com/wp-content/uploads/2018/02/homslides_3_parallel_postulate.pdf#page=11",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "gothic-rib-vault-buttressing",
       "name": "Gothic rib vault and buttress construction",
       "domain": "infrastructure-math",
@@ -579,6 +751,33 @@
           "url": "https://www.saint-denis-basilique.fr/en/discover/le-berceau-de-l-art-gothique",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "medieval-timber-roof-truss",
+      "name": "Mortised post-and-beam timber roof truss",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1200,
+      "date_label": "c. 1200",
+      "era": "medieval",
+      "summary": "Medieval framed roofs used joined oak members, including mortise-and-tenon joints, to support purlins and rafters in load-bearing assemblies.",
+      "novelty": "Joined triangulated or braced timber frames distributed roof loads across wide interiors.",
+      "sources": [
+        {
+          "title": "New Forest National Park · Timber Frames and Roofs",
+          "url": "https://www.newforestnpa.gov.uk/document/timber-frames-and-roofs/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1100,
+        1400
       ]
     },
     {
@@ -682,6 +881,29 @@
       ]
     },
     {
+      "id": "trace-italienne-earthworks",
+      "name": "Bastion earthwork and retaining-wall engineering",
+      "domain": "infrastructure-math",
+      "subdomain": "geotechnical",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1561,
+      "date_label": "1561 CE",
+      "era": "early-modern",
+      "summary": "Renaissance Venetian fortifications such as Bergamo's walls combined angled bastions, broad earth-backed masonry and terrain-scale geometric planning.",
+      "novelty": "Large engineered earthworks and retaining structures became integral to planned civil works.",
+      "sources": [
+        {
+          "title": "Italia.it · Venetian Works of Defence",
+          "url": "https://www.italia.it/en/italy/things-to-do/venetian-works-of-defence",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "timber-truss-bridge",
       "name": "Timber truss bridge",
       "domain": "infrastructure-math",
@@ -700,6 +922,29 @@
         {
           "title": "Truss: Bird or Bridge? — Library of Congress",
           "url": "https://blogs.loc.gov/inside_adams/2024/09/truss-bridge/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "graduated-theodolite",
+      "name": "Graduated horizontal and vertical theodolite",
+      "domain": "infrastructure-math",
+      "subdomain": "surveying",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1571,
+      "date_label": "1571 CE",
+      "era": "early-modern",
+      "summary": "Leonard and Thomas Digges described a surveying instrument with a graduated horizontal circle and vertical semicircle for sighting and measuring angles.",
+      "novelty": "A single instrument could measure both azimuth and elevation for triangulation.",
+      "sources": [
+        {
+          "title": "Museo Galileo · Theodolite",
+          "url": "https://catalogue.museogalileo.it/indepth/Theodolite.html",
           "kind": "institutional"
         }
       ]
@@ -728,6 +973,34 @@
       ]
     },
     {
+      "id": "pressurized-wood-lead-water-pipes",
+      "name": "Pumped urban water conduits in wood and lead",
+      "domain": "infrastructure-math",
+      "subdomain": "water",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1582,
+      "date_label": "1582 CE",
+      "era": "early-modern",
+      "summary": "Peter Morice’s London Bridge waterworks began in 1582, pumping Thames water by water-wheel power into urban pipes; later London supplies used wooden conduits widely.",
+      "novelty": "Pumping allowed water delivery through closed pipes beyond gravity-only channels.",
+      "sources": [
+        {
+          "title": "Water technology in eighteenth-century London: the London Bridge Waterworks",
+          "url": "https://www.cambridge.org/core/journals/urban-history/article/abs/water-technology-in-eighteenthcentury-london-the-london-bridge-waterworks/F1F6580BE4415BB5896BF9B35329C38A",
+          "kind": "paper"
+        },
+        {
+          "title": "Water-Supply and Public Health Engineering",
+          "url": "https://api.pageplace.de/preview/DT0400.9781351873567_A29971592/preview-9781351873567_A29971592.pdf#page=20",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "literal-symbolic-algebra",
       "name": "Literal symbolic algebra",
       "domain": "infrastructure-math",
@@ -748,6 +1021,38 @@
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Viete/",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "harriot-binary-manuscripts",
+      "name": "Harriot's unpublished binary arithmetic",
+      "domain": "infrastructure-math",
+      "subdomain": "arithmetic",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1600,
+      "date_label": "c. 1600",
+      "era": "early-modern",
+      "summary": "Thomas Harriot’s surviving manuscript pages contain base-two calculations alongside other positional bases around 1600. His work remained unpublished during Leibniz’s lifetime.",
+      "novelty": "Binary positional arithmetic existed in manuscript before Leibniz's printed account.",
+      "sources": [
+        {
+          "title": "MacTutor · Harriot and Binary Numbers",
+          "url": "https://mathshistory.st-andrews.ac.uk/Extras/Harriot_binary_numbers/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Strickland · Why Did Thomas Harriot Invent Binary?",
+          "url": "https://link.springer.com/article/10.1007/s00283-023-10271-9",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        1590,
+        1621
       ]
     },
     {
@@ -821,6 +1126,29 @@
       "year_range": [
         1615,
         1617
+      ]
+    },
+    {
+      "id": "fermat-adequality",
+      "name": "Fermat adequality and tangent method",
+      "domain": "infrastructure-math",
+      "subdomain": "analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1636,
+      "date_label": "1636 CE",
+      "era": "early-modern",
+      "summary": "Fermat's 1630s method compared neighboring algebraic expressions to locate maxima, minima and tangents, using adequality before differential calculus.",
+      "novelty": "Optimization and tangent finding became systematic algebraic procedures.",
+      "sources": [
+        {
+          "title": "Crux Mathematicorum · From the Adequality of Fermat to Nonstandard Analysis",
+          "url": "https://www.cms.math.ca/wp-content/uploads/crux-pdfs/CRUXv40n9.pdf#page=22",
+          "kind": "paper"
+        }
       ]
     },
     {
@@ -921,6 +1249,33 @@
       ]
     },
     {
+      "id": "hooke-linear-elasticity",
+      "name": "Hooke's linear elasticity law",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1678,
+      "date_label": "1660–1678",
+      "era": "early-modern",
+      "summary": "Experiments on springs in the late 1650s and 1660s led Hooke to announce the general proportionality of elastic extension and force in 1678.",
+      "novelty": "Linear force–displacement relations enabled quantitative elastic structural models.",
+      "sources": [
+        {
+          "title": "MacTutor · Robert Hooke",
+          "url": "https://mathshistory.st-andrews.ac.uk//Biographies/Hooke/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1660,
+        1678
+      ]
+    },
+    {
       "id": "calculus",
       "name": "Calculus",
       "domain": "infrastructure-math",
@@ -967,6 +1322,29 @@
           "title": "Leibniz · Binary arithmetic",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "bernoulli-law-large-numbers",
+      "name": "Bernoulli weak law of large numbers",
+      "domain": "infrastructure-math",
+      "subdomain": "probability",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1713,
+      "date_label": "1713 CE",
+      "era": "early-modern",
+      "summary": "Jacob Bernoulli's posthumous Ars Conjectandi proved convergence in probability of observed frequencies for repeated independent Bernoulli trials.",
+      "novelty": "Probability theory could justify increasingly reliable statistical frequencies.",
+      "sources": [
+        {
+          "title": "Seneta · A Tricentenary History of the Law of Large Numbers",
+          "url": "https://projecteuclid.org/journals/bernoulli/volume-19/issue-4/A-Tricentenary-history-of-the-Law-of-Large-Numbers/10.3150/12-BEJSP12.pdf#page=4",
+          "kind": "paper"
         }
       ]
     },
@@ -1045,6 +1423,52 @@
       ]
     },
     {
+      "id": "dalembert-wave-equation",
+      "name": "D'Alembert wave equation and PDE solution",
+      "domain": "infrastructure-math",
+      "subdomain": "analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1747,
+      "date_label": "1747 CE",
+      "era": "early-modern",
+      "summary": "D'Alembert formulated the vibrating-string equation in 1747 as a partial differential equation and obtained a solution in terms of traveling waves.",
+      "novelty": "Functions of several variables could model distributed physical dynamics.",
+      "sources": [
+        {
+          "title": "Brown University · Wave Equations",
+          "url": "https://www.cfm.brown.edu/people/dobrush/am34/Mathematica/ch6/wave.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "euler-column-buckling",
+      "name": "Euler critical column buckling load",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1757,
+      "date_label": "1757 CE",
+      "era": "early-modern",
+      "summary": "Euler's elasticity memoirs derived the critical axial load for slender rods, depending on flexural stiffness, unsupported length and end restraints.",
+      "novelty": "Elastic instability could be distinguished from material crushing mathematically.",
+      "sources": [
+        {
+          "title": "Euler Lectures · Elasticity and Buckling",
+          "url": "https://www.cs.purdue.edu/homes/wxg/Euler/EulerLect.pdf#page=25",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "bayes-inverse-probability",
       "name": "Bayes inverse probability theorem",
       "domain": "infrastructure-math",
@@ -1063,6 +1487,52 @@
         {
           "title": "MacTutor · Bayes",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bayes/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "tresaguet-layered-roadbed",
+      "name": "Trésaguet layered broken-stone roadbed",
+      "domain": "infrastructure-math",
+      "subdomain": "roads",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1775,
+      "date_label": "1775 CE",
+      "era": "industrial",
+      "summary": "Pierre-Marie-Jérôme Trésaguet's 1775 memorandum prescribed a prepared stone foundation, smaller broken stone surfacing and drainage for French roads.",
+      "novelty": "Road construction distinguished load-distributing foundation from wearing surface.",
+      "sources": [
+        {
+          "title": "Rowan University · History of Road Transport",
+          "url": "https://engineering.rowan.edu/_docs/civilenvironmental/historyofroadtransport-8.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "coulomb-earth-pressure",
+      "name": "Coulomb earth-pressure theory",
+      "domain": "infrastructure-math",
+      "subdomain": "geotechnical",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1776,
+      "date_label": "1776 CE",
+      "era": "industrial",
+      "summary": "Coulomb published a mathematical analysis of the equilibrium of retaining structures and the forces exerted by soil wedges with friction and cohesion.",
+      "novelty": "Retaining-wall loads became calculable from a mechanical soil model.",
+      "sources": [
+        {
+          "title": "USDA NRCS · Lateral Earth Pressures",
+          "url": "https://www.nrcs.usda.gov/sites/default/files/2026-12/tr-eng-210-74-lateral-earth-pressures_0.pdf#page=17",
           "kind": "institutional"
         }
       ]
@@ -1193,6 +1663,34 @@
       ]
     },
     {
+      "id": "young-elastic-modulus",
+      "name": "Young's modulus of elasticity",
+      "domain": "infrastructure-math",
+      "subdomain": "structures",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1807,
+      "date_label": "1807 CE",
+      "era": "industrial",
+      "summary": "Thomas Young described a modulus characterizing elastic stiffness in his 1807 lectures, an antecedent of the modern ratio of axial stress to strain.",
+      "novelty": "Stiffness became a material property usable in calculating deformation.",
+      "sources": [
+        {
+          "title": "Young · A Course of Lectures on Natural Philosophy and the Mechanical Arts",
+          "url": "https://darwin-online.org.uk/converted/pdf/1807_Young_lectures_on_natural_philosophy_A6468.2.pdf#page=62",
+          "kind": "primary"
+        },
+        {
+          "title": "Young · On Passive Strength and Friction",
+          "url": "https://darwin-online.org.uk/converted/pdf/1807_Young_lectures_on_natural_philosophy_A6468.1.pdf#page=161",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "gaussian-error-model",
       "name": "Gaussian distribution of observational errors",
       "domain": "infrastructure-math",
@@ -1217,6 +1715,29 @@
           "title": "Abraham de Moivre — MacTutor History of Mathematics",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/De_Moivre/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "gaussian-elimination",
+      "name": "Gaussian elimination for linear systems",
+      "domain": "infrastructure-math",
+      "subdomain": "numerical-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1810,
+      "date_label": "1810 CE",
+      "era": "industrial",
+      "summary": "Gauss devised a specialized elimination notation for his least-squares normal equations in 1810, extending a much older tradition of eliminating unknowns.",
+      "novelty": "Systematic elimination could efficiently reduce coupled linear equations to solvable form.",
+      "sources": [
+        {
+          "title": "Grcar · How Ordinary Elimination Became Gaussian Elimination",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0315086010000376",
+          "kind": "paper"
         }
       ]
     },
@@ -1514,6 +2035,34 @@
       ]
     },
     {
+      "id": "hamiltonian-mechanics",
+      "name": "Hamiltonian mechanics and stationary action",
+      "domain": "infrastructure-math",
+      "subdomain": "mechanics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1834,
+      "date_label": "1834 CE",
+      "era": "industrial",
+      "summary": "Euler and Lagrange developed variational equations by 1755. Hamilton’s 1834 essays reformulated mechanics with a characteristic function and stationary action, leading to canonical coordinates and momenta.",
+      "novelty": "Mechanical trajectories could be organized by conjugate coordinates and momenta.",
+      "sources": [
+        {
+          "title": "Imperial College London · History of Mathematics, calculus of variations",
+          "url": "https://www.ma.ic.ac.uk/~bin06/HoM/m3hexamsoln17.pdf#page=8",
+          "kind": "institutional"
+        },
+        {
+          "title": "Dictionary of Irish Biography · William Rowan Hamilton",
+          "url": "https://www.dib.ie/biography/hamilton-sir-william-rowan-a3769",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "iron-truss-bridge",
       "name": "Iron truss bridge",
       "domain": "infrastructure-math",
@@ -1560,6 +2109,34 @@
         {
           "title": "History of Pneumatic Caisson — Daiho Corporation",
           "url": "https://www.daiho.co.jp/en/tech/civil_eng/nk/history/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hamilton-quaternions",
+      "name": "Hamilton quaternion algebra",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1843,
+      "date_label": "1843 CE",
+      "era": "industrial",
+      "summary": "Hamilton discovered the four-component quaternion multiplication rules in 1843, in which multiplication generally depends on order.",
+      "novelty": "A noncommutative algebra represented three-dimensional rotations and vector relations.",
+      "sources": [
+        {
+          "title": "Hamilton · Researches Respecting Quaternions",
+          "url": "https://www.kurims.kyoto-u.ac.jp/EMIS/classics/Hamilton/ResQuat.pdf#page=73",
+          "kind": "primary"
+        },
+        {
+          "title": "Trinity College Dublin · Vector Algebra and Spherical Trigonometry",
+          "url": "https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/MA232A_Mich2017/VAWrapper.pdf#page=39",
           "kind": "institutional"
         }
       ]
@@ -1616,6 +2193,29 @@
         {
           "title": "Stanford Encyclopedia of Philosophy · George Boole",
           "url": "https://plato.stanford.edu/entries/boole/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "de-morgan-formal-logic",
+      "name": "De Morgan formal logic and negation laws",
+      "domain": "infrastructure-math",
+      "subdomain": "logic",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1847,
+      "date_label": "1847 CE",
+      "era": "industrial",
+      "summary": "Augustus De Morgan's Formal Logic developed symbolic rules for compound statements, including the conversion of conjunction and disjunction under negation.",
+      "novelty": "Logical transformations became explicit algebra-like inference rules.",
+      "sources": [
+        {
+          "title": "University of Waterloo · Augustus De Morgan",
+          "url": "https://www.math.uwaterloo.ca/~snburris/htdocs/LOGIC/LOGICIANS/notes1.pdf#page=32",
           "kind": "institutional"
         }
       ]
@@ -1774,6 +2374,29 @@
           "title": "Boltzmann’s Work in Statistical Physics — Stanford Encyclopedia of Philosophy",
           "url": "https://plato.stanford.edu/entries/statphys-Boltzmann/",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "topographic-photogrammetry",
+      "name": "Topographic photogrammetry",
+      "domain": "infrastructure-math",
+      "subdomain": "surveying",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1861,
+      "date_label": "1861 CE",
+      "era": "industrial",
+      "summary": "Aimé Laussedat applied metrophotography to topographic surveys by 1861, using photographs to recover measurements of terrain.",
+      "novelty": "Geometric reconstruction from imagery reduced dependence on direct surveying of every point.",
+      "sources": [
+        {
+          "title": "Polidori · On Laussedat’s Contribution to the Emergence of Photogrammetry",
+          "url": "https://isprs-archives.copernicus.org/articles/XLIII-B2-2020/893/2020/",
+          "kind": "paper"
         }
       ]
     },
@@ -1962,6 +2585,29 @@
           "title": "MacTutor · Dedekind",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Dedekind/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "automatic-fire-sprinkler",
+      "name": "Automatic heat-actuated fire sprinkler",
+      "domain": "infrastructure-math",
+      "subdomain": "buildings",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1874,
+      "date_label": "1874 CE",
+      "era": "industrial",
+      "summary": "Henry Parmelee's 1874 patent described a heat-activated water extinguisher installed to protect buildings against local fire.",
+      "novelty": "A sprinkler head opened independently under heat, releasing water where needed.",
+      "sources": [
+        {
+          "title": "Parmelee · Improvement in Fire-Extinguishers, US154076",
+          "url": "https://patents.google.com/patent/US154076A/en",
+          "kind": "primary"
         }
       ]
     },
@@ -2183,6 +2829,34 @@
       ]
     },
     {
+      "id": "anaerobic-sewage-digestion",
+      "name": "Anaerobic municipal sewage digestion",
+      "domain": "infrastructure-math",
+      "subdomain": "water",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1895,
+      "date_label": "1896 CE",
+      "era": "industrial",
+      "summary": "Donald Cameron adapted a septic tank to municipal wastewater at Exeter in 1895–1896, using anaerobic decomposition of retained sewage solids.",
+      "novelty": "Biological breakdown without oxygen reduced accumulated sewage organic solids.",
+      "sources": [
+        {
+          "title": "Soil-Based Wastewater Treatment",
+          "url": "https://catalogimages.wiley.com/images/db/pdf/9780891189688.excerpt.pdf#page=9",
+          "kind": "paper"
+        },
+        {
+          "title": "RECENT DEVELOPMENTS IN ANAEROBIC DIGESTION TECHNIQUES IN INDUSTRIALIZED COUNTRIES (14028.en)",
+          "url": "https://www.unido.org/publications/ot/9653050/pdf#page=5",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "tensor-calculus",
       "name": "Tensor calculus",
       "domain": "infrastructure-math",
@@ -2201,6 +2875,29 @@
         {
           "title": "Gregorio Ricci-Curbastro — MacTutor History of Mathematics",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ricci-Curbastro/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "runge-kutta-integration",
+      "name": "Runge–Kutta numerical ODE integration",
+      "domain": "infrastructure-math",
+      "subdomain": "numerical-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1901,
+      "date_label": "1901 CE",
+      "era": "industrial",
+      "summary": "Runge's 1895 method and Kutta's 1901 work developed multi-stage one-step integration methods with controlled order of approximation.",
+      "novelty": "Higher-order ODE integration could reuse derivative evaluations without symbolic solutions.",
+      "sources": [
+        {
+          "title": "Brown University · Runge–Kutta Methods",
+          "url": "https://www.cfm.brown.edu/people/dobrush/am33/Mathematica/ch3/RK.html",
           "kind": "institutional"
         }
       ]
@@ -2330,6 +3027,29 @@
       ]
     },
     {
+      "id": "reinforced-seismic-masonry",
+      "name": "Reinforced masonry for earthquake resistance",
+      "domain": "infrastructure-math",
+      "subdomain": "buildings",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1907,
+      "date_label": "1907 CE",
+      "era": "industrial",
+      "summary": "By the early twentieth century, earthquake-resistant masonry construction incorporated reinforcing elements to improve continuity and resistance to lateral shaking.",
+      "novelty": "Masonry walls gained tensile capacity and integrity during seismic loading.",
+      "sources": [
+        {
+          "title": "Tobriner · A History of Reinforced Masonry Construction Designed to Resist Earthquakes",
+          "url": "https://journals.sagepub.com/doi/10.1193/1.1585260",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "axiomatic-set-theory",
       "name": "Axiomatic set theory",
       "domain": "infrastructure-math",
@@ -2377,6 +3097,29 @@
           "title": "Wikipedia · Water chlorination",
           "url": "https://en.wikipedia.org/wiki/Water_chlorination",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "immersed-tube-tunnel",
+      "name": "Immersed-tube underwater rail tunnel",
+      "domain": "infrastructure-math",
+      "subdomain": "tunnels",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1910,
+      "date_label": "1910 CE",
+      "era": "industrial",
+      "summary": "The Michigan Central Railway tunnel beneath the Detroit River joined prefabricated immersed tunnel sections in 1910.",
+      "novelty": "Underwater transport crossings could be assembled from sunk sections instead of excavating the entire route underground.",
+      "sources": [
+        {
+          "title": "Detroit River International Crossing · Environmental Overview Report",
+          "url": "https://www.partnershipborderstudy.com/pdf/051123_FINAL_EnvOvwRpt_Vol1.pdf#page=109",
+          "kind": "institutional"
         }
       ]
     },
@@ -2445,6 +3188,29 @@
         {
           "title": "MacTutor · Noether Emmy",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "banach-complete-normed-spaces",
+      "name": "Banach complete normed vector spaces",
+      "domain": "infrastructure-math",
+      "subdomain": "analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1922,
+      "date_label": "1922 CE",
+      "era": "industrial",
+      "summary": "Banach's 1922 dissertation publication formalized complete normed vector spaces and general results underlying functional analysis.",
+      "novelty": "Convergence and linear operators could be studied in infinite-dimensional spaces beyond inner-product geometry.",
+      "sources": [
+        {
+          "title": "MacTutor · Stefan Banach",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Banach/",
           "kind": "institutional"
         }
       ]
@@ -2524,6 +3290,29 @@
           "title": "Hall · R. A. Fisher and his advocacy of randomization",
           "url": "https://doi.org/10.1007/s10739-006-9119-z",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "terzaghi-effective-stress",
+      "name": "Terzaghi effective stress and consolidation",
+      "domain": "infrastructure-math",
+      "subdomain": "geotechnical",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1925,
+      "date_label": "1925 CE",
+      "era": "industrial",
+      "summary": "Terzaghi's 1925 soil-mechanics work linked deformation and consolidation to the portion of total stress carried by the soil skeleton rather than pore-water pressure.",
+      "novelty": "Settlement in saturated soil could be predicted from coupled drainage and loading.",
+      "sources": [
+        {
+          "title": "USDA NRCS · Lateral Earth Pressures",
+          "url": "https://www.nrcs.usda.gov/sites/default/files/2026-12/tr-eng-210-74-lateral-earth-pressures_0.pdf#page=17",
+          "kind": "institutional"
         }
       ]
     },
@@ -2699,6 +3488,29 @@
       ]
     },
     {
+      "id": "proctor-soil-compaction",
+      "name": "Proctor optimum-moisture soil compaction test",
+      "domain": "infrastructure-math",
+      "subdomain": "geotechnical",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1933,
+      "date_label": "1933 CE",
+      "era": "industrial",
+      "summary": "Ralph Proctor established a laboratory procedure relating moisture content to dry density for a controlled compaction effort in 1933.",
+      "novelty": "Earthworks could be specified and checked against a reproducible optimum density.",
+      "sources": [
+        {
+          "title": "USDA Forest Service · Soil Compaction",
+          "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf75713810/pdf75713810.pdf#page=7",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "arch-gravity-dam",
       "name": "Concrete arch-gravity dam",
       "domain": "infrastructure-math",
@@ -2768,6 +3580,29 @@
       ]
     },
     {
+      "id": "category-theory",
+      "name": "Category theory and natural transformations",
+      "domain": "infrastructure-math",
+      "subdomain": "mathematics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1945,
+      "date_label": "1945 CE",
+      "era": "atomic-digital",
+      "summary": "Eilenberg and Mac Lane's General Theory of Natural Equivalences defined categories, functors and natural transformations in 1945.",
+      "novelty": "Mathematical structures and structure-preserving mappings could be compared at a common abstract level.",
+      "sources": [
+        {
+          "title": "Eilenberg and Mac Lane · General Theory of Natural Equivalences",
+          "url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/SESM.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "linear-programming",
       "name": "Linear programming",
       "domain": "infrastructure-math",
@@ -2787,6 +3622,34 @@
           "title": "Dantzig · Linear programming",
           "url": "https://doi.org/10.1287/opre.50.1.42.17798",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "cellular-automata",
+      "name": "Von Neumann cellular automata",
+      "domain": "infrastructure-math",
+      "subdomain": "mathematics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1948,
+      "date_label": "1948 CE",
+      "era": "atomic-digital",
+      "summary": "Von Neumann's 1948 automata research, developed with Ulam's lattice suggestion, led to discrete cells evolving according to local state-transition rules.",
+      "novelty": "Complex global dynamics could emerge from repeated local update rules.",
+      "sources": [
+        {
+          "title": "Von Neumann · The General and Logical Theory of Automata",
+          "url": "https://www.dna.caltech.edu/courses/cs191/paperscs191/vonneumann1951.pdf#page=2",
+          "kind": "primary"
+        },
+        {
+          "title": "ASU Embryo Project · John von Neumann's Cellular Automata",
+          "url": "https://embryo.asu.edu/pages/john-von-neumanns-cellular-automata",
+          "kind": "encyclopedia"
         }
       ]
     },
@@ -2884,6 +3747,61 @@
           "url": "https://doi.org/10.1002/j.1538-7305.1950.tb00463.x",
           "kind": "paper"
         }
+      ]
+    },
+    {
+      "id": "numerical-weather-prediction",
+      "name": "Numerical weather prediction by PDE integration",
+      "domain": "infrastructure-math",
+      "subdomain": "numerical-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1950,
+      "date_label": "1950 CE",
+      "era": "atomic-digital",
+      "summary": "Following Richardson's 1922 manual experiment, Charney and colleagues computed successful numerical forecasts on ENIAC in 1950.",
+      "novelty": "Atmospheric fluid equations could be integrated algorithmically fast enough to make practical forecasts.",
+      "sources": [
+        {
+          "title": "NASA · Weather Forecasting Through the Ages",
+          "url": "https://science.nasa.gov/earth/earth-observatory/weather-forecasting-through-the-ages/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "slurry-supported-foundations",
+      "name": "Slurry-supported drilled shafts and diaphragm walls",
+      "domain": "infrastructure-math",
+      "subdomain": "geotechnical",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1950,
+      "date_label": "c. 1950",
+      "era": "atomic-digital",
+      "summary": "Mid-century contractors used drilling slurry to support deep shaft excavations; reinforced-concrete diaphragm walls excavated under slurry appeared in Italy in 1948.",
+      "novelty": "Deep foundation and retaining excavations could remain stable below groundwater before concreting.",
+      "sources": [
+        {
+          "title": "FHWA · Drilled Shafts: Construction Procedures and LRFD Design Methods",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-TD2-PURL-gpo116936/pdf/GOVPUB-TD2-PURL-gpo116936.pdf#page=185",
+          "kind": "institutional"
+        },
+        {
+          "title": "US DOT · Grouting in Soils: A State-of-the-Art Report",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/1976-grouting-in-soils-volume-1-a-state-of-the-art-report.pdf#page=161",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1948,
+        1960
       ]
     },
     {
@@ -2985,6 +3903,88 @@
           "title": "Robert and Casella, A Short History of Markov Chain Monte Carlo",
           "url": "https://arxiv.org/abs/0808.2902",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "orthotropic-steel-deck",
+      "name": "Orthotropic steel box-girder bridge deck",
+      "domain": "infrastructure-math",
+      "subdomain": "bridges",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1954,
+      "date_label": "1954 CE",
+      "era": "atomic-digital",
+      "summary": "The first closed-rib orthotropic steel deck was built in Germany in 1954. Welded longitudinal stiffeners and transverse floor beams let the plate carry traffic and participate in bridge girder bending.",
+      "novelty": "A stiffened steel deck carried local wheel loads and contributed to global bending resistance.",
+      "sources": [
+        {
+          "title": "FHWA · Orthotropic steel bridge decks",
+          "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/17020/17020.pdf#page=11",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1948,
+        1955
+      ]
+    },
+    {
+      "id": "cable-stayed-bridge",
+      "name": "Modern cable-stayed bridge",
+      "domain": "infrastructure-math",
+      "subdomain": "bridges",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1955,
+      "date_label": "1955 CE",
+      "era": "atomic-digital",
+      "summary": "Sweden’s Strömsund Bridge opened in 1955 with inclined stays supporting steel girders and an orthotropic deck directly from towers. Later multi-stay fan and harp arrangements extended the form.",
+      "novelty": "Direct stay support reduced the need for separate suspension cables and massive anchorages.",
+      "sources": [
+        {
+          "title": "Johns Hopkins University · Cable-Stayed Bridges",
+          "url": "https://www.ce.jhu.edu/perspectives/lectures_15/Lec12_cablestayed_2015.pdf#page=32",
+          "kind": "institutional"
+        },
+        {
+          "title": "ETH Zürich · Cable-supported bridges, historical development",
+          "url": "https://concrete.ethz.ch/assets/cable-supported-bridges-part-1-common-aspects-2023-03-02.pdf#page=47",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1955,
+        1956
+      ]
+    },
+    {
+      "id": "municipal-uv-disinfection",
+      "name": "Municipal ultraviolet drinking-water disinfection",
+      "domain": "infrastructure-math",
+      "subdomain": "water",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1955,
+      "date_label": "1955 CE",
+      "era": "atomic-digital",
+      "summary": "Following an early 1910 installation in Marseille, reliable municipal UV disinfection was deployed in Switzerland and Austria in 1955.",
+      "novelty": "Radiation inactivated pathogens without relying on chemical disinfectant as the treatment mechanism.",
+      "sources": [
+        {
+          "title": "EPA · Ultraviolet Disinfection Guidance Manual",
+          "url": "https://www.epa.gov/system/files/documents/2022-10/ultraviolet-disinfection-guidance-manual-2006.pdf#page=39",
+          "kind": "institutional"
         }
       ]
     },
@@ -3178,6 +4178,33 @@
       ]
     },
     {
+      "id": "ductile-steel-moment-frame",
+      "name": "Ductile seismic steel moment-resisting frame",
+      "domain": "infrastructure-math",
+      "subdomain": "buildings",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1960,
+      "date_label": "c. 1960",
+      "era": "atomic-digital",
+      "summary": "The emergence of engineered ductile welded steel moment frames in the 1960s enabled structures designed to dissipate earthquake energy through controlled yielding.",
+      "novelty": "Seismic lateral resistance could combine stiffness, strength and ductile energy dissipation.",
+      "sources": [
+        {
+          "title": "FEMA · Designing for Earthquakes",
+          "url": "https://nehrpsearch.nist.gov/static/files/FEMA/PB2007111313.pdf#page=230",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1960,
+        1985
+      ]
+    },
+    {
       "id": "kalman-filter",
       "name": "Kalman filter",
       "domain": "infrastructure-math",
@@ -3229,6 +4256,38 @@
       ]
     },
     {
+      "id": "quasi-monte-carlo",
+      "name": "Quasi-Monte Carlo low-discrepancy integration",
+      "domain": "infrastructure-math",
+      "subdomain": "numerical-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1960,
+      "date_label": "c. 1960",
+      "era": "atomic-digital",
+      "summary": "Halton's low-discrepancy sequences provided deterministic sample locations for multidimensional integration around 1960.",
+      "novelty": "Regularly distributed numerical samples could reduce integration error for suitable functions.",
+      "sources": [
+        {
+          "title": "Kainhofer · Quasi-Monte Carlo Methods",
+          "url": "https://kainhofer.com/wp-content/uploads/2010/03/Kainhofer_Dissertation.pdf#page=11",
+          "kind": "paper"
+        },
+        {
+          "title": "Halton · On the Efficiency of Certain Quasi-Random Sequences of Points in Evaluating Multi-Dimensional Integrals",
+          "url": "https://geodesic.mathdoc.fr/item/NUMA_1960__2_131448/",
+          "kind": "primary"
+        }
+      ],
+      "year_range": [
+        1950,
+        1965
+      ]
+    },
+    {
       "id": "district-chilled-water-network",
       "name": "District chilled-water distribution",
       "domain": "infrastructure-math",
@@ -3257,6 +4316,66 @@
       ]
     },
     {
+      "id": "natm-rock-tunnelling",
+      "name": "New Austrian Tunnelling Method",
+      "domain": "infrastructure-math",
+      "subdomain": "tunnels",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962 CE",
+      "era": "atomic-digital",
+      "summary": "Rabcewicz introduced the NATM name in 1962 for an approach using monitored ground deformation, rock reinforcement and shotcrete linings.",
+      "novelty": "The rock mass itself could participate in supporting a tunnel while reinforcement was adjusted to measured behavior.",
+      "sources": [
+        {
+          "title": "Austrian Tunnelling Association · 50 Years of NATM",
+          "url": "https://www.austrian-tunnelling.at/download/NATM_Buch.pdf#page=93",
+          "kind": "institutional"
+        },
+        {
+          "title": "University of British Columbia · NATM and Ground Convergence",
+          "url": "https://www.eoas.ubc.ca/courses/eosc547/lecture-material/Topic6-NATM%26GroundConvergence.pdf#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "geographic-information-system",
+      "name": "Layered geographic information system",
+      "domain": "infrastructure-math",
+      "subdomain": "surveying",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1963,
+      "date_label": "1963 CE",
+      "era": "atomic-digital",
+      "summary": "Roger Tomlinson’s 1963 functional specification led to the Canada Geographic Information System, which stored, overlaid and analyzed mapped land-resource data in the following years.",
+      "novelty": "Spatially referenced digital layers could be overlaid, queried and analyzed consistently.",
+      "sources": [
+        {
+          "title": "Royal Geographical Society · Roger Frank Tomlinson",
+          "url": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.12085",
+          "kind": "paper"
+        },
+        {
+          "title": "Science.ca · Roger Tomlinson",
+          "url": "https://science.ca/scientists/scientistprofile.php?-lang=en&pID=420",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1963,
+        1971
+      ]
+    },
+    {
       "id": "mechanically-stabilized-earth",
       "name": "Mechanically stabilized earth",
       "domain": "infrastructure-math",
@@ -3280,6 +4399,39 @@
         {
           "title": "FHWA GEC 11: Design and Construction of Mechanically Stabilized Earth Walls and Reinforced Soil Slopes",
           "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi10024/nhi10024.pdf#page=32",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "tubular-skyscraper",
+      "name": "Tubular and bundled-tube skyscraper structure",
+      "domain": "infrastructure-math",
+      "subdomain": "buildings",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1963,
+      "date_label": "1963 CE",
+      "era": "atomic-digital",
+      "summary": "Khan’s framed-tube structure debuted in Chicago in 1963. Trussed and bundled tubes extended it, including the 1973 Willis Tower; slipformed concrete cores were already used in high-rises.",
+      "novelty": "Perimeter frames acting as cantilever tubes resisted lateral loads in very tall buildings.",
+      "sources": [
+        {
+          "title": "Institution of Engineers, Bangladesh · Fazlur Rahman Khan",
+          "url": "https://www.iebbd.org/successstory/successStoryFRKhan.jsp?storyIdX=12",
+          "kind": "institutional"
+        },
+        {
+          "title": "BUET · Dr. Fazlur Rahman Khan",
+          "url": "https://ce.buet.ac.bd/dr-fazlur-rahman-khan/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Datum · Slipformed Cores, history of slipform construction",
+          "url": "https://datum.imgix.net/specialties/2021Slipformed-CoreBook.pdf#page=4",
           "kind": "institutional"
         }
       ]
@@ -3335,6 +4487,57 @@
         {
           "title": "UCLA Samueli · Clean water for all",
           "url": "https://samueli.ucla.edu/clean-water/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "svd-pca-numerical-reduction",
+      "name": "Numerical singular-value PCA reduction",
+      "domain": "infrastructure-math",
+      "subdomain": "numerical-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1965,
+      "date_label": "1965 CE",
+      "era": "atomic-digital",
+      "summary": "Pearson's 1901 principal-axis construction and Golub and Kahan's 1965 singular-value algorithm established a practical numerical route to low-rank data approximation.",
+      "novelty": "Orthogonal matrix factors could extract dominant variance modes and stable low-rank approximations.",
+      "sources": [
+        {
+          "title": "Golub and Kahan · Calculating the Singular Values and Pseudo-Inverse of a Matrix",
+          "url": "https://gforgeron.gitlab.io/cisd/internal/page/supports/if345/svd/golub-kahan-1965.pdf#page=1",
+          "kind": "primary"
+        },
+        {
+          "title": "Pearson · On Lines and Planes of Closest Fit to Systems of Points in Space",
+          "url": "https://www.stats.org.uk/factor-analysis/Pearson1901.pdf#page=13",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "pneumatic-refuse-collection",
+      "name": "District pneumatic refuse collection",
+      "domain": "infrastructure-math",
+      "subdomain": "waste",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967 CE",
+      "era": "atomic-digital",
+      "summary": "After a 1961 hospital installation, Swedish housing developments adopted automated vacuum waste collection in the 1960s, including Sundbyberg/Hallonbergen.",
+      "novelty": "Fixed pipe networks conveyed refuse from collection points to a centralized station.",
+      "sources": [
+        {
+          "title": "Envac · Vacuum System History",
+          "url": "https://www.envacgroup.com/about/vacuum-system-history/",
           "kind": "institutional"
         }
       ]
@@ -3503,6 +4706,33 @@
       ]
     },
     {
+      "id": "biological-nutrient-removal",
+      "name": "Biological nitrogen and phosphorus removal",
+      "domain": "infrastructure-math",
+      "subdomain": "water",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1973,
+      "date_label": "early 1970s",
+      "era": "atomic-digital",
+      "summary": "James Barnard's early-1970s work developed wastewater process configurations for removing nitrogen and phosphorus using activated-sludge metabolism and sequencing.",
+      "novelty": "Wastewater treatment could remove dissolved nutrients as well as organic carbon.",
+      "sources": [
+        {
+          "title": "EPA · Nutrient Control Design Manual",
+          "url": "https://www.epa.gov/sites/default/files/2019-08/documents/nutrient_control_design_manual.pdf#page=23",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1970,
+        1975
+      ]
+    },
+    {
       "id": "building-description-model",
       "name": "Object-based building information model",
       "domain": "infrastructure-math",
@@ -3522,6 +4752,29 @@
           "title": "Eastman et al. · An Outline of the Building Description System",
           "url": "https://files.eric.ed.gov/fulltext/ED113833.pdf",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "bus-rapid-transit",
+      "name": "Dedicated-corridor bus rapid transit",
+      "domain": "infrastructure-math",
+      "subdomain": "urban-transport",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1974,
+      "date_label": "1974 CE",
+      "era": "atomic-digital",
+      "summary": "Curitiba opened two express-bus corridors in September 1974, forming the basis of the bus rapid transit model adopted internationally.",
+      "novelty": "Protected corridors and coordinated services provided high-capacity urban bus transport.",
+      "sources": [
+        {
+          "title": "Curitiba · Sistema de expresso começou com 20 ônibus",
+          "url": "https://www.curitiba.pr.gov.br/noticias/sistema-de-expresso-comecou-com-20-onibus/34196",
+          "kind": "institutional"
         }
       ]
     },
@@ -3605,6 +4858,52 @@
       ]
     },
     {
+      "id": "bootstrap-resampling",
+      "name": "Bootstrap statistical resampling",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1979,
+      "date_label": "1979 CE",
+      "era": "atomic-digital",
+      "summary": "Bradley Efron's 1979 bootstrap paper proposed resampling from the empirical data distribution to approximate the sampling distribution of an estimator.",
+      "novelty": "Uncertainty could be estimated without deriving a bespoke analytic distribution for each statistic.",
+      "sources": [
+        {
+          "title": "Efron · Bootstrap Methods: Another Look at the Jackknife",
+          "url": "https://blogs.helsinki.fi/bk-club/files/2012/05/Efron_Bootstrap_AS1979.pdf#page=2",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "deep-tunnel-cso-storage",
+      "name": "Deep tunnel combined-sewer overflow storage",
+      "domain": "infrastructure-math",
+      "subdomain": "water",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1981,
+      "date_label": "1981 CE",
+      "era": "atomic-digital",
+      "summary": "Chicago began constructing the Tunnel and Reservoir Plan in 1975. The Upper Des Plaines Tunnel System began operation in 1981, diverting combined-sewer overflows for storage and treatment.",
+      "novelty": "Large underground storage buffered sewer surges until treatment capacity became available.",
+      "sources": [
+        {
+          "title": "MWRD · Tunnel and Reservoir Plan",
+          "url": "https://mwrd.org/tunnel-and-reservoir-plan",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "base-isolation",
       "name": "Seismic base isolation",
       "domain": "infrastructure-math",
@@ -3683,6 +4982,29 @@
       ]
     },
     {
+      "id": "municipal-ultrafiltration",
+      "name": "Membrane ultrafiltration for drinking water",
+      "domain": "infrastructure-math",
+      "subdomain": "water",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1988,
+      "date_label": "1988 CE",
+      "era": "atomic-digital",
+      "summary": "The first hollow-fiber ultrafiltration drinking-water plant at Amoncourt, France entered service in November 1988.",
+      "novelty": "Pressure-driven porous membranes removed suspended material and microorganisms from water.",
+      "sources": [
+        {
+          "title": "Société Chimique de France · Dossier eau",
+          "url": "https://new.societechimiquedefrance.fr/wp-content/uploads/2019/12/2014-381-janvier-dossier-eau_hd.pdf#page=7",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "orthogonal-wavelet-bases",
       "name": "Compactly supported orthogonal wavelets",
       "domain": "infrastructure-math",
@@ -3706,6 +5028,144 @@
       ]
     },
     {
+      "id": "stormwater-bioswale",
+      "name": "Engineered stormwater bioswale infrastructure",
+      "domain": "infrastructure-math",
+      "subdomain": "water",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1990,
+      "date_label": "1990 CE",
+      "era": "atomic-digital",
+      "summary": "Portland began operational stormwater landscape facilities around 1990, collecting paved-surface runoff for treatment and infiltration through soil and vegetation.",
+      "novelty": "Distributed vegetated drainage could attenuate flows and remove pollutants before sewer discharge.",
+      "sources": [
+        {
+          "title": "Tufts University · Green Infrastructure in Portland",
+          "url": "https://dl.tufts.edu/downloads/z603r8848?filename=8k71nw174.pdf#page=53",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "particle-filter",
+      "name": "Sequential Monte Carlo particle filtering",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1993,
+      "date_label": "1993 CE",
+      "era": "contemporary",
+      "summary": "Gordon, Salmond and Smith's 1993 bootstrap filter propagated and resampled weighted particles to estimate states in nonlinear non-Gaussian systems.",
+      "novelty": "Sequential Bayesian estimation could represent multimodal and non-Gaussian uncertainty numerically.",
+      "sources": [
+        {
+          "title": "Gordon, Salmond and Smith · Novel Approach to Nonlinear/Non-Gaussian Bayesian State Estimation",
+          "url": "https://people.bordeaux.inria.fr/pierre.delmoral/gordon-salmond-smith-1993.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "rtk-gnss-surveying",
+      "name": "Real-time kinematic GNSS land surveying",
+      "domain": "infrastructure-math",
+      "subdomain": "surveying",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1993,
+      "date_label": "1993 CE",
+      "era": "contemporary",
+      "summary": "Commercial real-time kinematic surveying equipment arrived in 1993, allowing carrier-phase satellite positioning with local reference corrections.",
+      "novelty": "Land surveying could achieve centimeter-scale positioning rapidly without conventional triangulation lines.",
+      "sources": [
+        {
+          "title": "Trimble · Real-Time Kinematic GPS Technology",
+          "url": "https://www.trimble.com/en/solutions/technologies/rtk-real-time-kinematic",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "optical-material-recovery",
+      "name": "Automated optical sorting in recovery facilities",
+      "domain": "infrastructure-math",
+      "subdomain": "waste",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1994,
+      "date_label": "1994 CE",
+      "era": "contemporary",
+      "summary": "An Oregon plastics recovery facility received funding in 1994 for optical equipment to separate mixed plastic bottles; such sorting later spread into materials recovery facilities.",
+      "novelty": "Sensors and automated diversion could separate recyclable materials from mixed streams.",
+      "sources": [
+        {
+          "title": "Oregon DEQ · Plastics Recovery Assessment Advisory Workgroup",
+          "url": "https://www.oregon.gov/deq/FilterDocs/plasticRecovery.pdf#page=43",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "causal-do-calculus",
+      "name": "Structural causal models and do-calculus",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1995,
+      "date_label": "1995 CE",
+      "era": "contemporary",
+      "summary": "Judea Pearl's 1995 causal-diagram papers developed rules for deriving interventional effects from causal graph assumptions and observed distributions.",
+      "novelty": "Observational probability and interventions could be related by formal identifiability rules.",
+      "sources": [
+        {
+          "title": "Pearl · A Causal Calculus for Statistical Research",
+          "url": "https://proceedings.mlr.press/r0/pearl95a/pearl95a.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "electronic-congestion-pricing",
+      "name": "Electronic road congestion pricing",
+      "domain": "infrastructure-math",
+      "subdomain": "urban-transport",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1998,
+      "date_label": "1998 CE",
+      "era": "contemporary",
+      "summary": "Singapore implemented electronic road pricing in April 1998 using roadside gantries, vehicle units and centralized accounting.",
+      "novelty": "Prices could be collected automatically by location and time, moderating traffic congestion.",
+      "sources": [
+        {
+          "title": "Clarke and San · Electronic Road Pricing in Singapore",
+          "url": "https://australasiantransportresearchforum.org.au/wp-content/uploads/2022/03/1998_Clarke_San.pdf#page=11",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "pagerank-eigenvector-ranking",
       "name": "PageRank eigenvector link analysis",
       "domain": "infrastructure-math",
@@ -3725,6 +5185,75 @@
           "title": "Page et al. · The PageRank Citation Ranking",
           "url": "https://storm.cis.fordham.edu/~gweiss/selected-papers/classic-pagerank-paper.pdf",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "persistent-homology",
+      "name": "Persistent homology for topological data analysis",
+      "domain": "infrastructure-math",
+      "subdomain": "mathematics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2002,
+      "date_label": "2002 CE",
+      "era": "contemporary",
+      "summary": "Edelsbrunner, Letscher and Zomorodian's 2002 paper tracked topological features along a filtration and classified them by persistence.",
+      "novelty": "Data topology could be summarized across scales rather than at a single threshold.",
+      "sources": [
+        {
+          "title": "Edelsbrunner, Letscher and Zomorodian · Topological Persistence and Simplification",
+          "url": "https://www.math.uchicago.edu/~shmuel/AAT-readings/Data%20Analysis%20/Edelsbrunner-Letscher-Zomordian.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "airborne-lidar-dem",
+      "name": "Airborne lidar digital elevation mapping",
+      "domain": "infrastructure-math",
+      "subdomain": "surveying",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2004,
+      "date_label": "2004 CE",
+      "era": "contemporary",
+      "summary": "By 2004 airborne laser mapping produced detailed digital elevation surfaces, as illustrated by USGS survey coverage of Dauphin Island.",
+      "novelty": "Airborne range samples combined with position and attitude to reconstruct terrain heights.",
+      "sources": [
+        {
+          "title": "NOAA · Lidar 101: An Introduction to Lidar Technology, Data, and Applications",
+          "url": "https://coast.noaa.gov/data/digitalcoast/pdf/lidar-101.pdf#page=15",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "learning-with-errors",
+      "name": "Learning-with-errors lattice cryptography",
+      "domain": "infrastructure-math",
+      "subdomain": "cryptography",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2005,
+      "date_label": "2005 CE",
+      "era": "contemporary",
+      "summary": "Regev introduced learning with errors in 2005 and related its hardness to worst-case lattice problems under a quantum reduction.",
+      "novelty": "Noisy linear equations provided a mathematical foundation for public-key cryptographic constructions.",
+      "sources": [
+        {
+          "title": "Regev · On Lattices, Learning with Errors, Random Linear Codes, and Cryptography",
+          "url": "https://courant.nyu.edu/~regev/papers/qcrypto.pdf#page=1",
+          "kind": "primary"
         }
       ]
     },
@@ -4434,6 +5963,34 @@
       "from": "dependent-type-theory"
     },
     {
+      "from": "olympiad-neurosymbolic-proving",
+      "to": "ai-open-conjecture-proofs",
+      "type": "enables",
+      "note": "Pairing learned proof search with a formal checker solved olympiad problems, the approach now aimed at open conjectures.",
+      "confidence": "projected"
+    },
+    {
+      "from": "geographic-information-system",
+      "to": "airborne-lidar-dem",
+      "type": "enables",
+      "note": "Laser ranging supplied elevation observations; GIS provided a framework for storing terrain surfaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lidar",
+      "to": "airborne-lidar-dem",
+      "type": "enables",
+      "note": "Laser ranging supplied elevation observations; GIS provided a framework for storing terrain surfaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rtk-gnss-surveying",
+      "to": "airborne-lidar-dem",
+      "type": "enables",
+      "note": "Centimeter-scale satellite positioning provides georeferencing and ground control for airborne elevation surfaces.",
+      "confidence": "inferred"
+    },
+    {
       "from": "geometry",
       "to": "algebra",
       "type": "enables",
@@ -4466,6 +6023,20 @@
       "to": "algebraic-topology",
       "type": "enables",
       "note": "Manifolds furnished the spaces whose connectivity Poincaré studied.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fermentation",
+      "to": "anaerobic-sewage-digestion",
+      "type": "enables",
+      "note": "Microbial conversion of organic substrates under oxygen-poor conditions produces gas.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sanitary-sewer",
+      "to": "anaerobic-sewage-digestion",
+      "type": "enables",
+      "note": "Collected municipal sewage supplied a concentrated stream for anaerobic treatment.",
       "confidence": "inferred"
     },
     {
@@ -4546,6 +6117,13 @@
       "from": "portland-cement"
     },
     {
+      "from": "rotary-cement-kiln",
+      "to": "arch-gravity-dam",
+      "type": "enables",
+      "note": "Continuous kilns made cement at the volume that a massive concrete dam consumes.",
+      "confidence": "inferred"
+    },
+    {
       "to": "archimedean-statics",
       "type": "requires",
       "note": "Archimedes established mechanical equilibrium through geometric reasoning.",
@@ -4595,10 +6173,24 @@
       "confidence": "projected"
     },
     {
+      "from": "biological-nutrient-removal",
+      "to": "automated-urban-water-reuse",
+      "type": "enables",
+      "note": "Biological nutrient removal supplies treatment preceding advanced reuse polishing.",
+      "confidence": "projected"
+    },
+    {
       "from": "deep-learning",
       "to": "automated-urban-water-reuse",
       "type": "enables",
       "note": "Learned models could flag faults from continuous sensor data.",
+      "confidence": "projected"
+    },
+    {
+      "from": "municipal-ultrafiltration",
+      "to": "automated-urban-water-reuse",
+      "type": "enables",
+      "note": "Membrane filtration removes suspended contaminants in multistage recycling systems.",
       "confidence": "projected"
     },
     {
@@ -4623,6 +6215,13 @@
       "confidence": "projected"
     },
     {
+      "from": "cast-iron-water-mains",
+      "to": "automatic-fire-sprinkler",
+      "type": "enables",
+      "note": "Pressurized water distribution enabled automatic suppression heads to receive water.",
+      "confidence": "inferred"
+    },
+    {
       "to": "axiomatic-set-theory",
       "type": "derives-from",
       "note": "Zermelo axiomatized operations and restricted formation of the sets studied by Cantor.",
@@ -4642,6 +6241,20 @@
       "note": "Formal quantification expresses axioms over sets and membership relations.",
       "confidence": "inferred",
       "from": "predicate-logic"
+    },
+    {
+      "from": "hilbert-function-space",
+      "to": "banach-complete-normed-spaces",
+      "type": "enables",
+      "note": "Hilbert spaces supplied a prominent model for complete infinite-dimensional spaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ductile-steel-moment-frame",
+      "to": "base-isolation",
+      "type": "enables",
+      "note": "Ductile structural design supplied complementary seismic resistance beyond isolation.",
+      "confidence": "inferred"
     },
     {
       "from": "finite-element-method",
@@ -4672,10 +6285,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "decimal-algorism",
+      "from": "probability-theory",
+      "to": "bernoulli-law-large-numbers",
+      "type": "enables",
+      "note": "The mathematical definition of repeated random trials made frequency convergence formulable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "harriot-binary-manuscripts",
       "to": "binary-arithmetic",
-      "type": "derives-from",
-      "note": "Base-two notation applies positional arithmetic rules with two digit values.",
+      "type": "enables",
+      "note": "Harriot’s unpublished calculations independently preceded Leibniz’s printed binary arithmetic; they demonstrate the earlier positional method.",
       "confidence": "inferred"
     },
     {
@@ -4683,6 +6303,20 @@
       "to": "binomial-combinatorics",
       "type": "enables",
       "note": "Symbolic powers and coefficients supplied a representation for combination counts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "activated-sludge",
+      "to": "biological-nutrient-removal",
+      "type": "enables",
+      "note": "Biological sludge and anaerobic treatment stages supplied microbial process precedents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "anaerobic-sewage-digestion",
+      "to": "biological-nutrient-removal",
+      "type": "enables",
+      "note": "Biological sludge and anaerobic treatment stages supplied microbial process precedents.",
       "confidence": "inferred"
     },
     {
@@ -4698,6 +6332,20 @@
       "type": "derives-from",
       "note": "Symbolic transformations with literal variables provided Boole with a model of formal calculation.",
       "confidence": "inferred"
+    },
+    {
+      "from": "monte-carlo-method",
+      "to": "bootstrap-resampling",
+      "type": "enables",
+      "note": "Random sampling algorithms provided a computational mechanism for repeated empirical resamples.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dow-seawater-magnesium",
+      "to": "brine-mineral-recovery",
+      "type": "derives-from",
+      "note": "Dow precipitated magnesium hydroxide from seawater with alkali, the same first step used on concentrated desalination brine.",
+      "confidence": "projected"
     },
     {
       "from": "low-energy-desalination",
@@ -4742,6 +6390,13 @@
       "from": "electric-grid"
     },
     {
+      "from": "lightning-rod",
+      "to": "building-electrical-grounding",
+      "type": "derives-from",
+      "note": "The lightning rod established the bonded low-resistance path to earth later applied to building circuits.",
+      "confidence": "inferred"
+    },
+    {
       "to": "building-electrical-grounding",
       "type": "enables",
       "note": "Transformer secondary circuits created a distinct need for grounding rules in low-voltage distribution.",
@@ -4756,10 +6411,57 @@
       ]
     },
     {
+      "from": "automobile",
+      "to": "bus-rapid-transit",
+      "type": "enables",
+      "note": "Road vehicles and engineered high-capacity road corridors enabled express bus services.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "grade-separated-interchange",
+      "to": "bus-rapid-transit",
+      "type": "enables",
+      "note": "Road vehicles and engineered high-capacity road corridors enabled express bus services.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "orthotropic-steel-deck",
+      "to": "cable-stayed-bridge",
+      "type": "enables",
+      "note": "The Strömsund bridge combined steel girders and an orthotropic steel deck, reducing dead weight for a long cable-supported span.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "ETH Zürich · Cable-supported bridges, historical development",
+          "url": "https://concrete.ethz.ch/assets/cable-supported-bridges-part-1-common-aspects-2023-03-02.pdf#page=47",
+          "kind": "institutional"
+        },
+        {
+          "title": "FHWA · Orthotropic steel bridge decks",
+          "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/17020/17020.pdf#page=11",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "spun-wire-suspension-cable",
+      "to": "cable-stayed-bridge",
+      "type": "enables",
+      "note": "High-tensile wire cables made inclined structural stays practicable.",
+      "confidence": "inferred"
+    },
+    {
       "from": "analytic-geometry",
       "to": "calculus",
       "type": "requires",
       "note": "Slopes and areas are found for curves given by equations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fermat-adequality",
+      "to": "calculus",
+      "type": "enables",
+      "note": "The tangent and extrema methods preceded general differential calculus.",
       "confidence": "inferred"
     },
     {
@@ -4778,23 +6480,72 @@
     },
     {
       "to": "cast-iron-water-mains",
-      "type": "enables",
-      "note": "Channels and reservoirs for water conveyance furnished supply and available hydraulic head.",
-      "confidence": "inferred",
-      "from": "aqueduct"
-    },
-    {
-      "to": "cast-iron-water-mains",
       "type": "requires",
       "note": "Cast iron provides pipes that resist internal water pressure with durable joints.",
       "confidence": "inferred",
       "from": "cast-iron"
     },
     {
+      "from": "pressurized-wood-lead-water-pipes",
+      "to": "cast-iron-water-mains",
+      "type": "enables",
+      "note": "Urban pumped water networks created demand for durable pressure mains.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "algebraic-topology",
+      "to": "category-theory",
+      "type": "enables",
+      "note": "Algebraic topology created a need to formalize mappings between mathematical structures.",
+      "confidence": "inferred"
+    },
+    {
       "from": "calculus",
       "to": "cauchy-limit-analysis",
       "type": "requires",
       "note": "Limits put differential and integral operations on a rigorous footing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bayes-inverse-probability",
+      "to": "causal-do-calculus",
+      "type": "enables",
+      "note": "Probability and directed graphs enabled formal descriptions of causal dependencies and interventions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "graph-theory",
+      "to": "causal-do-calculus",
+      "type": "enables",
+      "note": "Probability and directed graphs enabled formal descriptions of causal dependencies and interventions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "turing-machine",
+      "to": "cellular-automata",
+      "type": "enables",
+      "note": "Formal models of machine computation motivated local discrete state rules.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "standardized-cubit-weights",
+      "to": "chorobates-level",
+      "type": "enables",
+      "note": "Standard length units allowed a leveling instrument to be built and read consistently.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "archimedean-statics",
+      "to": "coffered-concrete-dome",
+      "type": "enables",
+      "note": "Concrete and equilibrium principles provided the material and structural basis for a compression shell.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-concrete",
+      "to": "coffered-concrete-dome",
+      "type": "enables",
+      "note": "Concrete and equilibrium principles provided the material and structural basis for a compression shell.",
       "confidence": "inferred"
     },
     {
@@ -4810,6 +6561,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "banach-complete-normed-spaces",
+      "to": "compressed-sensing",
+      "type": "enables",
+      "note": "Normed vector spaces give the mathematical framework for sparse recovery objectives and error bounds.",
+      "confidence": "inferred"
     },
     {
       "to": "compressed-sensing",
@@ -4840,6 +6598,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "svd-pca-numerical-reduction",
+      "to": "compressed-sensing",
+      "type": "enables",
+      "note": "Low-rank linear approximation provides methods for representing dominant signal structure.",
+      "confidence": "inferred"
+    },
+    {
       "from": "continuous-concrete-slipform",
       "to": "concrete-3d-printing",
       "type": "enables",
@@ -4851,6 +6616,13 @@
       "to": "concrete-3d-printing",
       "type": "enables",
       "note": "Computer-controlled arms and gantries place the material.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "material-extrusion",
+      "to": "concrete-3d-printing",
+      "type": "derives-from",
+      "note": "Concrete printing applies the same layer-by-layer deposition from a moving nozzle to a cement mix.",
       "confidence": "inferred"
     },
     {
@@ -4903,6 +6675,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "archimedean-statics",
+      "to": "coulomb-earth-pressure",
+      "type": "enables",
+      "note": "Static equilibrium and large retaining earthworks motivated quantitative analysis of soil forces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "trace-italienne-earthworks",
+      "to": "coulomb-earth-pressure",
+      "type": "enables",
+      "note": "Static equilibrium and large retaining earthworks motivated quantitative analysis of soil forces.",
+      "confidence": "inferred"
+    },
+    {
       "from": "algebra",
       "to": "cubic-equation-radicals",
       "type": "requires",
@@ -4924,6 +6710,27 @@
       "from": "pid-feedback-control"
     },
     {
+      "from": "differential-equations",
+      "to": "dalembert-wave-equation",
+      "type": "enables",
+      "note": "Differential equations in mechanics extended to continuously distributed motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mersenne-string-acoustics",
+      "to": "dalembert-wave-equation",
+      "type": "enables",
+      "note": "Mersenne's laws tied string pitch to length, tension and mass, the behaviour the wave equation had to reproduce.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "boolean-algebra",
+      "to": "de-morgan-formal-logic",
+      "type": "enables",
+      "note": "Early algebraic treatments of logic supplied a related symbolic framework for negation and connectives.",
+      "confidence": "inferred"
+    },
+    {
       "from": "place-value-zero",
       "to": "decimal-algorism",
       "type": "requires",
@@ -4935,6 +6742,34 @@
       "to": "dedekind-real-number-cuts",
       "type": "enables",
       "note": "Analysis motivated a precise construction of the complete ordered real field.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "natm-rock-tunnelling",
+      "to": "deep-tunnel-cso-storage",
+      "type": "enables",
+      "note": "Rock support and managed excavation methods supply complementary techniques for deep storage access structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sanitary-sewer",
+      "to": "deep-tunnel-cso-storage",
+      "type": "enables",
+      "note": "Combined sewers supplied overflow to capture; mechanical tunnelling enabled deep storage galleries.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "slurry-supported-foundations",
+      "to": "deep-tunnel-cso-storage",
+      "type": "enables",
+      "note": "Slurry-stabilized excavations support deep shafts and access structures in saturated ground.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tunnel-boring-machine",
+      "to": "deep-tunnel-cso-storage",
+      "type": "enables",
+      "note": "Combined sewers supplied overflow to capture; mechanical tunnelling enabled deep storage galleries.",
       "confidence": "inferred"
     },
     {
@@ -5027,6 +6862,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "cfc-refrigerant",
+      "to": "district-chilled-water-network",
+      "type": "enables",
+      "note": "Nonflammable, low-toxicity refrigerants made very large central chillers acceptable in populated districts.",
+      "confidence": "inferred"
+    },
+    {
       "from": "district-heating-cogeneration",
       "to": "district-chilled-water-network",
       "type": "enables",
@@ -5041,11 +6883,46 @@
       "confidence": "inferred"
     },
     {
+      "from": "navier-elastic-beam-theory",
+      "to": "ductile-steel-moment-frame",
+      "type": "enables",
+      "note": "Framed structures and beam mechanics enabled analysis of lateral-load-resisting welded frames.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reinforced-seismic-masonry",
+      "to": "ductile-steel-moment-frame",
+      "type": "enables",
+      "note": "Earlier earthquake-resistant reinforcement established structural continuity and resistance to lateral loading as design objectives.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steel-frame-curtain-wall",
+      "to": "ductile-steel-moment-frame",
+      "type": "enables",
+      "note": "Framed structures and beam mechanics enabled analysis of lateral-load-resisting welded frames.",
+      "confidence": "inferred"
+    },
+    {
       "to": "dynamic-programming",
       "type": "enables",
       "note": "Multistage dynamical decisions require modeling how actions change the state over time.",
       "confidence": "inferred",
       "from": "differential-equations"
+    },
+    {
+      "from": "bus-rapid-transit",
+      "to": "electronic-congestion-pricing",
+      "type": "enables",
+      "note": "Dedicated public transport services provided alternatives while controlled road corridors made pricing implementable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microprocessor",
+      "to": "electronic-congestion-pricing",
+      "type": "enables",
+      "note": "Embedded computing and centralized digital accounting enable automated vehicle charging at roadside gantries.",
+      "confidence": "inferred"
     },
     {
       "from": "factory-system",
@@ -5118,6 +6995,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "calculus",
+      "to": "euler-column-buckling",
+      "type": "enables",
+      "note": "Elastic proportionality and calculus supported analysis of instability of a slender column.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hooke-linear-elasticity",
+      "to": "euler-column-buckling",
+      "type": "enables",
+      "note": "Elastic proportionality and calculus supported analysis of instability of a slender column.",
+      "confidence": "inferred"
+    },
+    {
       "from": "compiler",
       "to": "fast-fourier-transform",
       "type": "enables",
@@ -5129,6 +7020,13 @@
       "to": "fast-fourier-transform",
       "type": "requires",
       "note": "It computes the Fourier series of sampled data with far fewer steps.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "literal-symbolic-algebra",
+      "to": "fermat-adequality",
+      "type": "enables",
+      "note": "Symbolic algebra allowed comparison of nearby values of variable expressions.",
       "confidence": "inferred"
     },
     {
@@ -5202,6 +7100,13 @@
       "from": "electronic-computer"
     },
     {
+      "from": "numerical-weather-prediction",
+      "to": "finite-volume-cfd",
+      "type": "enables",
+      "note": "Numerical integration of atmospheric flows demonstrated practical discretization of fluid equations before later finite-volume schemes.",
+      "confidence": "inferred"
+    },
+    {
       "to": "finite-volume-cfd",
       "type": "requires",
       "note": "Flux divergence and integral conservation equations underpin discretized flow balances.",
@@ -5213,6 +7118,13 @@
       "to": "fisher-maximum-likelihood",
       "type": "enables",
       "note": "The likelihood of noisy observations generalizes Gaussian estimation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dalembert-wave-equation",
+      "to": "fourier-analysis",
+      "type": "enables",
+      "note": "Distributed wave equations exemplified the need for analytic solutions of partial differential equations.",
       "confidence": "inferred"
     },
     {
@@ -5265,6 +7177,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "least-squares",
+      "to": "gaussian-elimination",
+      "type": "enables",
+      "note": "Least-squares normal equations created a practical need for systematic elimination.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bayes-inverse-probability",
       "to": "gaussian-error-model",
       "type": "enables",
@@ -5291,6 +7210,27 @@
       "note": "The error model assigns probabilities to ranges of continuous observational errors.",
       "confidence": "inferred",
       "from": "probability-theory"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "geographic-information-system",
+      "type": "enables",
+      "note": "Surveyed geographic positions provided spatial data, and electronic computers stored and manipulated layers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "topographic-photogrammetry",
+      "to": "geographic-information-system",
+      "type": "enables",
+      "note": "Mapped terrain observations supply input to digital spatial layers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "triangulation-surveying",
+      "to": "geographic-information-system",
+      "type": "enables",
+      "note": "Surveyed geographic positions provided spatial data, and electronic computers stored and manipulated layers.",
+      "confidence": "inferred"
     },
     {
       "from": "alphabet",
@@ -5356,6 +7296,13 @@
       "from": "iron-truss-bridge"
     },
     {
+      "from": "roman-surveying",
+      "to": "graduated-theodolite",
+      "type": "enables",
+      "note": "Earlier angular sighting instruments provided the surveying precedent.",
+      "confidence": "inferred"
+    },
+    {
       "from": "binomial-combinatorics",
       "to": "graph-theory",
       "type": "enables",
@@ -5370,10 +7317,31 @@
       "from": "geometry"
     },
     {
+      "from": "complex-numbers",
+      "to": "hamilton-quaternions",
+      "type": "enables",
+      "note": "Complex-number algebra motivated generalizations to higher-dimensional number systems.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "analytical-mechanics",
+      "to": "hamiltonian-mechanics",
+      "type": "enables",
+      "note": "Lagrangian coordinates and variational mechanics supplied the framework for canonical mechanics.",
+      "confidence": "inferred"
+    },
+    {
       "from": "tunnel-boring-machine",
       "to": "hard-rock-disc-cutterhead",
       "type": "enables",
       "note": "Full-face rotary excavation supplies the machine and loading arrangement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "liber-abaci-arithmetic",
+      "to": "harriot-binary-manuscripts",
+      "type": "derives-from",
+      "note": "Decimal positional calculation provided a model for doing arithmetic in other bases.",
       "confidence": "inferred"
     },
     {
@@ -5405,6 +7373,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "archimedean-statics",
+      "to": "hooke-linear-elasticity",
+      "type": "enables",
+      "note": "Statics supplied the equilibrium framework for relating applied load to elastic displacement.",
+      "confidence": "inferred"
+    },
+    {
       "to": "hot-mix-asphalt",
       "type": "enables",
       "note": "A compacted mineral pavement and prepared roadbed provide support for a bound surface course.",
@@ -5417,6 +7392,20 @@
       "note": "De Smedt specified petroleum-derived softening oils for harder asphalt binders.",
       "confidence": "inferred",
       "from": "petroleum"
+    },
+    {
+      "from": "pneumatic-caisson",
+      "to": "immersed-tube-tunnel",
+      "type": "enables",
+      "note": "Existing waterfront foundations and underwater tunnelling methods informed immersed-section construction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tunnelling-shield",
+      "to": "immersed-tube-tunnel",
+      "type": "enables",
+      "note": "Existing waterfront foundations and underwater tunnelling methods informed immersed-section construction.",
+      "confidence": "inferred"
     },
     {
       "to": "information-theory",
@@ -5503,6 +7492,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "zhaozhou-segmental-arch",
+      "to": "iron-bridge",
+      "type": "enables",
+      "note": "Shallow masonry arches illustrate the compressive bridge geometry later implemented with iron members.",
+      "confidence": "inferred"
+    },
+    {
       "to": "iron-truss-bridge",
       "type": "enables",
       "note": "Force and moment equilibrium allow axial loads in truss members to be calculated.",
@@ -5573,10 +7569,24 @@
       "from": "matrix-algebra"
     },
     {
+      "from": "geometry",
+      "to": "khayyam-parallel-postulate",
+      "type": "derives-from",
+      "note": "Euclid's axioms supplied the precise parallel-postulate problem.",
+      "confidence": "inferred"
+    },
+    {
       "from": "linear-programming",
       "to": "kkt-constrained-optimality",
       "type": "enables",
       "note": "Linear optimization provides a special case of constrained nonlinear optimization.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bernoulli-law-large-numbers",
+      "to": "kolmogorov-probability-axioms",
+      "type": "enables",
+      "note": "Frequency convergence was a central result to be accommodated in axiomatic probability.",
       "confidence": "inferred"
     },
     {
@@ -5626,6 +7636,20 @@
       "to": "lead-rubber-seismic-bearing",
       "type": "requires",
       "note": "Elastomeric layers deform laterally while supporting compressive loads.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "matrix-algebra",
+      "to": "learning-with-errors",
+      "type": "enables",
+      "note": "Linear algebra and public-key encryption supplied mathematical and cryptographic context for noisy linear systems.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "learning-with-errors",
+      "type": "enables",
+      "note": "Linear algebra and public-key encryption supplied mathematical and cryptographic context for noisy linear systems.",
       "confidence": "inferred"
     },
     {
@@ -5797,6 +7821,13 @@
       "confidence": "projected"
     },
     {
+      "from": "stainless-steel",
+      "to": "low-energy-desalination",
+      "type": "enables",
+      "note": "Corrosion-resistant steels contain seawater at reverse-osmosis pressure in pumps and pipework.",
+      "confidence": "projected"
+    },
+    {
       "from": "roman-surveying",
       "to": "macadam-pavement",
       "type": "enables",
@@ -5839,6 +7870,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "gaussian-elimination",
+      "to": "matrix-algebra",
+      "type": "enables",
+      "note": "Systematic operations on coupled equations motivated matrix notation and computation.",
+      "confidence": "inferred"
+    },
+    {
       "to": "mechanical-air-conditioning",
       "type": "enables",
       "note": "Motor-driven fans and pumps can circulate air and cooling fluid through treatment equipment.",
@@ -5864,6 +7902,27 @@
       "to": "mechanically-stabilized-earth",
       "type": "enables",
       "note": "Adding fibrous tensile reinforcement to earth is an ancient antecedent to reinforcement distributed within compacted fill.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "proctor-soil-compaction",
+      "to": "mechanically-stabilized-earth",
+      "type": "enables",
+      "note": "Compaction control helps establish the properties of reinforced soil fill.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geometry",
+      "to": "medieval-timber-roof-truss",
+      "type": "enables",
+      "note": "Geometric layout supported proportioning braced and triangular timber frames.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "timber-joints",
+      "to": "medieval-timber-roof-truss",
+      "type": "requires",
+      "note": "Mortised joints transferred loads between assembled wooden framing members.",
       "confidence": "inferred"
     },
     {
@@ -5944,6 +8003,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "asymmetric-ro-membrane",
+      "to": "municipal-ultrafiltration",
+      "type": "enables",
+      "note": "Established water filtration and engineered semipermeable membranes supported pressure-driven membrane treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "slow-sand-filtration",
+      "to": "municipal-ultrafiltration",
+      "type": "enables",
+      "note": "Established water filtration and engineered semipermeable membranes supported pressure-driven membrane treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fluorescent-discharge-lamp",
+      "to": "municipal-uv-disinfection",
+      "type": "enables",
+      "note": "Mercury-discharge lamp engineering supplied a practical source of germicidal ultraviolet radiation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-chlorination",
+      "to": "municipal-uv-disinfection",
+      "type": "enables",
+      "note": "Municipal disinfection practice established the process stage and public-health objective for UV treatment.",
+      "confidence": "inferred"
+    },
+    {
       "to": "municipal-water-scada",
       "type": "enables",
       "note": "A distributed pressurized pipe network supplies the pumping and measurement points.",
@@ -5958,6 +8045,20 @@
       "from": "grid-protection-scada"
     },
     {
+      "from": "terzaghi-effective-stress",
+      "to": "natm-rock-tunnelling",
+      "type": "enables",
+      "note": "Earlier tunnelling practices and understanding of ground stresses supported monitored excavation and ground support.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tunnelling-shield",
+      "to": "natm-rock-tunnelling",
+      "type": "enables",
+      "note": "Earlier tunnelling practices and understanding of ground stresses supported monitored excavation and ground support.",
+      "confidence": "inferred"
+    },
+    {
       "from": "analytical-mechanics",
       "to": "navier-elastic-beam-theory",
       "type": "enables",
@@ -5969,6 +8070,20 @@
       "to": "navier-elastic-beam-theory",
       "type": "requires",
       "note": "Force and moment equilibrium underlie beam calculations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "euler-column-buckling",
+      "to": "navier-elastic-beam-theory",
+      "type": "enables",
+      "note": "Elastic-column theory preceded systematic analysis of bending and instability.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "young-elastic-modulus",
+      "to": "navier-elastic-beam-theory",
+      "type": "enables",
+      "note": "Material stiffness provides a parameter relating stress and strain in elastic beam theory.",
       "confidence": "inferred"
     },
     {
@@ -6021,6 +8136,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "dalembert-wave-equation",
+      "to": "numerical-weather-prediction",
+      "type": "enables",
+      "note": "Distributed physical equations and electronic computation made numerical forecasting possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "numerical-weather-prediction",
+      "type": "enables",
+      "note": "Distributed physical equations and electronic computation made numerical forecasting possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "runge-kutta-integration",
+      "to": "numerical-weather-prediction",
+      "type": "enables",
+      "note": "Time-stepping of differential equations supplies a general tool for integrating atmospheric models.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "weather-balloon-radiosonde",
+      "to": "numerical-weather-prediction",
+      "type": "requires",
+      "note": "Balloon soundings supplied the upper-air pressure heights used as the computer forecast's starting state.",
+      "confidence": "inferred"
+    },
+    {
       "from": "laplace-integral-transform",
       "to": "nyquist-stability-criterion",
       "type": "enables",
@@ -6032,6 +8175,20 @@
       "to": "nyquist-stability-criterion",
       "type": "enables",
       "note": "Feedback controllers motivate stability criteria based on loop response.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pneumatic-refuse-collection",
+      "to": "optical-material-recovery",
+      "type": "enables",
+      "note": "Centralized waste conveyance supplies collected material to centralized waste handling and sorting facilities.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "optical-material-recovery",
+      "type": "enables",
+      "note": "Optical spectral distinctions between materials allow automated identification of different plastics and other recyclables.",
       "confidence": "inferred"
     },
     {
@@ -6049,6 +8206,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "bessemer-steel",
+      "to": "orthotropic-steel-deck",
+      "type": "enables",
+      "note": "Structural steel and efficient rolled sections preceded welded load-bearing deck plates.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rolled-i-beam",
+      "to": "orthotropic-steel-deck",
+      "type": "enables",
+      "note": "Structural steel and efficient rolled sections preceded welded load-bearing deck plates.",
+      "confidence": "inferred"
+    },
+    {
       "from": "graph-theory",
       "to": "pagerank-eigenvector-ranking",
       "type": "requires",
@@ -6063,10 +8234,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "bootstrap-resampling",
+      "to": "particle-filter",
+      "type": "enables",
+      "note": "Recursive state estimation and resampling supplied building blocks for particle-based filtering.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kalman-filter",
+      "to": "particle-filter",
+      "type": "enables",
+      "note": "Recursive state estimation and resampling supplied building blocks for particle-based filtering.",
+      "confidence": "inferred"
+    },
+    {
       "from": "predicate-logic",
       "to": "peano-arithmetic-axioms",
       "type": "enables",
       "note": "Formal quantifiers and predicates provided machinery for explicit arithmetic axioms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "algebraic-topology",
+      "to": "persistent-homology",
+      "type": "enables",
+      "note": "Algebraic topology and structure-preserving mappings provided the basis for tracking homology across filtrations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "category-theory",
+      "to": "persistent-homology",
+      "type": "enables",
+      "note": "Algebraic topology and structure-preserving mappings provided the basis for tracking homology across filtrations.",
       "confidence": "inferred"
     },
     {
@@ -6161,10 +8360,24 @@
       "from": "steam-engine"
     },
     {
+      "from": "vacuum-pump",
+      "to": "pneumatic-refuse-collection",
+      "type": "enables",
+      "note": "Vacuum generation produces the pressure differential that conveys refuse through a sealed pipe network.",
+      "confidence": "inferred"
+    },
+    {
       "from": "analytical-mechanics",
       "to": "poincare-dynamical-chaos",
       "type": "enables",
       "note": "Qualitative methods investigated the differential equations of celestial dynamics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hamiltonian-mechanics",
+      "to": "poincare-dynamical-chaos",
+      "type": "enables",
+      "note": "Hamiltonian phase-space dynamics provided a setting for qualitative celestial-mechanical analysis.",
       "confidence": "inferred"
     },
     {
@@ -6207,6 +8420,13 @@
       "to": "potable-water-reuse",
       "type": "enables",
       "note": "Biological treatment removes most of the pollution first.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "municipal-uv-disinfection",
+      "to": "potable-water-reuse",
+      "type": "enables",
+      "note": "UV adds an independent pathogen-inactivation treatment mechanism.",
       "confidence": "inferred"
     },
     {
@@ -6259,10 +8479,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "de-morgan-formal-logic",
+      "to": "predicate-logic",
+      "type": "enables",
+      "note": "Explicit negation and connective rules preceded richer quantified symbolic logic.",
+      "confidence": "inferred"
+    },
+    {
       "from": "geometry",
       "to": "predicate-logic",
       "type": "enables",
       "note": "Euclid’s chains of proof were the model of rigour to be made exact.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-inverted-siphon-aqueduct",
+      "to": "pressurized-wood-lead-water-pipes",
+      "type": "enables",
+      "note": "Closed pressure conduits and water-wheel power made pumped distribution technically feasible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "pressurized-wood-lead-water-pipes",
+      "type": "enables",
+      "note": "Closed pressure conduits and water-wheel power made pumped distribution technically feasible.",
       "confidence": "inferred"
     },
     {
@@ -6301,6 +8542,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "terzaghi-effective-stress",
+      "to": "proctor-soil-compaction",
+      "type": "enables",
+      "note": "Systematic soil mechanics supported measurements of compacted soil properties.",
+      "confidence": "inferred"
+    },
+    {
       "to": "proof-assistant",
       "type": "enables",
       "note": "Automath and later systems use abstraction and application to represent binding and proof terms.",
@@ -6336,6 +8584,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "monte-carlo-method",
+      "to": "quasi-monte-carlo",
+      "type": "enables",
+      "note": "Monte Carlo integration motivated deterministic alternatives to pseudorandom sample points.",
+      "confidence": "inferred"
+    },
+    {
       "from": "general-purpose-robot",
       "to": "rapid-tunneling",
       "type": "requires",
@@ -6357,6 +8612,13 @@
       "confidence": "projected"
     },
     {
+      "from": "natm-rock-tunnelling",
+      "to": "rapid-tunneling",
+      "type": "enables",
+      "note": "Monitoring-driven ground support informs adaptive excavation and lining.",
+      "confidence": "projected"
+    },
+    {
       "from": "quantum-gravity-survey",
       "to": "rapid-tunneling",
       "type": "enables",
@@ -6369,6 +8631,13 @@
       "type": "requires",
       "note": "It pushes the full-face boring machine to continuous operation.",
       "confidence": "projected"
+    },
+    {
+      "from": "coffered-concrete-dome",
+      "to": "reinforced-concrete",
+      "type": "enables",
+      "note": "Large unreinforced concrete structures established a historical precedent for concrete as a load-bearing construction material.",
+      "confidence": "inferred"
     },
     {
       "from": "ferrocement-wire-mesh",
@@ -6396,6 +8665,13 @@
       "to": "reinforced-concrete",
       "type": "requires",
       "note": "Reinforced concrete uses Portland cement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reinforced-concrete",
+      "to": "reinforced-seismic-masonry",
+      "type": "enables",
+      "note": "Embedded reinforcement in cementitious construction provided a way to resist tensile forces.",
       "confidence": "inferred"
     },
     {
@@ -6525,6 +8801,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "aqueduct",
+      "to": "roman-inverted-siphon-aqueduct",
+      "type": "enables",
+      "note": "Gravity aqueducts and hydrostatic head furnished the principle of crossing a depression in a closed conduit.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "archimedean-statics",
+      "to": "roman-inverted-siphon-aqueduct",
+      "type": "enables",
+      "note": "Gravity aqueducts and hydrostatic head furnished the principle of crossing a depression in a closed conduit.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ironworking",
       "to": "roman-roads",
       "type": "enables",
@@ -6546,6 +8836,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "chorobates-level",
+      "to": "roman-surveying",
+      "type": "enables",
+      "note": "Precision leveling complemented angular and alignment measurements for civil surveys.",
+      "confidence": "inferred"
+    },
+    {
       "to": "roman-surveying",
       "type": "enables",
       "note": "Geometric perpendiculars and alignments can be laid out by matching sight lines to marks on the terrain.",
@@ -6560,10 +8857,31 @@
       "from": "twisted-cord"
     },
     {
-      "from": "geometry",
+      "from": "satellite-navigation",
+      "to": "rtk-gnss-surveying",
+      "type": "enables",
+      "note": "Satellite navigation measurements and established geodetic control enabled real-time reference corrections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "triangulation-surveying",
+      "to": "rtk-gnss-surveying",
+      "type": "enables",
+      "note": "Satellite navigation measurements and established geodetic control enabled real-time reference corrections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "differential-equations",
+      "to": "runge-kutta-integration",
+      "type": "enables",
+      "note": "Ordinary differential equations provided the initial-value problems solved by staged methods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "khayyam-parallel-postulate",
       "to": "saccheri-quadrilateral",
       "type": "derives-from",
-      "note": "Saccheri examined alternatives to the parallel postulate.",
+      "note": "Khayyam's quadrilateral with paired perpendicular sides anticipated the summit-angle case analysis.",
       "confidence": "inferred"
     },
     {
@@ -6735,6 +9053,20 @@
       "from": "cast-iron-water-mains"
     },
     {
+      "from": "pneumatic-caisson",
+      "to": "slurry-supported-foundations",
+      "type": "enables",
+      "note": "Soil pressure theory and earlier deep foundation construction informed stabilized excavations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "terzaghi-effective-stress",
+      "to": "slurry-supported-foundations",
+      "type": "enables",
+      "note": "Soil pressure theory and earlier deep foundation construction informed stabilized excavations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "aqueduct",
       "to": "spun-wire-suspension-cable",
       "type": "enables",
@@ -6768,6 +9100,13 @@
       "note": "Parallel iron wires demonstrated tensile load sharing before large cables were spun in place.",
       "confidence": "inferred",
       "from": "wire-suspension-footbridge"
+    },
+    {
+      "from": "tally-marks",
+      "to": "standardized-cubit-weights",
+      "type": "enables",
+      "note": "Counting supplied a numerical basis for agreed quantities and units.",
+      "confidence": "inferred"
     },
     {
       "from": "fisher-maximum-likelihood",
@@ -6833,10 +9172,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "slow-sand-filtration",
+      "to": "stormwater-bioswale",
+      "type": "enables",
+      "note": "Filtering runoff through porous media and biological activity supplies a treatment principle for vegetated drainage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "urban-drainage",
+      "to": "stormwater-bioswale",
+      "type": "enables",
+      "note": "Urban drainage and biological treatment established ways to convey and treat polluted runoff.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "airborne-lidar-dem",
+      "to": "structural-digital-twin",
+      "type": "enables",
+      "note": "Georeferenced laser-derived geometry can support infrastructure model registration.",
+      "confidence": "projected"
+    },
+    {
       "from": "building-description-model",
       "to": "structural-digital-twin",
       "type": "enables",
       "note": "Object-based geometry and attributes can be connected to observations in a maintained model.",
+      "confidence": "projected"
+    },
+    {
+      "from": "cable-stayed-bridge",
+      "to": "structural-digital-twin",
+      "type": "enables",
+      "note": "Long cable-stayed spans supply a major structural class for bridge monitoring and model calibration.",
       "confidence": "projected"
     },
     {
@@ -6889,6 +9256,20 @@
       "from": "neyman-pearson-testing"
     },
     {
+      "from": "particle-filter",
+      "to": "structural-digital-twin",
+      "type": "enables",
+      "note": "Sequential particle estimation can update model state from noisy observations.",
+      "confidence": "projected"
+    },
+    {
+      "from": "rtk-gnss-surveying",
+      "to": "structural-digital-twin",
+      "type": "enables",
+      "note": "Centimeter-scale positioning supports georeferenced structural displacement measurements.",
+      "confidence": "projected"
+    },
+    {
       "to": "structural-tuned-mass-damper",
       "type": "enables",
       "note": "Coupled vibration equations allow the auxiliary mass and its stiffness to be selected for a structural mode.",
@@ -6917,6 +9298,27 @@
       ]
     },
     {
+      "from": "tubular-skyscraper",
+      "to": "structural-tuned-mass-damper",
+      "type": "enables",
+      "note": "Increasingly tall, slender tubular structures made limiting wind-induced occupant motion a practical design problem.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "least-squares",
+      "to": "svd-pca-numerical-reduction",
+      "type": "enables",
+      "note": "Matrix algebra and least-squares approximation supported numerical extraction of dominant orthogonal modes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "matrix-algebra",
+      "to": "svd-pca-numerical-reduction",
+      "type": "enables",
+      "note": "Matrix algebra and least-squares approximation supported numerical extraction of dominant orthogonal modes.",
+      "confidence": "inferred"
+    },
+    {
       "from": "stone-tools",
       "to": "tally-marks",
       "type": "requires",
@@ -6924,10 +9326,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "roman-roads",
+      "from": "coulomb-earth-pressure",
       "to": "telford-drained-roadbed",
       "type": "enables",
-      "note": "Layered stone roads and cross drainage supplied precedents.",
+      "confidence": "inferred",
+      "note": "Earth-pressure analysis gave engineers a framework for reasoning about soil loads on roadside retaining works."
+    },
+    {
+      "from": "tresaguet-layered-roadbed",
+      "to": "telford-drained-roadbed",
+      "type": "enables",
+      "note": "French layered stone roads provided an engineered foundation and drainage precedent.",
       "confidence": "inferred"
     },
     {
@@ -6952,18 +9361,60 @@
       "from": "vector-calculus"
     },
     {
-      "to": "timber-truss-bridge",
+      "from": "coulomb-earth-pressure",
+      "to": "terzaghi-effective-stress",
       "type": "enables",
-      "note": "Triangular geometry maintains the shape of a connected truss under load.",
-      "confidence": "inferred",
-      "from": "geometry"
+      "note": "Terzaghi’s effective-stress and consolidation analysis advanced the earth-pressure mechanics begun by Coulomb.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "USDA NRCS · Lateral Earth Pressures",
+          "url": "https://www.nrcs.usda.gov/sites/default/files/2026-12/tr-eng-210-74-lateral-earth-pressures_0.pdf#page=17",
+          "kind": "institutional"
+        }
+      ]
     },
     {
+      "from": "medieval-timber-roof-truss",
       "to": "timber-truss-bridge",
       "type": "requires",
-      "note": "Connected wood members carry tension and compression through triangulated structural frames.",
-      "confidence": "inferred",
-      "from": "timber-joints"
+      "note": "The bridge uses braced timber assemblies with joints that transfer tension and compression.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "linear-perspective",
+      "to": "topographic-photogrammetry",
+      "type": "enables",
+      "note": "Photography and geometric perspective provided image measurements for geographic reconstruction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photography",
+      "to": "topographic-photogrammetry",
+      "type": "enables",
+      "note": "Photography and geometric perspective provided image measurements for geographic reconstruction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geometry",
+      "to": "trace-italienne-earthworks",
+      "type": "enables",
+      "note": "Existing road earthworks and geometric layout provided precedents for large planned earth-backed walls.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-roads",
+      "to": "trace-italienne-earthworks",
+      "type": "enables",
+      "note": "Existing road earthworks and geometric layout provided precedents for large planned earth-backed walls.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-roads",
+      "to": "tresaguet-layered-roadbed",
+      "type": "enables",
+      "note": "Earlier paved roads established the precedent for layered stone pavements.",
+      "confidence": "inferred"
     },
     {
       "from": "aryabhata-sine-tables",
@@ -6973,10 +9424,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "roman-surveying",
+      "from": "graduated-theodolite",
       "to": "triangulation-surveying",
       "type": "enables",
-      "note": "Instrumental measurement of bearings and distances preceded connected geodetic surveys.",
+      "note": "Graduated sights supplied angular observations for a chain of surveyed triangles.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tycho-mural-quadrant",
+      "to": "triangulation-surveying",
+      "type": "enables",
+      "note": "Snell measured his network's angles with large quadrants in Tycho's tradition, fine enough to carry distances across a country.",
       "confidence": "inferred"
     },
     {
@@ -6991,6 +9449,27 @@
       "to": "trickling-filter-biofilm",
       "type": "enables",
       "note": "Concentrated sewage streams permit centralized biological treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automatic-fire-sprinkler",
+      "to": "tubular-skyscraper",
+      "type": "enables",
+      "note": "Automatic suppression helps make occupied high-rise buildings practical under modern fire protection requirements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "continuous-concrete-slipform",
+      "to": "tubular-skyscraper",
+      "type": "enables",
+      "note": "Skeleton-frame high-rise construction and continuous concrete walls supplied construction precedents for tubular structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steel-frame-curtain-wall",
+      "to": "tubular-skyscraper",
+      "type": "enables",
+      "note": "Skeleton-frame high-rise construction and continuous concrete walls supplied construction precedents for tubular structures.",
       "confidence": "inferred"
     },
     {
@@ -7127,6 +9606,13 @@
       "from": "calculus"
     },
     {
+      "from": "hamilton-quaternions",
+      "to": "vector-calculus",
+      "type": "enables",
+      "note": "Quaternion operations supplied algebraic antecedents for vector products.",
+      "confidence": "inferred"
+    },
+    {
       "from": "aqueduct",
       "to": "water-chlorination",
       "type": "enables",
@@ -7190,6 +9676,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "drawplate-wire-drawing",
+      "to": "wire-suspension-footbridge",
+      "type": "requires",
+      "note": "The bridge hung from drawn iron wires, whose fine sections could be bundled into strong flexible cables.",
+      "confidence": "inferred"
+    },
+    {
       "to": "wire-suspension-footbridge",
       "type": "enables",
       "note": "Suspended decks on flexible cables supplied the structural principle.",
@@ -7204,25 +9697,25 @@
       "from": "ironworking"
     },
     {
-      "from": "rotary-cement-kiln",
-      "to": "arch-gravity-dam",
+      "from": "hooke-linear-elasticity",
+      "to": "young-elastic-modulus",
       "type": "enables",
-      "note": "Continuous kilns made cement at the volume that a massive concrete dam consumes.",
+      "note": "Proportional elastic deformation motivated a stiffness measure independent of specimen dimensions.",
       "confidence": "inferred"
     },
     {
-      "from": "material-extrusion",
-      "to": "concrete-3d-printing",
-      "type": "derives-from",
-      "note": "Concrete printing applies the same layer-by-layer deposition from a moving nozzle to a cement mix.",
+      "from": "masonry-arch",
+      "to": "zhaozhou-segmental-arch",
+      "type": "enables",
+      "note": "Masonry arches and temporary timber support made a wide stone span feasible.",
       "confidence": "inferred"
     },
     {
-      "from": "stainless-steel",
-      "to": "low-energy-desalination",
+      "from": "timber-joints",
+      "to": "zhaozhou-segmental-arch",
       "type": "enables",
-      "note": "Corrosion-resistant steels contain seawater at reverse-osmosis pressure in pumps and pipework.",
-      "confidence": "projected"
+      "note": "Masonry arches and temporary timber support made a wide stone span feasible.",
+      "confidence": "inferred"
     }
   ]
 }

@@ -90,12 +90,12 @@ An edge lives in the file of its **target's** domain. The code rejects unknown f
 | `W05` | More than 3 `forecast` nodes in a row. |
 | `W06` | A forecast has no late tail: P90 − P50 is smaller than P50 − P10. |
 | `W07` | A file's `as_of` is more than 12 months old. |
-| `W08` | A field has fewer than 130 or more than 220 nodes. |
+| `W08` | A field has fewer than 180 or more than 350 nodes. |
 | `W09` | `layer` is unusual for the node's `kind`. Often legitimate: confirm it with [`docs/levels.md`](docs/levels.md). |
 
 "Open" means `active-rd` or `forecast`. "Past" means `achieved` or `demonstrated`.
 
-Edition 2.3.0 has 0 errors, 0 `W02` encyclopedia warnings, 0 `W04` redundant hard edges, 0 `W08` domain-size warnings, and 55 known non-fatal warnings (`23 W01`, `7 W03`, `25 W09`). Fix every error. Add no warning without explaining it in the pull request. **A passing check does not mean the content is true:** the compiler never opens a source.
+Edition 2.4.0 has 0 errors, 0 `W02` encyclopedia warnings, 0 `W04` redundant hard edges, 0 `W08` domain-size warnings, and 98 known non-fatal warnings (`62 W01`, `11 W03`, `25 W09`). Fix every error. Add no warning without explaining it in the pull request. **A passing check does not mean the content is true:** the compiler never opens a source.
 
 ## 4. Choosing a layer
 

@@ -187,6 +187,33 @@
       ]
     },
     {
+      "id": "egyptian-faience",
+      "name": "Egyptian glazed-quartz faience",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -4000,
+      "year_range": [
+        -4500,
+        -3500
+      ],
+      "date_label": "c. 4000 BCE",
+      "era": "neolithic",
+      "summary": "Predynastic glazed faience beads date to around 4000 BCE; quartz-rich bodies acquired a colored glassy surface during firing.",
+      "novelty": "Fired quartz could imitate colored stones without melting the whole object.",
+      "sources": [
+        {
+          "title": "Staatliche Museen zu Berlin · Amarna catalogue, faience technology",
+          "url": "https://www.smb.museum/fileadmin/website/Museen_und_Sammlungen/Aegyptisches_Museum_Papyrussammlung/02_Sammeln_Forschen/Sammlung/Nofretete/Katalog/amarna-catalogue-english_low-res_8MB.pdf#page=100",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "lost-wax-casting",
       "name": "Lost-wax casting",
       "domain": "materials-chemistry",
@@ -543,6 +570,34 @@
       ]
     },
     {
+      "id": "mercury-amalgamation-gold",
+      "name": "Mercury amalgamation of gold",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 77,
+      "date_label": "77",
+      "era": "classical",
+      "summary": "Pliny described refining gold with mercury in 77 CE; medieval Islamic accounts document amalgamation in gold and silver recovery.",
+      "novelty": "Selective incorporation of gold into an amalgam enabled recovery from mixtures.",
+      "sources": [
+        {
+          "title": "Pliny · Natural History, book 33",
+          "url": "https://www.gutenberg.org/files/62704/old/62704-h/62704-h.htm",
+          "kind": "primary"
+        },
+        {
+          "title": "Nriagu · Mercury pollution from the past mining of gold and silver in the Americas",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/31497/0000419.pdf%3Bjsessionid%3DC61E9E8CE330896424244F7B2D0F7C38?sequence%3D1=#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "pattern-welded-steel",
       "name": "Pattern-welded iron and steel",
       "domain": "materials-chemistry",
@@ -575,6 +630,87 @@
       ]
     },
     {
+      "id": "pewter-casting",
+      "name": "Cast tin-rich pewter",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 200,
+      "year_range": [
+        43,
+        410
+      ],
+      "date_label": "c. 200",
+      "era": "classical",
+      "summary": "Roman tableware attests widespread use of pewter, tin alloyed with other metals to improve durability.",
+      "novelty": "A low-melting alloy could be cast into economical household vessels.",
+      "sources": [
+        {
+          "title": "Pewter sauce boat, unknown touchmark, English, 18th century",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co114216/pewter-sauce-boat-unknown-touchmark-english-18th-century",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "roman-blown-window-glass",
+      "name": "Roman cylinder-blown window glass",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 200,
+      "year_range": [
+        100,
+        400
+      ],
+      "date_label": "c. 200",
+      "era": "classical",
+      "summary": "Roman-period panes were cut from blown glass cylinders and flattened; this dates the surviving Roman glazing tradition.",
+      "novelty": "Blowing and flattening made relatively thin transmissive panes.",
+      "sources": [
+        {
+          "title": "Roman window glass - Collections Online | Museum Wales",
+          "url": "https://museum.wales/collections/online/object/3a181f8e-9d06-35c2-bb25-5a619f0866dd/Roman-window-glass/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "crown-window-glass",
+      "name": "Spun crown window glass",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 550,
+      "year_range": [
+        500,
+        599
+      ],
+      "date_label": "c. 550",
+      "era": "medieval",
+      "summary": "Sixth-century colored crown panes from Ravenna attest the technique of spinning an opened blown bubble into a disk.",
+      "novelty": "Thin circular glass disks could be cut into window panes.",
+      "sources": [
+        {
+          "title": "# 3 Medieval window glass production and use in Europe",
+          "url": "https://www.ros.hw.ac.uk/server/api/core/bitstreams/22d366a2-1798-4382-b028-03c4d9039aff/content#page=38",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "porcelain",
       "name": "Porcelain",
       "domain": "materials-chemistry",
@@ -598,6 +734,33 @@
           "title": "Zong et al. · Tracing the origin of Chinese early white porcelain",
           "url": "https://doi.org/10.1111/arcm.12840",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "bell-metal-casting",
+      "name": "High-tin bell-metal casting",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 800,
+      "year_range": [
+        600,
+        1100
+      ],
+      "date_label": "c. 800",
+      "era": "medieval",
+      "summary": "Medieval church bells used high-tin bronze selected for its ringing behavior, a specialized application of cast bronze.",
+      "novelty": "A resonant alloy composition combined casting and acoustic performance.",
+      "sources": [
+        {
+          "title": "Historic England · Archaeometallurgy guidelines",
+          "url": "https://historicengland.org.uk/images-books/publications/archaeometallurgy-guidelines-best-practice/heag003-archaeometallurgy-guidelines/#page=61",
+          "kind": "institutional"
         }
       ]
     },
@@ -666,6 +829,33 @@
       ]
     },
     {
+      "id": "tin-glazed-maiolica",
+      "name": "Tin-glazed earthenware and maiolica",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 850,
+      "year_range": [
+        800,
+        950
+      ],
+      "date_label": "c. 850",
+      "era": "medieval",
+      "summary": "Ninth-century Middle Eastern earthenware used opaque white tin glazes; the technique spread to Spain and Renaissance Italian maiolica.",
+      "novelty": "Opaque glazing provided a white ceramic ground for colored decoration.",
+      "sources": [
+        {
+          "title": "Dish - Spanish, Valencia - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/196422",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "zinc-distillation",
       "name": "Zinc distillation",
       "domain": "materials-chemistry",
@@ -725,6 +915,115 @@
       ]
     },
     {
+      "id": "venetian-cristallo",
+      "name": "Venetian clear cristallo glass",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1455,
+      "year_range": [
+        1450,
+        1459
+      ],
+      "date_label": "c. 1455",
+      "era": "early-modern",
+      "summary": "Angelo Barovier's 1450s recipe purified flux for unusually clear Venetian glass.",
+      "novelty": "Reducing colored impurities made exceptionally transparent decorative glass.",
+      "sources": [
+        {
+          "title": "Craft and Composition - Illuminating Objects",
+          "url": "https://sites.courtauld.ac.uk/illuminating-objects/illuminating-objects-home/filigree-drinking-glasses/craft-and-composition/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "agricola-fire-assaying",
+      "name": "Agricola quantitative ore assaying",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1556,
+      "date_label": "1556",
+      "era": "early-modern",
+      "summary": "De re metallica of 1556 describes preparing measured ore samples, fire assays including cupellation, and ore roasting.",
+      "novelty": "A weighed sample could yield an estimate of valuable metal content before bulk processing.",
+      "sources": [
+        {
+          "title": "Agricola · De re metallica, translated from the 1556 edition",
+          "url": "https://alb-lang.org/library/read/38015",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "patterned-damascus-steel",
+      "name": "Carbide-banded wootz Damascus blades",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1600,
+      "year_range": [
+        1500,
+        1700
+      ],
+      "date_label": "c. 1600",
+      "era": "early-modern",
+      "summary": "Famous 16th- to 18th-century museum blades made from wootz exhibit forged bands of cementite particles within their steel microstructure.",
+      "novelty": "Forging selected crucible steel ingots produced distinctive carbide microstructure within the steel.",
+      "sources": [
+        {
+          "title": "Verhoeven et al. · The Key Role of Impurities in Ancient Damascus Steel Blades",
+          "url": "https://www.tf.uni-kiel.de/matwis/amat/def_en/articles/key_role_impurities/key_role.html",
+          "kind": "paper"
+        },
+        {
+          "title": "Verhoeven et al. · The Key Role of Impurities in Ancient Damascus Steel Blades",
+          "url": "https://www.tms.org/pubs/journals/jom/9809/verhoeven-9809.html",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "cementation-blister-steel",
+      "name": "Cementation blister steel",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1615,
+      "year_range": [
+        1600,
+        1630
+      ],
+      "date_label": "c. 1615",
+      "era": "early-modern",
+      "summary": "Early seventeenth-century documented cementation furnaces converted bars of wrought iron to blister steel by carburization.",
+      "novelty": "Large batches of iron bars could be converted to steel before subsequent refining.",
+      "sources": [
+        {
+          "title": "Historical Metallurgy Society · Datasheet 302, iron and steel",
+          "url": "https://historicalmetallurgy.org/media/eoikpxmw/hmsdatasheet302.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "boyle-gas-law-elements",
       "name": "Boyle's gas law and corpuscular elements",
       "domain": "materials-chemistry",
@@ -749,6 +1048,71 @@
       "year_range": [
         1661,
         1662
+      ]
+    },
+    {
+      "id": "ravenscroft-lead-crystal",
+      "name": "Ravenscroft lead crystal glass",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1676,
+      "date_label": "1674–1676",
+      "era": "early-modern",
+      "summary": "Ravenscroft patented glass in 1674; lead-rich glass associated with his later production appeared by 1676. Analysis suggests that the original patented composition was lead-free.",
+      "novelty": "High refractive index and relatively soft glass enabled brilliant polished facets.",
+      "sources": [
+        {
+          "title": "Lead glass | Corning Museum of Glass",
+          "url": "https://allaboutglass.cmog.org/definition/lead-glass",
+          "kind": "institutional"
+        },
+        {
+          "title": "Historic England · Investigation of Late 17th Century Crystal Glass",
+          "url": "https://historicengland.org.uk/research/results/reports/21-2005",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1674,
+        1676
+      ]
+    },
+    {
+      "id": "perrot-cast-plate-glass",
+      "name": "Perrot cast and polished plate glass",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1688,
+      "date_label": "1688",
+      "era": "early-modern",
+      "summary": "Perrot received permission to manufacture cast glass in 1688; Louis Lucas de Nehou developed cast panes for large mirrors around the same time in France.",
+      "novelty": "Casting a flat slab allowed large polished panes beyond small blown disks.",
+      "sources": [
+        {
+          "title": "J. Paul Getty Museum · European Glass",
+          "url": "https://d2aohiyo3d3idm.cloudfront.net/publications/virtuallibrary/0892362553.pdf#page=38",
+          "kind": "institutional"
+        },
+        {
+          "title": "Toledo Museum of Art · Perrot glass medallion and casting permission, 1688",
+          "url": "https://emuseum.toledomuseum.org/objects/60387/glass-medallion-with-a-portrait-of-king-louis-xiv",
+          "kind": "institutional"
+        },
+        {
+          "title": "Corning Museum of Glass · Journal of Glass Studies 52, cast plate glass",
+          "url": "https://info.cmog.org/publication/journal-glass-studies-vol-52",
+          "kind": "institutional"
+        }
       ]
     },
     {
@@ -781,6 +1145,33 @@
           "title": "Wikipedia · Abraham Darby I",
           "url": "https://en.wikipedia.org/wiki/Abraham_Darby_I",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "european-hard-paste-porcelain",
+      "name": "European hard-paste porcelain",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1709,
+      "year_range": [
+        1708,
+        1709
+      ],
+      "date_label": "1708–1709",
+      "era": "early-modern",
+      "summary": "Böttger and collaborators developed a recipe for high-fired white porcelain in 1708–09, leading to Meissen manufacture.",
+      "novelty": "European kilns could manufacture true translucent porcelain from local raw materials.",
+      "sources": [
+        {
+          "title": "German and Austrian Porcelain in the Eighteenth Century - The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/de/essays/german-and-austrian-porcelain-in-the-eighteenth-century",
+          "kind": "institutional"
         }
       ]
     },
@@ -983,6 +1374,34 @@
       ]
     },
     {
+      "id": "spelter-brass",
+      "name": "Brass by direct metallic zinc alloying",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1781,
+      "date_label": "1781",
+      "era": "industrial",
+      "summary": "After Champion’s 1738 zinc patent, James Emerson developed a direct-fusion process for brass from metallic copper and zinc in 1781.",
+      "novelty": "Direct alloying permitted compositional control using elemental zinc instead of zinc ore.",
+      "sources": [
+        {
+          "title": "Day · Bristol brass furnaces",
+          "url": "https://www.brassmill.com/linked/1988_-_bristol_brass_furnaces_-_day.pdf#page=16",
+          "kind": "paper"
+        },
+        {
+          "title": "Historic American Engineering Record · Scovill Brass Works",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ct/ct0500/ct0598/data/ct0598data.pdf#page=21",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "puddling-wrought-iron",
       "name": "Puddling wrought iron",
       "domain": "materials-chemistry",
@@ -1002,6 +1421,34 @@
           "title": "Jelf · The origin of Henry Cort’s iron-rolling process",
           "url": "https://hmsjournal.org/index.php/home/article/download/674/665#page=1",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "berthollet-chlorine-bleach",
+      "name": "Scheele chlorine and Berthollet bleach",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1785,
+      "date_label": "1785",
+      "era": "industrial",
+      "summary": "Scheele isolated chlorine in 1774; Berthollet introduced chlorine bleaching in 1785, followed by alkaline hypochlorite bleach sold as eau de Javel.",
+      "novelty": "Chemical bleaching could rapidly remove color from textiles.",
+      "sources": [
+        {
+          "title": "White's Handbook of Chlorination and Alternative Disinfectants, history",
+          "url": "https://catalogimages.wiley.com/images/db/pdf/9780470180983.excerpt.pdf#page=2",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wellcome Collection · The early history of chlorine, Scheele and Berthollet papers",
+          "url": "https://wellcomecollection.org/works/qutm39ys",
+          "kind": "primary"
         }
       ]
     },
@@ -1121,6 +1568,38 @@
       ]
     },
     {
+      "id": "guinand-optical-glass",
+      "name": "Guinand stirred homogeneous optical glass",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1805,
+      "year_range": [
+        1798,
+        1805
+      ],
+      "date_label": "1798–1805",
+      "era": "industrial",
+      "summary": "Guinand developed optical glass making in the late 1790s and in 1805 perfected stirring to homogenize the melt; Fraunhofer subsequently used this practice.",
+      "novelty": "Large lens blanks could be made with reduced striae and refractive inhomogeneity.",
+      "sources": [
+        {
+          "title": "Indian Institute of Astrophysics · Optical glass manufacture, historical perspective",
+          "url": "https://prints.iiap.res.in/bitstream/handle/2248/4558/Optical%20glass?isAllowed=y&sequence=1#page=5",
+          "kind": "paper"
+        },
+        {
+          "title": "Museum of Fine Arts Boston · Optical glass",
+          "url": "https://cameo.mfa.org/wiki/Optical_glass",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "davy-alkali-electrolysis",
       "name": "Electrolytic isolation of alkali metals",
       "domain": "materials-chemistry",
@@ -1213,6 +1692,61 @@
       ]
     },
     {
+      "id": "hancock-rubber-mastication",
+      "name": "Hancock rubber mastication",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1820,
+      "year_range": [
+        1820,
+        1822
+      ],
+      "date_label": "c. 1820",
+      "era": "industrial",
+      "summary": "Hancock's early 1820s masticator mechanically worked raw rubber into a homogeneous, easily processed mass.",
+      "novelty": "Raw rubber pieces could be reclaimed and readily mixed or dissolved.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Experimental masticator for rubber, 1820",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co10079/experimental-masticator-for-rubber-experimental-masticator-for-rubber",
+          "kind": "institutional"
+        },
+        {
+          "title": "Natural Rubber · Historical development of rubber manufacture",
+          "url": "https://dl-rri.nsf.gov.lk/rri/api/core/bitstreams/de40d774-09d9-4d46-800c-81df53f976fa/content#page=16",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "macintosh-waterproof-rubber",
+      "name": "Macintosh rubber-laminated waterproof cloth",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1823,
+      "date_label": "1823",
+      "era": "industrial",
+      "summary": "Macintosh patented fabric laminated with natural rubber solution in 1823.",
+      "novelty": "Rubber became an industrial waterproof layer between textile sheets.",
+      "sources": [
+        {
+          "title": "Charles Macintosh's waterproof cloth - Scotland's Firsts - Timelines - History - InfoScot",
+          "url": "https://info.scot/library/history/events/macintosh-waterproof-cloth?timeline=firsts",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "portland-cement",
       "name": "Portland cement",
       "domain": "materials-chemistry",
@@ -1231,6 +1765,29 @@
         {
           "title": "American Concrete Institute · Portland cement patent",
           "url": "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=671",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "chemical-isomerism",
+      "name": "Chemical isomerism",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1825,
+      "date_label": "1825",
+      "era": "industrial",
+      "summary": "Liebig and Wöhler reconciled their findings on fulminate and cyanate in 1825, showing identical composition could yield different properties.",
+      "novelty": "Elemental composition alone ceased to be sufficient to identify a compound.",
+      "sources": [
+        {
+          "title": "Justus von Liebig and Friedrich Wöhler | Science History Institute",
+          "url": "https://www.sciencehistory.org/education/scientific-biographies/justus-von-liebig-and-friedrich-wohler/",
           "kind": "institutional"
         }
       ]
@@ -1278,6 +1835,29 @@
           "title": "Early German Physician First To Synthesize Urea",
           "url": "https://www.mayoclinicproceedings.org/article/S002561961260740X/pdf#page=1",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "benzoyl-radical-theory",
+      "name": "Wöhler–Liebig organic radical theory",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1832,
+      "date_label": "1832",
+      "era": "industrial",
+      "summary": "In 1832 Wöhler and Liebig traced a recurring group of atoms across benzoyl derivatives.",
+      "novelty": "Groups of atoms could be followed through transformations of organic compounds.",
+      "sources": [
+        {
+          "title": "CHEM 125a - Lecture 22 - Radical and Type Theories (1832-1850) | Open Yale Courses",
+          "url": "https://oyc.yale.edu/chemistry/chem-125a/lecture-22",
+          "kind": "institutional"
         }
       ]
     },
@@ -1390,6 +1970,29 @@
       "year_range": [
         1847,
         1849
+      ]
+    },
+    {
+      "id": "pasteur-molecular-chirality",
+      "name": "Pasteur molecular chirality",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1848,
+      "date_label": "1848",
+      "era": "industrial",
+      "summary": "In 1848 Pasteur separated mirror-image tartrate crystals and related their opposite optical rotations to molecular asymmetry.",
+      "novelty": "Chemically similar molecules could be distinguished by handedness.",
+      "sources": [
+        {
+          "title": "Royal Society of Chemistry · The Origin of Chirality, historical background",
+          "url": "https://books.rsc.org/books/monograph/2020/chapter/4606917/Introduction-and-Historical-Background",
+          "kind": "institutional"
+        }
       ]
     },
     {
@@ -1745,6 +2348,29 @@
       ]
     },
     {
+      "id": "gold-cyanidation",
+      "name": "MacArthur–Forrest gold cyanidation",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1887,
+      "date_label": "1887",
+      "era": "industrial",
+      "summary": "The MacArthur–Forrest patent for chemically leaching gold and silver from ore was issued in 1887.",
+      "novelty": "Chemical leaching could recover precious metal from ores poorly suited to previous techniques.",
+      "sources": [
+        {
+          "title": "OneMine · One Hundred Years of Cyanidation",
+          "url": "https://www.onemine.org/documents/one-hundred-years-of-cyanidation",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "arrhenius-electrolytic-dissociation",
       "name": "Electrolytic dissociation and activation energy",
       "domain": "materials-chemistry",
@@ -1823,6 +2449,29 @@
       ]
     },
     {
+      "id": "dewar-vacuum-flask",
+      "name": "Dewar vacuum-insulated cryogenic flask",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1892,
+      "date_label": "1892",
+      "era": "industrial",
+      "summary": "Dewar developed the vacuum flask in 1892 for keeping liquefied gases cold.",
+      "novelty": "Evacuated double walls reduced heat ingress to a cold liquid reservoir.",
+      "sources": [
+        {
+          "title": "James Dewar's vacuum flask | Royal Institution",
+          "url": "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "viscose-rayon",
       "name": "Viscose regenerated cellulose",
       "domain": "materials-chemistry",
@@ -1841,6 +2490,52 @@
         {
           "title": "Science Museum Group · Cross & Bevan",
           "url": "https://collection.sciencemuseumgroup.org.uk/people/ap26785/cross-bevan",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "frasch-sulfur-mining",
+      "name": "Frasch underground sulfur extraction",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1894,
+      "date_label": "1894",
+      "era": "industrial",
+      "summary": "Frasch's hot-water extraction process was developed in 1894 to recover sulfur from underground deposits.",
+      "novelty": "Buried elemental sulfur became accessible without conventional excavation.",
+      "sources": [
+        {
+          "title": "US Bureau of Mines · Availability of elemental sulfur and pyrite concentrate",
+          "url": "https://stacks.cdc.gov/view/cdc/235640/cdc_235640_DS1.pdf#page=17",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "linde-air-liquefaction",
+      "name": "Linde regenerative air liquefaction",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1895,
+      "date_label": "1895",
+      "era": "industrial",
+      "summary": "Linde demonstrated continuous air liquefaction by regenerative cooling and expansion in 1895.",
+      "novelty": "Air could be liquefied continuously and separated into useful gases.",
+      "sources": [
+        {
+          "title": "Linde · History and technological progress of air separation",
+          "url": "https://assets.linde.com/-/media/global/engineering/engineering/home/products-and-services/process-plants/air-separation-plants/air-separation-plants-history-and-technological-progress-2019.pdf#page=3",
           "kind": "institutional"
         }
       ]
@@ -1970,6 +2665,75 @@
       ]
     },
     {
+      "id": "column-adsorption-chromatography",
+      "name": "Tswett adsorption column chromatography",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1903,
+      "date_label": "1903",
+      "era": "industrial",
+      "summary": "Tswett reported separation of plant pigments in a chalk column in 1903.",
+      "novelty": "Differential adsorption separated components of a mixture into visible bands.",
+      "sources": [
+        {
+          "title": "Dublin City University · Introduction and history of chromatography",
+          "url": "https://doras.dcu.ie/19276/1/Anna_Power_20130718105948.pdf#page=17",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fourcault-sheet-glass",
+      "name": "Fourcault and Colburn drawn sheet glass",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1904,
+      "date_label": "1904",
+      "era": "industrial",
+      "summary": "Fourcault drew continuous consistent-width glass sheets vertically in 1904; Colburn subsequently turned the rising sheet horizontally.",
+      "novelty": "Continuous sheet forming superseded batch blowing and casting for window glass.",
+      "sources": [
+        {
+          "title": "Fraunhofer · Architectural and Technical Guidelines, flat glass",
+          "url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/1229e7ab-2f9c-4d4e-8c61-b3487a20e869/content#page=14",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "froth-flotation",
+      "name": "Froth flotation ore beneficiation",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1905,
+      "date_label": "1905",
+      "era": "industrial",
+      "summary": "Minerals Separation patented a modern froth-flotation process in 1905.",
+      "novelty": "Differential surface wetting allowed fine mineral particles to be separated from gangue.",
+      "sources": [
+        {
+          "title": "Colloidal Science of Flotation · Historical development",
+          "url": "https://api.pageplace.de/preview/DT0400.9781482276411_A38906294/preview-9781482276411_A38906294.pdf#page=41",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "duralumin-age-hardening",
       "name": "Duralumin precipitation hardening",
       "domain": "materials-chemistry",
@@ -2016,6 +2780,29 @@
           "title": "American Chemical Society · Leo Baekeland and Bakelite",
           "url": "https://www.acs.org/education/whatischemistry/landmarks/bakelite.html",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "helium-liquefaction",
+      "name": "Kamerlingh Onnes helium liquefaction",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1908,
+      "date_label": "1908",
+      "era": "industrial",
+      "summary": "Kamerlingh Onnes produced liquid helium in Leiden in 1908 using cascaded precooling and regenerative expansion.",
+      "novelty": "A laboratory could reach temperatures near absolute zero in liquid helium.",
+      "sources": [
+        {
+          "title": "Kamerlingh Onnes · Nobel lecture, low-temperature studies and liquid helium",
+          "url": "https://www.nobelprize.org/uploads/2018/06/onnes-lecture.pdf#page=15",
+          "kind": "primary"
         }
       ]
     },
@@ -2218,6 +3005,61 @@
       ]
     },
     {
+      "id": "high-pressure-autoclave",
+      "name": "High-pressure chemical autoclave reactor",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1930,
+      "date_label": "1930",
+      "era": "industrial",
+      "summary": "A 1930 chemical-reaction patent documents heated, agitated pressure vessels used as autoclaves for industrial chemical transformations.",
+      "novelty": "A confined vessel could retain pressure during heating and processing.",
+      "sources": [
+        {
+          "title": "US patent 1426920 · Autoclave",
+          "url": "https://patents.google.com/patent/US1426920A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Wait · US patent 1746687, chemical reactions under pressure",
+          "url": "https://patentimages.storage.googleapis.com/ff/f3/af/1ae1f8427512a0/US1746687.pdf#page=2",
+          "kind": "primary"
+        }
+      ],
+      "year_range": [
+        1922,
+        1930
+      ]
+    },
+    {
+      "id": "shell-tube-heat-exchanger",
+      "name": "Industrial shell-and-tube heat exchanger",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1930,
+      "date_label": "1930",
+      "era": "industrial",
+      "summary": "A 1930 heat exchanger patent documents fluid paths through a shell and tube bundle, a standard industrial architecture.",
+      "novelty": "Large heat-transfer areas could be integrated into maintainable process equipment.",
+      "sources": [
+        {
+          "title": "US patent 1773200 · Heat exchanger",
+          "url": "https://patentimages.storage.googleapis.com/d4/3f/a4/4718cacfef3f7a/US1773200.pdf#page=3",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "synthetic-rubber",
       "name": "Neoprene and Buna-S synthetic rubbers",
       "domain": "materials-chemistry",
@@ -2288,6 +3130,29 @@
           "title": "Chemical bonding: The journey from miniature hooks to density functional theory",
           "url": "https://www.mdpi.com/1420-3049/25/11/2623",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "polylactic-acid",
+      "name": "Polylactic acid biodegradable polyester",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1932,
+      "date_label": "1932",
+      "era": "industrial",
+      "summary": "Carothers and colleagues developed lactide polymerization in 1932; later production made PLA a practical biodegradable plastic.",
+      "novelty": "Lactic-acid-derived feedstock could yield a hydrolysable thermoplastic polyester.",
+      "sources": [
+        {
+          "title": "RSC · PLA synthesis, from monomer to polymer",
+          "url": "https://books.rsc.org/books/edited-volume/1100/chapter/915860/PLA-Synthesis-From-the-Monomer-to-the-Polymer",
+          "kind": "institutional"
         }
       ]
     },
@@ -2417,6 +3282,29 @@
       ]
     },
     {
+      "id": "anti-reflection-optical-coating",
+      "name": "Smakula dielectric antireflection coating",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "date_label": "1935",
+      "era": "industrial",
+      "summary": "Smakula developed an optical antireflection coating at Zeiss in 1935.",
+      "novelty": "Thin interference layers reduced reflections at transparent optical interfaces.",
+      "sources": [
+        {
+          "title": "ZEISS 175 years | ZEISS Vision Care",
+          "url": "https://www.zeiss.com/vision-care/en/newsroom/news/2021/175-years-zeiss-vision-care.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "nylon-polymerization",
       "name": "Nylon condensation polymerization",
       "domain": "materials-chemistry",
@@ -2436,6 +3324,61 @@
           "title": "ACS · Wallace Carothers and the Development of Nylon",
           "url": "https://www.acs.org/education/whatischemistry/landmarks/carotherspolymers.html",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "soft-ferrite-ceramic",
+      "name": "Snoek soft ferrite magnetic ceramics",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "year_range": [
+        1935,
+        1941
+      ],
+      "date_label": "1935–1941",
+      "era": "industrial",
+      "summary": "Japanese researchers developed soft ferrites by 1935 for high-frequency uses; Snoek refined the technology at Philips into Ferroxcube materials around 1941.",
+      "novelty": "High electrical resistance suppressed eddy-current losses in magnetic cores.",
+      "sources": [
+        {
+          "title": "Philips · Eighty years of research",
+          "url": "https://www.pe1abr.nl/home-server/ferrietPPT/80-years-research_philips.pdf#page=51",
+          "kind": "institutional"
+        },
+        {
+          "title": "Wiley · Ferrite materials, historical development",
+          "url": "https://catalogimages.wiley.com/images/db/pdf/9781394156139.excerpt.pdf#page=10",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-ion-exchange-resin",
+      "name": "Adams–Holmes synthetic ion-exchange resins",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "date_label": "1935",
+      "era": "industrial",
+      "summary": "Adams and Holmes demonstrated synthetic organic ion-exchange resins in 1935.",
+      "novelty": "Solid polymers acquired selective ion exchange capacity for reversible purification.",
+      "sources": [
+        {
+          "title": "Kumar et al. · History, introduction and kinetics of ion exchange materials",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1155/2013/957647",
+          "kind": "paper"
         }
       ]
     },
@@ -2537,6 +3480,29 @@
       ]
     },
     {
+      "id": "melamine-formaldehyde-laminate",
+      "name": "Melamine-formaldehyde thermoset laminate",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1938,
+      "date_label": "1938",
+      "era": "atomic-digital",
+      "summary": "The introduction of melamine resins in 1938 made decorative formaldehyde-based laminates resistant to abrasion, heat and moisture.",
+      "novelty": "A hard, light-colored thermoset surface could be applied to laminated sheet stock.",
+      "sources": [
+        {
+          "title": "National Park Service · Twentieth-century building materials, plastic laminates",
+          "url": "https://inspectapedia.com/hazmat/20th-Century-Building-Materials-NPS-Getty.pdf#page=128",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "ptfe",
       "name": "Polytetrafluoroethylene (PTFE)",
       "domain": "materials-chemistry",
@@ -2556,6 +3522,29 @@
           "title": "Chemours · The History of Teflon Fluoropolymers",
           "url": "https://www.teflon.com/en/news-events/history",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "sintered-alumina-ceramic",
+      "name": "Sintered alumina technical ceramic",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1939,
+      "date_label": "1939",
+      "era": "atomic-digital",
+      "summary": "A 1939 spark-plug ceramic patent documents alumina-based refractory insulating bodies.",
+      "novelty": "Dense oxide ceramics offered electrical insulation and heat resistance in engineering parts.",
+      "sources": [
+        {
+          "title": "US patent 2152655 · Spark plug insulator",
+          "url": "https://patentimages.storage.googleapis.com/61/7b/fa/317f340b07edba/US2152655.pdf#page=1",
+          "kind": "primary"
         }
       ]
     },
@@ -2583,6 +3572,84 @@
         {
           "title": "National Inventors Hall of Fame · William Kroll",
           "url": "https://www.invent.org/inductees/william-j-kroll",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "dow-seawater-magnesium",
+      "name": "Dow seawater magnesium extraction",
+      "domain": "materials-chemistry",
+      "subdomain": "metallurgy",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1941,
+      "year_range": [
+        1940,
+        1941
+      ],
+      "date_label": "1940–1941",
+      "era": "atomic-digital",
+      "summary": "Dow developed its Freeport seawater magnesium plant in 1940–41, producing metal from seawater-derived salts.",
+      "novelty": "Bulk magnesium could be recovered from a dilute, widely available marine feedstock.",
+      "sources": [
+        {
+          "title": "Magnesium Extraction from Seawater",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/magnesium-extraction.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Science History Institute · First Production of Magnesium Metal from the Sea, 1941",
+          "url": "https://digital.sciencehistory.org/works/g7f5ptl",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "partition-chromatography",
+      "name": "Martin–Synge partition chromatography",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1941,
+      "date_label": "1941",
+      "era": "atomic-digital",
+      "summary": "Martin and Synge reported liquid-liquid partition chromatography in 1941 for separating amino-acid derivatives.",
+      "novelty": "Solutes could be separated by differential distribution between liquid phases.",
+      "sources": [
+        {
+          "title": "Synge · Nobel lecture on partition chromatography",
+          "url": "https://www.nobelprize.org/uploads/2018/06/synge-lecture.pdf#page=3",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "pet-polyester",
+      "name": "Polyethylene terephthalate polyester",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1941,
+      "date_label": "1941",
+      "era": "atomic-digital",
+      "summary": "Whinfield and Dickson discovered fiber-forming PET in 1941; it was subsequently commercialized as Terylene and used for molded containers.",
+      "novelty": "An aromatic polyester combined melt processing with strength and durability.",
+      "sources": [
+        {
+          "title": "First sample of 100% spun 'terylene' yarn",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co10066/first-sample-of-100-spun-terylene-yarn",
           "kind": "institutional"
         }
       ]
@@ -2662,6 +3729,56 @@
       ]
     },
     {
+      "id": "abs-thermoplastic",
+      "name": "ABS engineering thermoplastic",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1948,
+      "year_range": [
+        1946,
+        1950
+      ],
+      "date_label": "c. 1948",
+      "era": "atomic-digital",
+      "summary": "Acrylonitrile-butadiene-styrene plastics were introduced in the United States in the late 1940s.",
+      "novelty": "Combining a rigid polymer matrix and rubber toughening gave molded parts impact resistance.",
+      "sources": [
+        {
+          "title": "IARC · Acrylonitrile, butadiene and styrene polymer history",
+          "url": "https://publications.iarc.who.int/_publications/media/download/1567/e0810d3fef3e385f8bc9539070f40f1c466e6ac8.pdf#page=93",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "expanded-polystyrene",
+      "name": "Expanded polystyrene foam",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1951,
+      "date_label": "1951",
+      "era": "atomic-digital",
+      "summary": "BASF produced Styropor expanded polystyrene in 1951, a light cellular plastic used for insulation and packaging.",
+      "novelty": "A small quantity of polymer could form a rigid, low-density insulating solid.",
+      "sources": [
+        {
+          "title": "BASF · 1951, Styropor",
+          "url": "https://www.basf.com/global/en/who-we-are/history/chronology/1945-1964/1951",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "hdpe-chromium-catalyst",
       "name": "Chromium-catalysed high-density polyethylene",
       "domain": "materials-chemistry",
@@ -2703,6 +3820,29 @@
         {
           "title": "voestalpine · 60 years of the Linz-Donawitz process",
           "url": "https://www.voestalpine.com/stahl/en/The-Steel-Division/News/60-years-of-the-Linz-Donawitz-LD-process",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "gas-liquid-chromatography",
+      "name": "James–Martin gas-liquid chromatography",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1952,
+      "date_label": "1952",
+      "era": "atomic-digital",
+      "summary": "James and Martin demonstrated gas-liquid chromatography in 1952, separating volatile compounds on a stationary liquid phase.",
+      "novelty": "Complex volatile mixtures could be separated and quantified in gas columns.",
+      "sources": [
+        {
+          "title": "History of the combination of gas chromatography and mass spectrometry",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/gas-chromatography-mass-spectrometry.html",
           "kind": "institutional"
         }
       ]
@@ -2800,6 +3940,29 @@
       ]
     },
     {
+      "id": "pzt-piezoceramic",
+      "name": "Lead zirconate titanate piezoceramic",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1954,
+      "date_label": "1954",
+      "era": "atomic-digital",
+      "summary": "Jaffe's 1954 work identified unusually strong piezoelectric properties near the PZT phase boundary, studied in 1952.",
+      "novelty": "A composition-tunable ceramic provided strong electromechanical conversion.",
+      "sources": [
+        {
+          "title": "Piezoelectric transformers: An historical review",
+          "url": "https://www.mdpi.com/2076-0825/5/2/12",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "synthetic-diamond-hpht",
       "name": "High-pressure synthetic diamond",
       "domain": "materials-chemistry",
@@ -2818,6 +3981,79 @@
         {
           "title": "National Inventors Hall of Fame · H. Tracy Hall",
           "url": "https://www.invent.org/inductees/h-tracy-hall",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lely-sic-crystal-growth",
+      "name": "Lely silicon carbide sublimation growth",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1955,
+      "date_label": "1955",
+      "era": "atomic-digital",
+      "summary": "Lely introduced a high-temperature sublimation method in 1955 for growing higher-purity SiC crystals.",
+      "novelty": "Single crystals of refractory SiC could be obtained from vapor transport.",
+      "sources": [
+        {
+          "title": "Fundamentals of Silicon Carbide Technology · Bulk crystal growth",
+          "url": "https://fisicaechimica.unipa.it/agnello/prin2017/fundamentals%20of%20silicon%20carbide%20technology.pdf#page=49",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "silicon-nitride-ceramic",
+      "name": "Structural silicon nitride ceramic",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1955,
+      "year_range": [
+        1950,
+        1960
+      ],
+      "date_label": "c. 1955",
+      "era": "atomic-digital",
+      "summary": "Mid-1950s work developed reaction-bonded silicon nitride for high-temperature engineering applications.",
+      "novelty": "A nonoxide ceramic combined strength with thermal stability for structural parts.",
+      "sources": [
+        {
+          "title": "Silicon Nitride and Related Materials",
+          "url": "https://lib.ysu.am/articles_art/cab3ae467ef153da20ad311ef97daa9c.pdf#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "yttrium-iron-garnet",
+      "name": "Yttrium iron garnet ferrimagnetic ceramic",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1956,
+      "date_label": "1956",
+      "era": "atomic-digital",
+      "summary": "Bertaut and Forrat identified synthetic YIG in 1956, an insulating ferrimagnetic garnet.",
+      "novelty": "A low-loss magnetic oxide with a distinct garnet lattice enabled microwave magnetic functions.",
+      "sources": [
+        {
+          "title": "Colorado State University · Structure and magnetic properties of YIG",
+          "url": "https://api.mountainscholar.org/server/api/core/bitstreams/e95de941-ef4c-4c0c-bd1b-163c0497b650/content#page=14",
           "kind": "institutional"
         }
       ]
@@ -2850,6 +4086,38 @@
         {
           "title": "Company Histories · Hylsamex",
           "url": "https://www.fundinguniverse.com/company-histories/hylsamex-s-a-de-c-v-history/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "carbon-carbon-composite",
+      "name": "Carbon–carbon high-temperature composite",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1958,
+      "year_range": [
+        1958,
+        1960
+      ],
+      "date_label": "1958",
+      "era": "atomic-digital",
+      "summary": "NASA and the US Air Force began development of carbon–carbon composites in 1958 for high-temperature aerospace structures and thermal protection.",
+      "novelty": "All-carbon reinforcement and matrix provided structural integrity at extreme temperature.",
+      "sources": [
+        {
+          "title": "NASA · Carbon-carbon composites, development history",
+          "url": "https://ntrs.nasa.gov/api/citations/19970003125/downloads/19970003125.pdf#page=3",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · Carbon-carbon composites and applications",
+          "url": "https://ntrs.nasa.gov/api/citations/19900016764/downloads/19900016764.pdf#page=1",
           "kind": "institutional"
         }
       ]
@@ -2956,6 +4224,34 @@
       ]
     },
     {
+      "id": "colloidal-silica-cmp-slurry",
+      "name": "Silica chemical-mechanical polishing slurry",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962",
+      "era": "atomic-digital",
+      "summary": "Monsanto marketed silicon dioxide chemical-mechanically polished wafers in 1962; colloidal silica polishing was patented in 1965 and ultrapure slurries followed.",
+      "novelty": "Fine silica-based abrasive chemistry allowed semiconductor wafers to be polished with low surface damage.",
+      "sources": [
+        {
+          "title": "von Hippel · The Sources of Innovation, silicon wafer polishing",
+          "url": "https://web.mit.edu/evhippel/www-old/books/sources/SofI.pdf#page=173",
+          "kind": "institutional"
+        },
+        {
+          "title": "Origin and Innovations of CMP Slurry",
+          "url": "https://iopscience.iop.org/article/10.1149/2162-8777/ad5fb6/pdf#page=3",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "ion-exchange-strengthened-glass",
       "name": "Ion-exchange chemically strengthened glass",
       "domain": "materials-chemistry",
@@ -2997,6 +4293,33 @@
         {
           "title": "NASA · Shape Memory Alloys, Historical Background",
           "url": "https://ntrs.nasa.gov/api/citations/20205009686/downloads/Shape-Memory-Alloys_Book_Final.pdf#page=5",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "photochromic-glass",
+      "name": "Reversible photochromic glass",
+      "domain": "materials-chemistry",
+      "subdomain": "ceramics-glass",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1964,
+      "year_range": [
+        1963,
+        1964
+      ],
+      "date_label": "c. 1964",
+      "era": "atomic-digital",
+      "summary": "Corning researchers developed photochromic glass in the early 1960s using light-sensitive dispersed phases.",
+      "novelty": "Glass could reversibly darken in bright light and clear again in shade.",
+      "sources": [
+        {
+          "title": "Dr. S. Donald Stookey: Pioneering Researcher and Adventurer",
+          "url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2016.00037/full",
           "kind": "paper"
         }
       ]
@@ -3052,6 +4375,75 @@
         {
           "title": "ACS · Stephanie Kwolek",
           "url": "https://www.acs.org/explore/women-scientists/stephanie-kwolek.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "epitaxial-silicon-on-insulator",
+      "name": "Epitaxial silicon-on-sapphire wafer",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1966,
+      "date_label": "1966",
+      "era": "atomic-digital",
+      "summary": "A 1966 NASA report documents heteroepitaxial silicon growth on insulating sapphire for device substrates.",
+      "novelty": "An electrically insulating substrate could support a crystalline silicon device layer.",
+      "sources": [
+        {
+          "title": "NASA · Silicon-on-sapphire by heteroepitaxial growth",
+          "url": "https://ntrs.nasa.gov/api/citations/19660028022/downloads/19660028022.pdf#page=140",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "samarium-cobalt-magnet",
+      "name": "Rare-earth cobalt permanent magnets",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1966,
+      "date_label": "1966",
+      "era": "atomic-digital",
+      "summary": "Strnat and coworkers' 1966 discovery of strong anisotropy in rare-earth cobalt intermetallics initiated SmCo permanent magnet development.",
+      "novelty": "Rare-earth intermetallics provided a route to very high magnetic energy density.",
+      "sources": [
+        {
+          "title": "Engineering and Technology History Wiki · Rare-earth cobalt anisotropy",
+          "url": "https://ethw.org/Discovery_of_magneto-crystalline_anisotropy_in_rare-earth_cobalt_intermetallic_compounds",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "high-performance-liquid-chromatography",
+      "name": "High-performance liquid chromatography",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967",
+      "era": "atomic-digital",
+      "summary": "Horváth's 1967 work on efficient packed columns and instrumentation helped establish HPLC.",
+      "novelty": "Pressurized liquid chromatography resolved complex mixtures rapidly with higher efficiency.",
+      "sources": [
+        {
+          "title": "The Analytical Scientist · HPLC column history",
+          "url": "https://theanalyticalscientist.com/media/zeynppmr/0722_ss_hplc__1_.pdf#page=8",
           "kind": "institutional"
         }
       ]
@@ -3122,6 +4514,29 @@
           "title": "J.R. Arthur / Surface Science 500 (2002) 189–217　　　　　　　　　　　　　　　　　191",
           "url": "https://djena.engineering.cornell.edu/hws/arthur_mbe_bookchp.pdf#page=3",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "expanded-ptfe",
+      "name": "Microporous expanded PTFE membrane",
+      "domain": "materials-chemistry",
+      "subdomain": "polymers",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1969,
+      "date_label": "1969",
+      "era": "atomic-digital",
+      "summary": "Bob Gore discovered rapid expansion of PTFE in 1969, producing a porous form subsequently used in waterproof breathable membranes.",
+      "novelty": "Water-resistant polymer acquired a microporous structure for selective transport.",
+      "sources": [
+        {
+          "title": "History Timeline | Milestones in Gore's History | Gore",
+          "url": "https://www.gore.co.uk/about/the-gore-story/timeline",
+          "kind": "institutional"
         }
       ]
     },
@@ -3494,6 +4909,52 @@
       ]
     },
     {
+      "id": "electrospray-ionization",
+      "name": "Electrospray ionization mass spectrometry",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1988,
+      "date_label": "1988",
+      "era": "atomic-digital",
+      "summary": "Fenn and colleagues demonstrated electrospray of large biomolecules in the late 1980s, transferring intact multiply charged molecules to the gas phase.",
+      "novelty": "Mass spectra of much larger dissolved molecules became practical.",
+      "sources": [
+        {
+          "title": "Nobel Committee · Advanced information, 2002 chemistry prize",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2002.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "maldi-mass-spectrometry",
+      "name": "Soft laser desorption and MALDI",
+      "domain": "materials-chemistry",
+      "subdomain": "industrial-chemistry",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1988,
+      "date_label": "1988",
+      "era": "atomic-digital",
+      "summary": "Karas and Hillenkamp demonstrated matrix-assisted laser desorption of large proteins in 1988; Tanaka demonstrated related soft laser desorption.",
+      "novelty": "Intact macromolecules could be brought into a mass spectrometer without extensive fragmentation.",
+      "sources": [
+        {
+          "title": "Nobel Committee · Advanced information, 2002 chemistry prize",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2002.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "carbon-nanotubes",
       "name": "Multiwalled carbon nanotubes",
       "domain": "materials-chemistry",
@@ -3564,6 +5025,29 @@
           "title": "Quantum Dots at Work - NSF Impacts | NSF - U.S. National Science Foundation",
           "url": "https://www.nsf.gov/impacts/quantum/quantum-dots",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "photocatalytic-tio2-coating",
+      "name": "Self-cleaning photocatalytic titanium dioxide coating",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1997,
+      "date_label": "1997",
+      "era": "contemporary",
+      "summary": "Wang and colleagues reported light-induced amphiphilic titania surfaces in 1997; UV-active titania coatings enabled self-cleaning glazing.",
+      "novelty": "Light-driven surface chemistry and water sheeting allowed outdoor surfaces to shed contamination.",
+      "sources": [
+        {
+          "title": "Wang et al. · Light-induced amphiphilic surfaces",
+          "url": "https://ideas.repec.org/a/nat/nature/v388y1997i6641d10.1038_41233.html",
+          "kind": "paper"
         }
       ]
     },
@@ -3692,6 +5176,29 @@
         {
           "title": "Novoselov et al. · Author manuscript",
           "url": "https://arxiv.org/pdf/cond-mat/0410550#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "artificial-superhydrophobic-surface",
+      "name": "Artificial self-cleaning superhydrophobic surfaces",
+      "domain": "materials-chemistry",
+      "subdomain": "advanced-materials",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2005,
+      "date_label": "2005",
+      "era": "contemporary",
+      "summary": "A 2005 study tested artificial microstructured surfaces for wetting and self-cleaning behavior inspired by the lotus leaf.",
+      "novelty": "Surface microtexture could cause water droplets to roll off and remove particles.",
+      "sources": [
+        {
+          "title": "Wetting and self-cleaning properties of artificial superhydrophobic surfaces",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15667174/",
           "kind": "paper"
         }
       ]
@@ -4283,6 +5790,20 @@
   ],
   "edges": [
     {
+      "from": "polystyrene-molding",
+      "to": "abs-thermoplastic",
+      "type": "enables",
+      "note": "Styrenic molding resin provides a rigid component.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-rubber",
+      "to": "abs-thermoplastic",
+      "type": "enables",
+      "note": "Butadiene rubber supplies the toughening phase.",
+      "confidence": "inferred"
+    },
+    {
       "from": "gibbs-chemical-thermodynamics",
       "to": "aerogel",
       "type": "enables",
@@ -4294,6 +5815,13 @@
       "to": "aerogel",
       "type": "enables",
       "note": "Silica chemistry provides an established inorganic network material for a porous gel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cupellation",
+      "to": "agricola-fire-assaying",
+      "type": "requires",
+      "note": "Cupellation separates noble metals during fire assays.",
       "confidence": "inferred"
     },
     {
@@ -4346,6 +5874,20 @@
       ]
     },
     {
+      "from": "guinand-optical-glass",
+      "to": "anti-reflection-optical-coating",
+      "type": "enables",
+      "note": "Precision lenses supplied optical surfaces whose reflection could be reduced.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "young-optical-interference",
+      "to": "anti-reflection-optical-coating",
+      "type": "enables",
+      "note": "Destructive optical interference explains how thin dielectric coatings suppress reflected light.",
+      "confidence": "inferred"
+    },
+    {
       "from": "faraday-electrolysis-laws",
       "to": "arrhenius-electrolytic-dissociation",
       "type": "enables",
@@ -4353,10 +5895,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "anti-reflection-optical-coating",
+      "to": "artificial-superhydrophobic-surface",
+      "type": "enables",
+      "note": "Functional coatings established methods for modifying surface properties.",
+      "confidence": "inferred"
+    },
+    {
       "from": "artificial-satellite",
       "to": "asteroid-metal-refining",
       "type": "requires",
       "note": "The ore is collected and processed by spacecraft away from Earth.",
+      "confidence": "projected"
+    },
+    {
+      "from": "asteroid-touch-and-go-return",
+      "to": "asteroid-metal-refining",
+      "type": "enables",
+      "note": "Touch-and-go sampling showed how to navigate to a small asteroid and collect loose material in microgravity.",
       "confidence": "projected"
     },
     {
@@ -4388,10 +5944,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "gas-liquid-chromatography",
+      "to": "asymmetric-chiral-catalysis",
+      "type": "enables",
+      "note": "Chromatographic analysis of reaction products provides a way to quantify selectivity, including enantiomeric composition with chiral phases.",
+      "confidence": "inferred"
+    },
+    {
       "from": "grignard-carbon-synthesis",
       "to": "asymmetric-chiral-catalysis",
       "type": "enables",
       "note": "Organometallic reaction chemistry supplied concepts of metal–carbon reactivity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pasteur-molecular-chirality",
+      "to": "asymmetric-chiral-catalysis",
+      "type": "enables",
+      "note": "Molecular handedness defines the selectivity sought in asymmetric synthesis.",
       "confidence": "inferred"
     },
     {
@@ -4406,6 +5976,13 @@
       "to": "autonomous-materials-lab",
       "type": "enables",
       "note": "Calculated stability narrows the list of compounds worth attempting.",
+      "confidence": "projected"
+    },
+    {
+      "from": "graph-neural-message-passing",
+      "to": "autonomous-materials-lab",
+      "type": "enables",
+      "note": "Networks that pass messages between bonded atoms predict crystal stability and shortlist compounds to synthesize.",
       "confidence": "projected"
     },
     {
@@ -4493,6 +6070,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "linde-air-liquefaction",
+      "to": "basic-oxygen-steelmaking",
+      "type": "enables",
+      "note": "Air separation made bulk oxygen available.",
+      "confidence": "inferred"
+    },
+    {
       "from": "oxygen-chemistry",
       "to": "basic-oxygen-steelmaking",
       "type": "enables",
@@ -4525,6 +6109,34 @@
       "to": "bayer-alumina-process",
       "type": "enables",
       "note": "Bulk soda ash and associated caustic alkali production supply the reagents for oxide separation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "bell-metal-casting",
+      "type": "requires",
+      "note": "Bell manufacture uses hollow cast bronze.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tin-bronze",
+      "to": "bell-metal-casting",
+      "type": "enables",
+      "note": "Tin content controls the bronze properties.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wohler-urea-synthesis",
+      "to": "benzoyl-radical-theory",
+      "type": "enables",
+      "note": "Laboratory organic synthesis made systematic reaction studies possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mineral-acids",
+      "to": "berthollet-chlorine-bleach",
+      "type": "enables",
+      "note": "Chlorine isolation emerged from established mineral-acid chemistry.",
       "confidence": "inferred"
     },
     {
@@ -4598,10 +6210,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "glassmaking",
+      "from": "guinand-optical-glass",
       "to": "borosilicate-glass",
+      "type": "enables",
+      "note": "Homogeneous melting and optical-glass formulation preceded Schott's systematic glass composition research.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "boyle-hooke-pneumatic-experiments",
+      "to": "boyle-gas-law-elements",
       "type": "requires",
-      "note": "Borosilicate retains the fused silicate network of glassmaking and changes its composition.",
+      "note": "The air-pump experiments revealed the spring of the air, which Boyle then measured as pressure against volume.",
       "confidence": "inferred"
     },
     {
@@ -4647,6 +6266,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "carbon-fiber",
+      "to": "carbon-carbon-composite",
+      "type": "requires",
+      "note": "Carbon fiber reinforces the carbon matrix.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "high-pressure-autoclave",
+      "to": "carbon-carbon-composite",
+      "type": "enables",
+      "note": "Autoclave curing was used to consolidate resin-impregnated carbon-fiber fabric before conversion to a carbon matrix.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · Contributions to Aeronautics, high-temperature structures and materials",
+          "url": "https://www.nasa.gov/wp-content/uploads/2015/01/601288main_NASAsContributionsToAeronauticsVolume1-ebook.pdf#page=589",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "electric-arc-furnace",
       "to": "carbon-fiber",
       "type": "enables",
@@ -4665,6 +6305,13 @@
       "to": "carbon-nanotubes",
       "type": "enables",
       "note": "Graphitic whiskers and carbon-arc experiments supplied a precedent for nanoscale graphitic fibers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electron-microscope",
+      "to": "carbon-nanotubes",
+      "type": "requires",
+      "note": "Electron microscopy resolved the concentric graphitic walls that identified the tubes.",
       "confidence": "inferred"
     },
     {
@@ -4794,6 +6441,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "charcoal-making",
+      "to": "cementation-blister-steel",
+      "type": "requires",
+      "note": "Charcoal provides carbon for cementation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "cementation-blister-steel",
+      "type": "requires",
+      "note": "Wrought iron bars are the feedstock.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electric-arc-furnace",
       "to": "cemented-tungsten-carbide",
       "type": "enables",
@@ -4808,6 +6469,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "dalton-atomic-theory",
+      "to": "chemical-isomerism",
+      "type": "enables",
+      "note": "Atomic composition made the comparison meaningful.",
+      "confidence": "inferred"
+    },
+    {
       "from": "czochralski",
       "to": "chemical-vapor-deposition",
       "type": "enables",
@@ -4819,6 +6487,13 @@
       "to": "chemical-vapor-deposition",
       "type": "enables",
       "note": "High-purity silica components provide contamination-resistant hot-wall reactor materials for vapor deposition.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "berthollet-chlorine-bleach",
+      "to": "chlor-alkali-process",
+      "type": "enables",
+      "note": "Bleaching generated industrial demand for chlorine.",
       "confidence": "inferred"
     },
     {
@@ -4878,6 +6553,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "municipal-coal-gas-network",
+      "to": "coal-tar-fractionation",
+      "type": "enables",
+      "note": "Gasworks condensed large volumes of coal tar as a by-product, giving distillers a cheap aromatic feedstock.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cast-iron",
       "to": "coke-smelting",
       "type": "derives-from",
@@ -4896,6 +6578,13 @@
       "to": "coke-smelting",
       "type": "requires",
       "note": "Coke is coal that has been baked to drive off tar, gas and some sulfur.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-blown-medieval-blast-furnace",
+      "to": "coke-smelting",
+      "type": "derives-from",
+      "note": "Darby kept the water-blown blast furnace and changed its fuel from charcoal to coke.",
       "confidence": "inferred"
     },
     {
@@ -4920,6 +6609,41 @@
       "confidence": "inferred"
     },
     {
+      "from": "gibbs-chemical-thermodynamics",
+      "to": "colloidal-silica-cmp-slurry",
+      "type": "enables",
+      "note": "Surface equilibria govern the chemical component of abrasive slurry polishing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-ion-exchange-resin",
+      "to": "colloidal-silica-cmp-slurry",
+      "type": "enables",
+      "note": "Ion-exchange preparation of polishing colloids reduced heavy-metal contaminants.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Origin and Innovations of CMP Slurry",
+          "url": "https://iopscience.iop.org/article/10.1149/2162-8777/ad5fb6/pdf#page=3",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "zone-refining",
+      "to": "colloidal-silica-cmp-slurry",
+      "type": "enables",
+      "note": "High-purity wafers created a need for smooth damage-free surfaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gibbs-chemical-thermodynamics",
+      "to": "column-adsorption-chromatography",
+      "type": "enables",
+      "note": "Equilibrium and surface chemistry give a physical framework for differential adsorption.",
+      "confidence": "inferred"
+    },
+    {
       "from": "macromolecular-theory",
       "to": "conductive-polymer-doping",
       "type": "enables",
@@ -4938,6 +6662,13 @@
       "to": "contact-process",
       "type": "enables",
       "note": "The catalytic framework explains how a solid surface promotes oxidation of sulfur dioxide.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "frasch-sulfur-mining",
+      "to": "contact-process",
+      "type": "enables",
+      "note": "Cheap elemental sulfur supplied sulfuric-acid manufacture.",
       "confidence": "inferred"
     },
     {
@@ -5002,6 +6733,20 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "glassblowing",
+      "to": "crown-window-glass",
+      "type": "requires",
+      "note": "The disk starts from a blown hollow glass form.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-blown-window-glass",
+      "to": "crown-window-glass",
+      "type": "enables",
+      "note": "Blown glass was already used to make window panes.",
+      "confidence": "inferred"
     },
     {
       "from": "charcoal-making",
@@ -5088,11 +6833,32 @@
       "confidence": "inferred"
     },
     {
+      "from": "sprengel-mercury-vacuum-pump",
+      "to": "dewar-vacuum-flask",
+      "type": "enables",
+      "note": "High vacuum reduced heat transfer between the walls.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electric-arc-furnace",
       "to": "direct-reduced-iron",
       "type": "enables",
       "note": "Arc furnaces could melt the solid sponge iron into steel.",
       "confidence": "inferred"
+    },
+    {
+      "from": "froth-flotation",
+      "to": "direct-reduced-iron",
+      "type": "enables",
+      "note": "Flotation can upgrade low-grade iron concentrates to low-gangue feedstock suitable for direct-reduction pellet production.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Driving investments in ore beneficiation and scrap upgrading to meet increased demand from the DR–EAF route",
+          "url": "https://link.springer.com/article/10.1007/s13563-021-00267-2",
+          "kind": "paper"
+        }
+      ]
     },
     {
       "from": "ironworking",
@@ -5130,10 +6896,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "chlor-alkali-process",
+      "to": "dow-seawater-magnesium",
+      "type": "enables",
+      "note": "Industrial electrolysis supplied electrochemical engineering practice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electrolytic-aluminum",
+      "to": "dow-seawater-magnesium",
+      "type": "enables",
+      "note": "Light-metal electrowinning established industrial molten-salt processing.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electrolytic-aluminum",
       "to": "duralumin-age-hardening",
       "type": "requires",
       "note": "Electrolytic metal production supplied aluminum for light structural alloys.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "egyptian-faience",
+      "type": "enables",
+      "note": "Firing shaped bodies supplied the ceramic craft base.",
       "confidence": "inferred"
     },
     {
@@ -5235,10 +7022,59 @@
       "confidence": "inferred"
     },
     {
+      "from": "high-performance-liquid-chromatography",
+      "to": "electrospray-ionization",
+      "type": "enables",
+      "note": "Liquid chromatography generated a need for ionization of analytes from solution.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mass-spectrometry",
+      "to": "electrospray-ionization",
+      "type": "requires",
+      "note": "Mass analysis measures the resulting ions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chemical-vapor-deposition",
+      "to": "epitaxial-silicon-on-insulator",
+      "type": "enables",
+      "note": "Vapor-phase deposition can grow silicon films.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bakelite",
       "to": "epoxy-thermoset",
       "type": "enables",
       "note": "Earlier cured resin networks established thermosetting as a practical materials class.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "porcelain",
+      "to": "european-hard-paste-porcelain",
+      "type": "enables",
+      "note": "Imported Asian porcelain demonstrated the desired ceramic properties.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tin-glazed-maiolica",
+      "to": "european-hard-paste-porcelain",
+      "type": "enables",
+      "note": "European white wares spurred the search for true porcelain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "polystyrene-molding",
+      "to": "expanded-polystyrene",
+      "type": "requires",
+      "note": "Polystyrene is the polymer that forms the foam.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ptfe",
+      "to": "expanded-ptfe",
+      "type": "requires",
+      "note": "PTFE is the polymer expanded into the membrane.",
       "confidence": "inferred"
     },
     {
@@ -5277,10 +7113,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "glassmaking",
+      "from": "fourcault-sheet-glass",
       "to": "float-glass",
       "type": "derives-from",
-      "note": "Float glass is a new way to form flat glass from the same basic melt.",
+      "note": "Continuous ribbon forming preceded the molten-metal float process.",
       "confidence": "inferred"
     },
     {
@@ -5288,6 +7124,62 @@
       "to": "fluid-catalytic-cracking",
       "type": "derives-from",
       "note": "The fluidized catalyst configuration replaced batch regeneration of fixed catalytic beds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "shell-tube-heat-exchanger",
+      "to": "fluid-catalytic-cracking",
+      "type": "enables",
+      "note": "Process heat exchange supports temperature control and energy recovery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "fourcault-sheet-glass",
+      "type": "requires",
+      "note": "The sheet is drawn from a molten glass bath.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "perrot-cast-plate-glass",
+      "to": "fourcault-sheet-glass",
+      "type": "enables",
+      "note": "Cast plate and blown window glass were established flat-glass technologies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-blown-window-glass",
+      "to": "fourcault-sheet-glass",
+      "type": "derives-from",
+      "note": "Drawn sheets replaced the cylinder-blown method in industrial glazing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "high-pressure-steam-engine",
+      "to": "frasch-sulfur-mining",
+      "type": "enables",
+      "note": "Pressurized hot-water handling supported thermal extraction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agricola-fire-assaying",
+      "to": "froth-flotation",
+      "type": "enables",
+      "note": "Assay measurements quantify the metal enrichment achieved in beneficiation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "copper-smelting",
+      "to": "froth-flotation",
+      "type": "enables",
+      "note": "Metal recovery from low-grade ores requires beneficiation of mineral feedstocks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "partition-chromatography",
+      "to": "gas-liquid-chromatography",
+      "type": "derives-from",
+      "note": "A gas replaced the liquid mobile phase.",
       "confidence": "inferred"
     },
     {
@@ -5319,10 +7211,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "egyptian-faience",
+      "to": "glassmaking",
+      "type": "enables",
+      "note": "Alkali-silicate glazing developed knowledge of glassy surfaces.",
+      "confidence": "inferred"
+    },
+    {
       "from": "pottery",
       "to": "glassmaking",
       "type": "enables",
       "note": "Kilns and glazes had already shown how to fuse silica with alkali.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "agricola-fire-assaying",
+      "to": "gold-cyanidation",
+      "type": "enables",
+      "note": "Ore grade assays informed recovery-process evaluation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mercury-amalgamation-gold",
+      "to": "gold-cyanidation",
+      "type": "enables",
+      "note": "Cyanidation addressed ores for which established amalgamation recovery was inefficient.",
       "confidence": "inferred"
     },
     {
@@ -5337,6 +7250,13 @@
       "to": "graphene-cvd-copper",
       "type": "enables",
       "note": "Characterization of atomically thin graphene established the target structure for area-scalable growth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "raman-scattering-spectroscopy",
+      "to": "graphene-cvd-copper",
+      "type": "enables",
+      "note": "Raman peak shapes distinguish one graphene layer from several, confirming that growth on copper stayed mostly monolayer.",
       "confidence": "inferred"
     },
     {
@@ -5368,6 +7288,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "achromatic-lens",
+      "to": "guinand-optical-glass",
+      "type": "enables",
+      "note": "Achromatic lenses created demand for large, homogeneous crown and flint glass blanks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "guinand-optical-glass",
+      "type": "requires",
+      "note": "Stirring homogenizes a molten glass batch.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ravenscroft-lead-crystal",
+      "to": "guinand-optical-glass",
+      "type": "enables",
+      "note": "High-index lead flint glasses became stock for optical lenses.",
+      "confidence": "inferred"
+    },
+    {
       "from": "charcoal-making",
       "to": "gunpowder",
       "type": "requires",
@@ -5379,6 +7320,13 @@
       "to": "hafnium-high-k-dielectric",
       "type": "enables",
       "note": "Self-limiting film growth enables precise thickness control of hafnium-based gate oxides.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "colloidal-silica-cmp-slurry",
+      "to": "hafnium-high-k-dielectric",
+      "type": "enables",
+      "note": "Precision semiconductor surface preparation supports controlled dielectric interfaces.",
       "confidence": "inferred"
     },
     {
@@ -5403,6 +7351,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "latex-rubber-processing",
+      "to": "hancock-rubber-mastication",
+      "type": "requires",
+      "note": "Mastication operates on recovered natural rubber.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fluid-catalytic-cracking",
       "to": "hdpe-chromium-catalyst",
       "type": "enables",
@@ -5422,6 +7377,69 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "dewar-vacuum-flask",
+      "to": "helium-liquefaction",
+      "type": "requires",
+      "note": "Onnes describes nested vacuum-insulated glass vessels in the helium apparatus.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Kamerlingh Onnes · Nobel lecture, low-temperature studies and liquid helium",
+          "url": "https://www.nobelprize.org/uploads/2018/06/onnes-lecture.pdf#page=15",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "linde-air-liquefaction",
+      "to": "helium-liquefaction",
+      "type": "enables",
+      "note": "Onnes describes considering Linde’s gas-expansion process as a route to helium liquefaction.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Kamerlingh Onnes · Nobel lecture, low-temperature studies and liquid helium",
+          "url": "https://www.nobelprize.org/uploads/2018/06/onnes-lecture.pdf#page=15",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "column-adsorption-chromatography",
+      "to": "high-performance-liquid-chromatography",
+      "type": "enables",
+      "note": "Packed columns provided a basis for later pressurized separations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "partition-chromatography",
+      "to": "high-performance-liquid-chromatography",
+      "type": "enables",
+      "note": "Partitioning is a mechanism used in liquid chromatography.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "papin-steam-digester",
+      "to": "high-pressure-autoclave",
+      "type": "derives-from",
+      "note": "The autoclave adapts Papin's sealed vessel and relief valve to heated chemical reactions at higher pressure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "puddling-wrought-iron",
+      "to": "high-pressure-autoclave",
+      "type": "enables",
+      "note": "Metal vessel fabrication required reliable iron stock.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stainless-steel",
+      "to": "high-pressure-autoclave",
+      "type": "enables",
+      "note": "Corrosion-resistant steel allowed durable chemical vessels.",
+      "confidence": "inferred"
     },
     {
       "from": "pottery",
@@ -5445,17 +7463,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "cementation-blister-steel",
+      "to": "huntsman-crucible-cast-steel",
+      "type": "requires",
+      "note": "Huntsman remelted blister steel to obtain a homogeneous steel ingot.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Historical Metallurgy Society · Datasheet 302, iron and steel",
+          "url": "https://historicalmetallurgy.org/media/eoikpxmw/hmsdatasheet302.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "coke-smelting",
       "to": "huntsman-crucible-cast-steel",
       "type": "enables",
       "note": "High-temperature fuel and metallurgical furnace practice supported remelting steel.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "crucible-steel",
-      "to": "huntsman-crucible-cast-steel",
-      "type": "enables",
-      "note": "Earlier crucible metallurgy demonstrated that steel could be melted in refractory vessels.",
       "confidence": "inferred"
     },
     {
@@ -5550,10 +7575,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "electrospray-ionization",
+      "to": "ionizable-lipid-nanoparticles",
+      "type": "enables",
+      "note": "Intact lipid ions and their mass spectra support characterization of newly synthesized lipid components.",
+      "confidence": "inferred"
+    },
+    {
       "from": "kekule-benzene",
       "to": "ionizable-lipid-nanoparticles",
       "type": "enables",
       "note": "Structural organic chemistry underlies rational design of lipid tails and ionizable head groups.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maldi-mass-spectrometry",
+      "to": "ionizable-lipid-nanoparticles",
+      "type": "enables",
+      "note": "MALDI provides complementary molecular mass measurements of lipids and PEG-lipid distributions in lipid nanoparticle formulations.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Analysis of Lipid Nanoparticle Components by MALDI Trapped Ion Mobility Spectrometry, ASMS 2024",
+          "url": "https://www.bruker.com/en/landingpages/bdal/poster-hall-pharma-biopharma/_jcr_content/root/sections/section/sectionpar/accordion/item_1738669525997.download-asset.pdf/9251425d-67db-44f4-9ff7-b97dadb033bb/asms-2024-tp-355-analysis-of-lipid-nanoparticle-components-by-maldi-trapped-ion-mobility-spectrometry.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "soft-lithographic-microfluidics",
+      "to": "ionizable-lipid-nanoparticles",
+      "type": "enables",
+      "note": "Moulded microchannels mix lipid and RNA streams within milliseconds, yielding small uniform particles.",
       "confidence": "inferred"
     },
     {
@@ -5585,6 +7638,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "benzoyl-radical-theory",
+      "to": "kekule-benzene",
+      "type": "enables",
+      "note": "Persistent organic groups helped motivate structural chemistry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chemical-isomerism",
+      "to": "kekule-benzene",
+      "type": "enables",
+      "note": "Distinguishing compounds of equal elemental composition motivated structural chemistry.",
+      "confidence": "inferred"
+    },
+    {
       "from": "dalton-atomic-theory",
       "to": "kekule-benzene",
       "type": "enables",
@@ -5610,6 +7677,13 @@
       "to": "kevlar-aramid",
       "type": "derives-from",
       "note": "Aromatic diamine and diacid derivatives extend the chemistry of condensation polyamides to rigid chains.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pet-polyester",
+      "to": "kevlar-aramid",
+      "type": "enables",
+      "note": "Aromatic condensation polymers demonstrated high-performance fiber design.",
       "confidence": "inferred"
     },
     {
@@ -5662,6 +7736,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "electric-arc-furnace",
+      "to": "lely-sic-crystal-growth",
+      "type": "enables",
+      "note": "High-temperature processing provided access to refractory compounds.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electron-discovery",
       "to": "lewis-electron-pair-bond",
       "type": "enables",
@@ -5687,6 +7768,20 @@
       "to": "lime-plaster",
       "type": "requires",
       "note": "Limestone has to be burned at sustained high heat before it can be slaked into plaster.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "linde-air-liquefaction",
+      "type": "enables",
+      "note": "Mechanical compression and cooling provided the process base.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "linde-air-liquefaction",
+      "type": "enables",
+      "note": "Gas expansion and energy balances guided liquefaction.",
       "confidence": "inferred"
     },
     {
@@ -5781,6 +7876,20 @@
       "confidence": "projected"
     },
     {
+      "from": "hancock-rubber-mastication",
+      "to": "macintosh-waterproof-rubber",
+      "type": "enables",
+      "note": "Mastication improved rubber solubility and later supplied Macintosh’s manufacture of coated cloth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "latex-rubber-processing",
+      "to": "macintosh-waterproof-rubber",
+      "type": "requires",
+      "note": "Natural rubber provides the waterproof polymer.",
+      "confidence": "inferred"
+    },
+    {
       "from": "kekule-benzene",
       "to": "macromolecular-theory",
       "type": "enables",
@@ -5802,6 +7911,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "mass-spectrometry",
+      "to": "maldi-mass-spectrometry",
+      "type": "requires",
+      "note": "Mass analysis measures the desorbed molecular ions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bakelite",
+      "to": "melamine-formaldehyde-laminate",
+      "type": "enables",
+      "note": "Earlier phenolic condensation resins established thermoset laminating.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cupellation",
+      "to": "mercury-amalgamation-gold",
+      "type": "enables",
+      "note": "Earlier precious-metal extraction and refining established the metallurgical separation problem.",
+      "confidence": "inferred"
+    },
+    {
       "from": "catalytic-cracking",
       "to": "metal-organic-framework",
       "type": "enables",
@@ -5820,6 +7950,13 @@
       "to": "metal-organic-framework",
       "type": "enables",
       "note": "Organic synthesis supplies the rigid linking molecules.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-crystallography",
+      "to": "metal-organic-framework",
+      "type": "requires",
+      "note": "Diffraction established the framework structure and the size of its pores.",
       "confidence": "inferred"
     },
     {
@@ -5865,6 +8002,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "expanded-ptfe",
+      "to": "microporous-polyolefin-separator",
+      "type": "enables",
+      "note": "Microporous polymers established feasible thin porous separators with controlled permeability.",
+      "confidence": "inferred"
+    },
+    {
       "from": "hdpe-chromium-catalyst",
       "to": "microporous-polyolefin-separator",
       "type": "enables",
@@ -5886,6 +8030,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "anti-reflection-optical-coating",
+      "to": "mo-si-multilayer-mirror",
+      "type": "enables",
+      "note": "Thin-film interference optics preceded engineered multilayer reflectors.",
+      "confidence": "inferred"
+    },
+    {
       "from": "optical-fused-silica",
       "to": "mo-si-multilayer-mirror",
       "type": "enables",
@@ -5898,6 +8049,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "planar-magnetron-sputtering",
+      "to": "mo-si-multilayer-mirror",
+      "type": "enables",
+      "note": "Magnetron sputtering deposits many thin alternating layers at a steady, controllable rate.",
+      "confidence": "inferred"
     },
     {
       "from": "x-ray-crystallography",
@@ -6026,6 +8184,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "guinand-optical-glass",
+      "to": "optical-fused-silica",
+      "type": "enables",
+      "note": "High optical homogeneity was an established production goal.",
+      "confidence": "inferred"
+    },
+    {
       "from": "conductive-polymer-doping",
       "to": "organic-light-emitting-diode",
       "type": "enables",
@@ -6117,10 +8282,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "column-adsorption-chromatography",
+      "to": "partition-chromatography",
+      "type": "derives-from",
+      "note": "Chromatography was extended from adsorption to partition.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gibbs-chemical-thermodynamics",
+      "to": "partition-chromatography",
+      "type": "enables",
+      "note": "Phase equilibria explain solute partitioning.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chemical-isomerism",
+      "to": "pasteur-molecular-chirality",
+      "type": "enables",
+      "note": "Composition-preserving differences framed the asymmetry question.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ironworking",
       "to": "pattern-welded-steel",
       "type": "requires",
       "note": "Smelted ferrous metal provides the bars welded into a patterned composite.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crucible-steel",
+      "to": "patterned-damascus-steel",
+      "type": "requires",
+      "note": "Wootz ingots were the starting material for the patterned blades.",
       "confidence": "inferred"
     },
     {
@@ -6163,6 +8356,55 @@
       "to": "periodic-table",
       "type": "enables",
       "note": "Electrolysis had isolated reactive elements such as sodium and potassium.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crown-window-glass",
+      "to": "perrot-cast-plate-glass",
+      "type": "enables",
+      "note": "Large cast plates addressed limits of pane size in blown and spun glazing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "perrot-cast-plate-glass",
+      "type": "requires",
+      "note": "Cast plate starts with molten glass.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "venetian-cristallo",
+      "to": "perrot-cast-plate-glass",
+      "type": "enables",
+      "note": "Clear glass and mirror manufacture created demand for large optically clear plates.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nylon-polymerization",
+      "to": "pet-polyester",
+      "type": "enables",
+      "note": "Condensation polymer chemistry established synthetic fiber production.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "pewter-casting",
+      "type": "enables",
+      "note": "Metal mould casting supplied an established forming practice.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "anti-reflection-optical-coating",
+      "to": "photocatalytic-tio2-coating",
+      "type": "enables",
+      "note": "Functional coatings established thin layers on optical substrates.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "borosilicate-glass",
+      "to": "photochromic-glass",
+      "type": "enables",
+      "note": "Composition-controlled glass enabled dispersed light-sensitive phases.",
       "confidence": "inferred"
     },
     {
@@ -6222,6 +8464,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "high-pressure-autoclave",
+      "to": "polyethylene",
+      "type": "enables",
+      "note": "Pressure-vessel engineering supported high-pressure polymerization.",
+      "confidence": "inferred"
+    },
+    {
       "from": "macromolecular-theory",
       "to": "polyethylene",
       "type": "enables",
@@ -6240,6 +8489,13 @@
       "to": "polyethylene",
       "type": "enables",
       "note": "Ammonia synthesis had established industrial high-pressure equipment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "macromolecular-theory",
+      "to": "polylactic-acid",
+      "type": "enables",
+      "note": "Polymer science established chain synthesis.",
       "confidence": "inferred"
     },
     {
@@ -6341,6 +8597,13 @@
       "confidence": "projected"
     },
     {
+      "from": "pzt-piezoceramic",
+      "to": "programmable-metamaterial",
+      "type": "enables",
+      "note": "Electrically driven strain in piezoceramics offers a possible mechanism for actuation of addressable structured-material cells.",
+      "confidence": "projected"
+    },
+    {
       "from": "oxygen-chemistry",
       "to": "proust-definite-proportions",
       "type": "enables",
@@ -6369,10 +8632,52 @@
       "confidence": "inferred"
     },
     {
+      "from": "piezoelectricity",
+      "to": "pzt-piezoceramic",
+      "type": "enables",
+      "note": "The piezoelectric effect motivated composition engineering of electromechanically active ceramics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "porcelain",
+      "to": "pzt-piezoceramic",
+      "type": "enables",
+      "note": "Fired ceramic bodies provide the basis for sintered functional oxides.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sintered-alumina-ceramic",
+      "to": "pzt-piezoceramic",
+      "type": "enables",
+      "note": "Established powder sintering methods support functional ceramic fabrication.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gold-cyanidation",
+      "to": "rare-earth-ion-exchange",
+      "type": "enables",
+      "note": "Hydrometallurgy established selective solution-based recovery of metals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-fission",
+      "to": "rare-earth-ion-exchange",
+      "type": "enables",
+      "note": "Wartime work on fission products, many of them rare earths, drove the development of ion-exchange separation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "periodic-table",
       "to": "rare-earth-ion-exchange",
       "type": "enables",
       "note": "Classification of neighboring lanthanides identifies closely related elements that require separation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-ion-exchange-resin",
+      "to": "rare-earth-ion-exchange",
+      "type": "requires",
+      "note": "Ion-exchange resins provide selective separation of rare-earth ions.",
       "confidence": "inferred"
     },
     {
@@ -6408,6 +8713,27 @@
       "to": "rare-earth-magnet",
       "type": "enables",
       "note": "Purified neodymium feedstock allows control of the rare-earth content of magnetic alloys.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "samarium-cobalt-magnet",
+      "to": "rare-earth-magnet",
+      "type": "derives-from",
+      "note": "Rare-earth cobalt anisotropy research led to SmCo and subsequently NdFeB permanent magnets.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Engineering and Technology History Wiki · Rare-earth cobalt anisotropy",
+          "url": "https://ethw.org/Discovery_of_magneto-crystalline_anisotropy_in_rare-earth_cobalt_intermetallic_compounds",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "venetian-cristallo",
+      "to": "ravenscroft-lead-crystal",
+      "type": "derives-from",
+      "note": "Lead crystal succeeded Venetian high-clarity glass recipes.",
       "confidence": "inferred"
     },
     {
@@ -6453,6 +8779,13 @@
       "confidence": "projected"
     },
     {
+      "from": "glassblowing",
+      "to": "roman-blown-window-glass",
+      "type": "requires",
+      "note": "Blown cylinders provided the stock for flat panes.",
+      "confidence": "inferred"
+    },
+    {
       "from": "lime-mortar",
       "to": "roman-concrete",
       "type": "requires",
@@ -6464,6 +8797,34 @@
       "to": "rotary-cement-kiln",
       "type": "enables",
       "note": "Artificial hydraulic cement supplied the clinker product for continuous kiln burning.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rare-earth-ion-exchange",
+      "to": "samarium-cobalt-magnet",
+      "type": "enables",
+      "note": "Separated rare earths supplied magnet alloy feedstocks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "distillation",
+      "to": "shell-tube-heat-exchanger",
+      "type": "enables",
+      "note": "Industrial condensation and reboiling established the practical need for heat exchange.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "shell-tube-heat-exchanger",
+      "type": "enables",
+      "note": "Energy balances govern industrial heat-exchanger design.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sintered-alumina-ceramic",
+      "to": "silicon-nitride-ceramic",
+      "type": "enables",
+      "note": "Powder consolidation and ceramic sintering supplied manufacturing techniques for later structural ceramics.",
       "confidence": "inferred"
     },
     {
@@ -6509,6 +8870,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "bridgman-directional-solidification",
+      "to": "single-crystal-superalloy",
+      "type": "derives-from",
+      "note": "Blade casting moves a solidification front through a mold, as Bridgman did through a crucible.",
+      "confidence": "inferred"
+    },
+    {
       "from": "duralumin-age-hardening",
       "to": "single-crystal-superalloy",
       "type": "enables",
@@ -6537,6 +8905,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "bayer-alumina-process",
+      "to": "sintered-alumina-ceramic",
+      "type": "enables",
+      "note": "Refined alumina supplies controlled oxide feedstock.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "european-hard-paste-porcelain",
+      "to": "sintered-alumina-ceramic",
+      "type": "enables",
+      "note": "High-fired ceramic processing established controlled firing and vitrification.",
+      "confidence": "inferred"
+    },
+    {
       "from": "lime-mortar",
       "to": "smeaton-hydraulic-lime",
       "type": "enables",
@@ -6551,6 +8933,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "porcelain",
+      "to": "soft-ferrite-ceramic",
+      "type": "enables",
+      "note": "Ceramic processing provided a foundation for oxide sintering.",
+      "confidence": "inferred"
+    },
+    {
       "from": "pottery",
       "to": "solid-ceramic-electrolyte",
       "type": "enables",
@@ -6562,6 +8951,13 @@
       "to": "solid-ceramic-electrolyte",
       "type": "enables",
       "note": "Determining crystal structures reveals channels and sites that can accommodate mobile alkali ions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "yttrium-iron-garnet",
+      "to": "solid-ceramic-electrolyte",
+      "type": "enables",
+      "note": "Synthetic garnet oxide studies established a crystal-structure family later explored for lithium-ion-conducting garnet compositions.",
       "confidence": "inferred"
     },
     {
@@ -6598,6 +8994,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "brass-cementation",
+      "to": "spelter-brass",
+      "type": "enables",
+      "note": "Earlier brass manufacture established copper-zinc alloys.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "zinc-distillation",
+      "to": "spelter-brass",
+      "type": "requires",
+      "note": "Direct alloying needs recovered metallic zinc.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bessemer-steel",
       "to": "stainless-steel",
       "type": "enables",
@@ -6626,10 +9036,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "refrigeration",
+      "from": "helium-liquefaction",
       "to": "superconductivity",
       "type": "requires",
-      "note": "Cooling in stages had to reach liquid helium before the effect could appear.",
+      "note": "Liquid helium enabled the low-temperature resistance measurements.",
       "confidence": "inferred"
     },
     {
@@ -6682,6 +9092,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "bramah-hydraulic-press",
+      "to": "synthetic-diamond-hpht",
+      "type": "enables",
+      "note": "Large hydraulic presses supply the force that the high-pressure apparatus concentrates on a small volume.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cemented-tungsten-carbide",
       "to": "synthetic-diamond-hpht",
       "type": "enables",
@@ -6719,6 +9136,13 @@
       "to": "synthetic-dye",
       "type": "enables",
       "note": "Laboratory synthesis of organic molecules established a foundation for artificial organic products.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bakelite",
+      "to": "synthetic-ion-exchange-resin",
+      "type": "enables",
+      "note": "Phenol-formaldehyde condensation supplied a resin synthesis approach.",
       "confidence": "inferred"
     },
     {
@@ -6764,10 +9188,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "porcelain",
+      "to": "tin-glazed-maiolica",
+      "type": "enables",
+      "note": "Chinese porcelain inspired the white appearance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pottery",
+      "to": "tin-glazed-maiolica",
+      "type": "requires",
+      "note": "A fired clay body supports the opaque glaze.",
+      "confidence": "inferred"
+    },
+    {
       "from": "nernst-electrode-equation",
       "to": "tis2-lithium-intercalation",
       "type": "enables",
       "note": "Electrochemical potential describes reversible chemical energy from lithium insertion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "venetian-cristallo",
+      "type": "requires",
+      "note": "The recipe refines the existing silicate melt.",
       "confidence": "inferred"
     },
     {
@@ -6827,10 +9272,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "latex-rubber-processing",
+      "from": "hancock-rubber-mastication",
       "to": "vulcanized-rubber",
-      "type": "requires",
-      "note": "The process starts from solid rubber obtained from tree latex.",
+      "type": "enables",
+      "note": "Mechanical working made rubber suitable for controlled compounding.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "macintosh-waterproof-rubber",
+      "to": "vulcanized-rubber",
+      "type": "enables",
+      "note": "Rubber-coated fabrics exposed the need for temperature-stable rubber.",
       "confidence": "inferred"
     },
     {
@@ -6866,6 +9318,13 @@
       "to": "wide-bandgap-semiconductors",
       "type": "enables",
       "note": "Compound semiconductor research provides a basis for development of gallium nitride.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lely-sic-crystal-growth",
+      "to": "wide-bandgap-semiconductors",
+      "type": "enables",
+      "note": "SiC single-crystal stock made wide-bandgap semiconductor research practical.",
       "confidence": "inferred"
     },
     {
@@ -6908,6 +9367,34 @@
       "to": "ysz-thermal-barrier-coating",
       "type": "enables",
       "note": "Ceramic processing furnished refractory oxide materials and knowledge of thermal durability.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "periodic-table",
+      "to": "yttrium-iron-garnet",
+      "type": "enables",
+      "note": "Element classification supported systematic study of rare-earth compounds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rare-earth-ion-exchange",
+      "to": "yttrium-iron-garnet",
+      "type": "enables",
+      "note": "Separated rare earths supplied high-purity yttrium compounds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "soft-ferrite-ceramic",
+      "to": "yttrium-iron-garnet",
+      "type": "enables",
+      "note": "Ferrimagnetic oxide development preceded magnetic garnets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-crystallography",
+      "to": "yttrium-iron-garnet",
+      "type": "enables",
+      "note": "Diffraction established the garnet lattice and oxide crystal structure.",
       "confidence": "inferred"
     },
     {
@@ -6971,48 +9458,6 @@
       "to": "zone-refining",
       "type": "enables",
       "note": "Semiconductor devices created a need for exceptionally low impurity concentrations.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "bridgman-directional-solidification",
-      "to": "single-crystal-superalloy",
-      "type": "derives-from",
-      "note": "Blade casting moves a solidification front through a mold, as Bridgman did through a crucible.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "planar-magnetron-sputtering",
-      "to": "mo-si-multilayer-mirror",
-      "type": "enables",
-      "note": "Magnetron sputtering deposits many thin alternating layers at a steady, controllable rate.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "electron-microscope",
-      "to": "carbon-nanotubes",
-      "type": "requires",
-      "note": "Electron microscopy resolved the concentric graphitic walls that identified the tubes.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "nuclear-fission",
-      "to": "rare-earth-ion-exchange",
-      "type": "enables",
-      "note": "Wartime work on fission products, many of them rare earths, drove the development of ion-exchange separation.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "x-ray-crystallography",
-      "to": "metal-organic-framework",
-      "type": "requires",
-      "note": "Diffraction established the framework structure and the size of its pores.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "bramah-hydraulic-press",
-      "to": "synthetic-diamond-hpht",
-      "type": "enables",
-      "note": "Large hydraulic presses supply the force that the high-pressure apparatus concentrates on a small volume.",
       "confidence": "inferred"
     }
   ]

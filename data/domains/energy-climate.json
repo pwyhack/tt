@@ -120,6 +120,32 @@
       ]
     },
     {
+      "id": "tallow-wax-candle",
+      "name": "Tallow and wax wick candles",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1000,
+      "date_label": "c. 1000 BCE",
+      "year_range": [
+        -1200,
+        -800
+      ],
+      "era": "bronze-iron",
+      "summary": "Candles were known by antiquity, with early written mentions dated to around the tenth century BCE. Solid tallow or wax held a combustible wick in a portable fuel body.",
+      "novelty": "Fuel and wick form a portable, self-supporting lighting element.",
+      "sources": [
+        {
+          "title": "Smith College Museum of Ancient Inventions: Candles",
+          "url": "https://www.smith.edu/bigbad/historyscitech/museum/ancient_inventions/candles2.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "water-wheel",
       "name": "Water wheel",
       "domain": "energy-climate",
@@ -152,6 +178,37 @@
       ]
     },
     {
+      "id": "ctesibius-force-pump",
+      "name": "Ctesibius reciprocating force pump",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -250,
+      "date_label": "c. 250 BCE",
+      "year_range": [
+        -285,
+        -222
+      ],
+      "era": "classical",
+      "summary": "The Hellenistic engineer Ctesibius developed a force pump using pistons in cylinders and one-way valves to lift water under pressure. Roman examples survive.",
+      "novelty": "Reciprocating pistons and valves deliver pressurized water.",
+      "sources": [
+        {
+          "title": "Hydrologic and hydraulic science and technology in ancient Greece",
+          "url": "https://www.itia.ntua.gr/el/getfile/540/2/documents/2002Encycl2WatResTechAncGreEntry2a.pdf#page=5",
+          "kind": "paper"
+        },
+        {
+          "title": "Museo Arqueológico Nacional: Hydraulic pump",
+          "url": "https://artsandculture.google.com/asset/hydraulic-pump/LQGVomzXL2NEXA?hl=en",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "water-powered-bellows",
       "name": "Water-powered bellows",
       "domain": "energy-climate",
@@ -176,6 +233,58 @@
           "title": "Wikipedia · Du Shi",
           "url": "https://en.wikipedia.org/wiki/Du_Shi",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "hero-aeolipile",
+      "name": "Hero steam reaction sphere",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 60,
+      "date_label": "c. 60",
+      "year_range": [
+        1,
+        100
+      ],
+      "era": "classical",
+      "summary": "Hero of Alexandria described a hollow sphere rotating when steam from a heated vessel escaped through bent outlets. It illustrated conversion of heat into rotary motion.",
+      "novelty": "Steam reaction produces continuous rotation.",
+      "sources": [
+        {
+          "title": "Steam Power | History of Western Civilization II",
+          "url": "https://courses.lumenlearning.com/suny-hccc-worldhistory2/chapter/steam-power/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "roman-ceramic-oil-lamp",
+      "name": "Moulded ceramic reservoir oil lamp",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 100,
+      "date_label": "c. 100",
+      "year_range": [
+        1,
+        100
+      ],
+      "era": "classical",
+      "summary": "Roman pottery lamps with an enclosed oil reservoir and a wick opening provided compact portable lighting. Dated museum examples survive from the first century CE.",
+      "novelty": "An enclosed reservoir supplies fuel to a projecting wick.",
+      "sources": [
+        {
+          "title": "Lamp - Roman, Pottery, 1st century CE",
+          "url": "https://collections.museumsvictoria.com.au/items/393734",
+          "kind": "institutional"
         }
       ]
     },
@@ -209,6 +318,32 @@
       "year_range": [
         400,
         599
+      ]
+    },
+    {
+      "id": "horizontal-tide-mill",
+      "name": "Impounded-tide horizontal watermill",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 620,
+      "date_label": "c. 620",
+      "year_range": [
+        619,
+        621
+      ],
+      "era": "medieval",
+      "summary": "Excavations at Nendrum in Ireland revealed a mill dated to 619–621. A tidal pond stored seawater at high tide for release through a horizontal milling wheel.",
+      "novelty": "A dam makes intermittent tidal flow available for milling.",
+      "sources": [
+        {
+          "title": "Harnessing the tides: Excavating the earliest mills in Ireland - Current Archaeology",
+          "url": "https://archaeology.co.uk/articles/features/harnessing-the-tides-excavating-the-earliest-mills-in-ireland.htm",
+          "kind": "paper"
+        }
       ]
     },
     {
@@ -286,6 +421,124 @@
       ]
     },
     {
+      "id": "chimney-draft-flue",
+      "name": "Wall hearth with chimney flue",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1250,
+      "date_label": "c. 1250",
+      "year_range": [
+        1200,
+        1299
+      ],
+      "era": "medieval",
+      "summary": "Medieval European fireplaces incorporated dedicated flues rising above the hearth. Thirteenth-century monastic examples survive in England.",
+      "novelty": "Buoyant combustion gases escape through a dedicated vertical path.",
+      "sources": [
+        {
+          "title": "Heating in the Late Middle Ages",
+          "url": "https://hbap.pdfsrv.co.uk/customers/HBAP/CQ56694/Vol%2031%201987/5/%E2%80%98Heating%20in%20the%20late%20Middle%20Ages%E2%80%99%20by%20Eric%20Gee.pdf#page=13",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "gilbert-electric-attraction",
+      "name": "Gilbert systematic electrostatic attraction",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1600,
+      "date_label": "1600",
+      "era": "early-modern",
+      "summary": "William Gilbert published De Magnete in 1600, documenting friction-induced attraction in substances beyond amber and distinguishing electrical phenomena from magnetism.",
+      "novelty": "Electrostatic attraction becomes an experimentally distinguished phenomenon.",
+      "sources": [
+        {
+          "title": "William Gilbert - Magnet Academy",
+          "url": "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/pioneers/william-gilbert/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "guericke-sulfur-generator",
+      "name": "Guericke frictional sulfur globe",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1660,
+      "date_label": "c. 1660",
+      "year_range": [
+        1660,
+        1663
+      ],
+      "era": "early-modern",
+      "summary": "Otto von Guericke developed a rotating sulfur globe in the 1660s that acquired charge through friction and could attract and repel lightweight objects.",
+      "novelty": "A repeatable machine generates observable static charge.",
+      "sources": [
+        {
+          "title": "Sulfur Globe – 1660 - Magnet Academy",
+          "url": "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/museum/sulfur-globe-1660/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "papin-steam-digester",
+      "name": "Papin pressure steam digester",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1679,
+      "date_label": "1679",
+      "era": "early-modern",
+      "summary": "Denis Papin demonstrated a sealed steam-pressure cooking apparatus in 1679. It used a pressure relief mechanism and could soften bone under heated steam.",
+      "novelty": "Contained steam pressure supports a higher-temperature thermal process.",
+      "sources": [
+        {
+          "title": "Scientist of the Day - Denis Papin, French Inventor - The Linda Hall",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/denis-papin/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "papin-atmospheric-piston",
+      "name": "Papin steam-driven atmospheric piston",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 4,
+      "year": 1690,
+      "date_label": "1690",
+      "era": "early-modern",
+      "summary": "Papin constructed a model of a steam piston engine in 1690. Steam lifted a piston, and condensation subsequently allowed atmospheric pressure to act on it.",
+      "novelty": "Steam condensation drives reciprocating motion through a piston.",
+      "sources": [
+        {
+          "title": "Scientist of the Day - Denis Papin, French Inventor - The Linda Hall",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/denis-papin/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "savery-steam-pump",
       "name": "Savery steam pump",
       "domain": "energy-climate",
@@ -309,6 +562,33 @@
       ]
     },
     {
+      "id": "hauksbee-glass-globe",
+      "name": "Hauksbee glass-globe electrical machine",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1706,
+      "date_label": "1706",
+      "era": "early-modern",
+      "summary": "Francis Hauksbee developed a rotating glass globe that could be rubbed to generate electricity. The friction machine made repeatable experimental charging practical.",
+      "novelty": "A rapidly rotated glass surface generates static electricity on demand.",
+      "sources": [
+        {
+          "title": "Museo Galileo - In depth - Electrical machine",
+          "url": "https://catalogue.museogalileo.it/indepth/ElectricalMachine.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "Science Museum: Hauksbee frictional electrostatic machine, 1706–1708",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co7185/hauksbees-frictional-electrostatic-machine-1706-1708-reconstruction",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "steam-engine",
       "name": "Steam engine",
       "domain": "energy-climate",
@@ -327,6 +607,50 @@
         {
           "title": "Science Museum · The Newcomen engine",
           "url": "https://blog.sciencemuseum.org.uk/a-new-age/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "gray-electrical-conduction",
+      "name": "Gray electrical conduction and insulation",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1729,
+      "date_label": "1729",
+      "era": "early-modern",
+      "summary": "Stephen Gray demonstrated in 1729 that electricity could be conveyed along some materials and isolated by others, establishing an experimental distinction between conductors and insulators.",
+      "novelty": "Electric charge can be transferred along a conductor without rubbing every point.",
+      "sources": [
+        {
+          "title": "About Stephen Gray – Stephen Gray Lectures",
+          "url": "https://blogs.kent.ac.uk/stephen-gray-lectures/stephen-gray-selected-bibliography/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "du-fay-two-electricities",
+      "name": "Du Fay two electric charge types",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1733,
+      "date_label": "1733",
+      "era": "early-modern",
+      "summary": "Charles du Fay reported two types of electrical attraction and repulsion in 1733, distinguishing charge created by rubbing glass from charge associated with resin.",
+      "novelty": "Like charges repel and unlike charges attract.",
+      "sources": [
+        {
+          "title": "Charles du Fay - The Linda Hall",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/charles-du-fay/",
           "kind": "institutional"
         }
       ]
@@ -381,6 +705,50 @@
       ]
     },
     {
+      "id": "franklin-charge-conservation",
+      "name": "Franklin positive and negative charge",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1747,
+      "date_label": "1747",
+      "era": "early-modern",
+      "summary": "Franklin introduced positive and negative electrical states in his 1747 correspondence, treating charging as a transfer of electrical quantity between bodies.",
+      "novelty": "Charge is accounted for as excess or deficit of a conserved quantity.",
+      "sources": [
+        {
+          "title": "Letter from Benjamin Franklin to Peter Collison dated July 28, 1747 – Benjamin Franklin Historical Society",
+          "url": "https://www.benjamin-franklin-history.org/franklin-collison-july-28-1747/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lightning-rod",
+      "name": "Grounded lightning protection rod",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1752,
+      "date_label": "1752",
+      "era": "early-modern",
+      "summary": "Franklin's 1752 experiments established the electrical nature of lightning and led to grounded metal conductors for protecting buildings.",
+      "novelty": "A conductive route to ground protects structures from lightning discharge.",
+      "sources": [
+        {
+          "title": "Franklin's Lightning Rod | The Franklin Institute",
+          "url": "https://fi.edu/en/science-and-education/collection/benjamin-franklin/lightning-rod",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "euler-turbine-equation",
       "name": "Euler hydraulic turbine equation",
       "domain": "energy-climate",
@@ -426,6 +794,54 @@
       ]
     },
     {
+      "id": "volta-electrophorus",
+      "name": "Volta electrostatic electrophorus",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1775,
+      "date_label": "1775",
+      "era": "industrial",
+      "summary": "Volta developed the electrophorus in 1775. A charged insulating base induced charge on a removable conductive plate that could yield successive discharges.",
+      "novelty": "Electrostatic induction repeatedly charges a conductor from a persistent charged surface.",
+      "sources": [
+        {
+          "title": "Museo Galileo - In depth - Electrophorus",
+          "url": "https://catalogue.museogalileo.it/indepth/Electrophorus.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "argand-oil-lamp",
+      "name": "Argand annular-wick oil lamp",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1782,
+      "date_label": "c. 1782",
+      "year_range": [
+        1780,
+        1784
+      ],
+      "era": "industrial",
+      "summary": "Argand's lamp design appeared in the early 1780s, employing a circular wick aerated from both sides to create a brighter flame.",
+      "novelty": "An annular wick increases the area supplied with combustion air.",
+      "sources": [
+        {
+          "title": "Argand lamp – Works – eMuseum",
+          "url": "https://emuseum.colonialwilliamsburg.org/objects/50103/argand-lamp",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "watt-parallel-motion",
       "name": "Watt double-acting beam engine linkage",
       "domain": "energy-climate",
@@ -466,6 +882,28 @@
         {
           "title": "Science Museum Group · Rotative steam engine by Boulton and Watt, 1788",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50948/rotative-steam-engine-by-boulton-and-watt-1788-beam-engine-steam-engine",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "murdoch-coal-gas-lighting",
+      "name": "Murdoch coal-gas illumination",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1792,
+      "date_label": "1792",
+      "era": "industrial",
+      "summary": "William Murdoch used manufactured gas from coal to illuminate his Cornwall home in 1792, preceding factory installations and municipal distribution.",
+      "novelty": "Gas manufactured from coal supplies a controllable lighting flame.",
+      "sources": [
+        {
+          "title": "The early days - National Gas Museum",
+          "url": "https://www.nationalgasmuseum.org.uk/discover/the-early-days/",
           "kind": "institutional"
         }
       ]
@@ -517,6 +955,28 @@
         {
           "title": "Science Museum Group · Voltaic pile",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co7214/voltaic-pile-given-to-faraday-1813-1827-replica",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "municipal-coal-gas-network",
+      "name": "Municipal piped coal-gas lighting",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1813,
+      "date_label": "1813",
+      "era": "industrial",
+      "summary": "The Gas Light and Coke Company's public gas works opened in Westminster in 1813. Central gas production and pipes distributed fuel to street lights and other consumers.",
+      "novelty": "A centralized gasworks distributes burnable gas through a shared pipe network.",
+      "sources": [
+        {
+          "title": "The early days - National Gas Museum",
+          "url": "https://www.nationalgasmuseum.org.uk/discover/the-early-days/",
           "kind": "institutional"
         }
       ]
@@ -619,6 +1079,72 @@
         {
           "title": "Science Museum Group · Fourneyron turbine",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50825/fourneyron-turbine-1837-turbines-water-turbines-models",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "coffey-continuous-still",
+      "name": "Coffey continuous plate distillation column",
+      "domain": "energy-climate",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1830,
+      "date_label": "1830",
+      "era": "industrial",
+      "summary": "Aeneas Coffey specified a continuous distillation apparatus in 1830, using columns in which liquid and steam exchange material across successive plates.",
+      "novelty": "Countercurrent staged distillation permits continuous separation and enrichment.",
+      "sources": [
+        {
+          "title": "Historical thesis: Coffey continuous distillation apparatus",
+          "url": "https://stax.strath.ac.uk/downloads/g732d9306?locale=en#page=20",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "faraday-disc-generator",
+      "name": "Faraday homopolar disc generator",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1831,
+      "date_label": "1831",
+      "era": "industrial",
+      "summary": "Faraday's 1831 disc generator produced direct current through the rotation of a conducting disc in a magnetic field.",
+      "novelty": "Continuous mechanical rotation induces continuous electric current.",
+      "sources": [
+        {
+          "title": "Faraday's Disc Electrical Generator | Science Museum Group Collection",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co6490/faradays-disc-electrical-generator",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "pixii-commutator-magneto",
+      "name": "Pixii magneto-electric generator",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1832,
+      "date_label": "1832",
+      "era": "industrial",
+      "summary": "Hippolyte Pixii developed a hand-driven generator in 1832, rotating a permanent magnet past coils. Commutation provided pulsating direct current.",
+      "novelty": "Rotating magnetic flux and commutation give a practical generator architecture.",
+      "sources": [
+        {
+          "title": "Museo Galileo - Magneto-electric machine by Pixii",
+          "url": "https://catalogue.museogalileo.it/object/MagnetoelectricMachineByPixii.html",
           "kind": "institutional"
         }
       ]
@@ -746,6 +1272,28 @@
         {
           "title": "DOE · Types of Hydropower Turbines",
           "url": "https://www.energy.gov/cmei/water/types-hydropower-turbines",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "gesner-kerosene-refining",
+      "name": "Gesner kerosene lamp fuel refining",
+      "domain": "energy-climate",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1854,
+      "date_label": "1854",
+      "era": "industrial",
+      "summary": "Abraham Gesner distilled bituminous material into a liquid lamp fuel called kerosene and commercialized the process in the 1850s.",
+      "novelty": "Distillation supplies a standardized liquid fuel for bright illumination.",
+      "sources": [
+        {
+          "title": "Abraham Gesner - Conventional Oil - Alberta's Energy Heritage",
+          "url": "https://history.alberta.ca/energyheritage/oil/early-industrialization-and-exploration-1776-1920/scientific-understanding-innovation-and-industrialization/abraham-gesner.aspx",
           "kind": "institutional"
         }
       ]
@@ -893,6 +1441,28 @@
           "title": "Rankine · A manual of the steam engine and other prime movers",
           "url": "https://archive.org/details/amanualsteameng00millgoog",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "tyndall-greenhouse-gas-absorption",
+      "name": "Tyndall atmospheric infrared absorption",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1859,
+      "date_label": "1859",
+      "era": "industrial",
+      "summary": "John Tyndall began experiments in 1859 comparing absorption of radiant heat by gases, showing that water vapour and other gases strongly absorb thermal radiation.",
+      "novelty": "Selective infrared gas absorption supplies a physical basis for greenhouse warming.",
+      "sources": [
+        {
+          "title": "John Tyndall’s radiant heat apparatus | Royal Institution",
+          "url": "https://www.rigb.org/explore-science/explore/collection/john-tyndalls-radiant-heat-apparatus",
+          "kind": "institutional"
         }
       ]
     },
@@ -1288,6 +1858,33 @@
       ]
     },
     {
+      "id": "three-phase-transformer",
+      "name": "Three-phase star and delta transformer windings",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1889,
+      "date_label": "1889",
+      "era": "industrial",
+      "summary": "Dolivo-Dobrovolsky filed patents in 1889 for three-phase transformer cores and star and delta winding connections. Shared magnetic circuits and defined phase connections permit polyphase voltage transformation.",
+      "novelty": "Star and delta connections transform three-phase voltages and match different network requirements.",
+      "sources": [
+        {
+          "title": "CIGRE Vienna history panel: early three-phase transformer patents",
+          "url": "https://cigre-seerc.org/attachments/article/41/2_History_Panel_Presentation_1.pdf#page=6",
+          "kind": "institutional"
+        },
+        {
+          "title": "TU Darmstadt: Early three-phase technology",
+          "url": "https://www.ew.tu-darmstadt.de/media/ew/rd/ew_dokumente/MDD150_Vortrag_Prof_Neidhoefer.pdf#page=11",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "polyphase-ac-transmission",
       "name": "Three-phase high-voltage AC transmission",
       "domain": "energy-climate",
@@ -1317,6 +1914,33 @@
           "title": "Electrical World · Hewlett insulators, August 1907",
           "url": "https://reference.insulators.info/publications/view/?id=12278",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "steinmetz-ac-phasor",
+      "name": "Steinmetz complex AC circuit analysis",
+      "domain": "energy-climate",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1893,
+      "date_label": "1893",
+      "era": "industrial",
+      "summary": "Steinmetz introduced symbolic complex-number methods for alternating-current circuit analysis in the 1890s. Impedance represents both resistive and phase-shifting behavior.",
+      "novelty": "Complex arithmetic reduces sinusoidal circuit calculation to algebra.",
+      "sources": [
+        {
+          "title": "Charles P. Steinmetz: Complex Quantities and Their Use in Electrical Engineering (1893)",
+          "url": "https://www.nzdr.ru/data/media/biblio/nauka/af/3.%20Aether%20Mage/Steinmetz-CPComplexQuantitiesandTheirUseinElectricalEngineering.pdf#page=42",
+          "kind": "primary"
+        },
+        {
+          "title": "Universidad de Buenos Aires: Complex numbers and AC circuits",
+          "url": "https://materias.df.uba.ar/f2qa2023v/files/2023/02/f2qv2023_clase9.pdf#page=22",
+          "kind": "institutional"
         }
       ]
     },
@@ -1381,6 +2005,33 @@
       ]
     },
     {
+      "id": "municipal-grate-incineration",
+      "name": "Municipal waste-to-energy incinerator",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1896,
+      "date_label": "1896",
+      "era": "industrial",
+      "summary": "A municipal refuse-fired plant in Hamburg supplied electricity and industrial steam in 1896. Subsequent plants introduced improved grate systems and boilers for continuous heat recovery.",
+      "novelty": "Municipal waste becomes a thermal energy source while reducing refuse volume.",
+      "sources": [
+        {
+          "title": "First Waste-to-Energy (WtE) plant | Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/381469-first-waste-to-energy-wte-plant",
+          "kind": "institutional"
+        },
+        {
+          "title": "EPA: Refuse Fired Energy Systems in Europe, Executive Summary",
+          "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=2000Q13F.TXT",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "zinc-carbon-dry-cell",
       "name": "Portable sealed zinc-carbon dry cell",
       "domain": "energy-climate",
@@ -1421,6 +2072,28 @@
           "title": "IEEE PES · Circuit Breaker History",
           "url": "https://ewh.ieee.org/soc/pes/switchgear/presentations/tp_files/2008-GM_Tutorial_1_Nelson.pdf#page=2",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "oil-cooled-transformer",
+      "name": "Oil-immersed power transformer",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1898,
+      "date_label": "1898",
+      "era": "industrial",
+      "summary": "An 1898 engineering report describes high-voltage transformers using oil between the windings and surrounding parts for insulation. Oil circulation also removes heat.",
+      "novelty": "Liquid dielectric insulation and thermal transfer allow larger transformer ratings.",
+      "sources": [
+        {
+          "title": "Charles F. Scott: High Voltage Power Transmission (1898)",
+          "url": "https://reference.insulators.info/publications/view/?id=5167",
+          "kind": "primary"
         }
       ]
     },
@@ -1571,6 +2244,28 @@
       ]
     },
     {
+      "id": "acsr-transmission-conductor",
+      "name": "Steel-reinforced aluminium overhead conductor",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1907,
+      "date_label": "1907",
+      "era": "industrial",
+      "summary": "Steel-reinforced aluminum conductor technology dates to about 1907, combining a tensile steel core with conductive aluminum strands for overhead transmission.",
+      "novelty": "A composite stranded conductor joins low electrical resistance with mechanical strength.",
+      "sources": [
+        {
+          "title": "Introduction to Grid Enhancing Technologies",
+          "url": "https://www.ercot.com/files/docs/2024/08/12/4-introduction-to-grid-enhancing-technologies-gets-.pdf#page=20",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "pumped-hydro-storage",
       "name": "Pumped hydro storage",
       "domain": "energy-climate",
@@ -1599,6 +2294,55 @@
           "title": "Wikipedia · Pumped-storage hydroelectricity",
           "url": "https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "hydraulic-surge-tank-governor",
+      "name": "Surge-tank hydraulic turbine regulation",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1908,
+      "date_label": "1908",
+      "era": "industrial",
+      "summary": "The Childs hydroelectric project constructed a standpipe surge tank in 1908 to accommodate flow when turbine gates closed. Surge tanks and governors together manage pressure and flow changes during operation.",
+      "novelty": "Water surge storage dampens transient pressure as turbine loading changes.",
+      "sources": [
+        {
+          "title": "Hydraulic Stability of Surge Tanks",
+          "url": "https://www.powermag.com/hydraulic-stability-of-surge-tanks/",
+          "kind": "paper"
+        },
+        {
+          "title": "Historic American Engineering Record: Childs system standpipe (surge tank)",
+          "url": "https://walkercaa.org/Documents/History/Electricity/Childs_Irving_Childs_structures_aps_rev1.pdf#page=87",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ductile-tungsten-filament",
+      "name": "Coolidge ductile tungsten filament lamp",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1910,
+      "date_label": "1910",
+      "era": "industrial",
+      "summary": "William Coolidge developed workable ductile tungsten wire around 1910, enabling incandescent lamps with high-temperature tungsten filaments.",
+      "novelty": "Ductile refractory metal wire allows hotter and more durable incandescent filaments.",
+      "sources": [
+        {
+          "title": "William Coolidge | Lemelson",
+          "url": "https://lemelson.mit.edu/resources/william-coolidge",
+          "kind": "institutional"
         }
       ]
     },
@@ -1667,6 +2411,50 @@
           "title": "Pugnale et al. · Form follows function in a hyperboloidal cooling tower",
           "url": "https://link.springer.com/article/10.1007/s00004-022-00600-4",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "synchronous-condenser",
+      "name": "High-voltage synchronous condenser",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1919,
+      "date_label": "1919",
+      "era": "industrial",
+      "summary": "GE delivered a high-voltage synchronous condenser to Ontario Hydro in 1919. An unloaded synchronous machine absorbs or supplies reactive power under excitation control.",
+      "novelty": "Rotating equipment regulates AC-grid reactive power and voltage.",
+      "sources": [
+        {
+          "title": "GE’s Industry-Leading Portfolio of Synchronous Condensers Celebrates 100th Anniversary | GE News",
+          "url": "https://www.ge.com/news/press-releases/ges-industry-leading-portfolio-of-synchronous-condensers-celebrates-100th",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "cfc-refrigerant",
+      "name": "Synthetic chlorofluorocarbon refrigerant",
+      "domain": "energy-climate",
+      "kind": "material",
+      "layer": "L1",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1928,
+      "date_label": "1928",
+      "era": "industrial",
+      "summary": "Thomas Midgley's team developed chlorofluorocarbon refrigerants in the late 1920s to replace hazardous working fluids. Commercial deployment followed in the 1930s.",
+      "novelty": "A synthetic volatile fluid with suitable refrigeration properties can be manufactured.",
+      "sources": [
+        {
+          "title": "Chlorofluorocarbons and Ozone Depletion",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/cfcs-ozone.html?trk=public_post_main-feed-card-text",
+          "kind": "institutional"
         }
       ]
     },
@@ -1783,6 +2571,28 @@
           "title": "Smithsonian · Lighting a Revolution timeline",
           "url": "https://americanhistory.si.edu/lighting/scripts/s20t.htm",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "bethe-stellar-fusion",
+      "name": "Bethe stellar fusion reaction theory",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1939,
+      "date_label": "1939",
+      "era": "atomic-digital",
+      "summary": "Hans Bethe's 1939 work explained energy production in stars through nuclear reactions converting hydrogen into helium, including proton–proton reactions and the carbon–nitrogen cycle.",
+      "novelty": "Nuclear reaction rates explain the energy output of stars.",
+      "sources": [
+        {
+          "title": "H. A. Bethe - Nobel Lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/bethe-lecture.pdf#page=2",
+          "kind": "primary"
         }
       ]
     },
@@ -2027,6 +2837,33 @@
       ]
     },
     {
+      "id": "thermonuclear-energy-release",
+      "name": "Thermonuclear energy release demonstration",
+      "domain": "energy-climate",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 8,
+      "year": 1952,
+      "date_label": "1952",
+      "era": "atomic-digital",
+      "summary": "The 1952 Mike test demonstrated large-scale thermonuclear energy release using the Teller–Ulam approach following earlier nuclear-fission research.",
+      "novelty": "Thermonuclear reactions can release energy at macroscopic scale.",
+      "sources": [
+        {
+          "title": "Hydrogen Bomb - 1950 - Nuclear Museum",
+          "url": "https://ahf.nuclearmuseum.org/ahf/history/hydrogen-bomb-1950/",
+          "kind": "institutional"
+        },
+        {
+          "title": "DOE: October 31, 1952, Mike test",
+          "url": "https://www.energy.gov/management/october-31-1952-mike-test",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "zircaloy-reactor-cladding",
       "name": "Zircaloy water-reactor fuel cladding",
       "domain": "energy-climate",
@@ -2184,6 +3021,37 @@
       ]
     },
     {
+      "id": "automatic-generation-control",
+      "name": "Automatic grid load-frequency control",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1955,
+      "date_label": "c. 1955",
+      "era": "atomic-digital",
+      "summary": "In the 1950s utilities used analog computers and tie-line bias control to coordinate generators, balancing system frequency and scheduled interchange between control areas. Digital control followed.",
+      "novelty": "Feedback automatically balances generation with system demand and interchange targets.",
+      "sources": [
+        {
+          "title": "Report No. GR 80-6, Automatic Generation Control Algorithm - General Concepts and Application",
+          "url": "https://www.usbr.gov/tsc/techreferences/research/GR8006.pdf#page=12",
+          "kind": "institutional"
+        },
+        {
+          "title": "DOE: History and Future of Grid Operations",
+          "url": "https://www.energy.gov/sites/default/files/2021-05/Grid%20Operations%20Bose%20Overbye_0.pdf#page=15",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1950,
+        1960
+      ]
+    },
+    {
       "id": "boiling-water-reactor",
       "name": "Boiling water reactor",
       "domain": "energy-climate",
@@ -2274,6 +3142,28 @@
           "title": "DTU · The development of wind power",
           "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/12673809/Neij_Andersen_GEA_case_study.pdf#page=3",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "edlc-supercapacitor",
+      "name": "Carbon electric double-layer capacitor",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 4,
+      "year": 1957,
+      "date_label": "1957",
+      "era": "atomic-digital",
+      "summary": "Howard Becker's 1957 patent described a high-capacitance, low-voltage capacitor using carbon electrodes in electrolyte, a precursor to practical electric double-layer capacitors.",
+      "novelty": "Large electrode surface area stores charge at electrochemical interfaces.",
+      "sources": [
+        {
+          "title": "US2800616A - Low voltage electrolytic capacitor - Google Patents",
+          "url": "https://patents.google.com/patent/US2800616A/en",
+          "kind": "primary"
         }
       ]
     },
@@ -2887,6 +3777,28 @@
       ]
     },
     {
+      "id": "rowland-molina-ozone",
+      "name": "Rowland–Molina CFC ozone depletion mechanism",
+      "domain": "energy-climate",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1974,
+      "date_label": "1974",
+      "era": "atomic-digital",
+      "summary": "In 1974 Mario Molina and F. Sherwood Rowland showed that CFCs can reach the stratosphere and release chlorine that catalytically destroys ozone.",
+      "novelty": "Atmospheric photochemistry explains persistent refrigerants' effect on the ozone layer.",
+      "sources": [
+        {
+          "title": "Chlorofluorocarbons and Ozone Depletion",
+          "url": "https://www.acs.org/education/whatischemistry/landmarks/cfcs-ozone.html?trk=public_post_main-feed-card-text",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "variable-frequency-drive",
       "name": "Solid-state variable-frequency drive",
       "domain": "energy-climate",
@@ -2932,6 +3844,28 @@
         {
           "title": "EPA · Exhaust emissions and fuel economy from a Volvo three-way catalyst prototype",
           "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9100X4EW.TXT",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "compressed-air-grid-storage",
+      "name": "Underground compressed-air grid storage",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1978,
+      "date_label": "1978",
+      "era": "atomic-digital",
+      "summary": "The Huntorf plant in Germany began operation in 1978, storing energy by compressing air in underground caverns and releasing it to a turbine system when needed.",
+      "novelty": "Bulk compressed gas stores energy between electricity supply and demand periods.",
+      "sources": [
+        {
+          "title": "EPRI: History of First U.S. Compressed Air Energy Storage (CAES) Plant",
+          "url": "https://restservice.epri.com/publicdownload/TR-101751-V1/0/Product#page=52",
           "kind": "institutional"
         }
       ]
@@ -3048,6 +3982,28 @@
         {
           "title": "EDN · MOSFETs drove switching-power-supply trend",
           "url": "https://www.edn.com/milestones-that-mattered-mosfets-drove-switching-power-supply-trend/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fluidized-bed-combustion",
+      "name": "Fluidized-bed coal combustion",
+      "domain": "energy-climate",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1979,
+      "date_label": "1979",
+      "era": "atomic-digital",
+      "summary": "Commercial fluidized-bed coal combustion facilities emerged by the late 1970s. Fuel burns in particles suspended by air, with sulfur capture possible inside the bed.",
+      "novelty": "Intense gas-solid mixing improves heat transfer and allows in-bed sulfur capture.",
+      "sources": [
+        {
+          "title": "Read \"Energy Research at DOE: Was It Worth It? Energy Efficiency and Fossil Energy Research 1978 to 2000\" at NAP.edu",
+          "url": "https://www.nationalacademies.org/read/10165/chapter/13",
           "kind": "institutional"
         }
       ]
@@ -3171,6 +4127,28 @@
       ]
     },
     {
+      "id": "parabolic-trough-csp",
+      "name": "Parabolic-trough solar thermal power station",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1984,
+      "date_label": "1984",
+      "era": "atomic-digital",
+      "summary": "The first SEGS plant entered service in California in 1984. Tracking parabolic troughs focused sunlight onto tubular heat receivers to supply a steam power cycle.",
+      "novelty": "A distributed mirror field collects thermal energy for utility-scale electrical generation.",
+      "sources": [
+        {
+          "title": "NREL: Parabolic trough solar power plant development",
+          "url": "https://www.nrel.gov/docs/fy99osti/25798.pdf#page=2",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "vanadium-flow-cell",
       "name": "All-vanadium redox flow battery chemistry",
       "domain": "energy-climate",
@@ -3189,6 +4167,72 @@
           "title": "Skyllas-Kazacos · History of the UNSW All-Vanadium Flow Battery",
           "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9783527832767.ch22",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "co2-electroreduction-ethylene",
+      "name": "Electrochemical carbon dioxide to ethylene",
+      "domain": "energy-climate",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 4,
+      "year": 1986,
+      "date_label": "1986",
+      "era": "atomic-digital",
+      "summary": "Yoshio Hori and colleagues reported electrochemical production of ethylene and methane from carbon dioxide at copper electrodes in 1986.",
+      "novelty": "Electrocatalytic selectivity makes multi-carbon products from carbon dioxide.",
+      "sources": [
+        {
+          "title": "Hori et al.: Production of methane and ethylene in electrochemical reduction of carbon dioxide",
+          "url": "https://cir.nii.ac.jp/crid/1360283694084502912",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "district-waste-heat-pump",
+      "name": "District heat pump waste-heat recovery",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1986,
+      "date_label": "1986",
+      "era": "atomic-digital",
+      "summary": "Stockholm's Hammarbyverket district heating plant used large heat pumps to lift heat recovered from treated wastewater into the district heating network in the 1980s.",
+      "novelty": "A heat pump upgrades otherwise wasted low-temperature heat for shared heating.",
+      "sources": [
+        {
+          "title": "IEA HPT Annex 47: Hammarbyverket district heating heat pumps",
+          "url": "https://heatpumpingtechnologies.org/annex47/wp-content/uploads/sites/54/2018/12/annex-47hammarbyverket.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "dry-cask-spent-fuel-storage",
+      "name": "Dry-cask spent nuclear fuel storage",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1986,
+      "date_label": "1986",
+      "era": "atomic-digital",
+      "summary": "Testing and licensing of dry casks enabled interim storage of cooled spent nuclear fuel outside reactor pools at Surry in the 1980s.",
+      "novelty": "Shielded, sealed casks isolate spent fuel while residual heat dissipates.",
+      "sources": [
+        {
+          "title": "DOE Dry Cask Storage Study, February 1989",
+          "url": "https://www.energy.gov/sites/prod/files/edg/media/Dry_Cask_Storage_Study_Feb_1989.pdf#page=51",
+          "kind": "institutional"
         }
       ]
     },
@@ -3356,6 +4400,33 @@
       ]
     },
     {
+      "id": "solid-state-thin-film-lithium",
+      "name": "Solid-state lithium thin-film battery",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1992,
+      "date_label": "1992",
+      "era": "contemporary",
+      "summary": "Oak Ridge's thin-film lithium battery work was reported in 1992. The solid electrolyte and thin electrode films enabled integrated rechargeable storage for microelectronics.",
+      "novelty": "Thin solid layers integrate a rechargeable battery into small devices.",
+      "sources": [
+        {
+          "title": "Thin-film lithium battery aims at world of microelectronics - EDN",
+          "url": "https://www.edn.com/thin-film-lithium-battery-aims-at-world-of-microelectronics/",
+          "kind": "paper"
+        },
+        {
+          "title": "Oak Ridge National Laboratory Review: Battery development",
+          "url": "https://www.ornl.gov/sites/default/files/ORNL%20Review%20v25n2%201992.pdf#page=50",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "gan-blue-led",
       "name": "Gallium nitride blue and white LED lighting",
       "domain": "energy-climate",
@@ -3407,6 +4478,28 @@
       ]
     },
     {
+      "id": "molten-salt-solar-tower",
+      "name": "Molten-salt solar tower heat storage",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1996,
+      "date_label": "1996",
+      "era": "contemporary",
+      "summary": "Solar Two began demonstrating a molten-salt receiver and thermal storage system in 1996. Stored solar heat could later produce steam and electricity.",
+      "novelty": "A central receiver charges thermal storage to decouple solar collection from generation.",
+      "sources": [
+        {
+          "title": "Sandia Labs Shares Major Solar Success With Industrial Consortium – News Releases",
+          "url": "https://newsreleases.sandia.gov/sandia-labs-shares-major-solar-success-with-industrial-consortium/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "lfp-battery",
       "name": "Lithium iron phosphate cathode",
       "domain": "energy-climate",
@@ -3452,6 +4545,50 @@
       ]
     },
     {
+      "id": "vsc-igbt-hvdc",
+      "name": "Voltage-source-converter HVDC link",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1997,
+      "date_label": "1997",
+      "era": "contemporary",
+      "summary": "ABB demonstrated its HVDC Light technology at Hällsjön in 1997 using voltage-source converters. Self-commutating IGBT-based conversion supported controllable AC-grid interfaces.",
+      "novelty": "Self-commutated converter stations control active and reactive power independently.",
+      "sources": [
+        {
+          "title": "Evolution of HVDC Light® | News center | ABB",
+          "url": "https://new.abb.com/news/detail/4224/evolution-of-hvdc-lightr",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lithium-polymer-pouch",
+      "name": "Lithium-ion polymer pouch cell",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1999,
+      "date_label": "1999",
+      "era": "contemporary",
+      "summary": "Sony announced lithium-ion polymer batteries in 1999 with improved freedom of form and polymer construction, allowing thin flexible-format cells for portable products.",
+      "novelty": "Polymer-based electrolyte and lightweight packaging permit thin cell shapes.",
+      "sources": [
+        {
+          "title": "New Lithium Ion Batteries With Industry's Highest Level of Energy Density",
+          "url": "https://phys.org/news/2004-12-lithium-ion-batteries-industry-highest.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "managed-cylindrical-li-ion-pack",
       "name": "Managed cylindrical lithium-ion traction pack",
       "domain": "energy-climate",
@@ -3484,6 +4621,50 @@
       ]
     },
     {
+      "id": "solar-microinverter",
+      "name": "Module-level photovoltaic microinverter",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2008,
+      "date_label": "2008",
+      "era": "contemporary",
+      "summary": "Enphase began commercial shipments of microinverter systems in 2008. Individual solar modules had their own power conversion and maximum-power-point tracking.",
+      "novelty": "Parallel module-level conversion reduces mismatch losses and supports module-level monitoring.",
+      "sources": [
+        {
+          "title": "Enphase Energy: Registration statement and commercial shipment history",
+          "url": "https://newsroom.enphase.com/static-files/e36d6e2e-0752-4ca8-a673-d5908260ac0d#page=47",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "subsea-hvdc-interconnector",
+      "name": "Long-distance subsea HVDC interconnector",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2008,
+      "date_label": "2008",
+      "era": "contemporary",
+      "summary": "NorNed entered operation in 2008, linking Norway and the Netherlands through a long subsea high-voltage DC cable.",
+      "novelty": "A cross-border submerged cable connects separate electricity markets over hundreds of kilometres.",
+      "sources": [
+        {
+          "title": "HVDC heritage | Hitachi Energy",
+          "url": "https://www.hitachienergy.com/products-and-solutions/hvdc/hvdc-heritage",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "perovskite-solar-cell",
       "name": "Perovskite solar cell",
       "domain": "energy-climate",
@@ -3507,6 +4688,33 @@
         {
           "title": "NLR · Best research-cell efficiency chart",
           "url": "https://www.nlr.gov/pv/cell-efficiency",
+          "kind": "institutional"
+        },
+        {
+          "title": "Kojima et al. · Organometal Halide Perovskites as Visible-Light Sensitizers",
+          "url": "https://www.electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20the%20American%20Chemical%20Society%20US/2009%20%20%28vol%20131%29/17%20%20%286038-6308%29/6050-6051.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "superconducting-fault-current-limiter",
+      "name": "Superconducting grid fault-current limiter",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2009,
+      "date_label": "2009",
+      "era": "contemporary",
+      "summary": "A superconducting fault-current limiter was demonstrated on the US electric grid in 2009. Its low normal-state resistance changes rapidly during a fault to limit current.",
+      "novelty": "A superconducting transition or magnetic response limits fault current without routine resistive losses.",
+      "sources": [
+        {
+          "title": "Chapter 3: Enabling Modernization of the Electric Power System Technology Assessment | Transmission and Distribution Components",
+          "url": "https://www.energy.gov/sites/default/files/2015/09/f26/QTR2015-3F-Transmission-and-Distribution_1.pdf#page=17",
           "kind": "institutional"
         }
       ]
@@ -3733,6 +4941,28 @@
       ]
     },
     {
+      "id": "renewable-weather-forecasting",
+      "name": "Satellite-weather renewable generation forecasting",
+      "domain": "energy-climate",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2016,
+      "date_label": "2016",
+      "era": "contemporary",
+      "summary": "By 2016 operational wind and solar generation forecasting combined meteorological observations, numerical weather forecasts and plant characteristics for grid scheduling.",
+      "novelty": "Weather-model and satellite data predict variable renewable electricity output.",
+      "sources": [
+        {
+          "title": "FORECASTING WIND AND SOLAR GENERATION:",
+          "url": "https://www.nrel.gov/docs/fy16osti/65728.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "direct-air-capture",
       "name": "Direct air capture",
       "domain": "energy-climate",
@@ -3785,6 +5015,99 @@
           "title": "Wikipedia · Hornsdale Power Reserve",
           "url": "https://en.wikipedia.org/wiki/Hornsdale_Power_Reserve",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "passive-reactor-decay-heat",
+      "name": "Passive nuclear decay-heat removal",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2018,
+      "date_label": "2018",
+      "era": "contemporary",
+      "summary": "The commercial AP1000 reactor design, first operating at Sanmen in 2018, uses passive safety systems to remove heat after shutdown with natural driving forces.",
+      "novelty": "Gravity and natural circulation maintain heat removal despite loss of powered equipment.",
+      "sources": [
+        {
+          "title": "AP1000 Nuclear Power Plant Safety | Westinghouse Nuclear",
+          "url": "https://westinghousenuclear.com/mangiarotti/ap1000-pwr/safety/passive-safety-systems/",
+          "kind": "institutional"
+        },
+        {
+          "title": "First Westinghouse AP1000 plant begins commercial operation",
+          "url": "https://info.westinghousenuclear.com/news/first-westinghouse-ap1000-plant-sanmen-1-begins-commercial-operation",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "co2-electrolysis-syngas",
+      "name": "CO₂ electrolysis to synthesis gas",
+      "domain": "energy-climate",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 2020,
+      "date_label": "2020",
+      "era": "contemporary",
+      "summary": "An NREL project report in 2020 describes industrial partners demonstrating electrolytic conversion of carbon dioxide and water to synthesis gas for subsequent chemical or microbial upgrading.",
+      "novelty": "Electrolysis converts carbon dioxide into a usable mixture of carbon monoxide and hydrogen.",
+      "sources": [
+        {
+          "title": "NREL: Integration of CO₂ Electrolysis with Microbial Syngas Upgrading",
+          "url": "https://research-hub.nlr.gov/en/publications/integration-of-co2-electrolysis-with-microbial-syngas-upgrading-t/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lfp-prismatic-traction-pack",
+      "name": "Prismatic LFP traction battery pack",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2020,
+      "date_label": "2020",
+      "era": "contemporary",
+      "summary": "BYD introduced its Blade battery in 2020, packing elongated lithium iron phosphate cells into a vehicle battery structure.",
+      "novelty": "Long prismatic LFP cells combine mechanical packing efficiency and stable cathode chemistry.",
+      "sources": [
+        {
+          "title": "BYD’s revolutionary Blade Battery: all you need to know",
+          "url": "https://www.byd.com/eu/blog/BYDs-revolutionary-Blade-Battery-all-you-need-to-know.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "hydrogen-dri-pilot",
+      "name": "Hydrogen direct-reduced iron pilot",
+      "domain": "energy-climate",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2021,
+      "date_label": "2021",
+      "era": "contemporary",
+      "summary": "HYBRIT's pilot plant in Luleå produced hydrogen-reduced sponge iron in 2021 using fossil-free hydrogen as reductant.",
+      "novelty": "Hydrogen replaces carbon-based reduction in a pilot ironmaking process.",
+      "sources": [
+        {
+          "title": "HYBRIT: SSAB, LKAB and Vattenfall first in the world with hydrogen-reduced sponge iron",
+          "url": "https://www.ssab.com/en-gb/news/2021/06/hybrit-ssab-lkab-and-vattenfall-first-in-the-world-with-hydrogenreduced-sponge-iron",
+          "kind": "primary"
         }
       ]
     },
@@ -3874,6 +5197,28 @@
       ]
     },
     {
+      "id": "sand-thermal-heat-battery",
+      "name": "Sand thermal energy storage for heat",
+      "domain": "energy-climate",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2022,
+      "date_label": "2022",
+      "era": "contemporary",
+      "summary": "Vatajankoski commissioned a sand thermal storage installation in Kankaanpää in 2022 to store electricity as heat and supply the local district heating network.",
+      "novelty": "Bulk solid sensible heat stores inexpensive electrical energy for later heat delivery.",
+      "sources": [
+        {
+          "title": "Sand Battery - Vatajankoski",
+          "url": "https://www.vatajankoski.fi/en/projects/sand-battery/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "enhanced-geothermal",
       "name": "Enhanced geothermal system",
       "domain": "energy-climate",
@@ -3893,6 +5238,33 @@
           "title": "Norbeck & Latimer · A first-of-a-kind enhanced geothermal system",
           "url": "https://doi.org/10.31223/x52x0b",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "industrial-brick-heat-battery",
+      "name": "High-temperature brick industrial heat battery",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2023,
+      "date_label": "2023",
+      "era": "contemporary",
+      "summary": "A commercial demonstration at Calgren Renewable Fuels in 2023 integrated a Rondo heat battery that stored electrical energy as high-temperature heat in refractory bricks.",
+      "novelty": "High-temperature solid thermal storage supplies industrial process heat on demand.",
+      "sources": [
+        {
+          "title": "Bringing Heat | Ethanol Producer Magazine",
+          "url": "https://ethanolproducer.com/articles/bringing-heat",
+          "kind": "institutional"
+        },
+        {
+          "title": "Rondo Energy announces commercial heat battery",
+          "url": "https://www.rondo.com/news-press/rondo-energy-announces-worlds-highest-temperature-thermal-energy-storage",
+          "kind": "primary"
         }
       ]
     },
@@ -3921,6 +5293,28 @@
           "title": "Wikipedia · Sodium-ion battery",
           "url": "https://en.wikipedia.org/wiki/Sodium-ion_battery",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "supercritical-co2-brayton-turbine",
+      "name": "Supercritical CO₂ Brayton turbine generation",
+      "domain": "energy-climate",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2024,
+      "date_label": "2024",
+      "era": "contemporary",
+      "summary": "A NETL-supported pilot plant demonstrated supercritical carbon dioxide turbine power technology in 2024. Dense supercritical working fluid allows compact compression and expansion equipment.",
+      "novelty": "A closed Brayton cycle uses dense supercritical carbon dioxide for power generation.",
+      "sources": [
+        {
+          "title": "NETL-Supported Lower Cost Supercritical Carbon Dioxide Turbine Technology Successfully Demonstrated | netl.doe.gov",
+          "url": "https://www.netl.doe.gov/node/14437",
+          "kind": "institutional"
         }
       ]
     },
@@ -4647,6 +6041,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "electrolytic-aluminum",
+      "to": "acsr-transmission-conductor",
+      "type": "enables",
+      "note": "Mass-produced aluminum provides the conductive strands.",
+      "confidence": "inferred"
+    },
+    {
       "from": "zinc-carbon-dry-cell",
       "to": "alkaline-battery",
       "type": "derives-from",
@@ -4682,6 +6083,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "chimney-draft-flue",
+      "to": "argand-oil-lamp",
+      "type": "enables",
+      "note": "Dedicated buoyant draft helps sustain a clean flame.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-ceramic-oil-lamp",
+      "to": "argand-oil-lamp",
+      "type": "enables",
+      "note": "Oil reservoirs and wicks provided the underlying lighting technology.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tallow-wax-candle",
+      "to": "argand-oil-lamp",
+      "type": "enables",
+      "note": "Wick-based lamps improved the combustion and brightness of earlier portable lighting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "grid-protection-scada",
+      "to": "automatic-generation-control",
+      "type": "enables",
+      "note": "Remote measurement and control support automatic coordination of generator output.",
+      "confidence": "inferred"
+    },
+    {
       "from": "newtonian-mechanics",
       "to": "bernoulli-hydrodynamics",
       "type": "enables",
@@ -4689,10 +6118,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "pascal-hydrostatic-pressure",
+      "to": "bernoulli-hydrodynamics",
+      "type": "enables",
+      "note": "The pressure of a fluid column gave Bernoulli a measurable quantity to relate to flow speed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "bethe-stellar-fusion",
+      "type": "enables",
+      "note": "Quantum tunneling and nuclear reaction probabilities underlie stellar reaction rates.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "bethe-stellar-fusion",
+      "type": "enables",
+      "note": "Thermal energy distributions and energy balance inform reaction rates and stellar models.",
+      "confidence": "inferred"
+    },
+    {
       "from": "nuclear-reactor",
       "to": "boiling-water-reactor",
       "type": "requires",
       "note": "The controlled reactor produces heat that boils water into steam.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-ion-exchange-resin",
+      "to": "boiling-water-reactor",
+      "type": "enables",
+      "note": "Resin demineralizers remove corrosion products and salts from water that boils directly in the reactor core.",
       "confidence": "inferred"
     },
     {
@@ -4773,6 +6230,13 @@
       ]
     },
     {
+      "from": "fluidized-bed-combustion",
+      "to": "carbon-capture-storage",
+      "type": "enables",
+      "note": "Fluidized-bed boilers create combustion exhaust streams for capture and geological storage.",
+      "confidence": "inferred"
+    },
+    {
       "from": "greenhouse-warming-theory",
       "to": "carbon-capture-storage",
       "type": "enables",
@@ -4822,10 +6286,59 @@
       "confidence": "inferred"
     },
     {
+      "from": "sintered-alumina-ceramic",
+      "to": "ceramic-sodium-vapor-lamp",
+      "type": "requires",
+      "note": "Pore-free sintered alumina transmits light and resists hot sodium vapour, which attacks silica glass.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "cfc-refrigerant",
+      "type": "enables",
+      "note": "Vapor-compression refrigeration created demand for stable working fluids.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "chimney-draft-flue",
+      "type": "enables",
+      "note": "The hearth provides the combustion that produces hot draft gases.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "co2-electroreduction-ethylene",
+      "to": "co2-electrolysis-syngas",
+      "type": "enables",
+      "note": "Carbon dioxide electroreduction established electrode-mediated pathways for converting CO₂ into useful molecules.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-electrolysis",
+      "to": "co2-electrolysis-syngas",
+      "type": "enables",
+      "note": "Water electrolysis supplies the hydrogen component of synthesis gas and underlying electrochemical technique.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "faraday-electrolysis-laws",
+      "to": "co2-electroreduction-ethylene",
+      "type": "enables",
+      "note": "Electrolysis links electric charge transfer to chemical conversion.",
+      "confidence": "inferred"
+    },
+    {
       "from": "controlled-fire",
       "to": "coal-fuel",
       "type": "requires",
       "note": "Coal is harder to light than wood and burns well only in a tended fire.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "distillation",
+      "to": "coffey-continuous-still",
+      "type": "requires",
+      "note": "The continuous column develops vaporization and condensation into staged separation.",
       "confidence": "inferred"
     },
     {
@@ -4906,6 +6419,13 @@
       "confidence": "projected"
     },
     {
+      "from": "richter-local-magnitude",
+      "to": "commercial-enhanced-geothermal",
+      "type": "enables",
+      "note": "Traffic-light rules use local earthquake magnitude to slow or stop injection before felt shaking grows.",
+      "confidence": "projected"
+    },
+    {
       "from": "high-pressure-steam-engine",
       "to": "compound-steam-engine",
       "type": "enables",
@@ -4934,10 +6454,31 @@
       ]
     },
     {
+      "from": "gas-turbine-power",
+      "to": "compressed-air-grid-storage",
+      "type": "enables",
+      "note": "Turbomachinery compresses and expands the working air.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electric-grid",
       "to": "concentrating-solar-thermal",
       "type": "requires",
       "note": "The plant sells its power to a grid.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "molten-salt-solar-tower",
+      "to": "concentrating-solar-thermal",
+      "type": "enables",
+      "note": "Solar Two proved the use of molten salt for storing collected heat for dispatchable generation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "parabolic-trough-csp",
+      "to": "concentrating-solar-thermal",
+      "type": "enables",
+      "note": "Commercial concentrating solar thermal stations established the utility-scale solar generation lineage.",
       "confidence": "inferred"
     },
     {
@@ -4952,6 +6493,13 @@
       "to": "corliss-valve-gear",
       "type": "enables",
       "note": "Speed feedback adjusts steam cutoff to match load.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "ctesibius-force-pump",
+      "type": "enables",
+      "note": "Cast metal permits durable pump cylinders.",
       "confidence": "inferred"
     },
     {
@@ -4990,6 +6538,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "linde-air-liquefaction",
+      "to": "deuterium-isolation",
+      "type": "enables",
+      "note": "Regenerative liquefaction supplied the liquid hydrogen that was evaporated to concentrate its heavy isotope.",
+      "confidence": "inferred"
+    },
+    {
       "from": "spectroscopy",
       "to": "deuterium-isolation",
       "type": "enables",
@@ -5001,6 +6556,13 @@
       "to": "diamond-wire-solar-wafering",
       "type": "enables",
       "note": "Pulled silicon ingots provide feedstock for crystalline wafer slicing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fixed-abrasive-multiwire-slicing",
+      "to": "diamond-wire-solar-wafering",
+      "type": "derives-from",
+      "note": "Solar wafering uses the same parallel fixed-abrasive wires to slice crystalline silicon.",
       "confidence": "inferred"
     },
     {
@@ -5053,10 +6615,66 @@
       "confidence": "projected"
     },
     {
+      "from": "anaerobic-sewage-digestion",
+      "to": "district-heating-cogeneration",
+      "type": "enables",
+      "note": "Recovered biogas can fuel shared heat and power generation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "municipal-grate-incineration",
+      "to": "district-heating-cogeneration",
+      "type": "enables",
+      "note": "Waste incinerators can supply shared heat and power.",
+      "confidence": "inferred"
+    },
+    {
       "from": "water-tube-boiler",
       "to": "district-heating-cogeneration",
       "type": "enables",
       "note": "Central boilers and associated steam circuits supplied the thermal distribution network.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "district-heating-cogeneration",
+      "to": "district-waste-heat-pump",
+      "type": "enables",
+      "note": "District heat networks provide a distribution system for recovered heat.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vapor-compression-heat-pump",
+      "to": "district-waste-heat-pump",
+      "type": "requires",
+      "note": "A vapor-compression cycle raises the temperature of recovered heat.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-power",
+      "to": "dry-cask-spent-fuel-storage",
+      "type": "enables",
+      "note": "Commercial reactor operation produces spent fuel requiring interim storage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gray-electrical-conduction",
+      "to": "du-fay-two-electricities",
+      "type": "enables",
+      "note": "Conduction and insulation experiments supported systematic comparisons of charge.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "drawplate-wire-drawing",
+      "to": "ductile-tungsten-filament",
+      "type": "requires",
+      "note": "Coolidge's hot-worked tungsten became filament only after being pulled through a series of ever smaller dies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "incandescent-bulb",
+      "to": "ductile-tungsten-filament",
+      "type": "enables",
+      "note": "Carbon-filament incandescent lighting established the evacuated filament bulb.",
       "confidence": "inferred"
     },
     {
@@ -5071,6 +6689,20 @@
       "to": "dynamo",
       "type": "requires",
       "note": "A dynamo generates current by moving conductors in a magnetic field.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pixii-commutator-magneto",
+      "to": "dynamo",
+      "type": "enables",
+      "note": "Early magnetos established the rotating-field generator and commutator before self-excitation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "leyden-jar",
+      "to": "edlc-supercapacitor",
+      "type": "enables",
+      "note": "Capacitive storage of separated charge provides the underlying principle.",
       "confidence": "inferred"
     },
     {
@@ -5144,6 +6776,13 @@
       ]
     },
     {
+      "from": "ewing-milne-seismograph",
+      "to": "enhanced-geothermal",
+      "type": "enables",
+      "note": "Seismic recording locates the tiny slips that show where stimulated fractures have opened between wells.",
+      "confidence": "inferred"
+    },
+    {
       "from": "geothermal-power",
       "to": "enhanced-geothermal",
       "type": "requires",
@@ -5186,6 +6825,13 @@
       "confidence": "projected"
     },
     {
+      "from": "dry-cask-spent-fuel-storage",
+      "to": "factory-built-reactor",
+      "type": "enables",
+      "note": "Interim spent-fuel management supports the operation of deployed reactor fleets.",
+      "confidence": "projected"
+    },
+    {
       "from": "heat-pipe",
       "to": "factory-built-reactor",
       "type": "enables",
@@ -5219,6 +6865,13 @@
       "type": "enables",
       "note": "Coated-particle fuel offers a high-temperature modular reactor option.",
       "confidence": "projected"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "faraday-disc-generator",
+      "type": "requires",
+      "note": "Motion in a magnetic field induces the disc voltage.",
+      "confidence": "inferred"
     },
     {
       "from": "liquid-metal-reactor-coolant",
@@ -5277,10 +6930,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "coal-fuel",
+      "to": "fluidized-bed-combustion",
+      "type": "enables",
+      "note": "Coal supplies the combustible feed.",
+      "confidence": "inferred"
+    },
+    {
       "from": "carbon-arc-lamp",
       "to": "fluorescent-discharge-lamp",
       "type": "enables",
       "note": "Electrical discharge lighting established the production of light by excited gases.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ductile-tungsten-filament",
+      "to": "fluorescent-discharge-lamp",
+      "type": "enables",
+      "note": "Tungsten wire is useful as a heated electron-emitting electrode in discharge lighting.",
       "confidence": "inferred"
     },
     {
@@ -5309,6 +6976,20 @@
       "to": "francis-turbine",
       "type": "derives-from",
       "note": "Francis developed an inward-flow reaction runner after experience with outward-flow turbines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "du-fay-two-electricities",
+      "to": "franklin-charge-conservation",
+      "type": "enables",
+      "note": "The two charge types motivated Franklin's signed accounting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "leyden-jar",
+      "to": "franklin-charge-conservation",
+      "type": "enables",
+      "note": "Charging and discharging jars supplied evidence for a transfer model of electricity.",
       "confidence": "inferred"
     },
     {
@@ -5452,6 +7133,13 @@
       ]
     },
     {
+      "from": "shell-tube-heat-exchanger",
+      "to": "geothermal-binary-cycle",
+      "type": "requires",
+      "note": "Geothermal water boils the separate working fluid across exchanger tubes without mixing with it.",
+      "confidence": "inferred"
+    },
+    {
       "from": "steam-turbine",
       "to": "geothermal-binary-cycle",
       "type": "requires",
@@ -5470,6 +7158,20 @@
       "to": "geothermal-power",
       "type": "enables",
       "note": "The first trial ran natural steam through a piston engine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "argand-oil-lamp",
+      "to": "gesner-kerosene-refining",
+      "type": "enables",
+      "note": "Improved wick lighting created demand for cleaner and brighter liquid fuels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coffey-continuous-still",
+      "to": "gesner-kerosene-refining",
+      "type": "enables",
+      "note": "Fractionation and condensation are relevant separation operations.",
       "confidence": "inferred"
     },
     {
@@ -5515,6 +7217,13 @@
       "confidence": "projected"
     },
     {
+      "from": "compass",
+      "to": "gilbert-electric-attraction",
+      "type": "enables",
+      "note": "Research on magnetic attraction provided a comparison for electrical attraction.",
+      "confidence": "inferred"
+    },
+    {
       "from": "dynamo",
       "to": "gramme-ring-dynamo",
       "type": "derives-from",
@@ -5529,6 +7238,13 @@
       ]
     },
     {
+      "from": "hauksbee-glass-globe",
+      "to": "gray-electrical-conduction",
+      "type": "enables",
+      "note": "Frictional machines supply charge for conduction experiments.",
+      "confidence": "inferred"
+    },
+    {
       "from": "coal-fuel",
       "to": "greenhouse-warming-theory",
       "type": "enables",
@@ -5540,6 +7256,13 @@
       "to": "greenhouse-warming-theory",
       "type": "requires",
       "note": "The calculation balances heat received by Earth against heat radiated away.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tyndall-greenhouse-gas-absorption",
+      "to": "greenhouse-warming-theory",
+      "type": "enables",
+      "note": "Measured absorption of infrared radiation by gases underlies quantitative greenhouse warming models.",
       "confidence": "inferred"
     },
     {
@@ -5585,6 +7308,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "electromagnetic-relay",
+      "to": "grid-protection-scada",
+      "type": "requires",
+      "note": "A protective relay uses fault current in a coil to close the separate circuit that trips a breaker.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lightning-rod",
+      "to": "grid-protection-scada",
+      "type": "enables",
+      "note": "Grounded lightning protection established an electrical protection practice for exposed infrastructure.",
+      "confidence": "inferred"
+    },
+    {
       "from": "oil-circuit-breaker",
       "to": "grid-protection-scada",
       "type": "enables",
@@ -5596,6 +7333,13 @@
       "to": "grid-protection-scada",
       "type": "enables",
       "note": "Electrical signaling technology allowed equipment state to be reported from remote facilities.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "building-electrical-grounding",
+      "to": "grid-tied-solar-inverter",
+      "type": "enables",
+      "note": "A bonded earth reference gives fault current a safe path and lets protection detect leakage from a solar array.",
       "confidence": "inferred"
     },
     {
@@ -5617,6 +7361,20 @@
       "to": "grid-tied-solar-inverter",
       "type": "enables",
       "note": "Fast efficient switching enables DC-to-AC solar power conversion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gilbert-electric-attraction",
+      "to": "guericke-sulfur-generator",
+      "type": "enables",
+      "note": "Gilbert's studies established the frictional attraction investigated with larger globes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microwave-waveguide-horn",
+      "to": "gyrotron-plasma-heating",
+      "type": "requires",
+      "note": "Waveguides carry the gyrotron's millimetre waves to the tokamak and launch them into the plasma.",
       "confidence": "inferred"
     },
     {
@@ -5662,6 +7420,20 @@
       ]
     },
     {
+      "from": "glassblowing",
+      "to": "hauksbee-glass-globe",
+      "type": "requires",
+      "note": "The electrical machine uses a hollow glass globe.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "guericke-sulfur-generator",
+      "to": "hauksbee-glass-globe",
+      "type": "enables",
+      "note": "The glass-globe machine extends rotary frictional electrification.",
+      "confidence": "inferred"
+    },
+    {
       "from": "nuclear-reactor",
       "to": "heat-pipe",
       "type": "enables",
@@ -5676,10 +7448,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "controlled-fire",
+      "to": "hero-aeolipile",
+      "type": "requires",
+      "note": "Heating water generates the steam that drives the sphere.",
+      "confidence": "inferred"
+    },
+    {
       "from": "steam-engine",
       "to": "high-pressure-steam-engine",
       "type": "derives-from",
       "note": "Trevithick adapted the reciprocating engine to use higher-pressure steam.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "horizontal-tide-mill",
+      "type": "requires",
+      "note": "A water-powered wheel converts released water into mill motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "acsr-transmission-conductor",
+      "to": "hvdc-transmission",
+      "type": "enables",
+      "note": "Reinforced low-resistance conductors serve overhead high-voltage links.",
       "confidence": "inferred"
     },
     {
@@ -5704,6 +7497,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "oil-cooled-transformer",
+      "to": "hvdc-transmission",
+      "type": "enables",
+      "note": "Liquid insulation and cooling support the large transformer units used in converter stations.",
+      "confidence": "inferred"
+    },
+    {
       "from": "silicon-steel-magnetic-core",
       "to": "hvdc-transmission",
       "type": "enables",
@@ -5715,6 +7515,13 @@
       "to": "hydraulic-fracturing",
       "type": "requires",
       "note": "The method treats deep wells drilled and cased by oilfield techniques.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "francis-turbine",
+      "to": "hydraulic-surge-tank-governor",
+      "type": "enables",
+      "note": "Reaction turbine flow changes require management of penstock hydraulic transients.",
       "confidence": "inferred"
     },
     {
@@ -5739,6 +7546,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "horizontal-tide-mill",
+      "to": "hydroelectric",
+      "type": "enables",
+      "note": "Impounded water and controlled flow supported later use of stored water for generation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "pelton-wheel",
       "to": "hydroelectric",
       "type": "enables",
@@ -5760,6 +7574,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "direct-reduced-iron",
+      "to": "hydrogen-dri-pilot",
+      "type": "enables",
+      "note": "Direct reduction supplies the solid-state ore conversion architecture.",
+      "confidence": "inferred"
+    },
+    {
       "from": "reinforced-concrete",
       "to": "hyperbolic-cooling-tower",
       "type": "enables",
@@ -5778,6 +7599,13 @@
       "to": "igbt",
       "type": "derives-from",
       "note": "An insulated gate supplies low-power control to the bipolar conduction device.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ultrasonic-semiconductor-wirebond",
+      "to": "igbt",
+      "type": "enables",
+      "note": "Thick aluminium wires bonded ultrasonically carry the emitter current from the chip to the module terminals.",
       "confidence": "inferred"
     },
     {
@@ -5837,6 +7665,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "sand-thermal-heat-battery",
+      "to": "industrial-brick-heat-battery",
+      "type": "enables",
+      "note": "Bulk solid sensible heat storage can supply heat at industrial temperatures.",
+      "confidence": "inferred"
+    },
+    {
       "from": "deuterium-isolation",
       "to": "inertial-confinement-fusion",
       "type": "enables",
@@ -5865,6 +7700,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "thermonuclear-energy-release",
+      "to": "inertial-confinement-fusion",
+      "type": "enables",
+      "note": "Demonstrated thermonuclear energy release established a physical precedent for subsequent laboratory fusion research.",
+      "confidence": "inferred"
+    },
+    {
       "from": "francis-turbine",
       "to": "kaplan-turbine",
       "type": "derives-from",
@@ -5877,6 +7719,13 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "hydraulic-surge-tank-governor",
+      "to": "kaplan-turbine",
+      "type": "enables",
+      "note": "Hydraulic surge control supports turbines whose wicket gates and blades adjust to changing loads.",
+      "confidence": "inferred"
     },
     {
       "from": "hydroelectric",
@@ -5893,10 +7742,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "thermodynamics",
+      "from": "bethe-stellar-fusion",
       "to": "lawson-fusion-criterion",
       "type": "enables",
-      "note": "A reactor energy balance compares power lost with energy generated by fusion.",
+      "note": "Fusion energy generation theory provides the reaction-rate basis for laboratory power-balance analysis.",
       "confidence": "inferred"
     },
     {
@@ -5991,6 +7840,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "municipal-coal-gas-network",
+      "to": "lenoir-gas-engine",
+      "type": "enables",
+      "note": "Piped gas supplied fuel to early stationary gas engines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "murdoch-coal-gas-lighting",
+      "to": "lenoir-gas-engine",
+      "type": "enables",
+      "note": "Manufactured illuminating gas became a fuel for gas engines.",
+      "confidence": "inferred"
+    },
+    {
       "from": "steam-engine",
       "to": "lenoir-gas-engine",
       "type": "derives-from",
@@ -6005,10 +7868,24 @@
       "confidence": "inferred"
     },
     {
-      "from": "glassblowing",
+      "from": "du-fay-two-electricities",
       "to": "leyden-jar",
-      "type": "requires",
-      "note": "The thin glass wall is the insulator that keeps the two charges apart.",
+      "type": "enables",
+      "note": "Attraction and repulsion of different charges clarified the behavior of stored charge.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gray-electrical-conduction",
+      "to": "leyden-jar",
+      "type": "enables",
+      "note": "The distinction between conducting and insulating materials underlies the charged jar.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hauksbee-glass-globe",
+      "to": "leyden-jar",
+      "type": "enables",
+      "note": "Frictional generators supplied charge to experimental capacitors.",
       "confidence": "inferred"
     },
     {
@@ -6016,6 +7893,34 @@
       "to": "lfp-battery",
       "type": "derives-from",
       "note": "It swaps the cathode in the established lithium-ion cell design.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "solid-ceramic-electrolyte",
+      "to": "lfp-battery",
+      "type": "enables",
+      "note": "Work on NASICON frameworks showed how phosphate groups shape alkali-ion sites, which informed phosphate cathodes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lfp-battery",
+      "to": "lfp-prismatic-traction-pack",
+      "type": "requires",
+      "note": "Lithium iron phosphate is the cathode material for the prismatic cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lithium-polymer-pouch",
+      "to": "lfp-prismatic-traction-pack",
+      "type": "enables",
+      "note": "Earlier flattened formats demonstrated alternatives to cylindrical traction cells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "franklin-charge-conservation",
+      "to": "lightning-rod",
+      "type": "enables",
+      "note": "Signed electrical charge and grounding explain the controlled discharge path.",
       "confidence": "inferred"
     },
     {
@@ -6047,10 +7952,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "microporous-polyolefin-separator",
+      "to": "lithium-ion-battery",
+      "type": "requires",
+      "note": "A porous polymer film keeps the electrodes apart while electrolyte in its pores carries lithium ions.",
+      "confidence": "inferred"
+    },
+    {
       "from": "voltaic-pile",
       "to": "lithium-ion-battery",
       "type": "derives-from",
       "note": "Both drive current through paired electrochemical reactions, with very different materials.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lithium-ion-battery",
+      "to": "lithium-polymer-pouch",
+      "type": "enables",
+      "note": "The pouch cell retains reversible lithium-ion electrode chemistry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "solid-state-thin-film-lithium",
+      "to": "lithium-polymer-pouch",
+      "type": "enables",
+      "note": "Solid ion-conductive films and polymer electrolytes support thin-format lithium cells.",
       "confidence": "inferred"
     },
     {
@@ -6131,6 +8057,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "circulation-lift-theory",
+      "to": "molded-composite-wind-blade",
+      "type": "enables",
+      "note": "Circulation theory relates airfoil shape and flow to lift, which sets the load and twist along a blade.",
+      "confidence": "inferred"
+    },
+    {
       "from": "danish-upwind-wind-turbine",
       "to": "molded-composite-wind-blade",
       "type": "enables",
@@ -6152,6 +8085,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "shell-tube-heat-exchanger",
+      "to": "molten-salt-heat-transfer-loop",
+      "type": "enables",
+      "note": "A shell-and-tube exchanger passed heat from the reactor's fuel salt to a separate coolant salt.",
+      "confidence": "inferred"
+    },
+    {
       "from": "molten-salt-heat-transfer-loop",
       "to": "molten-salt-reactor",
       "type": "requires",
@@ -6166,10 +8106,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "refrigeration",
+      "from": "parabolic-trough-csp",
+      "to": "molten-salt-solar-tower",
+      "type": "enables",
+      "note": "Earlier concentrating solar power plants established solar thermal generation at grid scale.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rowland-molina-ozone",
       "to": "montreal-protocol",
       "type": "enables",
-      "note": "Widely deployed refrigerant technology created the need for coordinated substitution of ozone-depleting gases.",
+      "note": "The identified ozone-depletion mechanism supplied the scientific rationale for coordinated CFC restrictions.",
       "confidence": "inferred"
     },
     {
@@ -6199,6 +8146,27 @@
       "type": "enables",
       "note": "Earlier battery plants proved the converters, controls and contracts.",
       "confidence": "projected"
+    },
+    {
+      "from": "murdoch-coal-gas-lighting",
+      "to": "municipal-coal-gas-network",
+      "type": "enables",
+      "note": "Practical gas lighting motivated centralized production and distribution.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "municipal-grate-incineration",
+      "type": "enables",
+      "note": "Combustion converts combustible refuse into usable heat.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coal-fuel",
+      "to": "murdoch-coal-gas-lighting",
+      "type": "enables",
+      "note": "Coal is the source material for manufactured illuminating gas.",
+      "confidence": "inferred"
     },
     {
       "from": "magnetic-mirror-confinement",
@@ -6285,6 +8253,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "adaptive-optics",
+      "to": "nif-ultraviolet-ignition-driver",
+      "type": "enables",
+      "note": "Deformable mirrors correct wavefront errors that amplifiers and optics add to the laser beams.",
+      "confidence": "inferred"
+    },
+    {
       "from": "inertial-confinement-fusion",
       "to": "nif-ultraviolet-ignition-driver",
       "type": "enables",
@@ -6338,6 +8313,13 @@
       "to": "nuclear-power",
       "type": "requires",
       "note": "Reactor heat raises steam that drives a turbine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "delayed-neutron-emission",
+      "to": "nuclear-reactor",
+      "type": "requires",
+      "note": "Delayed neutrons slow the changes in reactor power enough for control rods to follow them.",
       "confidence": "inferred"
     },
     {
@@ -6418,6 +8400,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "subsea-hvdc-interconnector",
+      "to": "offshore-direct-drive-generator",
+      "type": "enables",
+      "note": "Long submarine transmission supports connecting large offshore energy resources.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-assisted-resin-transfer",
+      "to": "offshore-direct-drive-generator",
+      "type": "enables",
+      "note": "Vacuum infusion wets thick fibre layups evenly, making the long blades that turn large direct-drive offshore machines.",
+      "confidence": "inferred"
+    },
+    {
       "from": "danish-upwind-wind-turbine",
       "to": "offshore-wind-farm",
       "type": "enables",
@@ -6439,6 +8435,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "terzaghi-effective-stress",
+      "to": "offshore-wind-farm",
+      "type": "enables",
+      "note": "Effective-stress analysis shows how much wind and wave load a foundation can pass into saturated seabed soil.",
+      "confidence": "inferred"
+    },
+    {
       "from": "wind-turbine",
       "to": "offshore-wind-farm",
       "type": "requires",
@@ -6450,6 +8453,13 @@
       "to": "oil-circuit-breaker",
       "type": "enables",
       "note": "Higher-power alternating-current lines created the need for reliable fault interruption.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "power-transformer",
+      "to": "oil-cooled-transformer",
+      "type": "enables",
+      "note": "High-voltage winding insulation and heat removal are extensions of the transformer.",
       "confidence": "inferred"
     },
     {
@@ -6478,6 +8488,48 @@
       "to": "overshot-waterwheel",
       "type": "derives-from",
       "note": "Feeding water at the top adapts the vertical wheel to extract energy from falling water.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ctesibius-force-pump",
+      "to": "papin-atmospheric-piston",
+      "type": "enables",
+      "note": "Reciprocating piston-cylinder assemblies supplied the mechanical basis for piston engines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "papin-steam-digester",
+      "to": "papin-atmospheric-piston",
+      "type": "enables",
+      "note": "Papin extended experimentation with contained steam to a movable piston.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "controlled-fire",
+      "to": "papin-steam-digester",
+      "type": "requires",
+      "note": "Fire supplies the heat that raises the pressure in the enclosed vessel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hero-aeolipile",
+      "to": "papin-steam-digester",
+      "type": "enables",
+      "note": "Earlier steam apparatus established that heating water could exert mechanical force.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-turbine",
+      "to": "parabolic-trough-csp",
+      "type": "enables",
+      "note": "Collected solar heat supplies a steam-driven generator.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pressurized-water-reactor",
+      "to": "passive-reactor-decay-heat",
+      "type": "enables",
+      "note": "Light-water reactors need reliable post-shutdown removal of residual heat.",
       "confidence": "inferred"
     },
     {
@@ -6530,6 +8582,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "anti-reflection-optical-coating",
+      "to": "perc-solar-cell",
+      "type": "enables",
+      "note": "A thin-film antireflection coating on the record cell admitted light that bare silicon would have reflected.",
+      "confidence": "inferred"
+    },
+    {
       "from": "silicon-solar-cell",
       "to": "perc-solar-cell",
       "type": "derives-from",
@@ -6562,6 +8621,13 @@
       "to": "perovskite-solar-cell",
       "type": "enables",
       "note": "Thin-film cells showed that a polycrystalline absorber on coated glass could work well.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "colloidal-quantum-dots",
+      "to": "perovskite-solar-cell",
+      "type": "enables",
+      "note": "Nanocrystal sensitization motivated alternative light-absorbing semiconductors.",
       "confidence": "inferred"
     },
     {
@@ -6614,17 +8680,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "stone-lamp",
-      "to": "petroleum",
+      "from": "coffey-continuous-still",
+      "to": "petroleum-fractional-distillation",
       "type": "enables",
-      "note": "Demand for lamp fuel gave the first wells their market.",
+      "note": "Staged separation established methods relevant to sorting hydrocarbon fractions.",
       "confidence": "inferred"
     },
     {
-      "from": "distillation",
+      "from": "gesner-kerosene-refining",
       "to": "petroleum-fractional-distillation",
-      "type": "requires",
-      "note": "Vaporization and condensation separate crude oil into fractions of different boiling ranges.",
+      "type": "enables",
+      "note": "Kerosene extraction created a market and process precedent for lamp-oil refining.",
       "confidence": "inferred"
     },
     {
@@ -6632,6 +8698,13 @@
       "to": "photovoltaic-effect",
       "type": "requires",
       "note": "The effect was seen in an electrochemical cell of the kind that descends from the pile.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "faraday-disc-generator",
+      "to": "pixii-commutator-magneto",
+      "type": "enables",
+      "note": "Pixii applied the electromagnetic generation principle to a rotating magnet.",
       "confidence": "inferred"
     },
     {
@@ -6670,6 +8743,13 @@
       ]
     },
     {
+      "from": "three-phase-transformer",
+      "to": "polyphase-ac-transmission",
+      "type": "enables",
+      "note": "Phase-connected windings allow adjustment of voltage in three-phase transmission.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electromagnetic-induction",
       "to": "power-transformer",
       "type": "requires",
@@ -6681,6 +8761,13 @@
       "to": "pressurized-water-reactor",
       "type": "requires",
       "note": "A controlled chain reaction provides the heat source in the pressurized-water design.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "shell-tube-heat-exchanger",
+      "to": "pressurized-water-reactor",
+      "type": "requires",
+      "note": "A tube-bundle steam generator passes heat to the turbine loop while keeping the radioactive primary water separate.",
       "confidence": "inferred"
     },
     {
@@ -6740,6 +8827,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "high-field-superconducting-magnet",
+      "to": "rebco-fusion-magnet",
+      "type": "enables",
+      "note": "High-field superconducting coils established the practice that the high-temperature tape magnet extends.",
+      "confidence": "inferred"
+    },
+    {
       "from": "high-temperature-superconductor",
       "to": "rebco-fusion-magnet",
       "type": "requires",
@@ -6789,10 +8883,73 @@
       "confidence": "inferred"
     },
     {
-      "from": "controlled-fire",
-      "to": "savery-steam-pump",
+      "from": "numerical-weather-prediction",
+      "to": "renewable-weather-forecasting",
       "type": "requires",
-      "note": "Combustion supplies the heat that generates the working steam.",
+      "note": "Numerical forecasts of wind and cloud are the inputs that plant models convert into expected power.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wind-turbine",
+      "to": "renewable-weather-forecasting",
+      "type": "enables",
+      "note": "Variable wind generation creates demand for weather-based scheduling forecasts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-lamp",
+      "to": "roman-ceramic-oil-lamp",
+      "type": "enables",
+      "note": "Earlier fat-burning wick lamps established the basic lighting principle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cfc-refrigerant",
+      "to": "rowland-molina-ozone",
+      "type": "enables",
+      "note": "The manufactured CFC gases are the substances whose atmospheric fate was explained.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gas-liquid-chromatography",
+      "to": "rowland-molina-ozone",
+      "type": "enables",
+      "note": "Gas chromatography with electron-capture detection found CFCs throughout the air, prompting the question of their fate.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "compressed-air-grid-storage",
+      "to": "sand-thermal-heat-battery",
+      "type": "enables",
+      "note": "Bulk storage illustrates the dispatch principle of shifting energy from surplus to later demand.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "district-heating-cogeneration",
+      "to": "sand-thermal-heat-battery",
+      "type": "enables",
+      "note": "A district heat network distributes the stored thermal energy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "district-waste-heat-pump",
+      "to": "sand-thermal-heat-battery",
+      "type": "enables",
+      "note": "Heat delivery networks can accommodate stored thermal energy and recovered heat.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "papin-atmospheric-piston",
+      "to": "savery-steam-pump",
+      "type": "enables",
+      "note": "Papin's condensation experiment precedes Savery's use of steam condensation to draw water.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "papin-steam-digester",
+      "to": "savery-steam-pump",
+      "type": "enables",
+      "note": "Pressure-vessel steam experiments preceded the use of steam pressure to lift water.",
       "confidence": "inferred"
     },
     {
@@ -6835,6 +8992,13 @@
       "to": "sic-power-inverter",
       "type": "requires",
       "note": "Silicon carbide switching devices provide high voltage and temperature capability.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pecvd-silicon-nitride",
+      "to": "silicon-heterojunction-cell",
+      "type": "enables",
+      "note": "Plasma-enhanced deposition also lays down thin amorphous silicon without the heat that would degrade it.",
       "confidence": "inferred"
     },
     {
@@ -6887,6 +9051,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "carbonaceous-lithium-anode",
+      "to": "sodium-ion-battery",
+      "type": "enables",
+      "note": "Carbon anodes for lithium cells provided a starting point for the disordered carbons that store sodium.",
+      "confidence": "inferred"
+    },
+    {
       "from": "lfp-battery",
       "to": "sodium-ion-battery",
       "type": "enables",
@@ -6898,6 +9069,13 @@
       "to": "sodium-ion-battery",
       "type": "derives-from",
       "note": "It uses the same shuttling design and much of the same factory equipment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "grid-tied-solar-inverter",
+      "to": "solar-microinverter",
+      "type": "enables",
+      "note": "Grid-synchronized conversion and maximum-power-point tracking are integrated at the module.",
       "confidence": "inferred"
     },
     {
@@ -6948,6 +9126,27 @@
       "type": "enables",
       "note": "Vehicle pack engineering establishes safety, monitoring and integration requirements.",
       "confidence": "projected"
+    },
+    {
+      "from": "nmc-layered-cathode",
+      "to": "solid-state-ev-battery",
+      "type": "enables",
+      "note": "Layered nickel-manganese-cobalt oxides offer a high-energy cathode to pair with a solid electrolyte.",
+      "confidence": "projected"
+    },
+    {
+      "from": "solid-ceramic-electrolyte",
+      "to": "solid-state-ev-battery",
+      "type": "requires",
+      "note": "The assumed ceramic route needs a crystalline solid that conducts lithium ions but not electrons.",
+      "confidence": "projected"
+    },
+    {
+      "from": "solid-ceramic-electrolyte",
+      "to": "solid-state-thin-film-lithium",
+      "type": "enables",
+      "note": "Solid ionic conductors provide electrical isolation and ionic transport.",
+      "confidence": "inferred"
     },
     {
       "from": "electric-railway",
@@ -7034,6 +9233,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "synchronous-condenser",
+      "to": "static-var-compensator",
+      "type": "enables",
+      "note": "Rotating reactive compensation established the grid service later provided by static devices.",
+      "confidence": "inferred"
+    },
+    {
       "from": "thyristor-scr",
       "to": "static-var-compensator",
       "type": "requires",
@@ -7055,24 +9261,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "controlled-fire",
-      "to": "steam-engine",
-      "type": "requires",
-      "note": "The Newcomen engine used combustion to heat water into steam.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Science Museum · The Newcomen engine",
-          "url": "https://blog.sciencemuseum.org.uk/a-new-age/",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
       "from": "ironworking",
       "to": "steam-engine",
       "type": "enables",
       "note": "Ironworking made boilers, chains and structural parts possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "papin-atmospheric-piston",
+      "to": "steam-engine",
+      "type": "enables",
+      "note": "The atmospheric piston concept anticipated Newcomen's water-pumping engine.",
       "confidence": "inferred"
     },
     {
@@ -7139,6 +9338,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "complex-numbers",
+      "to": "steinmetz-ac-phasor",
+      "type": "enables",
+      "note": "Complex numbers encode magnitude and phase.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electromagnetic-induction",
       "to": "stellarator",
       "type": "enables",
@@ -7171,6 +9377,34 @@
       "to": "stone-lamp",
       "type": "enables",
       "note": "Stone tools pecked and shaped the fuel hollow.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "acoustic-echo-sounding",
+      "to": "subsea-hvdc-interconnector",
+      "type": "enables",
+      "note": "Echo-sounder surveys chart seabed depth and slope so that a cable route avoids hazards and free spans.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "deep-sea-tethered-rov",
+      "to": "subsea-hvdc-interconnector",
+      "type": "enables",
+      "note": "Tethered vehicles inspect and bury laid cable and help recover faulted sections beyond diver depth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hvdc-transmission",
+      "to": "subsea-hvdc-interconnector",
+      "type": "enables",
+      "note": "HVDC converter stations and submarine cables provide the basis for long underwater links.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "high-temperature-superconductor",
+      "to": "superconducting-fault-current-limiter",
+      "type": "requires",
+      "note": "High-temperature superconducting material supports a low-loss current path or magnetic shielding.",
       "confidence": "inferred"
     },
     {
@@ -7216,10 +9450,31 @@
       ]
     },
     {
+      "from": "superconducting-fault-current-limiter",
+      "to": "superconducting-transmission",
+      "type": "enables",
+      "note": "Grid-connected superconducting components provide cryogenic operating and protection experience.",
+      "confidence": "projected"
+    },
+    {
+      "from": "gas-turbine-power",
+      "to": "supercritical-co2-brayton-turbine",
+      "type": "enables",
+      "note": "Gas turbine technology established Brayton-cycle machinery.",
+      "confidence": "inferred"
+    },
+    {
       "from": "rankine-steam-cycle",
       "to": "supercritical-coal-boiler",
       "type": "enables",
       "note": "Cycle analysis motivates higher steam pressure and temperature.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synthetic-ion-exchange-resin",
+      "to": "supercritical-coal-boiler",
+      "type": "enables",
+      "note": "Resin beds strip dissolved salts from feedwater, which a once-through boiler would otherwise deposit in its tubes.",
       "confidence": "inferred"
     },
     {
@@ -7251,6 +9506,34 @@
       "confidence": "projected"
     },
     {
+      "from": "polyphase-ac-transmission",
+      "to": "synchronous-condenser",
+      "type": "enables",
+      "note": "Three-phase interconnected lines need voltage control and reactive power.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automatic-generation-control",
+      "to": "synchrophasor-measurement-unit",
+      "type": "enables",
+      "note": "Coordinated control of grid generation motivates synchronized measurement across a network.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "digital-signal-processor",
+      "to": "synchrophasor-measurement-unit",
+      "type": "enables",
+      "note": "Fast multiply-accumulate hardware computes voltage and current phasors from waveform samples in real time.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "synchrophasor-measurement-unit",
+      "type": "requires",
+      "note": "A phasor is the fundamental Fourier component extracted from sampled voltage or current.",
+      "confidence": "inferred"
+    },
+    {
       "from": "grid-protection-scada",
       "to": "synchrophasor-measurement-unit",
       "type": "enables",
@@ -7262,6 +9545,20 @@
       "to": "synchrophasor-measurement-unit",
       "type": "enables",
       "note": "Satellite timing gives geographically separated measurement points a common clock.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steinmetz-ac-phasor",
+      "to": "synchrophasor-measurement-unit",
+      "type": "enables",
+      "note": "Phasor analysis supplies the amplitude and phase representation used in grid measurement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stone-lamp",
+      "to": "tallow-wax-candle",
+      "type": "enables",
+      "note": "Earlier wick lighting establishes the controlled burning of a small fuel supply.",
       "confidence": "inferred"
     },
     {
@@ -7305,6 +9602,20 @@
       "type": "enables",
       "note": "Carrier-selective silicon passivation supports low-recombination tandem bottom cells.",
       "confidence": "projected"
+    },
+    {
+      "from": "nuclear-fission",
+      "to": "thermonuclear-energy-release",
+      "type": "enables",
+      "note": "Earlier nuclear research established knowledge of nuclear energy and reaction behavior.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "power-transformer",
+      "to": "three-phase-transformer",
+      "type": "requires",
+      "note": "Mutual induction and magnetic cores underpin the multiphase arrangement.",
+      "confidence": "inferred"
     },
     {
       "from": "catalysis-concept",
@@ -7405,6 +9716,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "soft-ferrite-ceramic",
+      "to": "transistor-switched-mode-supply",
+      "type": "enables",
+      "note": "Low-loss ferrite transformer cores work at the high switching frequencies that shrink the supply.",
+      "confidence": "inferred"
+    },
+    {
       "from": "transistor",
       "to": "transistor-switched-mode-supply",
       "type": "requires",
@@ -7416,6 +9734,27 @@
       "to": "triso-coated-fuel",
       "type": "enables",
       "note": "Civilian reactor development creates demand for high-temperature fuels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "herschel-infrared-radiation",
+      "to": "tyndall-greenhouse-gas-absorption",
+      "type": "requires",
+      "note": "Tyndall measured how much invisible radiant heat each gas blocked, which presupposes infrared radiation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "tyndall-greenhouse-gas-absorption",
+      "type": "enables",
+      "note": "Heat theory provided the context for studying radiant energy transfer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mass-spectrometry",
+      "to": "uranium-enrichment",
+      "type": "enables",
+      "note": "Mass spectrometry separated trace uranium isotopes, showed which one slow neutrons split, and measured enrichment.",
       "confidence": "inferred"
     },
     {
@@ -7489,6 +9828,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "edlc-supercapacitor",
+      "to": "virtual-synchronous-inverter",
+      "type": "enables",
+      "note": "Fast-response electrical storage can supply transient power to a grid-forming inverter.",
+      "confidence": "inferred"
+    },
+    {
       "from": "grid-tied-solar-inverter",
       "to": "virtual-synchronous-inverter",
       "type": "derives-from",
@@ -7496,10 +9842,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "solar-microinverter",
+      "to": "virtual-synchronous-inverter",
+      "type": "enables",
+      "note": "Module-level grid-connected electronic inverters further developed distributed conversion.",
+      "confidence": "inferred"
+    },
+    {
       "from": "static-var-compensator",
       "to": "virtual-synchronous-inverter",
       "type": "enables",
       "note": "Electronic reactive-power compensation precedes more advanced voltage-support control.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "synchronous-condenser",
+      "to": "virtual-synchronous-inverter",
+      "type": "enables",
+      "note": "Synchronous rotating equipment supplies a precedent for electronic voltage and inertia support.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vsc-igbt-hvdc",
+      "to": "virtual-synchronous-inverter",
+      "type": "enables",
+      "note": "Voltage-source power conversion enables electronic control of alternating-current voltage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "leyden-jar",
+      "to": "volta-electrophorus",
+      "type": "enables",
+      "note": "Stored charge and electrical induction provided the experimental foundation.",
       "confidence": "inferred"
     },
     {
@@ -7524,10 +9898,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "volta-electrophorus",
+      "to": "voltaic-pile",
+      "type": "enables",
+      "note": "Volta's prior electrical instruments helped establish methods for investigating electrical charge.",
+      "confidence": "inferred"
+    },
+    {
       "from": "zinc-distillation",
       "to": "voltaic-pile",
       "type": "requires",
       "note": "Zinc discs formed one half of each pair and were consumed as current flowed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hvdc-transmission",
+      "to": "vsc-igbt-hvdc",
+      "type": "derives-from",
+      "note": "Voltage-source converters extend long-distance DC links with self-commutated switching.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "igbt",
+      "to": "vsc-igbt-hvdc",
+      "type": "enables",
+      "note": "IGBTs provide controllable semiconductor switches for voltage-source converters.",
       "confidence": "inferred"
     },
     {
@@ -7629,62 +10024,6 @@
       "confidence": "inferred"
     },
     {
-      "from": "nuclear-reactor",
-      "to": "zircaloy-reactor-cladding",
-      "type": "enables",
-      "note": "Reactor development created the need for corrosion-resistant fuel cladding.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "delayed-neutron-emission",
-      "to": "nuclear-reactor",
-      "type": "requires",
-      "note": "Delayed neutrons slow the changes in reactor power enough for control rods to follow them.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "microporous-polyolefin-separator",
-      "to": "lithium-ion-battery",
-      "type": "requires",
-      "note": "A porous polymer film keeps the electrodes apart while electrolyte in its pores carries lithium ions.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "solid-ceramic-electrolyte",
-      "to": "lfp-battery",
-      "type": "enables",
-      "note": "Work on NASICON frameworks showed how phosphate groups shape alkali-ion sites, which informed phosphate cathodes.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "carbonaceous-lithium-anode",
-      "to": "sodium-ion-battery",
-      "type": "enables",
-      "note": "Carbon anodes for lithium cells provided a starting point for the disordered carbons that store sodium.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "solid-ceramic-electrolyte",
-      "to": "solid-state-ev-battery",
-      "type": "requires",
-      "note": "The assumed ceramic route needs a crystalline solid that conducts lithium ions but not electrons.",
-      "confidence": "projected"
-    },
-    {
-      "from": "nmc-layered-cathode",
-      "to": "solid-state-ev-battery",
-      "type": "enables",
-      "note": "Layered nickel-manganese-cobalt oxides offer a high-energy cathode to pair with a solid electrolyte.",
-      "confidence": "projected"
-    },
-    {
-      "from": "mass-spectrometry",
-      "to": "uranium-enrichment",
-      "type": "enables",
-      "note": "Mass spectrometry separated trace uranium isotopes, showed which one slow neutrons split, and measured enrichment.",
-      "confidence": "inferred"
-    },
-    {
       "from": "kroll-titanium-process",
       "to": "zircaloy-reactor-cladding",
       "type": "enables",
@@ -7692,45 +10031,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "circulation-lift-theory",
-      "to": "molded-composite-wind-blade",
+      "from": "nuclear-reactor",
+      "to": "zircaloy-reactor-cladding",
       "type": "enables",
-      "note": "Circulation theory relates airfoil shape and flow to lift, which sets the load and twist along a blade.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "fixed-abrasive-multiwire-slicing",
-      "to": "diamond-wire-solar-wafering",
-      "type": "derives-from",
-      "note": "Solar wafering uses the same parallel fixed-abrasive wires to slice crystalline silicon.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "pecvd-silicon-nitride",
-      "to": "silicon-heterojunction-cell",
-      "type": "enables",
-      "note": "Plasma-enhanced deposition also lays down thin amorphous silicon without the heat that would degrade it.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "fourier-analysis",
-      "to": "synchrophasor-measurement-unit",
-      "type": "requires",
-      "note": "A phasor is the fundamental Fourier component extracted from sampled voltage or current.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "adaptive-optics",
-      "to": "nif-ultraviolet-ignition-driver",
-      "type": "enables",
-      "note": "Deformable mirrors correct wavefront errors that amplifiers and optics add to the laser beams.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "high-field-superconducting-magnet",
-      "to": "rebco-fusion-magnet",
-      "type": "enables",
-      "note": "High-field superconducting coils established the practice that the high-temperature tape magnet extends.",
+      "note": "Reactor development created the need for corrosion-resistant fuel cladding.",
       "confidence": "inferred"
     }
   ]

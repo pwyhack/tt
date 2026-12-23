@@ -42,6 +42,33 @@
       ]
     },
     {
+      "id": "cylinder-seal-impression",
+      "name": "Cylinder-seal clay impression",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -3350,
+      "date_label": "c. 3500–3100 BCE",
+      "era": "neolithic",
+      "summary": "Late Uruk seals were engraved cylinders rolled over damp clay to leave repeated images on closures and administrative records.",
+      "novelty": "A reusable engraved object authenticated documents and containers with a repeatable impression.",
+      "sources": [
+        {
+          "title": "Metropolitan Museum · Late Uruk cylinder seal",
+          "url": "https://www.metmuseum.org/art/collection/search/326721",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -3500,
+        -3100
+      ]
+    },
+    {
       "id": "writing",
       "name": "Writing",
       "domain": "information-comms",
@@ -123,6 +150,97 @@
       ]
     },
     {
+      "id": "phoenician-consonantal-script",
+      "name": "Phoenician consonantal alphabet",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -1000,
+      "date_label": "c. 1000 BCE",
+      "era": "bronze-iron",
+      "summary": "First-millennium BCE Phoenician inscriptions used a small set of linear consonant signs widely transmitted by Mediterranean merchants.",
+      "novelty": "A compact alphabetic script spread through trading communities and supplied letter forms for later scripts.",
+      "sources": [
+        {
+          "title": "Metropolitan Museum · Alphabet origins",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -1100,
+        -900
+      ]
+    },
+    {
+      "id": "greek-vowel-alphabet",
+      "name": "Greek alphabet with vowel letters",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -750,
+      "date_label": "c. 750 BCE",
+      "era": "bronze-iron",
+      "summary": "Early Greek alphabets adapted Phoenician signs, assigning some to vowels and adapting others to Greek consonants.",
+      "novelty": "Explicit vowels made a wider range of spoken forms directly recoverable from letters.",
+      "sources": [
+        {
+          "title": "Metropolitan Museum · Alphabet origins",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet",
+          "kind": "institutional"
+        },
+        {
+          "url": "https://www.thebritishacademy.ac.uk/blog/introducing-new-international-project-ancient-writing/",
+          "title": "British Academy · Ancient writing",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -800,
+        -700
+      ]
+    },
+    {
+      "id": "latin-alphabet",
+      "name": "Latin alphabet",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": -600,
+      "date_label": "c. 600 BCE",
+      "era": "bronze-iron",
+      "summary": "Early Roman writing adapted the Etruscan alphabet, itself derived from Euboean Greek forms.",
+      "novelty": "A vowel-and-consonant script became the basis of the later Roman-letter printing tradition.",
+      "sources": [
+        {
+          "title": "Metropolitan Museum · Alphabet origins",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet",
+          "kind": "institutional"
+        },
+        {
+          "url": "https://www.metmuseum.org/essays/etruscan-language-and-inscriptions",
+          "title": "Metropolitan Museum · Etruscan language and inscriptions",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -700,
+        -500
+      ]
+    },
+    {
       "id": "postal-relay",
       "name": "Royal postal relay system",
       "domain": "information-comms",
@@ -152,6 +270,33 @@
       "year_range": [
         -520,
         -501
+      ]
+    },
+    {
+      "id": "caesar-shift-cipher",
+      "name": "Caesar alphabet shift cipher",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -50,
+      "date_label": "c. 50 BCE",
+      "era": "classical",
+      "summary": "Suetonius describes Julius Caesar concealing private correspondence using a fixed alphabetic substitution.",
+      "novelty": "A shared substitution rule rendered a written message unintelligible to casual readers.",
+      "sources": [
+        {
+          "title": "MIT Press · History of cryptography",
+          "url": "https://thereader.mitpress.mit.edu/a-history-of-cryptography-from-the-spartans-to-the-fbi/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        -60,
+        -44
       ]
     },
     {
@@ -214,6 +359,33 @@
       ]
     },
     {
+      "id": "frequency-analysis-cryptanalysis",
+      "name": "Al-Kindi letter-frequency cryptanalysis",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 850,
+      "date_label": "c. 850",
+      "era": "medieval",
+      "summary": "Al-Kindi's surviving ninth-century manuscript describes using characteristic letter frequencies to analyze substituted text.",
+      "novelty": "Statistical regularities in language became an analytical tool for recovering concealed messages.",
+      "sources": [
+        {
+          "title": "University of New England · Medieval codebreaking",
+          "url": "https://www.une.edu.au/info-for/visitors/museums/museum-of-antiquities/codebreaker-challenge/alberti-cipher",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        801,
+        900
+      ]
+    },
+    {
       "id": "woodblock-printing",
       "name": "Dated woodblock book printing",
       "domain": "information-comms",
@@ -242,6 +414,38 @@
       ]
     },
     {
+      "id": "guidonian-staff-notation",
+      "name": "Guidonian musical staff notation",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1025,
+      "date_label": "c. 1025",
+      "era": "medieval",
+      "summary": "Guido of Arezzo developed a four-line staff with fixed pitch references around 1020; his works of the 1020s describe related musical teaching methods.",
+      "novelty": "A singer could recover pitch and interval relationships from a written score.",
+      "sources": [
+        {
+          "title": "Metropolitan Museum · The Guidonian Hand",
+          "url": "https://www.metmuseum.org/ko/perspectives/musical-bodies-guidonian-hand",
+          "kind": "institutional"
+        },
+        {
+          "url": "https://www.bergbaumuseum.it/en/museum/digital-museum/digital-exhibitions/fidula-flauto/church-1853.html",
+          "title": "Museum of Mining · Music in church",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1020,
+        1030
+      ]
+    },
+    {
       "id": "movable-type",
       "name": "Movable type",
       "domain": "information-comms",
@@ -264,6 +468,71 @@
         {
           "title": "Library of Congress · Printing in Asia",
           "url": "https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fabriano-water-powered-paper",
+      "name": "Water-powered rag-paper milling",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1283,
+      "date_label": "late 13th century",
+      "era": "medieval",
+      "summary": "Fabriano records name paper makers in 1283. Local paper makers adapted water-driven cloth-working hammers to prepare rag pulp, replacing hand pounding.",
+      "novelty": "Powered pulping replaced repeated hand pounding, supporting larger and more consistent paper output.",
+      "sources": [
+        {
+          "title": "Fabriano Paper Museum · Paper and paper mill",
+          "url": "https://www.museodellacarta.com/en/paper_and_paper_mill.html",
+          "kind": "institutional"
+        },
+        {
+          "url": "https://www.fondazionefedrigoni.it/en/archive",
+          "title": "Fondazione Fedrigoni Fabriano · Paper mill archive",
+          "kind": "institutional"
+        },
+        {
+          "title": "Fabriano · History of local papermaking",
+          "url": "https://fabriano.com/en/history/",
+          "kind": "primary"
+        }
+      ],
+      "year_range": [
+        1250,
+        1326
+      ]
+    },
+    {
+      "id": "korean-metal-movable-type",
+      "name": "Korean cast-metal movable type",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1377,
+      "date_label": "Jul 1377",
+      "era": "medieval",
+      "summary": "The surviving second volume of Jikji was printed at Heungdeok-sa in Korea with reusable cast metal characters.",
+      "novelty": "Durable individual characters could be reset and reused across printed pages.",
+      "sources": [
+        {
+          "title": "Bibliothèque nationale de France · Jikji",
+          "url": "https://www.bnf.fr/en/jikji-treasure-world-printing",
+          "kind": "institutional"
+        },
+        {
+          "title": "Library of Congress · From Jikji to Gutenberg",
+          "url": "https://blogs.loc.gov/preservation/2023/05/jikji-gutenberg/",
           "kind": "institutional"
         }
       ]
@@ -382,6 +651,106 @@
       ]
     },
     {
+      "id": "alberti-polyalphabetic-disk",
+      "name": "Alberti polyalphabetic cipher disk",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1467,
+      "date_label": "c. 1467",
+      "era": "early-modern",
+      "summary": "Leon Battista Alberti described rotating concentric letter disks to change substitution during a message.",
+      "novelty": "Changing alphabets reduced the direct correspondence between plaintext letter frequency and ciphertext frequency.",
+      "sources": [
+        {
+          "title": "University of New England · Medieval codebreaking",
+          "url": "https://www.une.edu.au/info-for/visitors/museums/museum-of-antiquities/codebreaker-challenge/alberti-cipher",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1466,
+        1467
+      ]
+    },
+    {
+      "id": "printed-book-pagination",
+      "name": "Printed pagination and indexed references",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1510,
+      "date_label": "early 16th century",
+      "era": "early-modern",
+      "summary": "Numbered pages, folios and standardized printed editions enabled precise cross-references in early modern books, including indexes to stable page locations.",
+      "novelty": "Readers of matching copies could locate the same passage by a compact reference.",
+      "sources": [
+        {
+          "title": "Gonville and Caius College · Foliation and pagination",
+          "url": "https://www.cai.cam.ac.uk/discover/library/online-exhibitions/print-and-material-book/foliation-and-pagination",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1470,
+        1550
+      ]
+    },
+    {
+      "id": "bellaso-keyword-cipher",
+      "name": "Keyword polyalphabetic substitution cipher",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1553,
+      "date_label": "1553",
+      "era": "early-modern",
+      "summary": "Giovan Battista Bellaso published a polyalphabetic cipher using a shared verbal key to select changing substitutions.",
+      "novelty": "A reusable shared key coordinated alphabet changes without a physical cipher disk.",
+      "sources": [
+        {
+          "title": "International Conference on Historical Cryptology · Trithemius, Bellaso, Vigenère",
+          "url": "https://ep.liu.se/ecp/171/007/ecp2020_171_007.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mersenne-string-acoustics",
+      "name": "Mersenne vibrating-string laws",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1636,
+      "date_label": "1636",
+      "era": "early-modern",
+      "summary": "Mersenne's Harmonie universelle reported the relationships between string pitch, length, tension and mass per unit length.",
+      "novelty": "Musical pitch could be predicted from measurable physical properties of a vibrating string.",
+      "sources": [
+        {
+          "title": "Gresham College · The sound of mathematics",
+          "url": "https://www.gresham.ac.uk/sites/default/files/2020-11-17-1300_HART_SoundofMaths_T.pdf#page=10",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "scientific-journal",
       "name": "Scientific journal",
       "domain": "information-comms",
@@ -405,6 +774,39 @@
       ]
     },
     {
+      "id": "engraved-music-plates",
+      "name": "Reusable engraved music printing plates",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1704,
+      "date_label": "1704",
+      "era": "early-modern",
+      "summary": "John Walsh issued John Eccles’s Collection of Songs in 1704 by compiling new and previously engraved plates, correcting and repaginating reused plates for the edition.",
+      "novelty": "Reusable engraved score plates could be corrected and combined into a new edition without recomposing every page.",
+      "sources": [
+        {
+          "title": "Alan Howard · John Eccles’s Collection of Songs (1704)",
+          "url": "https://online.ucpress.edu/jm/article/40/3/370/197049/John-Eccles-s-Collection-of-Songs-1704-and-John",
+          "kind": "paper"
+        },
+        {
+          "title": "King’s College London · Eighteenth-century music scores",
+          "url": "https://blogs.kcl.ac.uk/kingscollections/2024/10/11/cataloguing-18th-and-19th-century-music-scores/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Haus der Stadtgeschichte · The invention of lithography",
+          "url": "https://www.offenbach.de/microsite/haus_der_stadtgeschichte/sammlungen/neuzeit/die-erfindung-des-steindrucks.php?loc=en",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "silver-salt-photosensitivity",
       "name": "Light sensitivity of silver compounds",
       "domain": "information-comms",
@@ -423,6 +825,56 @@
         {
           "title": "Swiss Camera Museum: Johann Heinrich Schulze",
           "url": "https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-origins-of-photography/the-precursors-johann-heinrich-schulze/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ged-cast-stereotype",
+      "name": "Cast stereotype printing plate",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1739,
+      "date_label": "1725–1739",
+      "era": "early-modern",
+      "summary": "William Ged developed stereotype printing in the 1720s; his 1739 edition of Sallust survives as evidence of printing from cast plates copied from composed type.",
+      "novelty": "Printers could retain whole page plates for reprinting while releasing individual sorts for reuse.",
+      "sources": [
+        {
+          "title": "UCLA · William Ged and stereotype printing",
+          "url": "https://1718.ucla.edu/events/karmiole-2025/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1725,
+        1739
+      ]
+    },
+    {
+      "id": "hauy-embossed-letter-books",
+      "name": "Embossed-letter books for blind readers",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1786,
+      "date_label": "1786",
+      "era": "industrial",
+      "summary": "Valentin Haüy published an embossed-letter book for blind readers in 1786, using paper impressed with raised ordinary letter forms.",
+      "novelty": "A printed text became readable by touch without vision.",
+      "sources": [
+        {
+          "title": "Perkins School for the Blind · First embossed book",
+          "url": "https://www.perkins.org/first-embossed-book-for-the-blind/",
           "kind": "institutional"
         }
       ]
@@ -506,6 +958,38 @@
       ]
     },
     {
+      "id": "fourdrinier-paper-machine",
+      "name": "Fourdrinier continuous paper machine",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1803,
+      "date_label": "1803",
+      "era": "industrial",
+      "summary": "The Fourdrinier brothers and Bryan Donkin installed an improved continuous papermaking machine at Frogmore Mill in 1803, later refining it at other mills.",
+      "novelty": "Paper emerged as a continuous web from a moving screen instead of separate hand-formed sheets.",
+      "sources": [
+        {
+          "title": "Frogmore Paper Mill · The Fourdrinier paper machine",
+          "url": "https://frogmorepapermill.org.uk/archive/the-fourdrinier-paper-machine/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Science Museum · Fourdrinier machine",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co160267/model-of-continuous-paper-making-machine",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1803,
+        1808
+      ]
+    },
+    {
       "id": "steam-rotary-printing",
       "name": "Steam-powered cylinder and rotary press",
       "domain": "information-comms",
@@ -531,6 +1015,43 @@
           "url": "https://graphicarts.princeton.edu/2013/07/23/hoes-eight-cylinder-printing-press/",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "barbier-night-writing",
+      "name": "Barbier raised-dot tactile night writing",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1819,
+      "date_label": "1815–1821",
+      "era": "industrial",
+      "summary": "Barbier published raised-point writing in 1815 and exhibited writing methods in 1819. His raised-dot code and tools reached the Paris institution for blind youth in 1821.",
+      "novelty": "A blind reader could distinguish patterns of dots rather than trace raised letter outlines.",
+      "sources": [
+        {
+          "title": "Canadian Journal of Disability Studies · Valentin Haüy museum and library",
+          "url": "https://cjds.uwaterloo.ca/index.php/cjds/article/download/579/847",
+          "kind": "paper"
+        },
+        {
+          "title": "Fondation Napoléon · Charles Barbier, language innovator",
+          "url": "https://napoleon.org/en/history-of-the-two-empires/articles/charles-barbier-a-language-innovator-in-the-first-empire/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Musée Louis Braille · Barbier the Intuitive",
+          "url": "https://www.museelouisbraille.com/en/barbier-l-intuitif",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1815,
+        1821
       ]
     },
     {
@@ -699,6 +1220,29 @@
       ]
     },
     {
+      "id": "bain-electric-facsimile",
+      "name": "Bain electric facsimile scanner",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1843,
+      "date_label": "1843",
+      "era": "industrial",
+      "summary": "Alexander Bain patented a system for scanning an image with synchronized electromechanical contacts and reproducing the marks remotely through an electrical line.",
+      "novelty": "An electrical circuit could transmit the spatial pattern of written or drawn marks.",
+      "sources": [
+        {
+          "title": "ITU · Alexander Bain and fax history",
+          "url": "https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=pioneers&issue=04&lang=en&year=2007",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "telegraph",
       "name": "Morse electric telegraph",
       "domain": "information-comms",
@@ -750,6 +1294,29 @@
       ]
     },
     {
+      "id": "albumen-photographic-print",
+      "name": "Albumen photographic paper print",
+      "domain": "information-comms",
+      "subdomain": "imaging",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1850,
+      "date_label": "1850",
+      "era": "industrial",
+      "summary": "Louis Désiré Blanquart-Évrard introduced sensitized albumen-coated paper for photographic printing in 1850.",
+      "novelty": "A smooth coating yielded detailed positive photographs from negatives for reproduction and distribution.",
+      "sources": [
+        {
+          "title": "Royal Collection Trust · Albumen print",
+          "url": "https://www.rct.uk/group/381/content/explore/themes/photographic-technologies/albumen-print",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "wet-collodion-photography",
       "name": "Wet-collodion glass photography",
       "domain": "information-comms",
@@ -773,6 +1340,29 @@
       ]
     },
     {
+      "id": "phonautograph",
+      "name": "Phonautograph acoustic tracing",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1857,
+      "date_label": "1857",
+      "era": "industrial",
+      "summary": "Édouard-Léon Scott de Martinville patented the phonautograph, which wrote vibrations of a sound-driven membrane onto a moving surface.",
+      "novelty": "Acoustic waveforms became inspectable physical records before recorded sound playback was practical.",
+      "sources": [
+        {
+          "title": "National Park Service · Origins of sound recording",
+          "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-frequently-asked-questions.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "transatlantic-cable",
       "name": "Transatlantic telegraph cable",
       "domain": "information-comms",
@@ -791,6 +1381,29 @@
         {
           "title": "Smithsonian Libraries · The underwater web",
           "url": "https://www.sil.si.edu/exhibitions/underwater-web/uw-bold-and-cautious-02.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "caselli-pantelegraph",
+      "name": "Caselli commercial pantelegraph",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1865,
+      "date_label": "1865",
+      "era": "industrial",
+      "summary": "Giovanni Caselli's synchronized facsimile machines entered commercial telegraph service between Paris and Lyon in 1865.",
+      "novelty": "Handwritten signatures and drawings could be reproduced at a distant receiving station.",
+      "sources": [
+        {
+          "title": "ITU · Alexander Bain and fax history",
+          "url": "https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=pioneers&issue=04&lang=en&year=2007",
           "kind": "institutional"
         }
       ]
@@ -898,6 +1511,38 @@
       ]
     },
     {
+      "id": "carbon-button-microphone",
+      "name": "Carbon variable-resistance microphone",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1877,
+      "date_label": "1877",
+      "era": "industrial",
+      "summary": "Emile Berliner and other inventors developed carbon-based telephone transmitters in the late 1870s, using sound-driven variations in electrical resistance.",
+      "novelty": "Speech could modulate a comparatively strong electrical signal for intelligible telephone communication.",
+      "sources": [
+        {
+          "title": "Library of Congress · Father of the gramophone",
+          "url": "https://www.loc.gov/loc/lcib/1106/berliner.html",
+          "kind": "institutional"
+        },
+        {
+          "url": "https://www.momics.org/history",
+          "title": "Museum of Microphones · Carbon microphone history",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1876,
+        1878
+      ]
+    },
+    {
       "id": "phonograph",
       "name": "Phonograph",
       "domain": "information-comms",
@@ -940,6 +1585,29 @@
           "title": "Florida Museum of Photographic Arts: The Photogravure Process",
           "url": "https://www.fmopa.org/the-photogravure-process/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "bell-photophone",
+      "name": "Bell–Tainter photophone",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1880,
+      "date_label": "1880",
+      "era": "industrial",
+      "summary": "Bell and Tainter transmitted intelligible speech using reflected light modulated by sound and a photosensitive receiver in 1880.",
+      "novelty": "Voice crossed a free-space optical path without a connecting wire.",
+      "sources": [
+        {
+          "title": "Bell and Tainter · US patent 235496",
+          "url": "https://patentimages.storage.googleapis.com/ad/4c/29/8a0cd2d2103389/US235496.pdf#page=2",
+          "kind": "primary"
         }
       ]
     },
@@ -1221,6 +1889,29 @@
       ]
     },
     {
+      "id": "magnetic-wire-recording",
+      "name": "Poulsen magnetic wire recording",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1898,
+      "date_label": "1898",
+      "era": "industrial",
+      "summary": "Valdemar Poulsen's telegraphone recorded sound as changing magnetization on moving steel wire and recovered it electromagnetically.",
+      "novelty": "Sound could be stored in a magnetic medium without cutting a mechanical groove.",
+      "sources": [
+        {
+          "title": "Computer History Museum · Poulsen records voice on magnetic wire",
+          "url": "https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "telephone-line-loading",
       "name": "Loaded telephone transmission lines",
       "domain": "information-comms",
@@ -1245,6 +1936,29 @@
           "title": "Bell Laboratories Record · Evolution of loading",
           "url": "https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/50s/Bell-Laboratories-Record-1952-06.pdf#page=28",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "korn-photoelectric-facsimile",
+      "name": "Korn photoelectric picture telegraph",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1902,
+      "date_label": "1902",
+      "era": "industrial",
+      "summary": "Arthur Korn demonstrated photoelectric facsimile scanning in 1902, converting image illumination into a signal sent to a receiving recorder.",
+      "novelty": "Continuous tonal photographs could be transmitted as electronically scanned images.",
+      "sources": [
+        {
+          "title": "ITU · Alexander Bain and fax history",
+          "url": "https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=pioneers&issue=04&lang=en&year=2007",
+          "kind": "institutional"
         }
       ]
     },
@@ -1397,6 +2111,29 @@
       ]
     },
     {
+      "id": "condenser-microphone",
+      "name": "Wente electrostatic condenser microphone",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1916,
+      "date_label": "1916",
+      "era": "industrial",
+      "summary": "Edward C. Wente developed a microphone with a tensioned diaphragm and fixed electrode, converting acoustic pressure to changing capacitance.",
+      "novelty": "A low-mass electrostatic transducer enabled precise broadband electroacoustic measurement and recording.",
+      "sources": [
+        {
+          "title": "Mix · 1916 condenser microphone",
+          "url": "https://www.mixonline.com/technology/1916-condenser-microphone-383648",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "carrier-frequency-multiplexing",
       "name": "Carrier frequency-division multiplexing",
       "domain": "information-comms",
@@ -1493,6 +2230,33 @@
       ]
     },
     {
+      "id": "shortwave-beam-radio",
+      "name": "Directional shortwave ionospheric radio",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1924,
+      "date_label": "1924–1926",
+      "era": "industrial",
+      "summary": "Marconi's shortwave trials and beam-service contracts in the 1920s exploited ionospheric propagation and directional antennas for intercontinental links.",
+      "novelty": "Long-distance radio circuits could operate at much higher frequencies and lower transmitter power than early longwave systems.",
+      "sources": [
+        {
+          "title": "Peter Garland · Ionosphere and imperial wireless",
+          "url": "https://journals.sagepub.com/doi/10.1177/08438714221145772",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        1924,
+        1926
+      ]
+    },
+    {
       "id": "mechanical-television-scanning",
       "name": "Nipkow-disc mechanical television",
       "domain": "information-comms",
@@ -1511,6 +2275,52 @@
         {
           "title": "Science Museum Group: Baird televisor",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8067245/baird-televisor-televisor",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "moving-coil-loudspeaker",
+      "name": "Rice–Kellogg moving-coil loudspeaker",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1925,
+      "date_label": "1925",
+      "era": "industrial",
+      "summary": "Rice and Kellogg published their hornless loudspeaker design, using a moving voice coil to drive a diaphragm in a magnetic field.",
+      "novelty": "A compact moderate-power transducer reproduced a broad range of audible frequencies from an electrical signal.",
+      "sources": [
+        {
+          "title": "Mix · Rice and Kellogg modern dynamic loudspeaker",
+          "url": "https://www.mixonline.com/technology/1925-chester-rice-edward-kellogg-general-electric-co-modern-dynamic-loudspeaker-377962",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "yagi-uda-antenna",
+      "name": "Yagi–Uda directional antenna array",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1926,
+      "date_label": "1926",
+      "era": "industrial",
+      "summary": "Yagi and Uda published work on directional arrays containing a driven antenna element and parasitic elements.",
+      "novelty": "A simple passive array concentrated transmit and receive sensitivity into particular directions.",
+      "sources": [
+        {
+          "title": "IEEE Engineering and Technology History · Yagi antenna",
+          "url": "https://ethw.org/Yagi_Antenna",
           "kind": "institutional"
         }
       ]
@@ -1659,6 +2469,29 @@
       ]
     },
     {
+      "id": "blumlein-stereo-recording",
+      "name": "Blumlein two-channel stereo recording",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1931,
+      "date_label": "1931",
+      "era": "industrial",
+      "summary": "Alan Blumlein filed a patent in 1931 describing two-channel recording and reproduction of directional sound, later making experimental stereo recordings.",
+      "novelty": "Preserving separate spatial audio channels allowed sound reproduction with perceived direction.",
+      "sources": [
+        {
+          "title": "Imperial College London · Blumlein stereo sound",
+          "url": "https://www.imperial.ac.uk/news/177582/posthumous-grammy-award-inventor-stereo-sound/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "technicolor-three-strip",
       "name": "Three-strip Technicolor cinema",
       "domain": "information-comms",
@@ -1774,6 +2607,61 @@
       ]
     },
     {
+      "id": "microwave-waveguide-horn",
+      "name": "Microwave waveguide and directional antenna",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1936,
+      "date_label": "1931–1936",
+      "era": "industrial",
+      "summary": "A 1931 Calais–Dover link used parabolic reflectors. Southworth and Barrow demonstrated hollow-metal microwave guides in 1936; Barrow developed horn radiators for directional transmission.",
+      "novelty": "Guided microwave power could be coupled to horn or reflector antennas for directed radio links.",
+      "sources": [
+        {
+          "title": "IEEE Transactions · History of waveguide",
+          "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ethw/8/86/MTT_Waveguide_History.pdf#page=1",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        1931,
+        1936
+      ]
+    },
+    {
+      "id": "klystron-microwave-tube",
+      "name": "Klystron microwave vacuum tube",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1937,
+      "date_label": "1937",
+      "era": "industrial",
+      "summary": "William Hansen and Russell and Sigurd Varian developed the klystron at Stanford in 1937, using resonant cavities and electron bunching to generate or amplify microwave signals.",
+      "novelty": "A vacuum tube could generate or amplify signals at frequencies beyond conventional grids and electrodes.",
+      "sources": [
+        {
+          "title": "Stanford Engineering · The foundation of a new era",
+          "url": "https://engineering100.stanford.edu/stories/the-foundation-of-a-new-era-in-engineering",
+          "kind": "institutional"
+        },
+        {
+          "title": "Varian Associates · An early history",
+          "url": "https://www.cpii.com/docs/files/varian%20associates%20-%20an%20early%20history.pdf#page=5",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "pulse-code-modulation",
       "name": "Pulse-code modulation (PCM)",
       "domain": "information-comms",
@@ -1853,6 +2741,29 @@
       ]
     },
     {
+      "id": "cavity-magnetron",
+      "name": "Resonant-cavity microwave magnetron",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1940,
+      "date_label": "1940",
+      "era": "atomic-digital",
+      "summary": "John Randall and Harry Boot produced a high-power cavity magnetron at Birmingham in 1940.",
+      "novelty": "Compact vacuum devices could generate powerful centimetric microwave radiation for radio systems.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Original cavity magnetron",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co34430/original-cavity-magnetron-developed-by-john-randa",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "frequency-hopping",
       "name": "Frequency-hopping spread spectrum",
       "domain": "information-comms",
@@ -1910,6 +2821,29 @@
           "title": "Bell System Technical Journal · AMPS control functions",
           "url": "https://www.worldradiohistory.com/Archive-Bell-System-Technical-Journal/70s/Bell-System-Technical-Journal-1979-1.pdf#page=43",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "microgroove-vinyl-lp",
+      "name": "Microgroove long-playing vinyl record",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1948,
+      "date_label": "1948",
+      "era": "atomic-digital",
+      "summary": "Columbia introduced its 33⅓ rpm long-playing microgroove disc in 1948, providing extended playback on vinyl.",
+      "novelty": "A single slow-playing disc could hold substantially more recorded music than a conventional 78 rpm side.",
+      "sources": [
+        {
+          "title": "Library of Congress · First long-playing disc",
+          "url": "https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/",
+          "kind": "institutional"
         }
       ]
     },
@@ -1980,6 +2914,56 @@
           "url": "https://www.atsc.org/news/cooperation-created-compatible-color-tv/",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "transistor-pocket-radio",
+      "name": "Regency transistor pocket radio",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1954,
+      "date_label": "1954",
+      "era": "atomic-digital",
+      "summary": "The Regency TR-1 became commercially available in 1954, using transistors in a small battery-powered broadcast receiver.",
+      "novelty": "Radio listening became portable in a pocket-sized receiver with low battery consumption.",
+      "sources": [
+        {
+          "title": "Smithsonian · Regency TR-1 transistor radio",
+          "url": "https://www.si.edu/object/regency-model-tr-1-transistor-radio%3Anmah_713528",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "electronic-phased-array",
+      "name": "Electronically steered phased-array antenna",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1960,
+      "date_label": "c. 1960",
+      "era": "atomic-digital",
+      "summary": "Electronic phase control of antenna arrays was developed in the 1950s and early 1960s, including Lincoln Laboratory's experimental phased-array radars.",
+      "novelty": "Changing relative signal phases rapidly redirected an antenna beam without mechanically rotating the array.",
+      "sources": [
+        {
+          "title": "MIT Lincoln Laboratory · Phased-array radar technology",
+          "url": "https://archive.ll.mit.edu/publications/journal/pdf/vol12_no2/12_2devphasedarray.pdf#page=1",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1958,
+        1963
       ]
     },
     {
@@ -2100,6 +3084,56 @@
           "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "moog-voltage-synthesizer",
+      "name": "Moog voltage-controlled music synthesizer",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1964,
+      "date_label": "1964",
+      "era": "atomic-digital",
+      "summary": "Robert Moog introduced modular electronic music instruments using voltage-controlled oscillators, filters and amplifiers in the 1960s, demonstrating a prototype in 1964.",
+      "novelty": "Musicians could generate and shape new sounds interactively through common electrical control signals.",
+      "sources": [
+        {
+          "title": "MoMA · The Moog at MoMA",
+          "url": "https://www.moma.org/explore/inside_out/2015/03/10/sounds-from-outer-space-the-moog-at-moma/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "dolby-noise-reduction",
+      "name": "Dolby companding noise reduction",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1965,
+      "date_label": "1965–1966",
+      "era": "atomic-digital",
+      "summary": "Ray Dolby founded Dolby Laboratories in 1965 and developed a professional noise-reduction system that applied complementary level-dependent processing during recording and playback.",
+      "novelty": "Recorded sound could retain quiet musical details while suppressing audible tape noise.",
+      "sources": [
+        {
+          "title": "Museum of Broadcast Communications · Dolby noise reduction",
+          "url": "https://www.museum.tv/portfolio-2/dolby-noise-reduction",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1965,
+        1966
       ]
     },
     {
@@ -2243,6 +3277,33 @@
           "url": "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-basics.html",
           "kind": "primary"
         }
+      ]
+    },
+    {
+      "id": "twisted-nematic-lcd",
+      "name": "Twisted-nematic liquid-crystal display",
+      "domain": "information-comms",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1970,
+      "date_label": "1970–1971",
+      "era": "atomic-digital",
+      "summary": "Martin Schadt and Wolfgang Helfrich developed a twisted-nematic electro-optic cell in 1970 and published their results in 1971.",
+      "novelty": "An electric field changed light transmission through a thin low-power optical cell.",
+      "sources": [
+        {
+          "title": "IEEE Proceedings · History of liquid-crystal displays",
+          "url": "https://home.physics.leidenuniv.nl/~eliel/teaching/fmt/kawamoto-history_of_lcds-procieee-2002.pdf#page=12",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        1970,
+        1971
       ]
     },
     {
@@ -2445,6 +3506,88 @@
       ]
     },
     {
+      "id": "tft-active-matrix-lcd",
+      "name": "Thin-film transistor active-matrix LCD",
+      "domain": "information-comms",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1974,
+      "date_label": "1973–1974",
+      "era": "atomic-digital",
+      "summary": "Brody and colleagues developed cadmium-selenide thin-film transistors in 1973; Brody and Fang-Chen Luo demonstrated a flat active-matrix liquid-crystal display in 1974.",
+      "novelty": "Individually switched pixels could retain their selected optical states between refreshes, supporting larger high-resolution panels.",
+      "sources": [
+        {
+          "title": "Society for Information Display · Evolution of TFT displays",
+          "url": "https://sid.onlinelibrary.wiley.com/doi/full/10.1002/msid.1292",
+          "kind": "paper"
+        },
+        {
+          "url": "https://home.physics.leidenuniv.nl/~eliel/teaching/fmt/kawamoto-history_of_lcds-procieee-2002.pdf#page=12",
+          "title": "IEEE Proceedings · History of liquid-crystal displays",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        1973,
+        1974
+      ]
+    },
+    {
+      "id": "upc-laser-barcode",
+      "name": "UPC laser-scanned retail barcode",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1974,
+      "date_label": "Jun 1974",
+      "era": "atomic-digital",
+      "summary": "A supermarket in Troy, Ohio scanned a Universal Product Code at checkout in June 1974 using an optical scanner.",
+      "novelty": "A standardized printed identifier enabled automatic retrieval of a retail item's product record.",
+      "sources": [
+        {
+          "title": "Smithsonian · Supermarket scanner",
+          "url": "https://www.si.edu/object/supermarket-scanner%3Anmah_892778",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "dolby-stereo-surround",
+      "name": "Dolby Stereo matrix cinema surround",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1975,
+      "date_label": "1975–1977",
+      "era": "atomic-digital",
+      "summary": "Dolby introduced its optical stereo release-print format in 1975. Two optical tracks carried matrix-encoded spatial sound; the format reached wide audiences with films released in 1976–77.",
+      "novelty": "Cinemas could reproduce spatial multichannel sound from a compatible two-track photographic release print.",
+      "sources": [
+        {
+          "title": "Dolby · Cinema innovation technology",
+          "url": "https://professional.dolby.com/siteassets/cinema/cie-innovation-tech/cie-innovation-tech-dolby.pdf#page=5",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1975,
+        1977
+      ]
+    },
+    {
       "id": "public-key-crypto",
       "name": "Public-key cryptography",
       "domain": "information-comms",
@@ -2560,6 +3703,29 @@
       ]
     },
     {
+      "id": "usenet-distributed-news",
+      "name": "Usenet distributed discussion newsgroups",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1979,
+      "date_label": "1979",
+      "era": "atomic-digital",
+      "summary": "Tom Truscott and Jim Ellis at Duke devised Usenet in 1979 to distribute categorized messages among Unix computers.",
+      "novelty": "Distributed computers could exchange and replicate public group discussions across their local installations.",
+      "sources": [
+        {
+          "title": "Duke University · A piece of internet history",
+          "url": "https://today.duke.edu/2010/05/usenet.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "udp-datagram-transport",
       "name": "User Datagram Protocol",
       "domain": "information-comms",
@@ -2657,6 +3823,29 @@
       ]
     },
     {
+      "id": "midi-instrument-interface",
+      "name": "MIDI digital musical instrument interface",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1983,
+      "date_label": "1983",
+      "era": "atomic-digital",
+      "summary": "Instrument manufacturers demonstrated MIDI interoperability in 1983, exchanging digital note and control events between electronic musical instruments.",
+      "novelty": "Independent musical devices could coordinate performance using a common event protocol.",
+      "sources": [
+        {
+          "title": "MIDI Association · MIDI begins 1981–1983",
+          "url": "https://midi.org/midi-history-chapter-6-midi-begins-1981-1983",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "tcp-ip",
       "name": "Internet protocol suite",
       "domain": "information-comms",
@@ -2703,6 +3892,29 @@
       ]
     },
     {
+      "id": "digital-micromirror-device",
+      "name": "Digital micromirror projection chip",
+      "domain": "information-comms",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1987,
+      "date_label": "1987",
+      "era": "atomic-digital",
+      "summary": "Larry Hornbeck's group at Texas Instruments created a digital micromirror device in 1987. Digital light processing projectors subsequently used tilting microscopic mirrors to form images.",
+      "novelty": "A dense array of individually switched mirrors modulated projected light one pixel at a time.",
+      "sources": [
+        {
+          "title": "ASME · Digital micromirror device",
+          "url": "https://www.asme.org/about-asme/engineering-history/landmarks/243-digital-micromirror-device",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "erbium-fiber-amplifier",
       "name": "Erbium-doped fiber amplifier (EDFA)",
       "domain": "information-comms",
@@ -2732,6 +3944,39 @@
           "title": "ITU · Handbook on optical fibres, cables and systems",
           "url": "https://www.itu.int/dms_pub/itu-t/opb/hdb/t-hdb-out.10-2009-1-pdf-e.pdf#page=6",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "internet-relay-chat",
+      "name": "Internet Relay Chat protocol",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1988,
+      "date_label": "1988",
+      "era": "atomic-digital",
+      "summary": "Jarkko Oikarinen developed IRC in 1988; interconnected servers delivered real-time text to channels and individual users.",
+      "novelty": "Participants on different servers could conduct synchronous group conversations.",
+      "sources": [
+        {
+          "title": "IETF RFC 2810 · Internet Relay Chat architecture",
+          "url": "https://www.rfc-editor.org/info/rfc2810/",
+          "kind": "standard"
+        },
+        {
+          "title": "Daniel Stenberg · History of IRC",
+          "url": "https://daniel.haxx.se/irchistory.html",
+          "kind": "primary"
+        },
+        {
+          "title": "IETF RFC 1459 · Internet Relay Chat protocol",
+          "url": "https://www.rfc-editor.org/info/rfc1459/",
+          "kind": "standard"
         }
       ]
     },
@@ -2784,6 +4029,33 @@
           "url": "https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2026/0512/Pages/default.aspx",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "active-noise-cancelling-headset",
+      "name": "Active noise-cancelling headset",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1989,
+      "date_label": "1989",
+      "era": "atomic-digital",
+      "summary": "Bose introduced commercial aviation noise-reducing headsets in the late 1980s, using microphones and driven speakers to attenuate unwanted acoustic pressure.",
+      "novelty": "An integrated wearable could actively reduce low-frequency ambient noise at the listener's ear.",
+      "sources": [
+        {
+          "title": "Bose Aviation · Headset history",
+          "url": "https://boseaviation.com/about/history/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1988,
+        1989
       ]
     },
     {
@@ -2879,6 +4151,29 @@
       ]
     },
     {
+      "id": "digital-audio-workstation",
+      "name": "Digital multitrack audio workstation",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1991,
+      "date_label": "1991",
+      "era": "contemporary",
+      "summary": "Digidesign released Pro Tools in 1991, enabling computer-based recording, editing and mixing of multiple digital audio tracks.",
+      "novelty": "An editor could rearrange recorded passages without physically splicing or copying tape.",
+      "sources": [
+        {
+          "title": "Mix · 1991 Digidesign Pro Tools",
+          "url": "https://www.mixonline.com/technology/1991-digidesign-pro-tools-383616",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "gsm-cellular",
       "name": "GSM digital cellular network",
       "domain": "information-comms",
@@ -2930,6 +4225,29 @@
         {
           "title": "Moving Picture Experts Group: MPEG-1 Video",
           "url": "https://mpeg.chiariglione.org/standards/mpeg-1/video.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "pgp-public-key-messaging",
+      "name": "PGP encrypted electronic messaging",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1991,
+      "date_label": "1991",
+      "era": "contemporary",
+      "summary": "Philip Zimmermann released Pretty Good Privacy in 1991, combining public-key methods with symmetric encryption for files and messages.",
+      "novelty": "Network users could encrypt and authenticate messages without relying on a shared secret known in advance.",
+      "sources": [
+        {
+          "title": "Internet Hall of Fame · Philip Zimmermann",
+          "url": "https://www.internethalloffame.org/inductee/philip-zimmermann/",
           "kind": "institutional"
         }
       ]
@@ -3084,6 +4402,29 @@
           "title": "IEEE Communications Society: MIMO Concept Patented",
           "url": "https://www.comsoc.org/node/20051",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "qr-matrix-barcode",
+      "name": "QR two-dimensional matrix barcode",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1994,
+      "date_label": "1994",
+      "era": "contemporary",
+      "summary": "Denso Wave introduced QR Code in 1994 for rapid reading of machine-readable identifiers arranged in a two-dimensional grid.",
+      "novelty": "Two-dimensional coding stored substantially more data and allowed rapid orientation-independent optical scanning.",
+      "sources": [
+        {
+          "title": "Denso Wave · QR Code development story",
+          "url": "https://www.denso-wave.com/en/technology/vol1.html",
+          "kind": "primary"
         }
       ]
     },
@@ -3263,6 +4604,33 @@
       ]
     },
     {
+      "id": "microencapsulated-eink",
+      "name": "Microencapsulated electrophoretic e-paper",
+      "domain": "information-comms",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1998,
+      "date_label": "1997–1998",
+      "era": "contemporary",
+      "summary": "MIT researchers working with the newly formed E Ink company reported microencapsulated electrophoretic ink in 1998, controlling charged pigment particles electrically.",
+      "novelty": "A reflective display could retain a readable image with little power between updates.",
+      "sources": [
+        {
+          "title": "Comiskey et al. · Electrophoretic ink for printed displays",
+          "url": "https://facultystaff.richmond.edu/~sabrash/seminar/Outside%20Speaker%20Papers%20and%20Abstracts/Zehner%20-%20eink%20nature%20paper.pdf#page=1",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        1997,
+        1998
+      ]
+    },
+    {
       "id": "search-engine",
       "name": "Link-ranked web search",
       "domain": "information-comms",
@@ -3378,6 +4746,34 @@
       ]
     },
     {
+      "id": "passive-uhf-rfid",
+      "name": "Passive UHF EPC radio-frequency identification",
+      "domain": "information-comms",
+      "subdomain": "writing",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2004,
+      "date_label": "2004",
+      "era": "contemporary",
+      "summary": "The EPC Gen2 UHF air-interface standard defined communication between supply-chain readers and passive tags energized by the reader's radio field.",
+      "novelty": "Identified items could be read wirelessly in bulk without individual batteries or direct optical access.",
+      "sources": [
+        {
+          "url": "https://ref.gs1.org/standards/gen2/#page=5",
+          "title": "GS1 · EPC UHF Gen2 air-interface standard",
+          "kind": "standard"
+        },
+        {
+          "url": "https://ref-pd.gs1.org/architecture/system-architecture/",
+          "title": "GS1 · System architecture",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
       "id": "delay-tolerant-networking",
       "name": "Delay-tolerant networking",
       "domain": "information-comms",
@@ -3402,6 +4798,38 @@
           "title": "NASA · Delay-tolerant networking",
           "url": "https://www.nasa.gov/reference/delay-disruption-tolerant-networking-overview/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "projected-capacitive-multitouch",
+      "name": "Transparent projected-capacitive multitouch panel",
+      "domain": "information-comms",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2007,
+      "date_label": "2006–2007",
+      "era": "contemporary",
+      "year_range": [
+        2006,
+        2007
+      ],
+      "summary": "Apple’s 2006 patent publication described a transparent capacitive grid using conductive ITO electrodes to detect simultaneous contacts; the 2007 iPhone commercially demonstrated multi-touch.",
+      "novelty": "Independently sensed touch positions enabled multi-finger gestures on a visible display.",
+      "sources": [
+        {
+          "title": "Apple · Multipoint touchscreen patent application US20060097991A1",
+          "url": "https://patentimages.storage.googleapis.com/18/a7/9c/0235bbbfba60b4/US20060097991A1.pdf#page=1",
+          "kind": "primary"
+        },
+        {
+          "title": "Apple · iPhone introduction",
+          "url": "https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+          "kind": "primary"
         }
       ]
     },
@@ -3463,6 +4891,29 @@
           "title": "IEEE · OFDM across LTE and 5G NR",
           "url": "https://technav.ieee.org/topic/ofdm/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "coherent-dsp-optical-fiber",
+      "name": "100 Gb/s coherent digital optical transmission",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2010,
+      "date_label": "2010",
+      "era": "contemporary",
+      "summary": "A field trial upgraded an installed 1,800 km optical fiber link with a real-time coherent 100 Gb/s polarization-multiplexed channel.",
+      "novelty": "Digital processing of optical phase and polarization enabled high-capacity transmission on existing long-haul fiber.",
+      "sources": [
+        {
+          "title": "Optica · Real-time coherent 100 Gbit/s field trial",
+          "url": "https://opg.optica.org/abstract.cfm?uri=ofc-2010-PDPD1",
+          "kind": "paper"
         }
       ]
     },
@@ -3541,6 +4992,34 @@
         {
           "title": "RFC 7540: HTTP/2",
           "url": "https://www.rfc-editor.org/rfc/rfc7540.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "adaptive-http-video-streaming",
+      "name": "Adaptive-bitrate HTTP video streaming",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2017,
+      "date_label": "2017",
+      "era": "contemporary",
+      "summary": "RFC 8216 standardized HTTP Live Streaming in 2017 after earlier deployment. HLS and MPEG-DASH offer alternative encoded media segments so a player can select a bitrate suited to available throughput.",
+      "novelty": "Video delivery could respond to network throughput using ordinary HTTP requests and pre-encoded media variants.",
+      "sources": [
+        {
+          "title": "IETF RFC 8216 · HTTP Live Streaming",
+          "url": "https://www.rfc-editor.org/rfc/rfc8216",
+          "kind": "standard"
+        },
+        {
+          "title": "IETF RFC 9317 · Operational considerations for streaming media",
+          "url": "https://www.rfc-editor.org/rfc/rfc9317.html",
           "kind": "standard"
         }
       ]
@@ -3686,6 +5165,29 @@
       ]
     },
     {
+      "id": "webrtc-real-time-media",
+      "name": "WebRTC real-time browser media",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2021,
+      "date_label": "2021",
+      "era": "contemporary",
+      "summary": "W3C standardized WebRTC 1.0 in 2021, after initial drafts in 2011. Browser APIs support negotiated real-time audio, video and data streams between endpoints.",
+      "novelty": "Browser applications could establish interactive media sessions with interoperable Web interfaces.",
+      "sources": [
+        {
+          "title": "W3C · WebRTC 1.0",
+          "url": "https://www.w3.org/TR/webrtc/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
       "id": "http3-quic-web",
       "name": "HTTP/3 over QUIC",
       "domain": "information-comms",
@@ -3752,6 +5254,38 @@
           "url": "https://www.itu.int/imt-2030/",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "direct-to-cell-satellite",
+      "name": "Direct-to-cell satellite voice and text relay",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2024,
+      "date_label": "2023–2024",
+      "era": "contemporary",
+      "summary": "AST SpaceMobile reported voice calls using ordinary handsets via BlueWalker 3 in April 2023; SpaceX exchanged text messages through Starlink direct-to-cell satellites in January 2024.",
+      "novelty": "A conventional cellular handset communicated directly with a radio endpoint aboard a satellite for voice or text.",
+      "sources": [
+        {
+          "title": "SpaceX · First direct-to-cell text messages",
+          "url": "https://www.starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf#page=1",
+          "kind": "primary"
+        },
+        {
+          "title": "AST SpaceMobile · First space-based voice call on unmodified handsets",
+          "url": "https://ast-science.com/ast-spacemobile-makes-history-in-cellular-connectivity-completing-the-first-ever-space-based-voice-call-using-everyday-unmodified-smartphones/",
+          "kind": "primary"
+        }
+      ],
+      "year_range": [
+        2023,
+        2024
       ]
     },
     {
@@ -4420,6 +5954,48 @@
       "confidence": "inferred"
     },
     {
+      "from": "condenser-microphone",
+      "to": "active-noise-cancelling-headset",
+      "type": "enables",
+      "note": "Acoustic microphones sense the noise to be attenuated.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "moving-coil-loudspeaker",
+      "to": "active-noise-cancelling-headset",
+      "type": "enables",
+      "note": "Electrically driven acoustic transducers produce controlled sound in the earcup.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "negative-feedback-amplifier",
+      "to": "active-noise-cancelling-headset",
+      "type": "enables",
+      "note": "Feedback control provided the principle for counteracting measured unwanted pressure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "digital-audio-workstation",
+      "to": "adaptive-http-video-streaming",
+      "type": "enables",
+      "note": "Digital production and editing workflows supply encoded sound tracks for network streaming.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "digital-video-coding",
+      "to": "adaptive-http-video-streaming",
+      "type": "enables",
+      "note": "Standard compressed video encodings provided multiple segment renditions for bitrate selection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "http-html",
+      "to": "adaptive-http-video-streaming",
+      "type": "requires",
+      "note": "Media playlists and segments are fetched through HTTP.",
+      "confidence": "inferred"
+    },
+    {
       "from": "des-block-cipher",
       "to": "aes-encryption",
       "type": "enables",
@@ -4431,6 +6007,27 @@
       "to": "aes-encryption",
       "type": "enables",
       "note": "Digital processors implement standardized block-cipher transformations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "caesar-shift-cipher",
+      "to": "alberti-polyalphabetic-disk",
+      "type": "derives-from",
+      "note": "Successive alphabetic substitutions extend the fixed-substitution principle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "frequency-analysis-cryptanalysis",
+      "to": "alberti-polyalphabetic-disk",
+      "type": "enables",
+      "note": "Changing substitutions reduces the usefulness of the letter-frequency method documented by Al-Kindi.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "calotype-negative",
+      "to": "albumen-photographic-print",
+      "type": "enables",
+      "note": "Photographic negatives supplied the original for making albumen positive prints.",
       "confidence": "inferred"
     },
     {
@@ -4452,6 +6049,13 @@
       "to": "alphabet",
       "type": "derives-from",
       "note": "Alphabetic scripts repurposed familiar signs to stand for individual sounds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "carbon-button-microphone",
+      "to": "amplitude-modulated-radiotelephony",
+      "type": "enables",
+      "note": "Microphones converted speech into electrical variation suitable for modulation.",
       "confidence": "inferred"
     },
     {
@@ -4532,10 +6136,45 @@
       ]
     },
     {
+      "from": "needle-electric-telegraph",
+      "to": "bain-electric-facsimile",
+      "type": "enables",
+      "note": "An electrical line carried instantaneous scanning signals to another station.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pendulum-clock",
+      "to": "bain-electric-facsimile",
+      "type": "enables",
+      "note": "Synchronized pendulum motion coordinated transmission and reception scans.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fourier-analysis",
       "to": "bandlimited-sampling-theorem",
       "type": "requires",
       "note": "A bandlimited Fourier representation made exact waveform reconstruction from sample values possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hauy-embossed-letter-books",
+      "to": "barbier-night-writing",
+      "type": "enables",
+      "note": "Haüy’s established school for blind readers provided the setting in which Barbier’s tactile code was introduced.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telephone",
+      "to": "bell-photophone",
+      "type": "derives-from",
+      "note": "The ability to transduce speech into a signal was extended to a beam of light.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alberti-polyalphabetic-disk",
+      "to": "bellaso-keyword-cipher",
+      "type": "derives-from",
+      "note": "A shared keyword selects changing alphabets following the earlier polyalphabetic approach.",
       "confidence": "inferred"
     },
     {
@@ -4593,6 +6232,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "condenser-microphone",
+      "to": "blumlein-stereo-recording",
+      "type": "enables",
+      "note": "Microphones captured separate audio signals from different spatial positions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "moving-coil-loudspeaker",
+      "to": "blumlein-stereo-recording",
+      "type": "enables",
+      "note": "Separated speakers reproduced the spatial information in two channels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "phonograph",
+      "to": "blumlein-stereo-recording",
+      "type": "requires",
+      "note": "Sound recording and playback made storage of two audio channels meaningful.",
+      "confidence": "inferred"
+    },
+    {
       "from": "rotor-enigma-cipher",
       "to": "bombe-cryptanalysis",
       "type": "requires",
@@ -4621,10 +6281,34 @@
       ]
     },
     {
-      "from": "alphabet",
+      "from": "barbier-night-writing",
       "to": "braille-script",
-      "type": "enables",
-      "note": "A finite character set could be represented by distinct raised-dot patterns.",
+      "type": "derives-from",
+      "note": "Braille adapted Barbier's tactile dots into more compact cells representing written characters.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Canadian Journal of Disability Studies · Valentin Haüy museum and library",
+          "url": "https://cjds.uwaterloo.ca/index.php/cjds/article/download/579/847",
+          "kind": "paper"
+        },
+        {
+          "title": "Fondation Napoléon · Charles Barbier, language innovator",
+          "url": "https://napoleon.org/en/history-of-the-two-empires/articles/charles-barbier-a-language-innovator-in-the-first-empire/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Musée Louis Braille · Barbier the Intuitive",
+          "url": "https://www.museelouisbraille.com/en/barbier-l-intuitif",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "latin-alphabet",
+      "to": "caesar-shift-cipher",
+      "type": "requires",
+      "note": "Caesar's correspondence used an ordered alphabet of Roman letters.",
       "confidence": "inferred"
     },
     {
@@ -4649,6 +6333,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "telephone",
+      "to": "carbon-button-microphone",
+      "type": "enables",
+      "note": "Speech transmission created demand for a practical electrical transmitter.",
+      "confidence": "inferred"
+    },
+    {
       "from": "quadruplex-telegraph",
       "to": "carrier-frequency-multiplexing",
       "type": "enables",
@@ -4667,6 +6358,27 @@
       "to": "carrier-frequency-multiplexing",
       "type": "enables",
       "note": "Loaded telephone circuits and improved transmission design supported long-distance multichannel service.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bain-electric-facsimile",
+      "to": "caselli-pantelegraph",
+      "type": "derives-from",
+      "note": "Caselli made practical the synchronised facsimile transmission principle pioneered by Bain.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "ITU · Alexander Bain and fax history",
+          "url": "https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=pioneers&issue=04&lang=en&year=2007",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "radar",
+      "to": "cavity-magnetron",
+      "type": "enables",
+      "note": "The demand for shorter-wavelength radar motivated the development of the high-power cavity tube.",
       "confidence": "inferred"
     },
     {
@@ -4709,6 +6421,27 @@
       "to": "coaxial-cable",
       "type": "enables",
       "note": "Distributed impedance and loss analysis guided choice of transmission-line geometry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "digital-signal-processor",
+      "to": "coherent-dsp-optical-fiber",
+      "type": "enables",
+      "note": "Parallel digital filters separated the two polarizations and compensated for pulse spreading along the fibre.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fiber-optics",
+      "to": "coherent-dsp-optical-fiber",
+      "type": "requires",
+      "note": "The coherent channel transmits light through installed optical fiber.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-wdm",
+      "to": "coherent-dsp-optical-fiber",
+      "type": "enables",
+      "note": "Wavelength-multiplexed links provided the infrastructure upgraded with coherent 100 Gb/s channels.",
       "confidence": "inferred"
     },
     {
@@ -4876,6 +6609,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "carbon-button-microphone",
+      "to": "condenser-microphone",
+      "type": "enables",
+      "note": "Prior electroacoustic microphone technology established the need for more accurate transduction.",
+      "confidence": "inferred"
+    },
+    {
       "from": "dynamo",
       "to": "continuous-wave-radio-alternator",
       "type": "enables",
@@ -4944,6 +6684,20 @@
           "kind": "standard"
         }
       ]
+    },
+    {
+      "from": "pottery",
+      "to": "cylinder-seal-impression",
+      "type": "enables",
+      "note": "Workable clay recorded a repeatable impression from an engraved seal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bell-photophone",
+      "to": "deep-space-laser-link",
+      "type": "enables",
+      "note": "Free-space optical communication demonstrated modulation and remote detection of a light beam.",
+      "confidence": "inferred"
     },
     {
       "from": "communication-satellite",
@@ -5016,6 +6770,13 @@
       "confidence": "projected"
     },
     {
+      "from": "optical-intersatellite-relay",
+      "to": "deep-space-optical-network",
+      "type": "enables",
+      "note": "Experience pointing narrow laser beams between moving spacecraft could guide acquisition and tracking over interplanetary distances.",
+      "confidence": "projected"
+    },
+    {
       "from": "huffman-entropy-coding",
       "to": "deflate-lossless-compression",
       "type": "requires",
@@ -5072,10 +6833,59 @@
       "confidence": "inferred"
     },
     {
+      "from": "dolby-stereo-surround",
+      "to": "digital-audio-workstation",
+      "type": "enables",
+      "note": "Multichannel cinema sound created demand for digital recording, editing and mixing workflows.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "magnetic-tape-recording",
+      "to": "digital-audio-workstation",
+      "type": "enables",
+      "note": "Multitrack tape editing established the recording and mixing workflows transferred to digital workstations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "midi-instrument-interface",
+      "to": "digital-audio-workstation",
+      "type": "enables",
+      "note": "MIDI events allowed workstation arrangements to coordinate electronic instruments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pulse-code-modulation",
+      "to": "digital-audio-workstation",
+      "type": "requires",
+      "note": "Digital audio records represent recorded sound as numerical samples for editing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "digital-micromirror-device",
+      "type": "enables",
+      "note": "Dense semiconductor circuitry provided individual pixel-address control for moving mirrors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "motion-pictures",
+      "to": "digital-micromirror-device",
+      "type": "enables",
+      "note": "Projection of moving images established the function served by electronically switched mirror arrays.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ccd-image-sensor",
       "to": "digital-video-coding",
       "type": "enables",
       "note": "Electronic image arrays produced digital video frames for coding.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "digital-micromirror-device",
+      "to": "digital-video-coding",
+      "type": "enables",
+      "note": "Electronic cinema projection created an exhibition application for digitally encoded motion pictures.",
       "confidence": "inferred"
     },
     {
@@ -5104,6 +6914,27 @@
       "to": "digital-video-coding",
       "type": "enables",
       "note": "Broadcast standards supplied picture formats and timing requirements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "leo-satellite-broadband",
+      "to": "direct-to-cell-satellite",
+      "type": "enables",
+      "note": "Low-orbit communications satellites provide the platform for adding cellular radio access.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mobile-broadband-lte",
+      "to": "direct-to-cell-satellite",
+      "type": "requires",
+      "note": "The demonstration exchanged messages through a standard mobile LTE radio interface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sms",
+      "to": "direct-to-cell-satellite",
+      "type": "requires",
+      "note": "Cellular text messaging was the demonstrated service.",
       "confidence": "inferred"
     },
     {
@@ -5149,6 +6980,41 @@
       "confidence": "projected"
     },
     {
+      "from": "magnetic-tape-recording",
+      "to": "dolby-noise-reduction",
+      "type": "enables",
+      "note": "Magnetic audio recordings introduced the hiss that the noise-reduction system addressed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "negative-feedback-amplifier",
+      "to": "dolby-noise-reduction",
+      "type": "enables",
+      "note": "Analog amplification and level control made complementary recording and playback processing practical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "blumlein-stereo-recording",
+      "to": "dolby-stereo-surround",
+      "type": "enables",
+      "note": "Two-channel reproduction established the basis for recovering a spatial sound field.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dolby-noise-reduction",
+      "to": "dolby-stereo-surround",
+      "type": "enables",
+      "note": "Noise-reduction processing improved the quality of optical cinema soundtracks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-sound-film",
+      "to": "dolby-stereo-surround",
+      "type": "requires",
+      "note": "Two recorded optical film tracks carried the cinema audio.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mail-transfer",
       "to": "domain-name-system",
       "type": "enables",
@@ -5170,6 +7036,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "radar",
+      "to": "electronic-phased-array",
+      "type": "enables",
+      "note": "Radar surveillance created a practical demand for rapid beam steering.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "yagi-uda-antenna",
+      "to": "electronic-phased-array",
+      "type": "enables",
+      "note": "Multiple radiating elements demonstrated how combining fields shapes directional radiation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ascii-network",
       "to": "email",
       "type": "enables",
@@ -5188,6 +7068,41 @@
       "to": "email",
       "type": "enables",
       "note": "Mail between users on one time-shared machine came first.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "guidonian-staff-notation",
+      "to": "engraved-music-plates",
+      "type": "requires",
+      "note": "Engraved plates reproduce staff lines, notes and other score symbols.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "intaglio-printing",
+      "to": "engraved-music-plates",
+      "type": "requires",
+      "note": "Engraved music plates use incised lines that carry ink.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printed-book-pagination",
+      "to": "engraved-music-plates",
+      "type": "enables",
+      "note": "Walsh adapted plate page numbering and other editorial details for the composite edition.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Alan Howard · John Eccles’s Collection of Songs (1704)",
+          "url": "https://online.ucpress.edu/jm/article/40/3/370/197049/John-Eccles-s-Collection-of-Songs-1704-and-John",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "printing-press",
+      "to": "engraved-music-plates",
+      "type": "enables",
+      "note": "Printing equipment and book distribution created an established commercial market for engraved music editions.",
       "confidence": "inferred"
     },
     {
@@ -5280,6 +7195,34 @@
       ]
     },
     {
+      "from": "xerox-alto-workstation",
+      "to": "ethernet",
+      "type": "enables",
+      "note": "The Alto workstations at PARC needed a shared link to exchange files and reach a common laser printer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paper",
+      "to": "fabriano-water-powered-paper",
+      "type": "requires",
+      "note": "Hydraulic rag mills prepared fibre slurry for forming paper sheets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-driven-trip-hammer",
+      "to": "fabriano-water-powered-paper",
+      "type": "enables",
+      "note": "Water-driven hammers repeatedly pounded wet rags to separate the fibres for paper sheets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "fabriano-water-powered-paper",
+      "type": "requires",
+      "note": "A waterwheel drove repeated rag-pulp hammering.",
+      "confidence": "inferred"
+    },
+    {
       "from": "glassmaking",
       "to": "fiber-optics",
       "type": "requires",
@@ -5360,10 +7303,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "fabriano-water-powered-paper",
+      "to": "fourdrinier-paper-machine",
+      "type": "derives-from",
+      "note": "Mechanical preparation of paper furnish preceded continuous forming of sheets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "caesar-shift-cipher",
+      "to": "frequency-analysis-cryptanalysis",
+      "type": "enables",
+      "note": "Fixed substitution preserves characteristic letter frequency patterns, the property exploited by Al-Kindi.",
+      "confidence": "inferred"
+    },
+    {
       "from": "vacuum-tube-oscillator",
       "to": "frequency-hopping",
       "type": "enables",
       "note": "Radio oscillators provide a selectable carrier frequency.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printing-press",
+      "to": "ged-cast-stereotype",
+      "type": "requires",
+      "note": "A composed relief printing forme was reproduced as a whole page plate.",
       "confidence": "inferred"
     },
     {
@@ -5390,6 +7354,39 @@
         {
           "title": "NASA history: Experimental communications satellites, 1958–1995",
           "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "klystron-microwave-tube",
+      "to": "geostationary-communications-relay",
+      "type": "enables",
+      "note": "Microwave amplifiers supported satellite communication ground terminals.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Stanford Engineering · The foundation of a new era",
+          "url": "https://engineering100.stanford.edu/stories/the-foundation-of-a-new-era-in-engineering",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "phoenician-consonantal-script",
+      "to": "greek-vowel-alphabet",
+      "type": "derives-from",
+      "note": "Greek scribes adapted the Phoenician inventory to represent Greek speech.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Metropolitan Museum · Alphabet origins",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet",
+          "kind": "institutional"
+        },
+        {
+          "url": "https://www.thebritishacademy.ac.uk/blog/introducing-new-international-project-ancient-writing/",
+          "title": "British Academy · Ancient writing",
           "kind": "institutional"
         }
       ]
@@ -5430,6 +7427,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "writing",
+      "to": "guidonian-staff-notation",
+      "type": "enables",
+      "note": "Written marks on ruled lines represent different pitches.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "drawplate-wire-drawing",
+      "to": "gutta-percha-cable",
+      "type": "enables",
+      "note": "Drawing made long copper conductors of even diameter that could be coated continuously with insulation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "telegraph",
       "to": "gutta-percha-cable",
       "type": "enables",
@@ -5442,6 +7453,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "albumen-photographic-print",
+      "to": "halftone-screen-printing",
+      "type": "enables",
+      "note": "Widely distributed photographic prints created a market for reproduction of photographic tones in printed publications.",
+      "confidence": "inferred"
     },
     {
       "from": "gelatin-dry-plate",
@@ -5469,6 +7487,20 @@
       "to": "halftone-screen-printing",
       "type": "enables",
       "note": "Relief printing could reproduce screened dots as raised ink-bearing features.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "latin-alphabet",
+      "to": "hauy-embossed-letter-books",
+      "type": "requires",
+      "note": "Haüy's books reproduced recognizable ordinary letters in raised form.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printing-press",
+      "to": "hauy-embossed-letter-books",
+      "type": "enables",
+      "note": "Printing equipment could impress tactile raised characters into sheets.",
       "confidence": "inferred"
     },
     {
@@ -5605,6 +7637,27 @@
       ]
     },
     {
+      "from": "bsd-sockets",
+      "to": "internet-relay-chat",
+      "type": "enables",
+      "note": "A server could listen on one socket and use separate connections to pass messages among clients and peer servers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tcp-ip",
+      "to": "internet-relay-chat",
+      "type": "requires",
+      "note": "Interconnected IRC servers use reliable internet transport for text messages.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "usenet-distributed-news",
+      "to": "internet-relay-chat",
+      "type": "enables",
+      "note": "Network discussion groups established demand for many-user text communication.",
+      "confidence": "inferred"
+    },
+    {
       "from": "tcp-ip",
       "to": "ipv6",
       "type": "derives-from",
@@ -5715,6 +7768,48 @@
       "confidence": "inferred"
     },
     {
+      "from": "microwave-waveguide-horn",
+      "to": "klystron-microwave-tube",
+      "type": "enables",
+      "note": "Waveguide technology handled microwave output from resonant cavity sources.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-tube-oscillator",
+      "to": "klystron-microwave-tube",
+      "type": "enables",
+      "note": "Earlier electronic vacuum-tube oscillators demonstrated carrier generation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "korean-metal-movable-type",
+      "type": "enables",
+      "note": "Casting allows durable individual characters to be manufactured from metal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "woodblock-printing",
+      "to": "korean-metal-movable-type",
+      "type": "enables",
+      "note": "East Asian block printing established how inked relief characters reproduce text on paper.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "caselli-pantelegraph",
+      "to": "korn-photoelectric-facsimile",
+      "type": "derives-from",
+      "note": "Point-by-point image telegraphy was extended to optically scanning photographs.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photography",
+      "to": "korn-photoelectric-facsimile",
+      "type": "enables",
+      "note": "Photographs supplied images for photoelectric scanning and transmission.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electronic-computer",
       "to": "laser-xerographic-printer",
       "type": "enables",
@@ -5764,6 +7859,25 @@
       "confidence": "inferred"
     },
     {
+      "from": "greek-vowel-alphabet",
+      "to": "latin-alphabet",
+      "type": "derives-from",
+      "note": "Etruscan adoption of Greek signs mediated the emergence of Roman letters.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Metropolitan Museum · Alphabet origins",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet",
+          "kind": "institutional"
+        },
+        {
+          "url": "https://www.metmuseum.org/essays/etruscan-language-and-inscriptions",
+          "title": "Metropolitan Museum · Etruscan language and inscriptions",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "error-correcting-codes",
       "to": "ldpc-sparse-parity-check",
       "type": "derives-from",
@@ -5796,6 +7910,13 @@
       "to": "leo-satellite-broadband",
       "type": "requires",
       "note": "The system uses a constellation of communications relay satellites.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-phased-array",
+      "to": "leo-satellite-broadband",
+      "type": "requires",
+      "note": "Electronic beam steering lets the terminals track rapidly moving spacecraft.",
       "confidence": "inferred"
     },
     {
@@ -5896,10 +8017,10 @@
       ]
     },
     {
-      "from": "printing-press",
+      "from": "engraved-music-plates",
       "to": "lithographic-printing",
       "type": "enables",
-      "note": "Press impressions transferred ink from stone to successive sheets.",
+      "note": "The expense of engraving music created a use case for Senefelder's cheaper printing process.",
       "confidence": "inferred"
     },
     {
@@ -5959,10 +8080,31 @@
       "confidence": "inferred"
     },
     {
-      "from": "phonograph",
+      "from": "magnetic-wire-recording",
       "to": "magnetic-tape-recording",
+      "type": "derives-from",
+      "note": "Magnetic wire recording established the principle of storing audio in longitudinal magnetic patterns.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "drawplate-wire-drawing",
+      "to": "magnetic-wire-recording",
       "type": "enables",
-      "note": "Recorded sound created a use for another reusable recording medium.",
+      "note": "Smooth steel wire of uniform diameter could travel past a recording head at nearly constant spacing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "magnetic-wire-recording",
+      "type": "requires",
+      "note": "Changing magnetic flux generated the playback signal from magnetized wire.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "phonograph",
+      "to": "magnetic-wire-recording",
+      "type": "enables",
+      "note": "Replaying recorded sound established the capability magnetic recording addressed.",
       "confidence": "inferred"
     },
     {
@@ -5994,6 +8136,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "guidonian-staff-notation",
+      "to": "mersenne-string-acoustics",
+      "type": "enables",
+      "note": "Named pitch intervals supplied musical relationships for physical measurements of string vibration.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bronze-casting",
       "to": "metal-type-punch-matrix",
       "type": "enables",
@@ -6022,6 +8171,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "paper",
+      "to": "microencapsulated-eink",
+      "type": "enables",
+      "note": "Reflective paper established a readable display medium whose appearance electronic ink sought to reproduce.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tft-active-matrix-lcd",
+      "to": "microencapsulated-eink",
+      "type": "enables",
+      "note": "Active-matrix addressing provided a way to select pixels in later electrophoretic displays.",
+      "confidence": "inferred"
+    },
+    {
       "from": "photographic-roll-film",
       "to": "microfilm-archive",
       "type": "requires",
@@ -6040,6 +8203,13 @@
       "to": "microfilm-archive",
       "type": "enables",
       "note": "Large collections of printed pages created a need for compact preservation copies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "phonograph",
+      "to": "microgroove-vinyl-lp",
+      "type": "requires",
+      "note": "Groove-based recording and playback supplied the physical mechanism for long-playing records.",
       "confidence": "inferred"
     },
     {
@@ -6099,18 +8269,11 @@
       "confidence": "inferred"
     },
     {
-      "from": "coaxial-cable",
+      "from": "cavity-magnetron",
       "to": "microwave-relay",
       "type": "enables",
-      "note": "TD-2 was developed to supplement existing broadband coaxial telephone routes.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Bell System Technical Journal · The TD-2 microwave radio relay system",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1951.tb03695.x",
-          "kind": "paper"
-        }
-      ]
+      "note": "Wartime microwave engineering advanced practical centimetric-wave components for subsequent communications equipment.",
+      "confidence": "inferred"
     },
     {
       "from": "fm-radio",
@@ -6127,25 +8290,18 @@
       ]
     },
     {
+      "from": "microwave-waveguide-horn",
+      "to": "microwave-relay",
+      "type": "enables",
+      "note": "Guides and horn transitions convey and radiate microwave signals between radio terminals.",
+      "confidence": "inferred"
+    },
+    {
       "from": "negative-feedback-amplifier",
       "to": "microwave-relay",
       "type": "enables",
       "note": "Linear gain helped preserve the integrity of multiplexed signals through repeater chains.",
       "confidence": "inferred"
-    },
-    {
-      "from": "radar",
-      "to": "microwave-relay",
-      "type": "enables",
-      "note": "Microwave engineering developed during the war contributed radio components to commercial relays.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Bell System Technical Journal · The TD-2 microwave radio relay system",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1951.tb03695.x",
-          "kind": "paper"
-        }
-      ]
     },
     {
       "from": "superheterodyne-receiver",
@@ -6160,6 +8316,41 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "coaxial-cable",
+      "to": "microwave-waveguide-horn",
+      "type": "enables",
+      "note": "High-frequency transmission-line engineering analyzed how electromagnetic fields propagate within conductive structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hertz-electromagnetic-waves",
+      "to": "microwave-waveguide-horn",
+      "type": "enables",
+      "note": "Radio waves could propagate through appropriately dimensioned conductive guides.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microprocessor",
+      "to": "midi-instrument-interface",
+      "type": "enables",
+      "note": "Programmable digital electronics enabled synthesis systems to encode and interpret musical events.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "moog-voltage-synthesizer",
+      "to": "midi-instrument-interface",
+      "type": "enables",
+      "note": "Electronic instruments offered controllable sound-generation parameters for interchange of performance data.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-phased-array",
+      "to": "mimo-spatial-multiplexing",
+      "type": "enables",
+      "note": "Multi-element antenna engineering supported control of multiple radio paths.",
+      "confidence": "inferred"
     },
     {
       "from": "matrix-algebra",
@@ -6316,6 +8507,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "transistor-pocket-radio",
+      "to": "mobile-phone",
+      "type": "enables",
+      "note": "Compact transistor radios showed the practicality of portable battery-powered radio equipment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mersenne-string-acoustics",
+      "to": "moog-voltage-synthesizer",
+      "type": "enables",
+      "note": "Predictable frequency and pitch relationships support electronic musical tuning.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-tube-oscillator",
+      "to": "moog-voltage-synthesizer",
+      "type": "enables",
+      "note": "Electronic oscillators supplied repeatable tone generation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "alphabet",
       "to": "morse-code",
       "type": "enables",
@@ -6393,6 +8605,20 @@
       ]
     },
     {
+      "from": "amplitude-modulated-radiotelephony",
+      "to": "moving-coil-loudspeaker",
+      "type": "enables",
+      "note": "Broadcast reception created demand for audible electrically reproduced speech and music.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "moving-coil-loudspeaker",
+      "type": "enables",
+      "note": "Electromagnetic transduction provided the physical basis for turning a changing current into diaphragm motion.",
+      "confidence": "inferred"
+    },
+    {
       "from": "compact-disc",
       "to": "mp3-audio",
       "type": "enables",
@@ -6428,6 +8654,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "microgroove-vinyl-lp",
+      "to": "mp3-audio",
+      "type": "enables",
+      "note": "Long-form recorded-music formats established a listening and distribution use case later served by compressed audio.",
+      "confidence": "inferred"
+    },
+    {
       "from": "pulse-code-modulation",
       "to": "mp3-audio",
       "type": "requires",
@@ -6460,6 +8693,13 @@
       "to": "needle-electric-telegraph",
       "type": "requires",
       "note": "Deflecting a magnetic needle with a current supplied the instrument's letter-indication mechanism.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gray-electrical-conduction",
+      "to": "needle-electric-telegraph",
+      "type": "enables",
+      "note": "Insulated conducting wires carried current to distant indicator needles while keeping adjacent circuits separate.",
       "confidence": "inferred"
     },
     {
@@ -6804,6 +9044,62 @@
       "confidence": "inferred"
     },
     {
+      "from": "upc-laser-barcode",
+      "to": "passive-uhf-rfid",
+      "type": "enables",
+      "note": "Standardized item identifiers and supply-chain records provided an application for radio identification.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "passive-uhf-rfid",
+      "type": "enables",
+      "note": "Radio signaling enabled exchange of identifiers by electromagnetic waves.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "email",
+      "to": "pgp-public-key-messaging",
+      "type": "enables",
+      "note": "Networked email provided a practical application for message encryption and signatures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "pgp-public-key-messaging",
+      "type": "requires",
+      "note": "Public-key encryption lets senders establish protected message keys with recipients.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "alphabet",
+      "to": "phoenician-consonantal-script",
+      "type": "derives-from",
+      "note": "Phoenician signs developed from the earlier consonantal alphabet.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Metropolitan Museum · Alphabet origins",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "shore-tuning-fork",
+      "to": "phonautograph",
+      "type": "enables",
+      "note": "Known-frequency vibration provided a reference for acoustic traces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "phonautograph",
+      "to": "phonograph",
+      "type": "enables",
+      "note": "A moving stylus could inscribe the vibrations of an acoustic membrane on a recording surface.",
+      "confidence": "inferred"
+    },
+    {
       "from": "telegraph",
       "to": "phonograph",
       "type": "enables",
@@ -6902,11 +9198,25 @@
       ]
     },
     {
-      "from": "printing-press",
+      "from": "ged-cast-stereotype",
       "to": "plaster-stereotype-printing",
       "type": "requires",
-      "note": "A composed page supplied the master forme for casting a duplicate printing plate.",
+      "note": "Plaster-mould stereotyping casts a whole relief page plate from an existing composed forme, the function established by early cast stereotypes.",
       "confidence": "inferred"
+    },
+    {
+      "from": "learning-with-errors",
+      "to": "post-quantum-cryptography",
+      "type": "derives-from",
+      "note": "The standardized ML-KEM key encapsulation mechanism builds on the module variant of learning with errors.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NIST · FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard",
+          "url": "https://csrc.nist.gov/pubs/fips/203/final",
+          "kind": "standard"
+        }
+      ]
     },
     {
       "from": "public-key-crypto",
@@ -6979,10 +9289,31 @@
       ]
     },
     {
-      "from": "alphabet",
+      "from": "printing-press",
+      "to": "printed-book-pagination",
+      "type": "enables",
+      "note": "Printed editions gave numbered references a stable location across many copies.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Gonville and Caius College · Foliation and pagination",
+          "url": "https://www.cai.cam.ac.uk/discover/library/online-exhibitions/print-and-material-book/foliation-and-pagination",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "fabriano-water-powered-paper",
       "to": "printing-press",
       "type": "enables",
-      "note": "A small set of letters made movable type economical.",
+      "note": "European production of rag paper supplied printable sheets for large editions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "latin-alphabet",
+      "to": "printing-press",
+      "type": "enables",
+      "note": "Roman-letter alphabets made the number of sorts manageable for European text printing.",
       "confidence": "inferred"
     },
     {
@@ -7035,6 +9366,13 @@
       ]
     },
     {
+      "from": "touchscreen",
+      "to": "projected-capacitive-multitouch",
+      "type": "requires",
+      "note": "Capacitive touch sensing provides the physical principle extended to multiple independently sensed positions.",
+      "confidence": "inferred"
+    },
+    {
       "from": "algebra",
       "to": "public-key-crypto",
       "type": "enables",
@@ -7082,6 +9420,27 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "reed-solomon-codes",
+      "to": "qr-matrix-barcode",
+      "type": "requires",
+      "note": "Reed–Solomon redundancy supports recovery when parts of the QR symbol are damaged.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "upc-laser-barcode",
+      "to": "qr-matrix-barcode",
+      "type": "derives-from",
+      "note": "Machine-readable product identification established the barcode application that two-dimensional codes extended.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-relay",
+      "to": "quadruplex-telegraph",
+      "type": "requires",
+      "note": "Relays sensitive to current strength and polarity separated simultaneous messages on the same wire.",
+      "confidence": "inferred"
     },
     {
       "from": "telegraph",
@@ -7264,6 +9623,13 @@
       ]
     },
     {
+      "from": "bellaso-keyword-cipher",
+      "to": "rotor-enigma-cipher",
+      "type": "derives-from",
+      "note": "Repeated changing substitutions provided a conceptual antecedent for mechanically changing mappings.",
+      "confidence": "inferred"
+    },
+    {
       "from": "typewriter",
       "to": "rotor-enigma-cipher",
       "type": "enables",
@@ -7282,6 +9648,13 @@
       "to": "rsa-public-key-signatures",
       "type": "derives-from",
       "note": "Public-key cryptography established the asymmetric-key model implemented by RSA.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printed-book-pagination",
+      "to": "scientific-journal",
+      "type": "enables",
+      "note": "Stable pagination allowed more precise citations and indexes across printed editions.",
       "confidence": "inferred"
     },
     {
@@ -7362,6 +9735,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "wireless-telegraphy",
+      "to": "shortwave-beam-radio",
+      "type": "derives-from",
+      "note": "Earlier radio signalling supplied the transmitting and receiving techniques extended to shortwave links.",
+      "confidence": "inferred"
+    },
+    {
       "from": "aes-encryption",
       "to": "signal-ratchet",
       "type": "enables",
@@ -7381,6 +9761,20 @@
           "kind": "primary"
         }
       ]
+    },
+    {
+      "from": "internet-relay-chat",
+      "to": "signal-ratchet",
+      "type": "enables",
+      "note": "Networked synchronous chat established a use case for private interactive text messaging.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pgp-public-key-messaging",
+      "to": "signal-ratchet",
+      "type": "enables",
+      "note": "End-to-end encryption of messages established the application later improved with continuously refreshed keys.",
+      "confidence": "inferred"
     },
     {
       "from": "public-key-crypto",
@@ -7514,18 +9908,30 @@
       "confidence": "inferred"
     },
     {
-      "from": "touchscreen",
+      "from": "projected-capacitive-multitouch",
       "to": "smartphone",
       "type": "requires",
-      "note": "The screen senses the finger gestures used to navigate pages.",
+      "note": "The 2007 iPhone depended on a display sensing simultaneous finger positions.",
       "confidence": "documented",
       "sources": [
+        {
+          "title": "Apple · Multipoint touchscreen patent application US20060097991A1",
+          "url": "https://patentimages.storage.googleapis.com/18/a7/9c/0235bbbfba60b4/US20060097991A1.pdf#page=1",
+          "kind": "primary"
+        },
         {
           "title": "Apple · iPhone introduction",
           "url": "https://www.apple.com/uk/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
           "kind": "primary"
         }
       ]
+    },
+    {
+      "from": "tft-active-matrix-lcd",
+      "to": "smartphone",
+      "type": "enables",
+      "note": "Thin active-matrix displays made compact high-resolution phone interfaces practical.",
+      "confidence": "inferred"
     },
     {
       "from": "wifi",
@@ -7588,6 +9994,13 @@
       "to": "spark-gap-radio-transmitter",
       "type": "enables",
       "note": "Hertz tested Maxwell's prediction of radiated electromagnetic waves with spark excitation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourdrinier-paper-machine",
+      "to": "steam-rotary-printing",
+      "type": "enables",
+      "note": "Machine-made paper supplied increasingly large quantities of sheets for powered printing.",
       "confidence": "inferred"
     },
     {
@@ -7834,6 +10247,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "korn-photoelectric-facsimile",
+      "to": "television",
+      "type": "enables",
+      "note": "Scanning an optical image into an electrical signal supported later electronic image transmission.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mechanical-television-scanning",
       "to": "television",
       "type": "enables",
@@ -7859,6 +10279,27 @@
       "to": "television",
       "type": "enables",
       "note": "Tunable RF conversion enabled reception and amplification of modulated television signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mosfet",
+      "to": "tft-active-matrix-lcd",
+      "type": "enables",
+      "note": "Field-effect transistor architecture provided a basis for electronically switching individual pixel states.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nematic-cyanobiphenyl",
+      "to": "tft-active-matrix-lcd",
+      "type": "enables",
+      "note": "Stable room-temperature nematic materials supported practical panel operation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "twisted-nematic-lcd",
+      "to": "tft-active-matrix-lcd",
+      "type": "requires",
+      "note": "A liquid-crystal electro-optic cell is the image-producing element in this active-matrix display.",
       "confidence": "inferred"
     },
     {
@@ -7988,6 +10429,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "bipolar-junction-transistor",
+      "to": "transistor-pocket-radio",
+      "type": "requires",
+      "note": "Transistors replaced the bulky power-hungry vacuum tubes of radio receivers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "superheterodyne-receiver",
+      "to": "transistor-pocket-radio",
+      "type": "requires",
+      "note": "The receiver used frequency conversion to recover the desired broadcast station.",
+      "confidence": "inferred"
+    },
+    {
       "from": "maxwell-electromagnetism",
       "to": "transmission-line-equations",
       "type": "enables",
@@ -7999,6 +10454,20 @@
       "to": "transmission-line-equations",
       "type": "enables",
       "note": "Long undersea cables exposed the pulse distortion and attenuation that distributed line theory addressed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "twisted-nematic-lcd",
+      "type": "enables",
+      "note": "Transparent plates form the thin enclosure for a controlled liquid-crystal layer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optics-theory",
+      "to": "twisted-nematic-lcd",
+      "type": "enables",
+      "note": "Control of light polarization allows molecular reorientation to vary transmission.",
       "confidence": "inferred"
     },
     {
@@ -8079,6 +10548,34 @@
       "confidence": "projected"
     },
     {
+      "from": "laser",
+      "to": "upc-laser-barcode",
+      "type": "requires",
+      "note": "A scanned laser spot reads optical contrast in the printed bars.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "offset-lithography",
+      "to": "upc-laser-barcode",
+      "type": "enables",
+      "note": "Mass printing supplied consistently reproduced high-contrast product markings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "email",
+      "to": "usenet-distributed-news",
+      "type": "enables",
+      "note": "Network text exchange established an asynchronous messaging model for group discussion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "unix",
+      "to": "usenet-distributed-news",
+      "type": "requires",
+      "note": "The first system exchanged news between Unix hosts using Unix-to-Unix copy.",
+      "confidence": "inferred"
+    },
+    {
       "from": "continuous-wave-radio-alternator",
       "to": "vacuum-tube-oscillator",
       "type": "enables",
@@ -8154,6 +10651,34 @@
       "type": "enables",
       "note": "Wavelet compression could reduce the amount of hologram data sent to the panel for each frame.",
       "confidence": "projected"
+    },
+    {
+      "from": "active-noise-cancelling-headset",
+      "to": "webrtc-real-time-media",
+      "type": "enables",
+      "note": "Wearable noise reduction improves listening to interactive voice and media in noisy surroundings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "digital-video-coding",
+      "to": "webrtc-real-time-media",
+      "type": "enables",
+      "note": "Compressed digital video made real-time media transport practical on variable-bandwidth links.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "udp-datagram-transport",
+      "to": "webrtc-real-time-media",
+      "type": "enables",
+      "note": "Datagram transport supports latency-sensitive interactive audio and video.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "world-wide-web",
+      "to": "webrtc-real-time-media",
+      "type": "requires",
+      "note": "WebRTC exposes real-time communication through interoperable browser APIs.",
+      "confidence": "inferred"
     },
     {
       "from": "calotype-negative",
@@ -8350,6 +10875,13 @@
       ]
     },
     {
+      "from": "cylinder-seal-impression",
+      "to": "writing",
+      "type": "enables",
+      "note": "Seals placed repeatable administrative marks on goods and clay records, a practice that supported early record keeping.",
+      "confidence": "inferred"
+    },
+    {
       "from": "figurative-art",
       "to": "writing",
       "type": "enables",
@@ -8415,6 +10947,20 @@
       "to": "xerography",
       "type": "enables",
       "note": "Optically projected document images could modulate the charge image.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "shortwave-beam-radio",
+      "to": "yagi-uda-antenna",
+      "type": "enables",
+      "note": "Directional radio communication created demand for compact antennas with increased gain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spark-gap-radio-transmitter",
+      "to": "yagi-uda-antenna",
+      "type": "enables",
+      "note": "Radiating and receiving conductors formed the basis of the directional array.",
       "confidence": "inferred"
     }
   ]

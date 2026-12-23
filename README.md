@@ -8,12 +8,12 @@ The graph is plain JSON, checked by a Rust compiler and served as static files. 
 
 ## At a glance
 
-| Edition 2.3.0, reviewed through 2026-12-22 | |
+| Edition 2.4.0, reviewed through 2026-12-22 | |
 | --- | --- |
-| Milestones | 1,611 |
-| Dependencies | 4,062 (max DAG depth 51) |
+| Milestones | 2,202 |
+| Dependencies | 5,413 (max DAG depth 55) |
 | Open frontier targets | 114 (100% with 7-factor forecasts & Monte Carlo models) |
-| Applied-science fields | 10 (158–168 milestones each) |
+| Applied-science fields | 10 (217–227 milestones each) |
 | Abstraction levels | 6 (L0–L5) |
 | Eras | 11, from Paleolithic to deep frontier |
 | Roots | 2, both Paleolithic: `stone-tools` and `controlled-fire` |
@@ -26,11 +26,11 @@ These figures describe one edition. `tot stats` prints the current ones.
 
 | Level | Name | Example | Milestones |
 | --- | --- | --- | ---: |
-| L0 | Principles & Formalisms | thermodynamics | 196 |
-| L1 | Substrates & Matter | stainless steel | 136 |
-| L2 | Primitives & Processes | transistor | 780 |
-| L3 | Instruments & Machines | microprocessor | 360 |
-| L4 | Systems & Infrastructure | electric grid | 128 |
+| L0 | Principles & Formalisms | thermodynamics | 258 |
+| L1 | Substrates & Matter | stainless steel | 176 |
+| L2 | Primitives & Processes | transistor | 1,100 |
+| L3 | Instruments & Machines | microprocessor | 479 |
+| L4 | Systems & Infrastructure | electric grid | 178 |
 | L5 | Horizons & Autonomous Loops | self-fuelling fusion plant | 11 |
 
 ## Quick start for people

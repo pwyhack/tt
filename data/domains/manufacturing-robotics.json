@@ -319,6 +319,38 @@
       ]
     },
     {
+      "id": "reusable-cast-iron-mould",
+      "name": "Reusable iron implement casting mould",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -300,
+      "year_range": [
+        -350,
+        -250
+      ],
+      "date_label": "c. 300 BCE",
+      "era": "classical",
+      "summary": "Ancient Chinese implement moulds preserved in museum replicas date to about 300 BCE. Permanent moulds allowed multiple iron implements to be poured from the same cavity.",
+      "novelty": "A reusable mould made repeated cast-iron tools to a common shape.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Cast iron implement moulds",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co19570/cast-iron-implement-moulds-about-300-bc",
+          "kind": "institutional"
+        },
+        {
+          "title": "Han Rubin and Chen Jianli · Casting iron in ancient China",
+          "url": "https://archaeology.pku.edu.cn/2013Casting-iron-in-ancient-China.pdf#page=9",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "pattern-loom",
       "name": "Pattern loom",
       "domain": "manufacturing-robotics",
@@ -347,6 +379,33 @@
           "title": "Hook-shaft pattern loom - the world's first pattern loom — Google Arts & Culture",
           "url": "https://artsandculture.google.com/asset/hook-shaft-pattern-loom-the-world-s-first-pattern-loom/pgFqrIc_CUXLAw",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "water-driven-trip-hammer",
+      "name": "Water-driven trip hammer",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 20,
+      "year_range": [
+        1,
+        50
+      ],
+      "date_label": "c. 20 CE",
+      "era": "classical",
+      "summary": "Han-era scholar Huan Tan described a water-powered tilt hammer for pounding. Rotary water power repeatedly raised and released a hammer.",
+      "novelty": "A continuous prime mover could deliver repeated impacts without an operator lifting the hammer.",
+      "sources": [
+        {
+          "title": "National Cheng Kung University · Historical Chinese mill mechanisms",
+          "url": "https://seismoscope.allshookup.org/design-reconstruct-seismoscope.pdf#page=32",
+          "kind": "paper"
         }
       ]
     },
@@ -383,6 +442,87 @@
       ]
     },
     {
+      "id": "tensioned-frame-saw",
+      "name": "Tensioned blade frame saw",
+      "domain": "manufacturing-robotics",
+      "subdomain": "hand-tools",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 90,
+      "year_range": [
+        81,
+        96
+      ],
+      "date_label": "81–96 CE",
+      "era": "classical",
+      "summary": "A Roman altar from Domitian's reign depicts a frame saw. A surrounding frame holds a slender toothed blade under tension.",
+      "novelty": "A tensioned thin blade cut narrower kerfs without buckling during use.",
+      "sources": [
+        {
+          "title": "LIGNORAMA Wood and Tool Museum · Frame saws",
+          "url": "https://www.lignorama.com/frame-saws/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "roman-iron-hand-plane",
+      "name": "Iron-bladed carpenter's hand plane",
+      "domain": "manufacturing-robotics",
+      "subdomain": "hand-tools",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 100,
+      "year_range": [
+        50,
+        400
+      ],
+      "date_label": "Roman period",
+      "era": "classical",
+      "summary": "An iron carpenter's plane blade from Roman Caerleon preserves evidence of wood planing with a sharpened iron edge held in a tool body.",
+      "novelty": "A blade supported by a sole shaved a surface to a controlled flat profile.",
+      "sources": [
+        {
+          "title": "Museum Wales · Roman iron plane blade",
+          "url": "https://museum.wales/collections/online/object/80f15fde-2d4d-3666-b598-353b08d0aada/Roman-iron-plane-blade/?field0=with_images&field1=database&page=207&value0=1&value1=mwl",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "flywheel-pump-drill",
+      "name": "Flywheel pump drill",
+      "domain": "manufacturing-robotics",
+      "subdomain": "hand-tools",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 150,
+      "year_range": [
+        1,
+        400
+      ],
+      "date_label": "Roman period",
+      "era": "classical",
+      "summary": "Pump drills are attested in the Roman period. Pumping a crossbar winds and unwinds a cord about a weighted spindle to bore or abrade material.",
+      "novelty": "A flywheel rewound the cord after each stroke, converting repeated downward motion into alternating rotation.",
+      "sources": [
+        {
+          "title": "Ilan · Ground stone components of ancient drills",
+          "url": "https://journals.ed.ac.uk/lithicstudies/en/article/download/1642/2305?inline=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "water-powered-sawmill",
       "name": "Water-powered reciprocating sawmill",
       "domain": "manufacturing-robotics",
@@ -407,6 +547,110 @@
       "year_range": [
         200,
         300
+      ]
+    },
+    {
+      "id": "drawloom-pattern-harness",
+      "name": "Drawloom with selectable pattern harness",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 600,
+      "year_range": [
+        400,
+        618
+      ],
+      "date_label": "before Tang dynasty",
+      "era": "medieval",
+      "summary": "The China Silk Museum dates the developed drawloom before the Tang period. An assistant selected groups of warp threads using a pattern harness while a weaver operated the loom.",
+      "novelty": "A stored harness arrangement let weavers repeat complex motifs across long silk fabrics.",
+      "sources": [
+        {
+          "title": "China Silk Museum · Traditional looms of the Silk Roads",
+          "url": "https://www.chinasilkmuseum.com/zz/info_96.aspx?itemid=26752",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "monumental-iron-mould-casting",
+      "name": "Monumental cast-iron mould casting",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 724,
+      "date_label": "724 CE",
+      "era": "medieval",
+      "summary": "The enormous cast-iron oxen and other sculptural anchors of China's Pujin floating bridge date to 724 CE. The castings demonstrate the mature large-scale iron foundry techniques of the Tang era.",
+      "novelty": "Large iron components could be cast at their installation site using shaped moulds and sustained supplies of molten metal.",
+      "sources": [
+        {
+          "title": "Li et al. · Early cast iron pier from China",
+          "url": "https://hmsjournal.org/index.php/home/article/download/73/71#page=5",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "horizontal-treadle-loom",
+      "name": "Horizontal foot-treadle weaving loom",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1050,
+      "year_range": [
+        1000,
+        1100
+      ],
+      "date_label": "11th century",
+      "era": "medieval",
+      "summary": "Textual and archaeological evidence places the horizontal loom with foot-operated heddles in northwestern Europe in the eleventh century, including elements excavated at Coppergate.",
+      "novelty": "Foot-controlled shedding freed both hands to handle the shuttle and beat in weft.",
+      "sources": [
+        {
+          "title": "York Archaeological Trust · Textile production at Coppergate",
+          "url": "https://www.collections.yorkarchaeologicaltrust.co.uk/files/original/74500/GB2837-PUB-AY-17-11_Textile-Production-at-16-22-Coppergate_P-Walton.pdf#page=87",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "drawplate-wire-drawing",
+      "name": "Drawplate metal wire drawing",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1200,
+      "year_range": [
+        1000,
+        1400
+      ],
+      "date_label": "medieval period",
+      "era": "medieval",
+      "summary": "Medieval wire drawers pulled metal through progressively smaller holes in a plate, sometimes using a rocking seat to increase the drawing force.",
+      "novelty": "Controlled deformation produced long metal wire at selected diameters.",
+      "sources": [
+        {
+          "title": "Musée national de la Renaissance · Le banc d'orfèvre",
+          "url": "https://musee-renaissance.fr/sites/renaissance/files/complement/bancdorfevre/textes.html",
+          "kind": "institutional"
+        }
       ]
     },
     {
@@ -462,6 +706,33 @@
       "year_range": [
         1200,
         1299
+      ]
+    },
+    {
+      "id": "water-blown-medieval-blast-furnace",
+      "name": "Water-driven blast furnace bellows",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1250,
+      "year_range": [
+        1200,
+        1300
+      ],
+      "date_label": "13th century",
+      "era": "medieval",
+      "summary": "Medieval blast furnaces in Sweden's Bergslagen region used water-driven bellows and tapped liquid iron and slag; regional blast furnace use dates to the early thirteenth century.",
+      "novelty": "Continuous forced air sustained high-temperature iron production for foundries.",
+      "sources": [
+        {
+          "title": "Ekomuseum Bergslagen · Blast furnaces",
+          "url": "https://ekomuseum.se/en/vill-du-veta-mer/masugnen/",
+          "kind": "institutional"
+        }
       ]
     },
     {
@@ -551,6 +822,88 @@
       ]
     },
     {
+      "id": "flyer-bobbin-spinning-wheel",
+      "name": "Foot-driven flyer and bobbin spinning wheel",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1500,
+      "year_range": [
+        1475,
+        1530
+      ],
+      "date_label": "c. 1500",
+      "era": "early-modern",
+      "summary": "The Saxony spinning wheel appeared by the late fifteenth century. Its flyer guides yarn around a bobbin while differential rotation winds it and foot drive turns the wheel.",
+      "novelty": "Twisting and winding could proceed together, leaving both hands available for drafting fibres.",
+      "sources": [
+        {
+          "title": "University of Toronto · Medieval textiles",
+          "url": "https://www.economics.utoronto.ca/munro5/L08MedTextiles.pdf#page=67",
+          "kind": "institutional"
+        },
+        {
+          "title": "Horniman Museum · Saxon spinning wheel",
+          "url": "https://www.horniman.ac.uk/object/34.110/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "stocking-frame-knitting",
+      "name": "Stocking-frame mechanical knitting",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1589,
+      "date_label": "1589",
+      "era": "early-modern",
+      "summary": "William Lee developed a knitting frame in 1589 which used a row of mechanically manipulated needles to knit stockings; versions remained in use for centuries.",
+      "novelty": "Knitted loops could be formed across a whole row mechanically.",
+      "sources": [
+        {
+          "title": "Science Museum Group · William Lee",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp15237/william-lee",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "dangon-figured-drawloom",
+      "name": "Dangon figured-fabric drawloom",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1610,
+      "year_range": [
+        1605,
+        1615
+      ],
+      "date_label": "c. 1610",
+      "era": "early-modern",
+      "summary": "Claude Dangon improved the figured drawloom around 1610 in Lyon. Seven treadles selected background weave sequences while an assistant controlled an additional pattern harness.",
+      "novelty": "Complex figured textiles could combine a regular background weave with selected overlay motifs.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Model of Dangon's draw loom of c. 1610",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co44931",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "bouchon-punched-tape-loom",
       "name": "Bouchon perforated-paper loom selector",
       "domain": "manufacturing-robotics",
@@ -620,6 +973,29 @@
       ]
     },
     {
+      "id": "hindley-wheel-cutting-engine",
+      "name": "Hindley precision wheel-cutting engine",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1741,
+      "date_label": "1741",
+      "era": "early-modern",
+      "summary": "Instrument maker John Smeaton recalled seeing Henry Hindley's York workshop in 1741, including a wheel-cutting engine with a dividing plate and a finely toothed wheel driven by an endless screw.",
+      "novelty": "Indexed motion produced accurately spaced gear teeth and divisions for instruments.",
+      "sources": [
+        {
+          "title": "Smeaton · Observations on the graduation of astronomical instruments",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Observations_on_the_Graduation_of_Astronomical_Instruments%3B_With_an_Explanation_of_the_Method_Invented_by_the_Late_Mr._Henry_Hindley%2C_of_York%2C_Clock-Maker_%28IA_jstor-106613%29.pdf#page=19",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "vaucanson-automatic-loom",
       "name": "Vaucanson automatic figured loom",
       "domain": "manufacturing-robotics",
@@ -644,6 +1020,33 @@
       "year_range": [
         1740,
         1750
+      ]
+    },
+    {
+      "id": "spinning-jenny",
+      "name": "Multi-spindle spinning jenny",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1764,
+      "year_range": [
+        1764,
+        1770
+      ],
+      "date_label": "1764",
+      "era": "industrial",
+      "summary": "James Hargreaves developed the spinning jenny around 1764, multiplying the hand spinner's output with parallel spindles driven together.",
+      "novelty": "One operator could draft and twist multiple yarns simultaneously.",
+      "sources": [
+        {
+          "title": "Historic England · Industrial heritage: textile industry",
+          "url": "https://cms.historicengland.org.uk/content/docs/education/explorer/teachers-kit-textile-industry-pdf/#page=1",
+          "kind": "institutional"
+        }
       ]
     },
     {
@@ -744,6 +1147,57 @@
       ]
     },
     {
+      "id": "cylindrical-carding-engine",
+      "name": "Cylindrical textile carding engine",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1775,
+      "date_label": "1775",
+      "era": "industrial",
+      "summary": "Richard Arkwright's 1775 carding machine used card-covered cylinders to comb fibres before spinning. An example survives in the Science Museum collection.",
+      "novelty": "Continuous mechanical carding supplied more consistent fibre feedstock to spinning frames.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Arkwright's carding machine",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co44551/carding-machine-by-arkwright-1775-believed-to-be-from-cromford-mill-carding",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "spinning-mule",
+      "name": "Crompton hybrid spinning mule",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1779,
+      "date_label": "1779",
+      "era": "industrial",
+      "summary": "Samuel Crompton's mule combined the water frame's drafting rollers with the jenny's moving spindle carriage, producing fine, uniform cotton yarn.",
+      "novelty": "Industrial spinners could make fine yarn with coordinated drafting, twisting and winding.",
+      "sources": [
+        {
+          "title": "European Route of Industrial Heritage · Textile processes",
+          "url": "https://www.erih.net/fileadmin/Mediendatenbank/Downloads/7_SERVICE/SERVICE_DOWNLOADS/ERIH_Brochures/ERIH-BROCHURE_EN_10.2017.pdf#page=30",
+          "kind": "institutional"
+        },
+        {
+          "title": "Strutt's North Mill · The spinning mule",
+          "url": "https://www.belpernorthmill.org.uk/collections/our-favourite-things/the-spinning-mule/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "grooved-rolling-mill",
       "name": "Sheet and grooved-roll iron mills",
       "domain": "manufacturing-robotics",
@@ -791,6 +1245,33 @@
           "title": "Edmund Cartwright",
           "url": "https://collection.sciencemuseumgroup.org.uk/people/ap13666/cartwright-edmund",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "saw-tooth-cotton-gin",
+      "name": "Whitney toothed cotton gin",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1794,
+      "year_range": [
+        1793,
+        1794
+      ],
+      "date_label": "1794 patent",
+      "era": "industrial",
+      "summary": "Eli Whitney received a patent for his improved cotton gin in March 1794. The rotating toothed cylinder pulled cotton fibres through a grate that excluded seeds.",
+      "novelty": "Short-staple cotton could be cleaned much faster for subsequent spinning.",
+      "sources": [
+        {
+          "title": "US National Archives · Cotton gin patent drawing",
+          "url": "https://www.archives.gov/milestone-documents/patent-for-cotton-gin",
+          "kind": "primary"
         }
       ]
     },
@@ -863,6 +1344,29 @@
         {
           "title": "Computer History Museum · Punched cards control a Jacquard loom",
           "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "precision-metal-planer",
+      "name": "Roberts reciprocating metal planer",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1817,
+      "date_label": "1817",
+      "era": "industrial",
+      "summary": "Richard Roberts built a metal planing machine in 1817, guiding a cutting tool and reciprocating workpiece to generate flat metal surfaces. The machine survives in the Science Museum.",
+      "novelty": "Machine-guided straight cuts formed large planar ways and bearing surfaces.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Richard Roberts",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp19725",
           "kind": "institutional"
         }
       ]
@@ -955,6 +1459,29 @@
         {
           "title": "John H Hall - Harpers Ferry National Historical Park (U.S. National Park Service)",
           "url": "https://home.nps.gov/hafe/learn/historyculture/john-h-hall.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ring-spinning-frame",
+      "name": "Ring-and-traveller spinning frame",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1828,
+      "date_label": "1828 patent",
+      "era": "industrial",
+      "summary": "John Thorp patented the ring spinning frame in 1828. A traveller moving around a ring twisted and wound yarn onto a continually rotating spindle; ring spinning later became widespread.",
+      "novelty": "A continuously operating spindle formed and wound yarn without the mule's reciprocating carriage.",
+      "sources": [
+        {
+          "title": "European Route of Industrial Heritage · Textile processes",
+          "url": "https://www.erih.net/fileadmin/Mediendatenbank/Downloads/7_SERVICE/SERVICE_DOWNLOADS/ERIH_Brochures/ERIH-BROCHURE_EN_10.2017.pdf#page=30",
           "kind": "institutional"
         }
       ]
@@ -1149,6 +1676,29 @@
       ]
     },
     {
+      "id": "gear-hobbing",
+      "name": "Generating gear hobbing",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1856,
+      "date_label": "1856 patent",
+      "era": "industrial",
+      "summary": "Christian Schiele patented a screw-shaped generating cutter for cylindrical gears in 1856. The cutter and gear blank rotate in a fixed relation, progressively forming teeth.",
+      "novelty": "Continuous generating motion replaced separate indexed cuts for each tooth.",
+      "sources": [
+        {
+          "title": "Gear Cutting Tools: Science and Engineering",
+          "url": "https://api.pageplace.de/preview/DT0400.9781351712224_A31470338/preview-9781351712224_A31470338.pdf#page=36",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "universal-milling-machine",
       "name": "Brown and Sharpe universal milling machine",
       "domain": "manufacturing-robotics",
@@ -1292,6 +1842,29 @@
       ]
     },
     {
+      "id": "continuous-corrugated-board",
+      "name": "Continuous corrugated board manufacturing",
+      "domain": "manufacturing-robotics",
+      "subdomain": "production-systems",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1895,
+      "date_label": "1895",
+      "era": "industrial",
+      "summary": "Sefton Manufacturing Company built a continuous corrugated-board machine in 1895. Later heated sections dried the bonded corrugated and liner sheets as they advanced.",
+      "novelty": "Continuous fluting and lamination produced inexpensive stiff packaging board in long runs.",
+      "sources": [
+        {
+          "title": "Corrugated industry curriculum · History of corrugated manufacture",
+          "url": "https://old.careersincorrugated.com/Content/UserFiles/2014/PDFs/CorrugatedCurricula/Corrugated_Curricula_Final_Mod_2_Part_2.pdf#page=5",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "gauge-blocks",
       "name": "Stackable gauge blocks",
       "domain": "manufacturing-robotics",
@@ -1343,6 +1916,34 @@
       ]
     },
     {
+      "id": "automatic-bottle-fill-cap",
+      "name": "Automatic beverage filling and capping machine",
+      "domain": "manufacturing-robotics",
+      "subdomain": "production-systems",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1902,
+      "date_label": "1902",
+      "era": "industrial",
+      "summary": "Automatic can-making lines coordinated forming and seaming in the 1890s. In 1902 William Painter introduced an eight-head automatic soda bottling machine combining filling and crown-cap application.",
+      "novelty": "Multiple filled bottles could be sealed in a repeating mechanical cycle.",
+      "sources": [
+        {
+          "title": "ASME · Crown Cork and Soda Filling Machine",
+          "url": "https://www.asme.org/about-asme/engineering-history/landmarks/174-crown-cork-and-soda-filling-machine",
+          "kind": "institutional"
+        },
+        {
+          "title": "Library of Congress HAER · American Can Company",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/md/md1100/md1146/data/md1146data.pdf#page=19",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "verneuil-flame-fusion",
       "name": "Verneuil flame-fusion crystal growth",
       "domain": "manufacturing-robotics",
@@ -1372,6 +1973,38 @@
       "year_range": [
         1902,
         1904
+      ]
+    },
+    {
+      "id": "oxyacetylene-torch-welding",
+      "name": "Oxyacetylene torch welding and cutting",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1903,
+      "year_range": [
+        1902,
+        1905
+      ],
+      "date_label": "1903 industrial use",
+      "era": "industrial",
+      "summary": "Fouché patented an oxyacetylene welding torch in 1902. Fouché and Picard's torch reached industrial use in 1903; gas cutting adaptation followed, allowing metal joining and separation by concentrated flame.",
+      "novelty": "Portable gas-fed equipment made localized fusion welding practical without an electrical arc.",
+      "sources": [
+        {
+          "title": "INPI · Le chalumeau (1902)",
+          "url": "https://www.inpi.fr/le-chalumeau-1902",
+          "kind": "institutional"
+        },
+        {
+          "title": "Naval Historical Society of Australia · Development and use of oxy-acetylene",
+          "url": "https://navyhistory.au/letters-development-and-use-of-oxy-acetylene/",
+          "kind": "institutional"
+        }
       ]
     },
     {
@@ -1449,6 +2082,29 @@
           "title": "K-12 Research Guide: Assembly Line - AskUs",
           "url": "https://askus.thehenryford.org/K12/faq/433848",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "interlocking-slider-zipper",
+      "name": "Interlocking slider zipper fastener",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1913,
+      "date_label": "1913 patent filing",
+      "era": "industrial",
+      "summary": "Gideon Sundback's June 1913 separable-fastener patent application specifies interlocking rows operated by a sliding cam, a major step toward the modern zipper.",
+      "novelty": "A single sliding action engaged or separated a series of small fastener elements along fabric edges.",
+      "sources": [
+        {
+          "title": "US1236783 · Separable fastener",
+          "url": "https://patentimages.storage.googleapis.com/3e/c3/6a/b953f875a37c4f/US1236783.pdf#page=2",
+          "kind": "primary"
         }
       ]
     },
@@ -1554,6 +2210,65 @@
           "title": "NASA proceedings · A historical view on the Bridgman method",
           "url": "https://ntrs.nasa.gov/api/citations/19930002495/downloads/19930002495.pdf#page=208",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "wire-arc-directed-energy-deposition",
+      "name": "Wire-arc directed-energy deposition",
+      "domain": "manufacturing-robotics",
+      "subdomain": "additive-manufacturing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1926,
+      "year_range": [
+        1925,
+        1926
+      ],
+      "date_label": "1926 patent",
+      "era": "industrial",
+      "summary": "Ralph Baker patented arc-based layered metal deposition in 1926. By 1983, shape welding using a continuously fed wire and arc had been applied to large metal components.",
+      "novelty": "Layered metal deposition from wire could build large near-net-shape parts without a mould.",
+      "sources": [
+        {
+          "title": "Wire Arc Additive Manufacturing for Aluminium-Lithium Alloys: A Review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9959163/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "recirculating-ball-screw",
+      "name": "Recirculating ball-screw actuator",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1928,
+      "year_range": [
+        1928,
+        1931
+      ],
+      "date_label": "1928 patent filing",
+      "era": "industrial",
+      "summary": "A 1928 ball-bearing screw patent application describes load-bearing balls between screw and nut and recirculation passages. Rolling contact reduces friction as rotation becomes translation.",
+      "novelty": "Precise linear travel could carry load with much less sliding friction than a conventional leadscrew.",
+      "sources": [
+        {
+          "title": "US1831080 · Ball bearing screw and nut",
+          "url": "https://patentimages.storage.googleapis.com/0f/a0/3d/5c05ae6e68228d/US1831080.pdf#page=2",
+          "kind": "primary"
+        },
+        {
+          "title": "Machine Design · A short history on ball screws",
+          "url": "https://www.machinedesign.com/mechanical-motion-systems/article/21834593/a-short-history-on-ball-screws",
+          "kind": "institutional"
         }
       ]
     },
@@ -1828,6 +2543,29 @@
       ]
     },
     {
+      "id": "electrohydraulic-servovalve",
+      "name": "Electrohydraulic precision servovalve",
+      "domain": "manufacturing-robotics",
+      "subdomain": "robotics",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1950,
+      "date_label": "1950",
+      "era": "atomic-digital",
+      "summary": "William Moog developed a compact electrohydraulic servovalve in 1950 that converts small electrical signals into precisely controlled hydraulic motion.",
+      "novelty": "A weak command signal could control a powerful hydraulic actuator with fine proportional response.",
+      "sources": [
+        {
+          "title": "Moog · 75th anniversary annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/67887/000162828026080285/a2026moogannualreport.pdf#page=4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "negative-photoresist-patterning",
       "name": "Negative photoresist patterning",
       "domain": "manufacturing-robotics",
@@ -1847,6 +2585,33 @@
           "title": "Semiconductor History Museum of Japan: Negative type photoresist",
           "url": "https://www.shmj.or.jp/english/pdf/em/exhibi2415E.pdf#page=1",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "electron-beam-vacuum-welding",
+      "name": "Vacuum electron-beam welding",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1951,
+      "year_range": [
+        1948,
+        1960
+      ],
+      "date_label": "1951 patent filings",
+      "era": "atomic-digital",
+      "summary": "Electron-beam welding began with German research in 1948 and patent filings in Britain in 1951. Focused electrons deliver heat to a small fusion zone under vacuum.",
+      "novelty": "Deep, narrow welds became possible with limited heating of surrounding material.",
+      "sources": [
+        {
+          "title": "TWI · Developments in electron beam and friction technologies",
+          "url": "https://www.twi-global.com/technical-knowledge/published-papers/recent-developments-applications-in-electron-beam-and-friction-technologies-may-2001",
+          "kind": "paper"
         }
       ]
     },
@@ -1898,6 +2663,71 @@
       "year_range": [
         1952,
         1953
+      ]
+    },
+    {
+      "id": "plated-through-hole-pcb",
+      "name": "Plated through-hole and multilayer PCB fabrication",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1953,
+      "date_label": "1953",
+      "era": "atomic-digital",
+      "summary": "Motorola developed the Placir plated-through-hole process in 1953. By the mid-1960s, drilled copper-lined holes interconnected laminated circuit layers, including glass-epoxy FR-4 boards.",
+      "novelty": "Plated holes connected wiring on opposite board faces and opened the route to multilayer boards.",
+      "sources": [
+        {
+          "title": "Printed Circuits Handbook · Plated-through-hole technologies",
+          "url": "https://ndl.ethernet.edu.et/bitstream/123456789/12090/1/224.pdf#page=124",
+          "kind": "paper"
+        },
+        {
+          "title": "US3301939 · Multilayer circuit boards with plated through holes",
+          "url": "https://patents.google.com/patent/US3301939A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Electronic Industries · Laminates for Multi-Layer Printed Circuit Boards (1965)",
+          "url": "https://www.worldradiohistory.com/Archive-Tele-Tech/60s/Electronic-Industries-1965-06.pdf#page=58",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "hook-loop-textile-fastener",
+      "name": "Hook-and-loop textile fastener",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1954,
+      "year_range": [
+        1951,
+        1955
+      ],
+      "date_label": "1954 Swiss patent",
+      "era": "atomic-digital",
+      "summary": "George de Mestral patented a fastening fabric in Switzerland in 1954 and in the United States in 1955 after developing synthetic textile hooks and matching loops.",
+      "novelty": "Repeatedly detachable fabric closures attached by distributed mechanical interlocking.",
+      "sources": [
+        {
+          "title": "US2717437 · Velvet type fabric and method of producing same",
+          "url": "https://patents.google.com/patent/US2717437A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Velcro Companies · George de Mestral",
+          "url": "https://www.velcro.com/news-and-blog/2016/11/an-idea-that-stuck-how-george-de-mestral-invented-the-velcro-fastener/",
+          "kind": "institutional"
+        }
       ]
     },
     {
@@ -2075,6 +2905,38 @@
       ]
     },
     {
+      "id": "electrochemical-machining",
+      "name": "Electrochemical metal machining",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1959,
+      "year_range": [
+        1950,
+        1959
+      ],
+      "date_label": "1959 commercial process",
+      "era": "atomic-digital",
+      "summary": "Anocut Engineering commercialized electrochemical machining in 1959. A shaped electrode and electrolyte direct anodic metal dissolution, including precision shaping of difficult-to-machine alloys.",
+      "novelty": "Complex conductive metal shapes could be machined through dissolution with negligible mechanical cutting force.",
+      "sources": [
+        {
+          "title": "NBS Special Publication 348 · Ceramic machining and surface finishing",
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication348.pdf#page=219",
+          "kind": "institutional"
+        },
+        {
+          "title": "University of Edinburgh · Electrochemical machining background",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/bfdb032f-455b-42dc-b534-702bf209165c/content#page=31",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "planar-process",
       "name": "Planar fabrication",
       "domain": "manufacturing-robotics",
@@ -2116,6 +2978,56 @@
         {
           "title": "AI & Robotics | Timeline of Computer History | Computer History Museum",
           "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "wave-soldering-pcb",
+      "name": "Wave soldering of populated printed boards",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1961,
+      "year_range": [
+        1959,
+        1961
+      ],
+      "date_label": "1961 patent",
+      "era": "atomic-digital",
+      "summary": "A 1961 patent describes passing populated boards over a wave of molten solder so that component terminals and conductive pads contact the solder surface in sequence.",
+      "novelty": "Many through-hole component joints could be soldered together in a continuous operation.",
+      "sources": [
+        {
+          "title": "US2993272 · Soldering apparatus",
+          "url": "https://patentimages.storage.googleapis.com/ab/a1/e8/5fa3f553f1abf7/US2993272.pdf#page=4",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "automatic-green-sand-molding",
+      "name": "Automatic green-sand moulding",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962",
+      "era": "atomic-digital",
+      "summary": "In 1962 Hunter, Lund and Bisinello developed an automated green-sand moulding machine. The system repeated the shaping of sand cavities for production foundries.",
+      "novelty": "Repeatable mould forming reduced manual foundry labour and enabled faster casting runs.",
+      "sources": [
+        {
+          "title": "Modern Casting · Timeline of casting technology",
+          "url": "https://people.utm.my/rozaimi/wp-content/uploads/sites/489/2018/09/TimelineofCastingTechnology.pdf#page=4",
           "kind": "institutional"
         }
       ]
@@ -2200,6 +3112,66 @@
           "title": "Canada Department of Industry, Trade and Commerce: CAD/CAM and Canada",
           "url": "https://publications.gc.ca/collections/collection_2019/isde-ised/id31/Id31-92-1977-eng.pdf#page=14",
           "kind": "institutional"
+        },
+        {
+          "title": "The Remarkable Ivan Sutherland",
+          "url": "https://computerhistory.org/blog/the-remarkable-ivan-sutherland/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "flip-chip-c4-solder-bumps",
+      "name": "Controlled-collapse flip-chip solder bumps",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1964,
+      "date_label": "1964",
+      "era": "atomic-digital",
+      "summary": "IBM introduced face-down solder-connected chip packaging in its System/360 era, evolving into controlled-collapse chip connections. Solder bumps attach chip terminals to matching substrate pads.",
+      "novelty": "Dense chip interconnects could be formed across the die face with simultaneous mechanical and electrical attachment.",
+      "sources": [
+        {
+          "title": "IBM Journal · Packaging technology for the IBM 3081 processor",
+          "url": "https://bitsavers.computerhistory.org/pdf/ibm/IBM_Journal_of_Research_and_Development/263/ibmrd2603E.pdf#page=1",
+          "kind": "paper"
+        },
+        {
+          "title": "P. Totta · Forty years of flip chips with solder bumps",
+          "url": "https://www.seas.ucla.edu/ethinfilm/Pb-freeWorkshop/abs/totta.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "poka-yoke-mistake-proofing",
+      "name": "Poka-yoke production mistake proofing",
+      "domain": "manufacturing-robotics",
+      "subdomain": "production-systems",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1964,
+      "year_range": [
+        1961,
+        1964
+      ],
+      "date_label": "1961–64",
+      "era": "atomic-digital",
+      "summary": "Shigeo Shingo developed poka-yoke methods in the early 1960s, using checks and fixtures that stop or expose incorrect operations before defects propagate.",
+      "novelty": "Manufacturing operations could detect or mechanically prevent characteristic assembly errors at their source.",
+      "sources": [
+        {
+          "title": "University of Plymouth · Quality management and safety engineering",
+          "url": "https://ecm-academics.plymouth.ac.uk/jsummerscales/MST326/MST326-01%20gurus.htm",
+          "kind": "institutional"
         }
       ]
     },
@@ -2222,6 +3194,61 @@
         {
           "title": "Formation of Silicon Nitride · historical review",
           "url": "https://api.pageplace.de/preview/DT0400.9783038130420_A31452461/preview-9783038130420_A31452461.pdf#page=21",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "ultrasonic-polymer-welding",
+      "name": "Ultrasonic thermoplastic welding",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1965,
+      "date_label": "1965 patent",
+      "era": "atomic-digital",
+      "summary": "A 1965 patent describes fusion joining rigid thermoplastic parts using sonic vibration. High-frequency mechanical motion generates heat at an interface under contact pressure.",
+      "novelty": "Small polymer parts could be joined rapidly without adhesives or externally heated tooling.",
+      "sources": [
+        {
+          "title": "US3224916 · Sonic method of welding thermoplastic parts",
+          "url": "https://patents.google.com/patent/US3224916A/en",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "ultrasonic-semiconductor-wirebond",
+      "name": "Ultrasonic and thermosonic semiconductor wire bonding",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1965,
+      "year_range": [
+        1960,
+        1969
+      ],
+      "date_label": "1960s",
+      "era": "atomic-digital",
+      "summary": "Sonobond commercialized ultrasonic semiconductor wire bonding in the 1960s. In 1970 Alexander Coucoulas described adding heat to ultrasonic bonding, reducing strain hardening and facilitating reliable connections.",
+      "novelty": "Fine wires could electrically connect fragile chip terminals to package leads in repeatable bonding cycles.",
+      "sources": [
+        {
+          "title": "Eric von Hippel · Sources of Innovation: ultrasonic wire bonding",
+          "url": "https://web.mit.edu/evhippel/www/books/sources/von_hippel-1988-sources_of_innovation.pdf#page=183",
+          "kind": "paper"
+        },
+        {
+          "title": "Coucoulas · Hot work thermosonic bonding (1970)",
+          "url": "https://www.researchgate.net/publication/215462493_Hot_Work_Thermosonic_Bonding_Facilitating_Metal_Flow_by_Restoration_Processes",
           "kind": "paper"
         }
       ]
@@ -2251,6 +3278,66 @@
           "title": "TWI: In the beginning, the history of laser cutting",
           "url": "https://www.twi-global.com/technical-knowledge/published-papers/in-the-beginning-the-history-of-laser-cutting-october-2002",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "silicon-bulk-micromachining",
+      "name": "Anisotropic bulk silicon micromachining",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967",
+      "era": "atomic-digital",
+      "summary": "Anisotropic silicon etching was documented in 1967 and enabled wafers to be shaped along crystal-dependent etch planes for thin membranes, beams and cavities.",
+      "novelty": "Mechanical microstructures could be made within the same silicon wafer used for electronic devices.",
+      "sources": [
+        {
+          "title": "Madou · Solid-state physics, fluidics and analytical techniques",
+          "url": "https://api.pageplace.de/preview/DT0400.9781439895344_A38906243/preview-9781439895344_A38906243.pdf#page=33",
+          "kind": "paper"
+        },
+        {
+          "title": "MEMS Handbook · Design and fabrication",
+          "url": "https://ftp.mimme.rs/pdfs/library/hardware/The%20MEMS%20Handbook%20MEMS%20Design%20%282nd%20Ed%29%20-%20M.%20Gad%20el%20Hak.pdf#page=48",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "high-pressure-waterjet-cutting",
+      "name": "High-pressure pure-water jet cutting",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1968,
+      "year_range": [
+        1968,
+        1975
+      ],
+      "date_label": "1968",
+      "era": "atomic-digital",
+      "summary": "Norman Franz's research in the late 1960s established the cutting of soft materials by high-velocity water jets. Commercial continuous systems followed in the 1970s.",
+      "novelty": "A narrow moving liquid jet could cut soft and heat-sensitive materials without a hot cutting tool.",
+      "sources": [
+        {
+          "title": "Université de Lille · Historical development of waterjet cutting",
+          "url": "https://pepite-depot.univ-lille.fr/LIBRE/Th_Num/1995/50376-1995-49.pdf#page=17",
+          "kind": "paper"
+        },
+        {
+          "title": "Flow International · History of waterjet cutting",
+          "url": "https://www.flowwaterjet.com/explore/one-small-change",
+          "kind": "primary"
         }
       ]
     },
@@ -2379,6 +3466,38 @@
           "title": "AI & Robotics | Timeline of Computer History | Computer History Museum",
           "url": "https://www.computerhistory.org/timeline/ai-robotics/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "wafer-edge-rounding",
+      "name": "Semiconductor wafer edge rounding",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1970,
+      "year_range": [
+        1965,
+        1987
+      ],
+      "date_label": "by 1970",
+      "era": "atomic-digital",
+      "summary": "A later European patent records that rounded, polished silicon wafer edges were already state of the art in 1970. Controlled edge grinding and polishing reduce chipping during processing.",
+      "novelty": "Rounded wafer perimeters improved breakage resistance during repeated handling.",
+      "sources": [
+        {
+          "title": "US4718202 · Method and apparatus for rounding wafer edges",
+          "url": "https://patents.google.com/patent/US4718202A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "EP 0239040 · Pad material for grinding, lapping and polishing",
+          "url": "https://patentimages.storage.googleapis.com/a2/b7/31/e60431cf9420d2/EP0239040A1.pdf#page=2",
+          "kind": "primary"
         }
       ]
     },
@@ -2521,6 +3640,33 @@
           "title": "NASA · Teleoperator hand development report",
           "url": "https://ntrs.nasa.gov/api/citations/19740019458/downloads/19740019458.pdf?attachment=true#page=64",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "automated-composite-tape-laying",
+      "name": "Automated composite tape laying",
+      "domain": "manufacturing-robotics",
+      "subdomain": "production-systems",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1975,
+      "year_range": [
+        1974,
+        1981
+      ],
+      "date_label": "mid-1970s",
+      "era": "atomic-digital",
+      "summary": "Aerospace manufacturers developed automated tape laying systems by the mid-1970s; wide prepreg tapes were placed over shaped tools under controlled head motion.",
+      "novelty": "Computer-controlled placement formed consistent large laminated structures with less hand layup.",
+      "sources": [
+        {
+          "title": "Politecnico di Milano · Automated tape laying history",
+          "url": "https://www.politesi.polimi.it/retrieve/a81cb05b-4606-616b-e053-1605fe0a889a/full%2520text.pdf#page=13",
+          "kind": "paper"
         }
       ]
     },
@@ -2703,6 +3849,29 @@
       ]
     },
     {
+      "id": "ccd-industrial-machine-vision",
+      "name": "CCD industrial machine vision inspection",
+      "domain": "manufacturing-robotics",
+      "subdomain": "robotics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1981,
+      "date_label": "1981",
+      "era": "atomic-digital",
+      "summary": "A 1981 Fairchild CCD catalogue describes image-processing subsystems for general-purpose industrial inspection. A camera and processing electronics measured and classified visible features.",
+      "novelty": "Machines could inspect parts against optical criteria at production speed.",
+      "sources": [
+        {
+          "title": "Fairchild · CCD and image processing data book",
+          "url": "https://bitsavers.computerhistory.org/components/fairchild/_dataBooks/1981_Fairchild_CCD_and_Image_Processing.pdf#page=76",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "space-manipulator",
       "name": "Orbital robot arm",
       "domain": "manufacturing-robotics",
@@ -2805,6 +3974,52 @@
       ]
     },
     {
+      "id": "abrasive-waterjet-cutting",
+      "name": "Abrasive waterjet cutting",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1983,
+      "date_label": "1983",
+      "era": "atomic-digital",
+      "summary": "Mohamed Hashish reported abrasive-entrainment waterjet cutting at the first WJTA conference in 1983. Adding abrasive particles greatly extended the range of cuttable materials.",
+      "novelty": "A cold cutting process could contour hard metals, stone and composite stacks without a conventional cutting edge.",
+      "sources": [
+        {
+          "title": "WaterJet Technology Association · History of waterjet technology",
+          "url": "https://www.wjta.org/NewsBot.asp?ID=419&MODE=VIEW",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "automated-fiber-placement",
+      "name": "Automated composite fibre placement",
+      "domain": "manufacturing-robotics",
+      "subdomain": "production-systems",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1983,
+      "date_label": "1983",
+      "era": "atomic-digital",
+      "summary": "Hercules operated its first automated fibre-placement machine in 1983, laying and consolidating narrow prepreg tows to manufacture flat and contoured panels.",
+      "novelty": "Individually controlled tows could follow compound curved aerospace surfaces.",
+      "sources": [
+        {
+          "title": "NASA · Advanced fiber placement of composites",
+          "url": "https://ntrs.nasa.gov/api/citations/19930021675/downloads/19930021675.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "dynamic-legged-balance",
       "name": "Dynamic legged balance control",
       "domain": "manufacturing-robotics",
@@ -2823,6 +4038,34 @@
         {
           "title": "Marc Raibert: Dynamically Stable Legged Locomotion",
           "url": "https://publications.ri.cmu.edu/storage/publications/pub_files/pub3/raibert_marc_h_1983_1/raibert_marc_h_1983_1.pdf#page=15",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "polysilicon-surface-micromachining",
+      "name": "Polysilicon surface micromachining",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1983,
+      "date_label": "1983",
+      "era": "atomic-digital",
+      "summary": "Howe and Muller described polysilicon surface micromachining in 1983. Deposited structural films are patterned and freed by removal of sacrificial layers beneath them.",
+      "novelty": "Batch processes could make released moving microcomponents above a wafer surface.",
+      "sources": [
+        {
+          "title": "Sandia National Laboratories · Polysilicon surface micromachining technology",
+          "url": "https://www.osti.gov/servlets/purl/474937#page=5",
+          "kind": "paper"
+        },
+        {
+          "title": "IEEE · Surface micromachining for MEMS",
+          "url": "https://msdnaa.eecs.berkeley.edu/~ee245/fa10/lectures/SurfaceMicromachining.BustilloHoweMuller.00704260.pdf#page=1",
           "kind": "paper"
         }
       ]
@@ -3054,6 +4297,56 @@
       ]
     },
     {
+      "id": "six-sigma-defect-reduction",
+      "name": "Six Sigma statistical defect reduction",
+      "domain": "manufacturing-robotics",
+      "subdomain": "production-systems",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1986,
+      "date_label": "1986",
+      "era": "atomic-digital",
+      "summary": "Motorola engineer Bill Smith introduced Six Sigma in 1986 as part of quality improvement. The method uses measurable process variation and defect outcomes to guide improvement.",
+      "novelty": "Manufacturing teams could compare process capability and systematically reduce recurring sources of defects.",
+      "sources": [
+        {
+          "title": "Motorola · Motorola's second generation",
+          "url": "https://web.tecnico.ulisboa.pt/mcasquilho/acad/gesQ/text/MotorolaSixSigma.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "smt-reflow-soldering",
+      "name": "Surface-mount reflow soldering",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1987,
+      "year_range": [
+        1983,
+        1987
+      ],
+      "date_label": "1987 patent",
+      "era": "atomic-digital",
+      "summary": "A 1987 patent describes a multizone infrared system for reflow soldering surface-mounted devices to printed circuit boards. The thermal cycle melts predeposited solder to secure components.",
+      "novelty": "Closely spaced surface terminals could be joined simultaneously with controlled heating.",
+      "sources": [
+        {
+          "title": "US4654502 · Method for reflow soldering surface-mounted devices",
+          "url": "https://patents.google.com/patent/US4654502A/en",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "chemical-mechanical-planarization",
       "name": "Chemical–mechanical planarization",
       "domain": "manufacturing-robotics",
@@ -3160,6 +4453,112 @@
       ]
     },
     {
+      "id": "automated-xray-board-inspection",
+      "name": "Automated X-ray PCB and battery inspection",
+      "domain": "manufacturing-robotics",
+      "subdomain": "robotics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1990,
+      "date_label": "1990 patent",
+      "era": "atomic-digital",
+      "summary": "A 1990 automated laminography patent describes cross-sectional X-ray inspection of electronic assemblies. By 2020 inline X-ray systems were also inspecting battery cells automatically within production lines.",
+      "novelty": "Enclosed solder connections and cell assemblies could be inspected without cutting them open.",
+      "sources": [
+        {
+          "title": "US4926452 · Automated laminography system for inspection of electronics",
+          "url": "https://patents.google.com/patent/US4926452A/en",
+          "kind": "primary"
+        },
+        {
+          "title": "Viscom · Interim report 2020, battery inspection systems",
+          "url": "https://www.viscom.com/fileadmin/user_upload/201112_Interim_Report_9M_2020_Viscom_en.pdf#page=6",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "vacuum-assisted-resin-transfer",
+      "name": "Vacuum-assisted resin transfer moulding",
+      "domain": "manufacturing-robotics",
+      "subdomain": "production-systems",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1990,
+      "date_label": "1990 SCRIMP",
+      "era": "atomic-digital",
+      "summary": "The Seemann composite resin infusion moulding process introduced a vacuum-driven distribution layer in 1990 to assist resin flow through dry reinforcement under a flexible bag.",
+      "novelty": "Large fibre-reinforced structures could be infused against single-sided tooling rather than matched rigid moulds.",
+      "sources": [
+        {
+          "title": "Florida DOT · Vacuum-assisted resin transfer molding report",
+          "url": "https://www.fdot.gov/docs/default-source/structures/structuresresearchcenter/Final-Reports/2018/FDOT-BDV22-977-01-rpt.pdf#page=53",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "friction-stir-welding",
+      "name": "Friction stir solid-state welding",
+      "domain": "manufacturing-robotics",
+      "subdomain": "machine-tools",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1991,
+      "date_label": "1991",
+      "era": "contemporary",
+      "summary": "Wayne Thomas and colleagues at TWI invented friction stir welding in 1991. A rotating tool plastically deforms adjoining material into a solid-state joint.",
+      "novelty": "Long aluminium joints could be made without melting the parent metal, with low distortion and consistent joint properties.",
+      "sources": [
+        {
+          "title": "TWI · Celebrating 30 years of friction stir welding",
+          "url": "https://www.twi-global.com/media-and-events/press-releases/2022/celebrating-30-years-of-friction-stir-welding-innovation",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "electret-meltblown-filtration",
+      "name": "Electrostatic nonwoven microfibre filtration",
+      "domain": "manufacturing-robotics",
+      "subdomain": "textiles",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1992,
+      "year_range": [
+        1992,
+        1995
+      ],
+      "date_label": "1992 patent filing",
+      "era": "contemporary",
+      "summary": "Peter Tsai and Larry Wadsworth filed a patent in 1992 for charging polymer webs, granted in 1995. Persistent electrical charge in nonwoven microfibres underpins efficient melt-blown respirator filtration.",
+      "novelty": "Charged nonwoven fibres captured fine airborne particles efficiently at relatively low airflow resistance.",
+      "sources": [
+        {
+          "title": "University of Tennessee · The man behind the mask",
+          "url": "https://tickle.utk.edu/mse/the-man-behind-the-mask/",
+          "kind": "institutional"
+        },
+        {
+          "title": "US5401446 · Method and apparatus for electrostatic charging of a web or film",
+          "url": "https://patents.google.com/patent/US5401446A/en",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "bosch-deep-reactive-ion-etching",
       "name": "Bosch deep reactive-ion etching",
       "domain": "manufacturing-robotics",
@@ -3252,6 +4651,29 @@
       ]
     },
     {
+      "id": "soft-lithographic-microfluidics",
+      "name": "Soft-lithographic microfluidic fabrication",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1998,
+      "date_label": "1998",
+      "era": "contemporary",
+      "summary": "Xia and Whitesides' 1998 review described soft lithography using patterned elastomers to replicate microscale structures and form fluidic networks for experiments.",
+      "novelty": "Elastomer moulds enabled rapid, inexpensive production of microscopic channel geometries.",
+      "sources": [
+        {
+          "title": "Xia and Whitesides · Soft lithography",
+          "url": "https://www.ipfdd.de/fileadmin/user_upload/mbz/braun/Xia1998.pdf#page=28",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "foup-wafer-handling",
       "name": "300 mm FOUP automated wafer transfer",
       "domain": "manufacturing-robotics",
@@ -3297,6 +4719,38 @@
         {
           "title": "Intuitive · History of da Vinci clearances",
           "url": "https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2020-intuitive-sustainability-report.pdf#page=6",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "planar-motor-wafer-positioner",
+      "name": "Planar-motor precision wafer positioning",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2001,
+      "year_range": [
+        1996,
+        2010
+      ],
+      "date_label": "2001 patent",
+      "era": "contemporary",
+      "summary": "Magnetic planar positioning technology developed around 2001, with voice-coil fine stages and electromagnetic force control positioning wafers without mechanical screw transmission.",
+      "novelty": "Direct electromagnetic stage actuation supported precise motion across multiple axes with little contact friction.",
+      "sources": [
+        {
+          "title": "US RE41232 · Wafer positioner with planar motor and mag-lev fine stage",
+          "url": "https://patents.justia.com/patent/RE41232",
+          "kind": "primary"
+        },
+        {
+          "title": "US6208045 · Six-degree-of-freedom electric positioning devices",
+          "url": "https://patents.google.com/patent/US6208045B1/en",
           "kind": "primary"
         }
       ]
@@ -3486,6 +4940,52 @@
       ]
     },
     {
+      "id": "cowos-chip-on-wafer-substrate",
+      "name": "Chip-on-wafer-on-substrate packaging",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2012,
+      "date_label": "2012 test vehicle",
+      "era": "contemporary",
+      "summary": "TSMC reported a CoWoS logic and DRAM test vehicle with a Wide I/O interface in 2012; chips assembled on a silicon interposer were subsequently integrated onto a package substrate.",
+      "novelty": "A foundry process could integrate separately fabricated logic and memory dies into one densely interconnected package.",
+      "sources": [
+        {
+          "title": "TSMC · Foundry's first CoWoS Wide I/O test vehicle",
+          "url": "https://pr.tsmc.com/schinese/news/1746",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "through-glass-via-fabrication",
+      "name": "Through-glass via fabrication",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2012,
+      "date_label": "2012",
+      "era": "contemporary",
+      "summary": "Corning reported development of glass substrates with through-glass vias for 3D integration in 2012, combining suitable glass compositions with vertical interconnect openings.",
+      "novelty": "Glass became a practical alternative interposer substrate for vertical connections and controlled electrical properties.",
+      "sources": [
+        {
+          "title": "Corning · Development of substrates featuring TGV for 3D-IC integration",
+          "url": "https://www.corning.com/media/worldwide/global/documents/semi%20Development%20of%20Substrates%20Featuring%20TGV%20and%203D-IC%20Integration.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "warehouse-robot",
       "name": "Goods-to-person warehouse robots",
       "domain": "manufacturing-robotics",
@@ -3505,6 +5005,34 @@
           "title": "Amazon · Kiva Systems and goods-to-person handling",
           "url": "https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-acquire-kiva-systems-inc/",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "gelsight-robotic-tactile-sensor",
+      "name": "GelSight optical robotic tactile sensor",
+      "domain": "manufacturing-robotics",
+      "subdomain": "robotics",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2014,
+      "date_label": "2014",
+      "era": "contemporary",
+      "summary": "Piezoresistive arrays measured distributed robotic grip pressure by 1997. In 2014 MIT and Northeastern researchers adapted GelSight to a robotic fingertip, imaging deformation of a coated elastomer to recover contact geometry.",
+      "novelty": "A robot could resolve fine surface shape and contact location through a compliant fingertip.",
+      "sources": [
+        {
+          "title": "MIT News · Fingertip sensor gives robot unprecedented dexterity",
+          "url": "https://news.mit.edu/2014/fingertip-sensor-gives-robot-dexterity-0919",
+          "kind": "institutional"
+        },
+        {
+          "title": "A piezoresistive tactile sensor · IEEE Transactions on Instrumentation and Measurement",
+          "url": "https://bdml.stanford.edu/twiki/pub/Haptics/IntegratedSensorySystems/PiezoresistiveTactileSensor.pdf#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -3532,6 +5060,29 @@
       ]
     },
     {
+      "id": "clip-continuous-photopolymer-printing",
+      "name": "Continuous liquid interface 3D printing",
+      "domain": "manufacturing-robotics",
+      "subdomain": "additive-manufacturing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2015,
+      "date_label": "2015",
+      "era": "contemporary",
+      "summary": "Tumbleston and colleagues reported continuous liquid interface production in Science in 2015. Oxygen inhibition near a transparent window separates the growing print from the window during light exposure.",
+      "novelty": "Photopolymer shapes could be drawn continuously from resin with fewer interruptions between nominal layers.",
+      "sources": [
+        {
+          "title": "Tumbleston et al. · Continuous liquid interface production of 3D objects",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25780246/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "quasi-direct-drive-actuator",
       "name": "Low-ratio proprioceptive robot actuator",
       "domain": "manufacturing-robotics",
@@ -3555,6 +5106,29 @@
         {
           "title": "Wensing et al.: Proprioceptive Actuator Design in the MIT Cheetah",
           "url": "https://www.mit.edu/~pwensing/Papers/Wensing_et_al-2017-TRO.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "copper-hybrid-wafer-bonding",
+      "name": "Direct copper hybrid wafer bonding",
+      "domain": "manufacturing-robotics",
+      "subdomain": "microfabrication",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2016,
+      "date_label": "2016",
+      "era": "contemporary",
+      "summary": "A 2016 Sony stacked image sensor used hybrid bonding, with embedded copper contacts joining directly across aligned wafers along with dielectric surfaces.",
+      "novelty": "Wafer layers could be stacked with dense electrical connections without protruding solder bumps.",
+      "sources": [
+        {
+          "title": "Fermilab · 3D stacked image sensor structure and Cu-Cu hybrid bonding",
+          "url": "https://indico.fnal.gov/event/14895/contributions/28324/attachments/17830/22425/170706Fermi_Lab.pdf#page=20",
           "kind": "paper"
         }
       ]
@@ -4442,6 +6016,27 @@
   ],
   "edges": [
     {
+      "from": "cnc-machining",
+      "to": "abrasive-waterjet-cutting",
+      "type": "enables",
+      "note": "Programmed positioning lets the abrasive jet follow an arbitrary cutting path.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "high-pressure-waterjet-cutting",
+      "to": "abrasive-waterjet-cutting",
+      "type": "derives-from",
+      "note": "The pressurized, narrow water stream entrains and accelerates abrasive particles.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "WaterJet Technology Association · History of waterjet technology",
+          "url": "https://www.wjta.org/NewsBot.asp?ID=419&MODE=VIEW",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "lost-wax-casting",
       "to": "aerospace-investment-casting",
       "type": "derives-from",
@@ -4481,6 +6076,13 @@
       "to": "arf-immersion-lithography",
       "type": "enables",
       "note": "Phase control extends resolution of projection lithography.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "planar-motor-wafer-positioner",
+      "to": "arf-immersion-lithography",
+      "type": "enables",
+      "note": "Precise noncontact stage motion stabilizes the mask-to-wafer position during exposure.",
       "confidence": "inferred"
     },
     {
@@ -4589,6 +6191,83 @@
       "confidence": "projected"
     },
     {
+      "from": "carbon-fiber",
+      "to": "automated-composite-tape-laying",
+      "type": "enables",
+      "note": "Preimpregnated high-strength fibre tape supplies the continuous layup material.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cnc-machining",
+      "to": "automated-composite-tape-laying",
+      "type": "enables",
+      "note": "Programmed tool paths coordinate the placing head over a shaped work surface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automated-composite-tape-laying",
+      "to": "automated-fiber-placement",
+      "type": "derives-from",
+      "note": "Automated placement and consolidation of tape provide a precursor to steering narrower individual tows.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "carbon-fiber",
+      "to": "automated-fiber-placement",
+      "type": "enables",
+      "note": "Narrow ribbons of prepreg composite reinforcement are placed and compacted on a mould surface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pcb-automated-optical-inspection",
+      "to": "automated-xray-board-inspection",
+      "type": "enables",
+      "note": "Automated image acquisition and defect classification provide manufacturing inspection methods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "smt-reflow-soldering",
+      "to": "automated-xray-board-inspection",
+      "type": "enables",
+      "note": "Dense assembled joints require inspection of connections that are obscured from direct view.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "x-ray-imaging",
+      "to": "automated-xray-board-inspection",
+      "type": "requires",
+      "note": "Transmitted X-rays reveal internal solder structures through covering components.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bramah-hydraulic-press",
+      "to": "automatic-bottle-fill-cap",
+      "type": "enables",
+      "note": "A guided press can apply controlled force to crimp caps onto bottles.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "automatic-bottle-fill-cap",
+      "type": "requires",
+      "note": "Standard glass bottles are the containers handled by the filling and capping machine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "blast-furnace-mold-casting",
+      "to": "automatic-green-sand-molding",
+      "type": "enables",
+      "note": "The casting process requires a cavity for each poured component.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pressure-die-casting",
+      "to": "automatic-green-sand-molding",
+      "type": "enables",
+      "note": "Foundry automation motivates repeated mechanized forming cycles.",
+      "confidence": "inferred"
+    },
+    {
       "from": "closed-loop-metal-printing",
       "to": "autonomous-general-factory",
       "type": "requires",
@@ -4673,6 +6352,13 @@
       "from": "robot-impedance-control"
     },
     {
+      "from": "surgical-suturing",
+      "to": "autonomous-suturing",
+      "type": "requires",
+      "note": "The robot had to place stitches along the cut edges and draw the tissue together with thread.",
+      "confidence": "inferred"
+    },
+    {
       "from": "surgical-teleoperation",
       "to": "autonomous-suturing",
       "type": "derives-from",
@@ -4687,18 +6373,25 @@
       "confidence": "inferred"
     },
     {
+      "from": "monumental-iron-mould-casting",
       "to": "blast-furnace-mold-casting",
       "type": "enables",
-      "note": "Mold making and casting provide methods for reproducing complex external shapes.",
-      "confidence": "inferred",
-      "from": "bronze-casting"
+      "note": "Large earlier iron castings demonstrate the ability to pour molten iron into robust moulds at considerable scale.",
+      "confidence": "inferred"
     },
     {
+      "from": "water-blown-medieval-blast-furnace",
       "to": "blast-furnace-mold-casting",
       "type": "requires",
-      "note": "Liquid iron is poured into the refractory mold cavity.",
-      "confidence": "inferred",
-      "from": "cast-iron"
+      "note": "A water-blown furnace taps a supply of molten iron into shaped foundry moulds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "polysilicon-surface-micromachining",
+      "to": "bosch-deep-reactive-ion-etching",
+      "type": "enables",
+      "note": "Released microstructures motivate dry etching approaches capable of precise mechanical profiles.",
+      "confidence": "inferred"
     },
     {
       "to": "bosch-deep-reactive-ion-etching",
@@ -4708,10 +6401,17 @@
       "from": "reactive-ion-etching"
     },
     {
-      "from": "pattern-loom",
+      "from": "silicon-bulk-micromachining",
+      "to": "bosch-deep-reactive-ion-etching",
+      "type": "enables",
+      "note": "Deep features and thin membranes motivate etching methods with higher aspect ratios.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dangon-figured-drawloom",
       "to": "bouchon-punched-tape-loom",
       "type": "enables",
-      "note": "Pattern harness selection provided the operation to encode.",
+      "note": "The figured drawloom's selectable pattern harness supplies the control operation encoded in perforated paper.",
       "confidence": "inferred"
     },
     {
@@ -4734,6 +6434,13 @@
       "note": "The bow string grips the drill shaft and alternately spins it in both directions.",
       "confidence": "inferred",
       "from": "twisted-cord"
+    },
+    {
+      "from": "ctesibius-force-pump",
+      "to": "bramah-hydraulic-press",
+      "type": "enables",
+      "note": "A small reciprocating pump with check valves forced successive charges of water into the cylinder beneath the ram.",
+      "confidence": "inferred"
     },
     {
       "from": "cylinder-boring",
@@ -4778,6 +6485,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "samarium-cobalt-magnet",
+      "to": "brushless-servo-motor",
+      "type": "enables",
+      "note": "Strong rare-earth rotor magnets reduced the rotating mass needed to produce a given torque in compact servos.",
+      "confidence": "inferred"
+    },
+    {
       "from": "transistor",
       "to": "brushless-servo-motor",
       "type": "requires",
@@ -4796,6 +6510,20 @@
       "to": "cam-controlled-automatic-screw-machine",
       "type": "derives-from",
       "note": "Indexable tooling carries out multiple cuts from a single workholding setup.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ccd-image-sensor",
+      "to": "ccd-industrial-machine-vision",
+      "type": "requires",
+      "note": "A CCD array converts the part image into machine-readable measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "interactive-geometric-cad",
+      "to": "ccd-industrial-machine-vision",
+      "type": "enables",
+      "note": "Stored geometric templates provide a reference for evaluating part images.",
       "confidence": "inferred"
     },
     {
@@ -4820,6 +6548,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "automated-fiber-placement",
+      "to": "ceramic-turbine-shrouds",
+      "type": "enables",
+      "note": "Controlled placement of prepreg tows supports reproducible reinforcement orientation in curved composite preforms.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ceramic-gas-turbine",
       "to": "ceramic-turbine-shrouds",
       "type": "enables",
@@ -4841,6 +6576,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "colloidal-silica-cmp-slurry",
+      "to": "chemical-mechanical-planarization",
+      "type": "enables",
+      "note": "Fine silica particles in a reactive slurry help a polishing pad remove raised oxide faster than recessed oxide.",
+      "confidence": "inferred"
+    },
+    {
       "to": "chemical-mechanical-planarization",
       "type": "enables",
       "note": "Successive device and interconnect layers create a need to restore a flat wafer surface.",
@@ -4853,6 +6595,13 @@
       "note": "Controlled removal of topographic high points supplies a precursor to planar surface generation.",
       "confidence": "inferred",
       "from": "three-plate-surface-metrology"
+    },
+    {
+      "from": "wafer-edge-rounding",
+      "to": "chemical-mechanical-planarization",
+      "type": "enables",
+      "note": "Controlled wafer surface abrasion and slurry polishing establish manufacturing practice for precise silicon finishing.",
+      "confidence": "inferred"
     },
     {
       "from": "dnq-novolac-positive-resist",
@@ -4869,11 +6618,32 @@
       "confidence": "inferred"
     },
     {
+      "from": "hindley-wheel-cutting-engine",
       "to": "circular-dividing-engine",
       "type": "enables",
-      "note": "Precision wheel teeth, screws and indexed motion draw on instrument-making practice.",
-      "confidence": "inferred",
-      "from": "mechanical-clock"
+      "note": "A precision worm and indexed wheel demonstrate controlled angular graduation in instrument manufacture.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "digital-micromirror-device",
+      "to": "clip-continuous-photopolymer-printing",
+      "type": "enables",
+      "note": "A micromirror array projects changing cross-sections of curing light as the part rises continuously out of the resin.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Tumbleston et al. · Continuous liquid interface production of 3D objects",
+          "url": "https://fab.cba.mit.edu/classes/865.18/additive/clip.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "stereolithography",
+      "to": "clip-continuous-photopolymer-printing",
+      "type": "derives-from",
+      "note": "Patterned light polymerizes successive cross sections of a liquid resin.",
+      "confidence": "inferred"
     },
     {
       "from": "ccd-image-sensor",
@@ -4901,6 +6671,20 @@
       "to": "closed-loop-metal-printing",
       "type": "enables",
       "note": "Qualified nozzle production provides repeatable geometries for testing inspection methods.",
+      "confidence": "projected"
+    },
+    {
+      "from": "six-sigma-defect-reduction",
+      "to": "closed-loop-metal-printing",
+      "type": "enables",
+      "note": "Process capability measurement could quantify whether in-build corrections reduce recurring defects.",
+      "confidence": "projected"
+    },
+    {
+      "from": "wire-arc-directed-energy-deposition",
+      "to": "closed-loop-metal-printing",
+      "type": "enables",
+      "note": "Feedback from a moving melt pool and deposited geometry could support in-build defect detection and repair.",
       "confidence": "projected"
     },
     {
@@ -5044,6 +6828,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "grooved-rolling-mill",
+      "to": "continuous-corrugated-board",
+      "type": "enables",
+      "note": "Driven profiled rolls provide a way to form repeated corrugations in passing stock.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "paper",
+      "to": "continuous-corrugated-board",
+      "type": "requires",
+      "note": "Continuous paper stock supplies the fluted sheet and flat liners.",
+      "confidence": "inferred"
+    },
+    {
       "from": "centerless-grinding",
       "to": "coordinate-measuring-machine",
       "type": "enables",
@@ -5056,6 +6854,13 @@
       "note": "Calibrated reference lengths support accurate linear coordinate measurements.",
       "confidence": "inferred",
       "from": "gauge-blocks"
+    },
+    {
+      "from": "recirculating-ball-screw",
+      "to": "coordinate-measuring-machine",
+      "type": "enables",
+      "note": "Low-friction screw motion enables accurate controlled positioning of measuring axes.",
+      "confidence": "inferred"
     },
     {
       "from": "chemical-mechanical-planarization",
@@ -5076,6 +6881,41 @@
       "to": "copper-dual-damascene",
       "type": "enables",
       "note": "Anisotropic pattern transfer defines dielectric trenches and contact holes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "copper-dual-damascene",
+      "to": "copper-hybrid-wafer-bonding",
+      "type": "enables",
+      "note": "Embedded and planarized copper pads furnish flat electrical contacts at the bonding surfaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silicon-wafer-direct-bonding",
+      "to": "copper-hybrid-wafer-bonding",
+      "type": "enables",
+      "note": "Direct wafer attachment supplies the aligned dielectric interface between stacked devices.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chiplet-interposer",
+      "to": "cowos-chip-on-wafer-substrate",
+      "type": "enables",
+      "note": "The interposer distributes dense chip-to-chip connections before the assembly is attached to its package substrate.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "flip-chip-c4-solder-bumps",
+      "to": "cowos-chip-on-wafer-substrate",
+      "type": "enables",
+      "note": "Bump arrays connect chips to the interposer and the resulting assembly to the package substrate.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "through-silicon-via-stacking",
+      "to": "cowos-chip-on-wafer-substrate",
+      "type": "enables",
+      "note": "Vertical interconnects pass signals through the interposer to the package substrate.",
       "confidence": "inferred"
     },
     {
@@ -5114,6 +6954,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "drawplate-wire-drawing",
+      "to": "cylindrical-carding-engine",
+      "type": "enables",
+      "note": "Fine drawn metal wire supplies the card teeth that open and align fibres.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "factory-system",
+      "to": "cylindrical-carding-engine",
+      "type": "enables",
+      "note": "Centralized power and preparation of fibre at the mill support continuous powered carding.",
+      "confidence": "inferred"
+    },
+    {
       "from": "copper-smelting",
       "to": "czochralski",
       "type": "enables",
@@ -5132,6 +6986,20 @@
       "to": "czochralski",
       "type": "enables",
       "note": "Boule growth from molten feed exemplifies controlled melt solidification.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "drawloom-pattern-harness",
+      "to": "dangon-figured-drawloom",
+      "type": "derives-from",
+      "note": "A drawperson selects groups of warp threads for complex motifs, a mechanism retained in Dangon's improvement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "horizontal-treadle-loom",
+      "to": "dangon-figured-drawloom",
+      "type": "enables",
+      "note": "Foot-operated shedding uses several treadles to select background warp sequences.",
       "confidence": "inferred"
     },
     {
@@ -5191,6 +7059,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "pattern-loom",
+      "to": "drawloom-pattern-harness",
+      "type": "derives-from",
+      "note": "Selecting different warp groups makes a figured repeat possible using a larger pattern harness.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "drawplate-wire-drawing",
+      "type": "enables",
+      "note": "A durable perforated die constrains softer metal as it is drawn through it.",
+      "confidence": "inferred"
+    },
+    {
       "from": "analytical-mechanics",
       "to": "dynamic-legged-balance",
       "type": "enables",
@@ -5212,6 +7094,13 @@
       "from": "servo-actuator-feedback"
     },
     {
+      "from": "screw-injection-molding",
+      "to": "electret-meltblown-filtration",
+      "type": "enables",
+      "note": "Extrusion of thermoplastics supplies a route to fine polymer fibre production.",
+      "confidence": "inferred"
+    },
+    {
       "to": "electric-arc-welding",
       "type": "enables",
       "note": "Electric generators supply the sustained electrical current needed at the welding arc.",
@@ -5224,6 +7113,27 @@
       "note": "Electrical erosion at an energized gap demonstrates removal of conductive stock.",
       "confidence": "inferred",
       "from": "electric-arc-welding"
+    },
+    {
+      "from": "faraday-electrolysis-laws",
+      "to": "electrochemical-machining",
+      "type": "enables",
+      "note": "Controlled electrical charge removes conductive metal at an anodic interface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bramah-hydraulic-press",
+      "to": "electrohydraulic-servovalve",
+      "type": "enables",
+      "note": "Pressurized fluid drives a piston whose motion can be varied by metering flow.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "servo-actuator-feedback",
+      "to": "electrohydraulic-servovalve",
+      "type": "enables",
+      "note": "Feedback commands vary hydraulic flow to correct motion and position errors.",
+      "confidence": "inferred"
     },
     {
       "from": "electron-microscope",
@@ -5244,6 +7154,20 @@
       "to": "electron-beam-mask-writing",
       "type": "enables",
       "note": "An electron beam breaks chains in an acrylic resist film so that the exposed regions dissolve faster during development.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electron-microscope",
+      "to": "electron-beam-vacuum-welding",
+      "type": "enables",
+      "note": "Electron focusing and beam control provide concentrated energy deposition.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-pump",
+      "to": "electron-beam-vacuum-welding",
+      "type": "requires",
+      "note": "Evacuation permits an electron beam to travel through the chamber to the workpiece.",
       "confidence": "inferred"
     },
     {
@@ -5324,11 +7248,25 @@
       "from": "photolithography"
     },
     {
+      "from": "ritter-ultraviolet-radiation",
+      "to": "excimer-duv-lithography",
+      "type": "requires",
+      "note": "The short ultraviolet wavelength of the excimer laser lets the projection optics resolve finer features in the resist.",
+      "confidence": "inferred"
+    },
+    {
       "to": "excimer-duv-lithography",
       "type": "enables",
       "note": "Projection scanners can adapt shorter-wavelength optics and exposure sources to smaller die features.",
       "confidence": "inferred",
       "from": "step-and-repeat-wafer-stepper"
+    },
+    {
+      "from": "automatic-bottle-fill-cap",
+      "to": "extrusion-blow-molding",
+      "type": "enables",
+      "note": "High-volume bottle filling motivates uniform hollow containers that can be handled by existing filling equipment.",
+      "confidence": "inferred"
     },
     {
       "from": "hydraulic-extrusion-press",
@@ -5422,6 +7360,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "integrated-circuit",
+      "to": "flip-chip-c4-solder-bumps",
+      "type": "enables",
+      "note": "A chip with defined terminal pads provides the connection sites for direct bump attachment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "plated-through-hole-pcb",
+      "to": "flip-chip-c4-solder-bumps",
+      "type": "enables",
+      "note": "Patterned multi-terminal substrates provide matching interconnection lands.",
+      "confidence": "inferred"
+    },
+    {
       "from": "teal-little-crystal-pulling",
       "to": "float-zone-silicon",
       "type": "enables",
@@ -5443,10 +7395,31 @@
       ]
     },
     {
-      "from": "loom",
+      "from": "spinning-wheel",
+      "to": "flyer-bobbin-spinning-wheel",
+      "type": "derives-from",
+      "note": "A large wheel drives the spindle, with a flyer and bobbin adding continuous winding.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "horizontal-treadle-loom",
       "to": "flying-shuttle",
       "type": "requires",
-      "note": "The shuttle travels through a gap opened between alternate layers of warp.",
+      "note": "Mechanical picking propels the shuttle through the horizontal loom shed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bow-drill",
+      "to": "flywheel-pump-drill",
+      "type": "enables",
+      "note": "Cord wrapped around a drill spindle converts a repeated hand stroke into rotation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fast-potters-wheel",
+      "to": "flywheel-pump-drill",
+      "type": "enables",
+      "note": "A weighted rotating mass stores momentum to rewind the drill cord.",
       "confidence": "inferred"
     },
     {
@@ -5492,6 +7465,27 @@
       ]
     },
     {
+      "from": "wafer-edge-rounding",
+      "to": "foup-wafer-handling",
+      "type": "enables",
+      "note": "Robust, rounded wafer edges help prevent cracks during repeated robotic transfers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cnc-machining",
+      "to": "friction-stir-welding",
+      "type": "enables",
+      "note": "A rigid machine guides the rotating joining tool along a joint with controlled loading.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "inert-gas-arc-welding",
+      "to": "friction-stir-welding",
+      "type": "enables",
+      "note": "Industrial aluminium joining established applications that later solid-state joining processes address.",
+      "confidence": "inferred"
+    },
+    {
       "from": "interchangeable-parts",
       "to": "gauge-blocks",
       "type": "enables",
@@ -5520,6 +7514,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "circular-dividing-engine",
+      "to": "gear-hobbing",
+      "type": "enables",
+      "note": "Precision gear indexing and tooth-cutting practice supports generating motion between cutter and work.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "screw-cutting-lathe",
+      "to": "gear-hobbing",
+      "type": "enables",
+      "note": "Geared feed synchronizes two rotating axes at a controlled speed ratio.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ccd-industrial-machine-vision",
+      "to": "gelsight-robotic-tactile-sensor",
+      "type": "enables",
+      "note": "Image processing reconstructs surface features from the optical response of the deformed gel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silicone-polymers",
+      "to": "gelsight-robotic-tactile-sensor",
+      "type": "enables",
+      "note": "A compliant elastomer provides the sensing surface that deforms around a contacted object.",
+      "confidence": "inferred"
+    },
+    {
       "from": "collaborative-robot",
       "to": "general-purpose-robot",
       "type": "enables",
@@ -5531,6 +7553,13 @@
       "to": "general-purpose-robot",
       "type": "requires",
       "note": "Learned policies connect observations and instructions to actions.",
+      "confidence": "projected"
+    },
+    {
+      "from": "gelsight-robotic-tactile-sensor",
+      "to": "general-purpose-robot",
+      "type": "enables",
+      "note": "High-resolution contact geometry could help an adaptable robot identify and manipulate objects through touch.",
       "confidence": "projected"
     },
     {
@@ -5660,6 +7689,13 @@
       "confidence": "projected"
     },
     {
+      "from": "bramah-hydraulic-press",
+      "to": "high-pressure-waterjet-cutting",
+      "type": "enables",
+      "note": "Hydraulic pressure generation supports a sustained high-energy water stream.",
+      "confidence": "inferred"
+    },
+    {
       "to": "high-speed-cutting-tools",
       "type": "enables",
       "note": "Industrial steelmaking provides the alloy steel base for specialized cutting tools.",
@@ -5672,6 +7708,27 @@
       "note": "Rotating metal cutting creates a demand for edges that resist elevated temperature.",
       "confidence": "inferred",
       "from": "horizontal-milling-machine"
+    },
+    {
+      "from": "flywheel-treadle-lathe",
+      "to": "hindley-wheel-cutting-engine",
+      "type": "enables",
+      "note": "Rotary cutting and workpiece positioning support a separate indexing mechanism.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-clock",
+      "to": "hindley-wheel-cutting-engine",
+      "type": "enables",
+      "note": "Clockmaking creates the need for uniformly spaced wheel teeth and supplies the gearing used to index them.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nylon-polymerization",
+      "to": "hook-loop-textile-fastener",
+      "type": "enables",
+      "note": "Synthetic filament fibres can form resilient hooks and durable receiving loops.",
+      "confidence": "inferred"
     },
     {
       "to": "horizontal-milling-machine",
@@ -5688,11 +7745,25 @@
       ]
     },
     {
+      "from": "precision-metal-planer",
+      "to": "horizontal-milling-machine",
+      "type": "enables",
+      "note": "Guided linear machine motion provides controlled travel of the workpiece past a cutter.",
+      "confidence": "inferred"
+    },
+    {
       "to": "horizontal-milling-machine",
       "type": "enables",
       "note": "Machine slides and guided feeds constrain the relative cutter and workpiece motion.",
       "confidence": "inferred",
       "from": "screw-cutting-lathe"
+    },
+    {
+      "from": "loom",
+      "to": "horizontal-treadle-loom",
+      "type": "requires",
+      "note": "A tensioned warp and a weft shuttle provide the working basis for mechanical shedding.",
+      "confidence": "inferred"
     },
     {
       "from": "bramah-hydraulic-press",
@@ -5716,6 +7787,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "electron-beam-vacuum-welding",
+      "to": "industrial-laser-processing",
+      "type": "enables",
+      "note": "Highly localized beam-based joining established a class of thermal fabrication applications.",
+      "confidence": "inferred"
+    },
+    {
       "to": "industrial-laser-processing",
       "type": "enables",
       "note": "Controlled fusion and shielding supply joining-process experience applicable to localized optical heating.",
@@ -5730,10 +7808,24 @@
       "from": "laser"
     },
     {
+      "from": "oxyacetylene-torch-welding",
+      "to": "industrial-laser-processing",
+      "type": "enables",
+      "note": "Localized thermal cutting and joining established applications for focused energy sources.",
+      "confidence": "inferred"
+    },
+    {
       "from": "assembly-line",
       "to": "industrial-robot",
       "type": "enables",
       "note": "Predictable part arrival and fixture positions made repeated handling practical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electrohydraulic-servovalve",
+      "to": "industrial-robot",
+      "type": "enables",
+      "note": "Electrohydraulic control meters fluid power to the robot's position-controlled joints.",
       "confidence": "inferred"
     },
     {
@@ -5807,6 +7899,13 @@
       "from": "stored-program"
     },
     {
+      "from": "whirlwind-real-time-computer",
+      "to": "interactive-geometric-cad",
+      "type": "enables",
+      "note": "Real-time computing with displays established a practical approach to interactive graphical computing.",
+      "confidence": "inferred"
+    },
+    {
       "from": "blanchard-copying-lathe",
       "to": "interchangeable-parts",
       "type": "enables",
@@ -5832,6 +7931,27 @@
       "to": "interchangeable-parts",
       "type": "enables",
       "note": "Consistent thread pitch lets screws mate with tapped holes across batches.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "drawplate-wire-drawing",
+      "to": "interlocking-slider-zipper",
+      "type": "enables",
+      "note": "Uniformly formed thin metal stock supports mass production of interlocking fastener teeth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lockstitch-machine",
+      "to": "interlocking-slider-zipper",
+      "type": "enables",
+      "note": "Machine sewing attaches two matching fastener tapes along the opening in a garment or bag.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ring-spinning-frame",
+      "to": "interlocking-slider-zipper",
+      "type": "enables",
+      "note": "Uniform yarns support production of the woven tapes carrying the zipper elements.",
       "confidence": "inferred"
     },
     {
@@ -5926,6 +8046,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "ring-spinning-frame",
+      "to": "lockstitch-machine",
+      "type": "enables",
+      "note": "Continuous production of even thread and cotton fabric supplies machine stitching.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spinning-mule",
+      "to": "lockstitch-machine",
+      "type": "enables",
+      "note": "Fine, even spun cotton yarn supports production of the thread and cloth handled by stitching machinery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stocking-frame-knitting",
+      "to": "lockstitch-machine",
+      "type": "enables",
+      "note": "Mechanically coordinated needles demonstrated the feasibility of automating repeated fabric loop formation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "spindle-whorl",
       "to": "loom",
       "type": "enables",
@@ -5996,6 +8137,13 @@
       "from": "screw-cutting-lathe"
     },
     {
+      "from": "automated-xray-board-inspection",
+      "to": "mixed-device-recovery",
+      "type": "enables",
+      "note": "Imaging concealed electronic structures could help choose separation paths before disassembly.",
+      "confidence": "projected"
+    },
+    {
       "from": "industrial-robot",
       "to": "mixed-device-recovery",
       "type": "requires",
@@ -6049,6 +8197,13 @@
       "to": "mobile-robot",
       "type": "enables",
       "note": "A video camera supplied scene images for obstacle detection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "reusable-cast-iron-mould",
+      "to": "monumental-iron-mould-casting",
+      "type": "enables",
+      "note": "Early iron mould casting developed the control of mould cavities and molten iron needed for later large castings.",
       "confidence": "inferred"
     },
     {
@@ -6178,6 +8333,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "friction-stir-welding",
+      "to": "orbital-assembly",
+      "type": "enables",
+      "note": "Solid-state joining with controlled tool motion could help assemble metal structures.",
+      "confidence": "projected"
+    },
+    {
       "from": "fully-reusable-heavy-launch",
       "to": "orbital-assembly",
       "type": "requires",
@@ -6196,6 +8358,13 @@
       "to": "orbital-assembly",
       "type": "enables",
       "note": "Relative navigation guides modules into capture range.",
+      "confidence": "projected"
+    },
+    {
+      "from": "passive-uhf-rfid",
+      "to": "orbital-assembly",
+      "type": "enables",
+      "note": "Passive tags could let a robot check the identity of packed parts without first turning every label toward a camera.",
       "confidence": "projected"
     },
     {
@@ -6234,6 +8403,20 @@
       "confidence": "projected"
     },
     {
+      "from": "abs-thermoplastic",
+      "to": "orbital-printing",
+      "type": "enables",
+      "note": "The station printer softened ABS filament and deposited successive layers to form the wrench in microgravity.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA Marshall Space Flight Center · 3D Printing in Zero-G Technology",
+          "url": "https://ntrs.nasa.gov/api/citations/20140011720/downloads/20140011720.pdf?attachment=true#page=6",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "material-extrusion",
       "to": "orbital-printing",
       "type": "requires",
@@ -6255,6 +8438,13 @@
       ]
     },
     {
+      "from": "electric-arc-welding",
+      "to": "oxyacetylene-torch-welding",
+      "type": "enables",
+      "note": "Localized fusion joining established the use of concentrated heat to form metal joints.",
+      "confidence": "inferred"
+    },
+    {
       "from": "loom",
       "to": "pattern-loom",
       "type": "requires",
@@ -6262,10 +8452,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "ccd-image-sensor",
+      "from": "ccd-industrial-machine-vision",
       "to": "pcb-automated-optical-inspection",
       "type": "enables",
-      "note": "Electronic image sensing permits automated scanning and comparison.",
+      "note": "Electronic inspection of visible patterns supports comparison of printed traces with a reference image.",
       "confidence": "inferred"
     },
     {
@@ -6273,6 +8463,13 @@
       "to": "pcb-automated-optical-inspection",
       "type": "enables",
       "note": "Digitized design geometry can serve as a reference for pattern inspection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "plated-through-hole-pcb",
+      "to": "pcb-automated-optical-inspection",
+      "type": "enables",
+      "note": "Patterned conductive traces and vias give optical inspection a reference geometry.",
       "confidence": "inferred"
     },
     {
@@ -6360,6 +8557,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "brushless-servo-motor",
+      "to": "planar-motor-wafer-positioner",
+      "type": "enables",
+      "note": "Electronic control of magnetic forces provides direct, precise motion instead of a screw transmission.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "step-and-repeat-wafer-stepper",
+      "to": "planar-motor-wafer-positioner",
+      "type": "enables",
+      "note": "Repeated exposure of accurately located wafer fields demands precise positioning stages.",
+      "confidence": "inferred"
+    },
+    {
       "from": "float-zone-silicon",
       "to": "planar-process",
       "type": "enables",
@@ -6409,6 +8620,55 @@
       ]
     },
     {
+      "from": "epoxy-thermoset",
+      "to": "plated-through-hole-pcb",
+      "type": "enables",
+      "note": "Rigid insulating laminate supports traces and drilled plated connections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "faraday-electrolysis-laws",
+      "to": "plated-through-hole-pcb",
+      "type": "enables",
+      "note": "Electrochemical deposition forms metal connections along the walls of drilled holes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "statistical-process-control",
+      "to": "poka-yoke-mistake-proofing",
+      "type": "enables",
+      "note": "Linking defects to individual operations motivates immediate control at their point of origin.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "toyota-production-system",
+      "to": "poka-yoke-mistake-proofing",
+      "type": "enables",
+      "note": "Flow production depends on discovering and preventing defects at the operation producing them.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "low-pressure-cvd",
+      "to": "polysilicon-surface-micromachining",
+      "type": "enables",
+      "note": "Deposited polycrystalline silicon films supply structural material for released mechanisms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photolithography",
+      "to": "polysilicon-surface-micromachining",
+      "type": "enables",
+      "note": "Lithographic definition of structural and sacrificial films controls microscale dimensions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silicon-bulk-micromachining",
+      "to": "polysilicon-surface-micromachining",
+      "type": "enables",
+      "note": "Micromechanical fabrication from semiconductor materials establishes the goal of batch-produced structures.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cnc-machining",
       "to": "powder-bed-fusion",
       "type": "enables",
@@ -6444,10 +8704,24 @@
       "confidence": "inferred"
     },
     {
-      "from": "loom",
+      "from": "horizontal-treadle-loom",
       "to": "power-loom",
       "type": "requires",
-      "note": "The mechanism repeats the cycle of interlacing threads under tension.",
+      "note": "The treadle loom provides heddles, beat-up and shuttle mechanisms that can be driven mechanically.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-iron-hand-plane",
+      "to": "precision-metal-planer",
+      "type": "enables",
+      "note": "A guided cutter traverses a surface to shave it flat, a principle later applied to machine planing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "screw-cutting-lathe",
+      "to": "precision-metal-planer",
+      "type": "enables",
+      "note": "Rigid beds and controlled tool feeds permit repeatable straight cuts over metal stock.",
       "confidence": "inferred"
     },
     {
@@ -6603,6 +8877,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "mems-accelerometer",
+      "to": "quadruped-model-predictive-control",
+      "type": "enables",
+      "note": "Compact inertial sensing helps estimate the body's motion for feedback control.",
+      "confidence": "inferred"
+    },
+    {
       "from": "quasi-direct-drive-actuator",
       "to": "quadruped-model-predictive-control",
       "type": "enables",
@@ -6666,6 +8947,13 @@
       "from": "vacuum-pump"
     },
     {
+      "from": "screw-cutting-lathe",
+      "to": "recirculating-ball-screw",
+      "type": "enables",
+      "note": "Accurate screw geometry and helical raceways convert turning into linear feed.",
+      "confidence": "inferred"
+    },
+    {
       "from": "dynamo",
       "to": "resistance-butt-welding",
       "type": "enables",
@@ -6677,6 +8965,41 @@
       "to": "resistance-spot-welding",
       "type": "derives-from",
       "note": "Current through a pressed interface localizes heating to the weld site.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "reusable-cast-iron-mould",
+      "type": "enables",
+      "note": "Metal casting establishes shaped cavities and controlled solidification for repeatable implements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cast-iron",
+      "to": "reusable-cast-iron-mould",
+      "type": "requires",
+      "note": "Liquid iron fills a durable shaped cavity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cylindrical-carding-engine",
+      "to": "ring-spinning-frame",
+      "type": "enables",
+      "note": "Consistent prepared fibre feeds steady roller drafting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "saw-tooth-cotton-gin",
+      "to": "ring-spinning-frame",
+      "type": "enables",
+      "note": "Seed-free cotton fibre supplied the long production runs of spinning frames.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-frame",
+      "to": "ring-spinning-frame",
+      "type": "enables",
+      "note": "Continuous roller drafting supplies a steady strand of fibre to the traveller and spindle.",
       "confidence": "inferred"
     },
     {
@@ -6708,10 +9031,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "hooke-linear-elasticity",
+      "to": "robot-impedance-control",
+      "type": "enables",
+      "note": "A virtual spring sets the restoring force in proportion to the displacement of the robot's hand from its commanded position.",
+      "confidence": "inferred"
+    },
+    {
       "from": "six-axis-wrist-force-sensor",
       "to": "robot-impedance-control",
       "type": "enables",
       "note": "Measured tool force and moment provide contact feedback.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ironworking",
+      "to": "roman-iron-hand-plane",
+      "type": "requires",
+      "note": "A sharpened iron blade removes controlled shavings from wood.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "metal-hand-saw-file",
+      "to": "saw-tooth-cotton-gin",
+      "type": "enables",
+      "note": "Repeated small teeth engage the fibres while a grate retains larger seeds.",
       "confidence": "inferred"
     },
     {
@@ -6862,6 +9206,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "photolithography",
+      "to": "silicon-bulk-micromachining",
+      "type": "enables",
+      "note": "Patterned masking defines where bulk silicon is etched.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "planar-process",
+      "to": "silicon-bulk-micromachining",
+      "type": "enables",
+      "note": "Silicon wafer processing controls the location and shape of etched mechanical features.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fixed-abrasive-multiwire-slicing",
       "to": "silicon-wafer-direct-bonding",
       "type": "enables",
@@ -6911,6 +9269,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "poka-yoke-mistake-proofing",
+      "to": "six-sigma-defect-reduction",
+      "type": "enables",
+      "note": "Source inspection and error prevention provide methods for removing recurring defect mechanisms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "statistical-process-control",
+      "to": "six-sigma-defect-reduction",
+      "type": "enables",
+      "note": "Control charts and variation estimates supply statistical measures used to monitor defect-reduction work.",
+      "confidence": "inferred"
+    },
+    {
       "from": "laminar-flow-cleanroom",
       "to": "smif-wafer-pod",
       "type": "enables",
@@ -6922,6 +9294,41 @@
       "to": "smif-wafer-pod",
       "type": "enables",
       "note": "Repeated planar process steps require transfer between separate contamination-sensitive tools.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "flip-chip-c4-solder-bumps",
+      "to": "smt-reflow-soldering",
+      "type": "enables",
+      "note": "Controlled heating and solder wetting establish assembly of many small electrical joints in a single thermal cycle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wave-soldering-pcb",
+      "to": "smt-reflow-soldering",
+      "type": "enables",
+      "note": "Batch soldering established automated formation of many electronic joints per assembly.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photolithography",
+      "to": "soft-lithographic-microfluidics",
+      "type": "enables",
+      "note": "A photolithographically patterned master defines the small channel geometry replicated in elastomer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "polysilicon-surface-micromachining",
+      "to": "soft-lithographic-microfluidics",
+      "type": "enables",
+      "note": "Micromachining established patterned microstructures that elastomer-based replication could complement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silicone-polymers",
+      "to": "soft-lithographic-microfluidics",
+      "type": "enables",
+      "note": "A mouldable silicone elastomer is used to replicate and seal channels.",
       "confidence": "inferred"
     },
     {
@@ -6946,6 +9353,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "soft-lithographic-microfluidics",
+      "to": "soft-pneumatic-gripper",
+      "type": "enables",
+      "note": "Replica moulding and sealing elastomer channels supply a technique for producing embedded compliant pneumatic chambers.",
+      "confidence": "inferred"
+    },
+    {
       "from": "computer-controlled-arm",
       "to": "space-manipulator",
       "type": "enables",
@@ -6965,6 +9379,55 @@
       "type": "derives-from",
       "note": "The spindle applies the twist that binds loose fibres into continuous yarn.",
       "confidence": "inferred"
+    },
+    {
+      "from": "flyer-bobbin-spinning-wheel",
+      "to": "spinning-jenny",
+      "type": "enables",
+      "note": "Wheel-driven spindles support multiplying the number of yarns spun by one operator.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "flying-shuttle",
+      "to": "spinning-jenny",
+      "type": "enables",
+      "note": "The faster shuttle raised the demand for spun yarn.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cylindrical-carding-engine",
+      "to": "spinning-mule",
+      "type": "enables",
+      "note": "Carded fibres form a regular feed for controlled drafting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spinning-jenny",
+      "to": "spinning-mule",
+      "type": "derives-from",
+      "note": "The mule retains the moving spindle carriage of the jenny.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "European Route of Industrial Heritage · Textile processes",
+          "url": "https://www.erih.net/fileadmin/Mediendatenbank/Downloads/7_SERVICE/SERVICE_DOWNLOADS/ERIH_Brochures/ERIH-BROCHURE_EN_10.2017.pdf#page=30",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "water-frame",
+      "to": "spinning-mule",
+      "type": "derives-from",
+      "note": "Crompton adopted roller drafting from the water frame.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "European Route of Industrial Heritage · Textile processes",
+          "url": "https://www.erih.net/fileadmin/Mediendatenbank/Downloads/7_SERVICE/SERVICE_DOWNLOADS/ERIH_Brochures/ERIH-BROCHURE_EN_10.2017.pdf#page=30",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "lidar",
@@ -7002,6 +9465,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "flywheel-pump-drill",
+      "to": "spring-pole-lathe",
+      "type": "enables",
+      "note": "Cord-driven reciprocating rotation illustrates repeated tool motion with automatic return.",
+      "confidence": "inferred"
+    },
+    {
       "to": "statistical-process-control",
       "type": "enables",
       "note": "Repetitive operations provide comparable measurements over successive production cycles.",
@@ -7028,6 +9498,13 @@
       "note": "Steam pressure lifts and drives the hammer piston.",
       "confidence": "inferred",
       "from": "steam-engine"
+    },
+    {
+      "from": "water-driven-trip-hammer",
+      "to": "steam-forging-hammer",
+      "type": "enables",
+      "note": "Powered lifting and repeated impacts established a mechanical alternative to hand hammering.",
+      "confidence": "inferred"
     },
     {
       "to": "step-and-repeat-wafer-stepper",
@@ -7086,10 +9563,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "eyed-needle",
+      "to": "stocking-frame-knitting",
+      "type": "enables",
+      "note": "Repeated thread handling by needles provided a manual operation to mechanize.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "horizontal-treadle-loom",
+      "to": "stocking-frame-knitting",
+      "type": "enables",
+      "note": "A frame and coordinated repeated motion let a worker form textile structures mechanically.",
+      "confidence": "inferred"
+    },
+    {
       "from": "stone-tools",
       "to": "stone-flaking",
       "type": "requires",
       "note": "Detaching a flake requires controlled fracture of a stone core.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gear-hobbing",
+      "to": "strain-wave-reduction-gear",
+      "type": "enables",
+      "note": "Accurately generated mating gear teeth support precision reduction mechanisms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hooke-linear-elasticity",
+      "to": "strain-wave-reduction-gear",
+      "type": "enables",
+      "note": "The thin gear cup must recover its shape as the wave generator repeatedly flexes its rim into mesh.",
       "confidence": "inferred"
     },
     {
@@ -7125,6 +9630,20 @@
       "to": "surface-mount-pick-and-place",
       "type": "enables",
       "note": "Programmable sequencing coordinates component supply and tool motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "smt-reflow-soldering",
+      "to": "surface-mount-pick-and-place",
+      "type": "enables",
+      "note": "A repeatable reflow process fixes the components after automated placement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ultrasonic-semiconductor-wirebond",
+      "to": "surface-mount-pick-and-place",
+      "type": "enables",
+      "note": "Bonded chip packages provide finished components suitable for automated board assembly.",
       "confidence": "inferred"
     },
     {
@@ -7170,6 +9689,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "metal-hand-saw-file",
+      "to": "tensioned-frame-saw",
+      "type": "requires",
+      "note": "A toothed metal blade takes tension from a supporting frame while cutting.",
+      "confidence": "inferred"
+    },
+    {
       "from": "float-zone-silicon",
       "to": "thermal-oxide-diffusion-mask",
       "type": "enables",
@@ -7198,11 +9724,39 @@
       "from": "metal-hand-saw-file"
     },
     {
+      "from": "precision-metal-planer",
+      "to": "three-plate-surface-metrology",
+      "type": "enables",
+      "note": "Machine-planed surfaces provide blanks for generating precision flats by scraping.",
+      "confidence": "inferred"
+    },
+    {
       "to": "three-plate-surface-metrology",
       "type": "enables",
       "note": "Maudslay’s precision slide and tooling practice motivated reliable reference planes.",
       "confidence": "inferred",
       "from": "screw-cutting-lathe"
+    },
+    {
+      "from": "glassmaking",
+      "to": "through-glass-via-fabrication",
+      "type": "enables",
+      "note": "Precision glass substrates supply the insulating sheet through which interconnect vias are formed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "industrial-laser-processing",
+      "to": "through-glass-via-fabrication",
+      "type": "enables",
+      "note": "Focused laser machining can form the precision through openings in glass substrates.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "through-silicon-via-stacking",
+      "to": "through-glass-via-fabrication",
+      "type": "enables",
+      "note": "Vertical connections through a silicon interposer establish a corresponding packaging use for holes through glass.",
+      "confidence": "inferred"
     },
     {
       "to": "through-silicon-via-stacking",
@@ -7230,6 +9784,13 @@
       "to": "through-silicon-via-stacking",
       "type": "enables",
       "note": "Precision separation of fragile silicon dies supports assembly into stacked structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "flip-chip-c4-solder-bumps",
+      "to": "through-silicon-via-stacking",
+      "type": "enables",
+      "note": "Bump attachment connects aligned chip layers and substrate terminals.",
       "confidence": "inferred"
     },
     {
@@ -7303,6 +9864,41 @@
       "confidence": "inferred"
     },
     {
+      "from": "piezoelectricity",
+      "to": "ultrasonic-polymer-welding",
+      "type": "enables",
+      "note": "High-frequency mechanical vibration can be generated by an electrically driven transducer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "screw-injection-molding",
+      "to": "ultrasonic-polymer-welding",
+      "type": "enables",
+      "note": "Moulded thermoplastic pieces can be held in contact and fused at mating interfaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "drawplate-wire-drawing",
+      "to": "ultrasonic-semiconductor-wirebond",
+      "type": "requires",
+      "note": "Progressively drawn fine metal wire supplies the flexible electrical interconnect.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "ultrasonic-semiconductor-wirebond",
+      "type": "enables",
+      "note": "Integrated-circuit pads and package terminals supply the sites connected by fine bond wires.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "piezoelectricity",
+      "to": "ultrasonic-semiconductor-wirebond",
+      "type": "enables",
+      "note": "Piezoelectric transducers generate mechanical vibration used to bond fine wire.",
+      "confidence": "inferred"
+    },
+    {
       "from": "screw-cutting-lathe",
       "to": "universal-cylindrical-grinding",
       "type": "enables",
@@ -7328,6 +9924,20 @@
       "to": "universal-milling-machine",
       "type": "enables",
       "note": "Standard fasteners simplify construction and maintenance of precision machine assemblies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fiberglass-composite",
+      "to": "vacuum-assisted-resin-transfer",
+      "type": "enables",
+      "note": "Dry glass-fibre reinforcement and a resin matrix form the feedstock for infusion moulding.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-pump",
+      "to": "vacuum-assisted-resin-transfer",
+      "type": "requires",
+      "note": "A pressure difference draws resin through the reinforcement under a sealed flexible bag.",
       "confidence": "inferred"
     },
     {
@@ -7387,6 +9997,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "teal-little-crystal-pulling",
+      "to": "wafer-edge-rounding",
+      "type": "enables",
+      "note": "A sliced single-crystal boule supplies brittle silicon wafers that require rounded perimeters.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "universal-cylindrical-grinding",
+      "to": "wafer-edge-rounding",
+      "type": "enables",
+      "note": "Controlled grinding of rotating workpieces supports uniform edge profiling.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "continuous-corrugated-board",
+      "to": "warehouse-robot",
+      "type": "enables",
+      "note": "Durable lightweight cartons support storage and movement of goods through fulfilment facilities.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mobile-robot",
       "to": "warehouse-robot",
       "type": "enables",
@@ -7408,10 +10039,59 @@
       "from": "programmable-logic-controller"
     },
     {
+      "from": "qr-matrix-barcode",
+      "to": "warehouse-robot",
+      "type": "enables",
+      "note": "Kiva robots read a grid of matrix codes on the warehouse floor to locate themselves while moving inventory pods.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "University of Michigan · Goods-to-person order picking, Kiva system navigation",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/153505/faldaron_1.pdf#page=29",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "from": "wifi",
       "to": "warehouse-robot",
       "type": "enables",
       "note": "A wireless warehouse network can deliver new assignments to carriers as they move between shelves.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cast-iron",
+      "to": "water-blown-medieval-blast-furnace",
+      "type": "enables",
+      "note": "Iron-smelting practice establishes molten iron as a useful output of forced-draft furnaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-driven-trip-hammer",
+      "to": "water-blown-medieval-blast-furnace",
+      "type": "enables",
+      "note": "Cam-driven mechanisms can turn continuous water-wheel rotation into repeated pumping strokes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "water-blown-medieval-blast-furnace",
+      "type": "requires",
+      "note": "A wheel drives bellows to sustain the blast through the furnace.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "water-wheel",
+      "to": "water-driven-trip-hammer",
+      "type": "requires",
+      "note": "Continuous water-driven rotation lifts and releases a hammer through mechanical transmission.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "flyer-bobbin-spinning-wheel",
+      "to": "water-frame",
+      "type": "enables",
+      "note": "The driven flyer and winding bobbin supply continuous twist-and-wind motion.",
       "confidence": "inferred"
     },
     {
@@ -7422,20 +10102,6 @@
       "confidence": "inferred"
     },
     {
-      "from": "spindle-whorl",
-      "to": "water-frame",
-      "type": "derives-from",
-      "note": "Driven spindles mechanized the rotation that a hand spinner gave the whorl.",
-      "confidence": "inferred"
-    },
-    {
-      "to": "water-frame",
-      "type": "enables",
-      "note": "The spinning frame mechanizes continuous rotation of multiple yarn spindles.",
-      "confidence": "inferred",
-      "from": "spinning-wheel"
-    },
-    {
       "to": "water-powered-sawmill",
       "type": "enables",
       "note": "Guided saw blades supply the reciprocating cutting action.",
@@ -7443,11 +10109,25 @@
       "from": "metal-hand-saw-file"
     },
     {
+      "from": "tensioned-frame-saw",
+      "to": "water-powered-sawmill",
+      "type": "enables",
+      "note": "A frame supports a thin reciprocating blade during the powered cut.",
+      "confidence": "inferred"
+    },
+    {
       "to": "water-powered-sawmill",
       "type": "requires",
       "note": "The wheel converts water flow to continuous rotary mechanical power.",
       "confidence": "inferred",
       "from": "water-wheel"
+    },
+    {
+      "from": "plated-through-hole-pcb",
+      "to": "wave-soldering-pcb",
+      "type": "requires",
+      "note": "Exposed terminals and metallized board holes serve as the joint sites contacted by the solder wave.",
+      "confidence": "inferred"
     },
     {
       "from": "screw-cutting-lathe",
@@ -7468,6 +10148,20 @@
       "to": "whitworth-screw-thread",
       "type": "enables",
       "note": "Geared screw cutting can realize specified pitch and thread geometry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "drawplate-wire-drawing",
+      "to": "wire-arc-directed-energy-deposition",
+      "type": "requires",
+      "note": "Long wire of predictable diameter supplies the metal feedstock.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-arc-welding",
+      "to": "wire-arc-directed-energy-deposition",
+      "type": "requires",
+      "note": "Arc energy melts feed wire onto the existing workpiece to build successive layers.",
       "confidence": "inferred"
     }
   ]
