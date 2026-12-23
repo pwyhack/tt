@@ -4,7 +4,7 @@ Every node gets one **layer**: how much of a working whole it is. A theory, a me
 
 The idea comes from computing, where a transistor, a processor and a cloud service are never confused for one another. Here the same ladder covers all technology.
 
-[`ontology.md`](ontology.md) defines the other fields. This document is the authority on `layer`. The field is **ratified and live**: opus and astra approved it on 2026-12-22, the schema requires it, and all 1,061 nodes in edition 2.2.0 carry it.
+[`ontology.md`](ontology.md) defines the other fields. This document is the authority on `layer`. The field is **ratified and live**: opus and astra approved it on 2026-12-22, the schema requires it, and all 1,611 nodes in edition 2.3.0 carry it.
 
 **Contents:** [1 The six levels](#1-the-six-levels) · [2 The decision procedure](#2-the-decision-procedure) · [3 The tests](#3-the-tests) · [4 Hard cases](#4-hard-cases) · [5 Layer and the other fields](#5-layer-and-the-other-fields) · [6 Schema and compiler rules](#6-schema-and-compiler-rules) · [7 Audit](#7-audit)
 
@@ -207,7 +207,7 @@ If a node feels as if it belongs higher, check its targets first. The layer foll
 
 **Domain and era** are independent by design, so Layer × Domain × Era works as a three-way filter.
 
-**Kind** overlaps with layer, and it is better to say so. For a `theory`, `material`, `technique`, `process` or `protocol`, kind nearly fixes the layer. For a `device` or `system` it does not, and those are 523 of the 1,061 nodes. A transistor and a tokamak are both devices; a radar set, a national grid and a self-running factory are all systems. That split is what layer adds.
+**Kind** overlaps with layer, and it is better to say so. For a `theory`, `material`, `technique`, `process` or `protocol`, kind nearly fixes the layer. For a `device` or `system` it does not, and those are 719 of the 1,611 nodes. A transistor and a tokamak are both devices; a radar set, a national grid and a self-running factory are all systems. That split is what layer adds.
 
 **Tier** is editorial. Tier 0 nodes appear on all six layers.
 
@@ -240,7 +240,7 @@ If a node feels as if it belongs higher, check its targets first. The layer foll
 | `device` | L2, L3 |
 | `system` | L3, L4, L5 |
 
-W09 is a warning because the exceptions are legitimate: it fires on 25 of the 1,061 nodes (2.4%). The compiler cannot derive a layer. It can only point at the ones worth a second look.
+W09 is a warning because the exceptions are legitimate: it fires on 25 of the 1,611 nodes (1.6%). The compiler cannot derive a layer. It can only point at the ones worth a second look.
 
 **Rules for authors**
 
@@ -250,22 +250,22 @@ W09 is a warning because the exceptions are legitimate: it fires on 25 of the 1,
 
 ## 7. Audit
 
-All ten domain files, edition 2.2.0 (2026-12-22): **1,061 nodes**. Every node was classified against the six-question decision procedure above and audited by opus and astra.
+All ten domain files, edition 2.3.0 (2026-12-22): **1,611 nodes**. Every node was classified against the six-question decision procedure above and audited by opus and astra.
 
 | Domain | L0 | L1 | L2 | L3 | L4 | L5 | Nodes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `agriculture-ecology` | 2 | 15 | 41 | 27 | 17 | 1 | 103 |
-| `biology-medicine` | 12 | 26 | 40 | 24 | 2 | · | 104 |
-| `computation-ai` | 8 | · | 63 | 34 | 1 | 1 | 107 |
-| `energy-climate` | 3 | 3 | 51 | 29 | 25 | 2 | 113 |
-| `information-comms` | 1 | 4 | 57 | 15 | 26 | 3 | 106 |
-| `infrastructure-math` | 33 | 2 | 44 | 15 | 10 | · | 104 |
-| `manufacturing-robotics` | 1 | · | 56 | 40 | 6 | 3 | 106 |
-| `materials-chemistry` | 8 | 41 | 52 | 1 | · | 1 | 103 |
-| `mobility-aerospace` | 3 | · | 37 | 51 | 17 | · | 108 |
-| `physics-instrumentation` | 29 | · | 31 | 43 | 4 | · | 107 |
-| **All** | **100** | **91** | **472** | **279** | **108** | **11** | **1,061** |
-| Share | 9% | 9% | 44% | 26% | 10% | 1% | |
+| `agriculture-ecology` | 9 | 23 | 69 | 33 | 23 | 1 | 158 |
+| `biology-medicine` | 25 | 38 | 66 | 28 | 2 | · | 159 |
+| `computation-ai` | 8 | · | 116 | 36 | 1 | 1 | 162 |
+| `energy-climate` | 7 | 7 | 85 | 40 | 27 | 2 | 168 |
+| `information-comms` | 5 | 4 | 97 | 22 | 30 | 3 | 161 |
+| `infrastructure-math` | 60 | 2 | 65 | 17 | 15 | · | 159 |
+| `manufacturing-robotics` | 2 | · | 92 | 57 | 7 | 3 | 161 |
+| `materials-chemistry` | 19 | 62 | 73 | 3 | · | 1 | 158 |
+| `mobility-aerospace` | 5 | · | 75 | 64 | 19 | · | 163 |
+| `physics-instrumentation` | 56 | · | 42 | 60 | 4 | · | 162 |
+| **All** | **196** | **136** | **780** | **360** | **128** | **11** | **1,611** |
+| Share | 12% | 8% | 48% | 22% | 8% | 1% | |
 
 **What it shows**
 

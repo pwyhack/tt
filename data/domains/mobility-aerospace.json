@@ -182,6 +182,60 @@
       ]
     },
     {
+      "id": "sternpost-rudder",
+      "name": "Stern-mounted ship rudder",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1000,
+      "date_label": "Song dynasty, c. 1000",
+      "era": "medieval",
+      "summary": "Song-era Chinese ships used a vertically adjustable rudder attached at the stern; it improved maneuvering in rivers and crowded harbors.",
+      "novelty": "A dedicated pivoting surface behind the hull produces steering torque independent of the sail trim.",
+      "sources": [
+        {
+          "title": "Columbia University · Shipbuilding and the Compass",
+          "url": "https://afe.easia.columbia.edu/songdynasty-module/tech-compass.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        960,
+        1279
+      ]
+    },
+    {
+      "id": "watertight-ship-bulkheads",
+      "name": "Watertight ship compartmentation",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1000,
+      "date_label": "Song dynasty, c. 1000",
+      "era": "medieval",
+      "summary": "Song-era shipbuilders divided hull interiors into watertight compartments to protect cargo and maintain buoyancy after localized flooding.",
+      "novelty": "Transverse sealed partitions localize leakage and preserve intact displacement elsewhere in the hull.",
+      "sources": [
+        {
+          "title": "Columbia University · Shipbuilding and the Compass",
+          "url": "https://afe.easia.columbia.edu/songdynasty-module/tech-compass.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        960,
+        1279
+      ]
+    },
+    {
       "id": "stirrup-horseshoe",
       "name": "Stirrups and nailed horseshoes",
       "domain": "mobility-aerospace",
@@ -293,6 +347,33 @@
       ]
     },
     {
+      "id": "marine-sextant",
+      "name": "Double-reflection marine sextant",
+      "domain": "mobility-aerospace",
+      "subdomain": "navigation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1758,
+      "date_label": "c. 1758",
+      "era": "early-modern",
+      "summary": "John Bird made a brass sextant around 1758; the surviving instrument has a vernier scale and an angular range wider than the earlier octant.",
+      "novelty": "Coinciding a reflected celestial image with the horizon permits precise altitude and lunar-distance observations from a moving ship.",
+      "sources": [
+        {
+          "title": "Royal Museums Greenwich · John Bird sextant",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-43389",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1757,
+        1759
+      ]
+    },
+    {
       "id": "copper-sheathed-hull",
       "name": "Copper-sheathed wooden hull",
       "domain": "mobility-aerospace",
@@ -321,6 +402,33 @@
       ]
     },
     {
+      "id": "chronometric-ocean-navigation",
+      "name": "Chronometer-based ocean longitude fixing",
+      "domain": "mobility-aerospace",
+      "subdomain": "navigation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1775,
+      "date_label": "1772–1775",
+      "era": "industrial",
+      "summary": "Cook’s second voyage (1772–1775) successfully used Kendall’s copy of Harrison's H4 alongside celestial observations to determine longitude at sea.",
+      "novelty": "A transported reference time compared with local astronomical time converts Earth's rotation into longitude.",
+      "sources": [
+        {
+          "title": "Australian National Maritime Museum · How did they navigate?",
+          "url": "https://www.sea.museum/en/learn/resource/navigators/james-cook-and-tupaia/how-did-they-navigate",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1772,
+        1775
+      ]
+    },
+    {
       "id": "hot-air-balloon",
       "name": "Hot-air balloon",
       "domain": "mobility-aerospace",
@@ -341,6 +449,60 @@
           "url": "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "canal-paddle-tug",
+      "name": "Steam paddle-wheel canal tug",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1802,
+      "date_label": "1801–1802",
+      "era": "industrial",
+      "summary": "William Symington's Charlotte Dundas used steam-driven paddle propulsion to tow vessels on the Forth and Clyde Canal.",
+      "novelty": "A hull-mounted steam engine converts shaft work into an independently powered vessel capable of towing unpowered loads.",
+      "sources": [
+        {
+          "title": "Royal Museums Greenwich · Shipbuilding: 1800–Present",
+          "url": "https://www.rmg.co.uk/stories/maritime-history/shipbuilding-1800-present",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1801,
+        1802
+      ]
+    },
+    {
+      "id": "cayley-fixed-wing-configuration",
+      "name": "Fixed-wing lift and propulsion separation",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1804,
+      "date_label": "1799 concept; 1804 glider",
+      "era": "industrial",
+      "summary": "George Cayley conceived a fixed-wing layout in 1799, measured lift and drag using a whirling arm, and flew an unpowered model in 1804.",
+      "novelty": "Separating lifting surfaces from thrust and control makes aircraft aerodynamics an independent design problem.",
+      "sources": [
+        {
+          "title": "NASA · Whirling Arms & the First Wind Tunnels",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whirling-arms-the-first-wind-tunnels/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1799,
+        1804
       ]
     },
     {
@@ -397,6 +559,33 @@
           "url": "https://www.guinnessworldrecords.com/world-records/454107-first-steam-locomotive-to-run-on-rails",
           "kind": "encyclopedia"
         }
+      ]
+    },
+    {
+      "id": "congreve-solid-rocket",
+      "name": "Metal-cased guided solid rocket",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1806,
+      "date_label": "early 1800s",
+      "era": "industrial",
+      "summary": "William Congreve developed metal-cased solid rockets in the early nineteenth century, adapting earlier Mysorean rocket experience.",
+      "novelty": "A more consistent solid rocket body and passive stabilization established an important stage in the history of rocket flight.",
+      "sources": [
+        {
+          "title": "Smithsonian NASM collection catalogue · Rockets, Missiles, and Spacecraft",
+          "url": "https://www.gutenberg.org/files/57421/57421-h/57421-h.htm",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1804,
+        1813
       ]
     },
     {
@@ -517,6 +706,52 @@
       ]
     },
     {
+      "id": "railway-swivel-bogie",
+      "name": "Pivoted railway wheel bogie",
+      "domain": "mobility-aerospace",
+      "subdomain": "rail",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1832,
+      "date_label": "1832",
+      "era": "industrial",
+      "summary": "John Jervis's Experiment locomotive in 1832 used a pivoted four-wheel leading truck to guide the locomotive through curves.",
+      "novelty": "A pivot between wheel truck and vehicle frame allows wheelsets to align with curved track while supporting the body.",
+      "sources": [
+        {
+          "title": "Railway & Canal Historical Society Journal 200, 2007",
+          "url": "https://rchs.org.uk/wp-content/uploads/2020/02/Journal-200-Dec-2007.pdf#page=30",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "flat-bottom-rail",
+      "name": "Flat-bottomed Vignoles rail profile",
+      "domain": "mobility-aerospace",
+      "subdomain": "rail",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1836,
+      "date_label": "1836",
+      "era": "industrial",
+      "summary": "Charles Vignoles introduced the flat-foot rail profile in Britain in 1836, incorporating a broad supporting base below the web and head.",
+      "novelty": "The wide foot distributes wheel loads to sleepers and permits direct fastening without separate supporting chairs.",
+      "sources": [
+        {
+          "title": "GCEK · Railway track engineering lecture notes",
+          "url": "https://gcekbpatna.ac.in/assets/documents/lecturenotes/ADVANCED_TRANSPORTATION_ENGG_CE_6thsem_M1%2CM2%2CM3%26M4-merged.pdf#page=14",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "marine-screw-propeller",
       "name": "Marine screw propeller",
       "domain": "mobility-aerospace",
@@ -588,6 +823,79 @@
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co27011/clarks-block-signalling-telegraph-instrument-1854-block-instrument",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "beau-de-rochas-cycle",
+      "name": "Compressed-charge four-stroke combustion cycle",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1862,
+      "date_label": "1862",
+      "era": "industrial",
+      "summary": "Alphonse Beau de Rochas published and patented a four-stroke gas-engine cycle in 1862, including compression before combustion.",
+      "novelty": "Separating induction, compression, expansion and exhaust across successive strokes defines an efficient work-producing cycle.",
+      "sources": [
+        {
+          "title": "Bulletin de la Société d'Encouragement pour l'Industrie Nationale, 1938",
+          "url": "https://cnum.cnam.fr/pgi/redir.php?ident=BSPI.152&onglet=c",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "marine-compound-expansion",
+      "name": "Long-distance compound marine steam engine",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1865,
+      "date_label": "1865",
+      "era": "industrial",
+      "summary": "Alfred Holt's Agamemnon was launched in 1865 with a compound engine whose reduced fuel consumption made long-distance steam cargo routes competitive.",
+      "novelty": "Sequential steam expansion at different pressures extracts more useful work and reduces coal carried per voyage.",
+      "sources": [
+        {
+          "title": "Royal Museums Greenwich · Agamemnon (1865)",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-66013",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "steam-bucket-canal-dredging",
+      "name": "Mechanized bucket dredging of ship canals",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1869,
+      "date_label": "1859–1869",
+      "era": "industrial",
+      "summary": "Construction of the Suez Canal between 1859 and 1869 used steam-powered bucket dredgers extensively to excavate the navigable channel.",
+      "novelty": "Continuous mechanical removal of submerged sediment permits deep, long navigation channels and recurring maintenance.",
+      "sources": [
+        {
+          "title": "Fondation Napoléon · Suez construction work",
+          "url": "https://www.napoleon.org/wp-content/themes/napoleon/annexes/hors-serie/suez/en/html-content/carte/intro.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1859,
+        1869
       ]
     },
     {
@@ -685,6 +993,33 @@
           "url": "https://www.mobility.siemens.com/global/en/portfolio/rolling-stock/locomotives.html",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "steel-merchant-hull",
+      "name": "Steel-plated ocean merchant hull",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1880,
+      "date_label": "1880s",
+      "era": "industrial",
+      "summary": "During the 1880s merchant shipbuilders began substituting steel for iron as the principal hull material.",
+      "novelty": "Higher-strength hull plating and framing allow lighter structure for a given cargo carrying capacity.",
+      "sources": [
+        {
+          "title": "Royal Museums Greenwich · Shipbuilding: 1800–Present",
+          "url": "https://www.rmg.co.uk/stories/maritime-history/shipbuilding-1800-present",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1880,
+        1889
       ]
     },
     {
@@ -813,6 +1148,52 @@
       ]
     },
     {
+      "id": "lilienthal-cambered-wing-glider",
+      "name": "Cambered-wing experimental gliding",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1891,
+      "date_label": "1891",
+      "era": "industrial",
+      "summary": "Otto Lilienthal began full-scale piloted gliding in 1891 after experiments on the aerodynamic forces produced by curved wings.",
+      "novelty": "Repeatable glides and measured wing performance establish experimentally useful camber and lift data for aircraft design.",
+      "sources": [
+        {
+          "title": "NASA · The Wind and Beyond, Vol. I",
+          "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4409-vol1.pdf?emrc=50be8d#page=87",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "chanute-braced-biplane",
+      "name": "Truss-braced biplane glider",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1896,
+      "date_label": "1896",
+      "era": "industrial",
+      "summary": "Octave Chanute and colleagues tested braced biplane gliders in 1896, applying lightweight truss construction to stacked wings.",
+      "novelty": "Interplane struts and diagonal bracing create a stiff, light load-bearing wing structure for controlled gliding.",
+      "sources": [
+        {
+          "title": "NASA · The Wind and Beyond, Vol. I",
+          "url": "https://www.nasa.gov/wp-content/uploads/2023/03/sp-4409-vol1.pdf?emrc=50be8d#page=87",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "diesel-engine",
       "name": "Diesel engine",
       "domain": "mobility-aerospace",
@@ -854,6 +1235,29 @@
         {
           "title": "Wind Tunnel Models | Glenn Research Center | NASA",
           "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/wind-tunnel-models/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "high-voltage-magneto-ignition",
+      "name": "High-voltage magneto spark ignition",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1902,
+      "date_label": "1902",
+      "era": "industrial",
+      "summary": "Bosch's Gottlob Honold introduced a high-voltage magneto and spark plug ignition system in 1902 after earlier low-voltage magnetos.",
+      "novelty": "Engine-driven electromagnetic generation produces a timed spark without a continuously supplied external ignition current.",
+      "sources": [
+        {
+          "title": "Bosch · From first workshop to factory",
+          "url": "https://www.bosch.co.uk/stories/1886-1905-from-first-workshop-to-factory/",
           "kind": "institutional"
         }
       ]
@@ -1007,6 +1411,52 @@
       ]
     },
     {
+      "id": "ocean-diesel-motorship",
+      "name": "Ocean-going diesel merchant ship",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1912,
+      "date_label": "1912",
+      "era": "industrial",
+      "summary": "The Selandia completed sea trials and entered long-distance service in 1912 with diesel engines driving its propellers.",
+      "novelty": "Direct diesel propulsion replaces boilers, coal bunkers and steam reciprocating machinery with compact liquid-fuel prime movers.",
+      "sources": [
+        {
+          "title": "DieselHouse · Engine history and Selandia",
+          "url": "https://dieselhouse.dk/en/videnom/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "panama-gravity-lock-hydraulics",
+      "name": "Gravity-fed ocean-ship lock hydraulics",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1913,
+      "date_label": "September 1913",
+      "era": "industrial",
+      "summary": "The tug Gatun made the first trial lockage of Gatun Locks on 26 September 1913, demonstrating the lifting of a seagoing vessel using the canal's gravity-fed hydraulic infrastructure.",
+      "novelty": "Large chambers raise and lower ships between water levels by gravity-driven water transfer through culverts.",
+      "sources": [
+        {
+          "title": "Panama Canal Authority · Design of the Locks",
+          "url": "https://pancanal.com/en/design-of-the-locks/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "ocean-canal-navigation",
       "name": "Interoceanic ship canals and locks",
       "domain": "mobility-aerospace",
@@ -1035,6 +1485,33 @@
       ]
     },
     {
+      "id": "goddard-vacuum-propulsion",
+      "name": "Experimental rocket propulsion in vacuum",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 4,
+      "year": 1915,
+      "date_label": "1915 vacuum experiments",
+      "era": "industrial",
+      "summary": "Robert Goddard demonstrated in 1915 that a rocket engine can produce thrust in a vacuum, independently of the atmosphere.",
+      "novelty": "Measured reaction thrust confirms that a rocket can propel itself without surrounding air.",
+      "sources": [
+        {
+          "title": "NASA Science · Robert H. Goddard",
+          "url": "https://science.nasa.gov/earth/earth-observatory/robert-goddard/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1915,
+        1915
+      ]
+    },
+    {
       "id": "automotive-hydraulic-brakes",
       "name": "Four-wheel hydraulic automobile brakes",
       "domain": "mobility-aerospace",
@@ -1058,6 +1535,29 @@
         {
           "title": "Duesenberg 4-Wheel Hydraulic Braking System — ASME",
           "url": "https://www.asme.org/about-asme/engineering-history/landmarks/284-duesenberg-4-wheel-hydraulic-braking-system",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "oberth-spaceflight-analysis",
+      "name": "Oberth mathematical liquid-rocket spaceflight analysis",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1923,
+      "date_label": "1923",
+      "era": "industrial",
+      "summary": "Hermann Oberth independently published mathematical analysis of rocket-powered spaceflight in 1923.",
+      "novelty": "Quantitative treatment of rocket propulsion and extraterrestrial trajectories made the theoretical feasibility of space travel more widely accessible.",
+      "sources": [
+        {
+          "title": "NASA · Vanguard: A History",
+          "url": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/chapter1.html",
           "kind": "institutional"
         }
       ]
@@ -1091,6 +1591,60 @@
       ]
     },
     {
+      "id": "diesel-electric-traction",
+      "name": "Diesel-electric locomotive traction",
+      "domain": "mobility-aerospace",
+      "subdomain": "rail",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1925,
+      "date_label": "1925–1926",
+      "era": "industrial",
+      "summary": "ALCO, GE and Ingersoll-Rand placed diesel-electric boxcab locomotives into railway switching service in the mid-1920s.",
+      "novelty": "A diesel-driven generator supplies axle traction motors, avoiding a heavy mechanical gearbox for varying speed and load.",
+      "sources": [
+        {
+          "title": "Illinois Railway Museum · Ingersoll-Rand 91",
+          "url": "https://www.irm.org/player/dlw3001/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1925,
+        1926
+      ]
+    },
+    {
+      "id": "exhaust-turbocharger",
+      "name": "Exhaust-driven diesel turbocharging",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1925,
+      "date_label": "1905 patent; 1920s commercial use",
+      "era": "industrial",
+      "summary": "Alfred Büchi patented exhaust-driven supercharging in 1905; Brown Boveri developed practical turbocharging for diesel engines in the 1920s.",
+      "novelty": "An exhaust turbine drives a compressor that increases intake-air density and available engine power.",
+      "sources": [
+        {
+          "title": "ABB · Generations 2016, diesel turbocharging",
+          "url": "https://library.e.abb.com/public/678412bf76d944fa866d504df5108a35/Special%20edition%20Generations%20-%202016%20-%20People%20Passion%20Power.pdf#page=38",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1905,
+        1925
+      ]
+    },
+    {
       "id": "liquid-fuel-rocket",
       "name": "Liquid-propellant rocket",
       "domain": "mobility-aerospace",
@@ -1109,6 +1663,52 @@
         {
           "title": "NASA · First flight of Goddard’s liquid-fuel rocket",
           "url": "https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "naca-low-drag-cowling",
+      "name": "Low-drag NACA radial engine cowling",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1929,
+      "date_label": "1929",
+      "era": "industrial",
+      "summary": "NACA tests in the late 1920s showed that an enclosing radial-engine cowling could reduce drag while maintaining efficient cooling.",
+      "novelty": "Shaping the engine enclosure and cooling airflow together reduces installation drag without sacrificing engine operation.",
+      "sources": [
+        {
+          "title": "NASA · Development of the NACA Low-Drag Engine Cowling",
+          "url": "https://www.nasa.gov/history/SP-4219/Chapter1.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "automotive-rack-pinion-steering",
+      "name": "Automotive rack-and-pinion steering",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1933,
+      "date_label": "1933",
+      "era": "industrial",
+      "summary": "The BMW 303 of 1933 used rack-and-pinion steering with an independently sprung front axle.",
+      "novelty": "A rotating pinion translates steering-wheel motion into linear rack displacement and controlled front-wheel angles.",
+      "sources": [
+        {
+          "title": "BMW Historic Motor Club · BMW 303",
+          "url": "https://www.bmwhistoricmotorclub.co.uk/cars/bmw-303/",
           "kind": "institutional"
         }
       ]
@@ -1142,6 +1742,29 @@
       ]
     },
     {
+      "id": "independent-torsion-bar-suspension",
+      "name": "Independent torsion-bar vehicle suspension",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1934,
+      "date_label": "1934",
+      "era": "industrial",
+      "summary": "Citroën's Traction Avant combined independent wheel suspension with torsion bars in a front-wheel-drive passenger car in 1934.",
+      "novelty": "Springing wheels through individual linkages reduces coupling of road disturbances between opposite wheels.",
+      "sources": [
+        {
+          "title": "Museo Nazionale dell'Automobile · Citroën 11 A Traction Avant",
+          "url": "https://www.museoauto.com/en/collection/citroen-11-a-traction-avant/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "swept-wing-aerodynamics",
       "name": "Swept-wing high-speed aerodynamics",
       "domain": "mobility-aerospace",
@@ -1160,6 +1783,29 @@
         {
           "title": "Thinking Obliquely: A History of the Swept Wing — NASA",
           "url": "https://www.nasa.gov/wp-content/uploads/2015/04/ThinkingObliquely-ebook.pdf#page=21",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "centrifugal-turbojet-ground-test",
+      "name": "Centrifugal turbojet ground test",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1937,
+      "date_label": "1937",
+      "era": "industrial",
+      "summary": "Frank Whittle's experimental jet propulsion engine ran on the ground at Rugby in April 1937, preceding flight engines.",
+      "novelty": "A compressor, combustor and turbine sustain continuous gas flow and jet thrust in a compact engine.",
+      "sources": [
+        {
+          "title": "Science Museum Group · Whittle W1 jet propulsion engine",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co30296/whittle-w1-jet-propulsion-engine-1941",
           "kind": "institutional"
         }
       ]
@@ -1216,6 +1862,29 @@
       ]
     },
     {
+      "id": "naca-laminar-flow-airfoil",
+      "name": "Extended laminar-flow airfoil",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1939,
+      "date_label": "1939",
+      "era": "atomic-digital",
+      "summary": "A 1939 NACA report demonstrated airfoil design principles for maintaining extensive laminar boundary layers through improved wind-tunnel measurements.",
+      "novelty": "Shaping the pressure distribution delays the transition to turbulent flow and lowers skin-friction drag.",
+      "sources": [
+        {
+          "title": "NACA · Preliminary Report on Laminar-Flow Airfoils",
+          "url": "https://ntrs.nasa.gov/citations/19930092782",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "turbojet",
       "name": "Turbojet flight",
       "domain": "mobility-aerospace",
@@ -1262,6 +1931,98 @@
         {
           "title": "Design Evolution of the VS-300 — Sikorsky Archives",
           "url": "https://sikorskyarchives.com/vs-300-helicopter-design/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "liquid-rocket-turbopump",
+      "name": "Turbopump-fed large liquid rocket engine",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1942,
+      "date_label": "1942",
+      "era": "atomic-digital",
+      "summary": "The German V-2 programme demonstrated a large liquid-propellant rocket using pumped propellant delivery in 1942; later launch vehicles inherited this propulsion lineage.",
+      "novelty": "Mechanical pumping made larger liquid rocket engines feasible and became important to space launch development.",
+      "sources": [
+        {
+          "title": "Smithsonian · Turbopump, V-2, Cutaway",
+          "url": "https://collections.si.edu/search/detail/edanmdm%3Anasm_A19790951000?print=yes",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "axial-flow-turbojet-compressor",
+      "name": "Multistage axial-flow turbojet compressor",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1944,
+      "date_label": "1944",
+      "era": "atomic-digital",
+      "summary": "The Jumo 004 established practical axial-flow compression in early production jet engines during the 1940s.",
+      "novelty": "Successive blade rows compress air along the shaft axis, allowing high mass flow through a relatively narrow engine.",
+      "sources": [
+        {
+          "title": "NASA · The design and development of transonic multistage compressors",
+          "url": "https://ntrs.nasa.gov/citations/19890007463",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "radio-instrument-landing",
+      "name": "Radio localizer and glide-path landing system",
+      "domain": "mobility-aerospace",
+      "subdomain": "navigation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1947,
+      "date_label": "1947",
+      "era": "atomic-digital",
+      "summary": "The US Civil Aeronautics Administration authorized lower approach minima for airlines equipped with ILS in 1947 after earlier glide-path experiments.",
+      "novelty": "Runway-aligned radio guidance supplies lateral and vertical approach information to onboard receivers in poor visibility.",
+      "sources": [
+        {
+          "title": "FAA · Historical chronology",
+          "url": "https://www.faa.gov/sites/faa.gov/files/about/history/chronolog_history/b-chron.pdf#page=32",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "vhf-omnidirectional-range",
+      "name": "VHF omnidirectional radio navigation range",
+      "domain": "mobility-aerospace",
+      "subdomain": "navigation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1947,
+      "date_label": "1947",
+      "era": "atomic-digital",
+      "summary": "The US Civil Aeronautics Administration commissioned its first VOR stations in 1947 following experimental use in 1946.",
+      "novelty": "Radio beacons radiate directional navigation information across all bearings for a cockpit course indicator.",
+      "sources": [
+        {
+          "title": "FAA · Historical chronology",
+          "url": "https://www.faa.gov/sites/faa.gov/files/about/history/chronolog_history/b-chron.pdf#page=32",
           "kind": "institutional"
         }
       ]
@@ -1318,6 +2079,29 @@
       ]
     },
     {
+      "id": "distributed-mainline-emu",
+      "name": "Distributed-traction mainline electric train",
+      "domain": "mobility-aerospace",
+      "subdomain": "rail",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1950,
+      "date_label": "1950",
+      "era": "atomic-digital",
+      "summary": "Japan's Series 80 Shonan electric multiple units entered long-distance passenger service in 1950 and preceded high-speed electric multiple-unit trains.",
+      "novelty": "Traction equipment distributed across passenger vehicles spreads adhesion and acceleration over several powered axles.",
+      "sources": [
+        {
+          "title": "Japan Railway & Transport Review · JNR's Choice of Traction System",
+          "url": "https://www.ejrcf.or.jp/jrtr/jrtr27/f40_ina.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "jet-airliner",
       "name": "Jet airliner",
       "domain": "mobility-aerospace",
@@ -1369,6 +2153,29 @@
       ]
     },
     {
+      "id": "hydraulic-disc-brake",
+      "name": "High-performance automotive disc brake",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1953,
+      "date_label": "1953",
+      "era": "atomic-digital",
+      "summary": "Jaguar's disc-braked C-type won Le Mans in 1953 after development of race brakes with Dunlop.",
+      "novelty": "Exposed rotating discs clamped by friction pads dissipate repeated braking heat more readily than enclosed drums.",
+      "sources": [
+        {
+          "title": "Jaguar Land Rover Classic · C-type Racing",
+          "url": "https://www.jaguarlandroverclassic.com/continuation/c-type-racing",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "inertial-navigation",
       "name": "Self-contained inertial navigation",
       "domain": "mobility-aerospace",
@@ -1389,6 +2196,33 @@
           "url": "https://timeandnavigation.si.edu/satellite-navigation/reliable-global-navigation/inertial-navigation/developing-inertial-navigation",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "container-corner-lock",
+      "name": "Intermodal container corner casting and twistlock",
+      "domain": "mobility-aerospace",
+      "subdomain": "water",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1956,
+      "date_label": "1950s, c. 1956",
+      "era": "atomic-digital",
+      "summary": "Fruehauf engineers developed a corner-locking arrangement for Malcolm McLean's standardized sea-land freight boxes in the 1950s.",
+      "novelty": "A common mechanical coupling allows boxes to be lifted and secured across trucks, ships and trains.",
+      "sources": [
+        {
+          "title": "Fruehauf · A century of innovation",
+          "url": "https://www.fruehauf.com/wp-content/uploads/2021/02/100-ans-FRUEHAUF-horizontal_BD_EN.pdf#page=14",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1954,
+        1956
       ]
     },
     {
@@ -1433,6 +2267,52 @@
         {
           "title": "NASA · Sputnik and the first artificial satellites",
           "url": "https://www.nasa.gov/history/sputnik/chapter1.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "jet-thrust-reverser",
+      "name": "Jet engine thrust reverser",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1957,
+      "date_label": "1957",
+      "era": "atomic-digital",
+      "summary": "By 1957 aerospace engineers had tested full-scale and prototype jet thrust reversers and measured their performance across operating conditions.",
+      "novelty": "Deflecting engine exhaust during the landing roll provides an additional braking force independent of wheel grip.",
+      "sources": [
+        {
+          "title": "SAE · Thrust Reversers for Jet Aircraft, 1957",
+          "url": "https://saemobilus.sae.org/papers/thrust-reversers-jet-aircraft-570204",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "satellite-photovoltaic-power",
+      "name": "Space-qualified photovoltaic satellite power",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1958,
+      "date_label": "1958",
+      "era": "atomic-digital",
+      "summary": "Vanguard 1 launched in March 1958 with solar cells powering its transmitter, demonstrating photovoltaic operation in orbit.",
+      "novelty": "Spacecraft-mounted cells supply electrical energy from sunlight beyond the useful lifetime of primary batteries.",
+      "sources": [
+        {
+          "title": "NASA · Vanguard Satellite, 1958",
+          "url": "https://www.nasa.gov/image-article/vanguard-satellite-1958/",
           "kind": "institutional"
         }
       ]
@@ -1535,6 +2415,29 @@
       ]
     },
     {
+      "id": "space-radioisotope-thermoelectric-power",
+      "name": "Radioisotope thermoelectric spacecraft power",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1961,
+      "date_label": "1961",
+      "era": "atomic-digital",
+      "summary": "Transit 4A flew a radioisotope thermoelectric generator in 1961, demonstrating reliable onboard electrical power from radioactive decay heat.",
+      "novelty": "A thermoelectric converter turns long-lived heat into electrical power independently of air, sunlight and moving machinery.",
+      "sources": [
+        {
+          "title": "US Department of Energy · A Timeline of RTG and RHU Space Missions",
+          "url": "https://www.energy.gov/ne/timeline-rtg-and-rhu-space-missions",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "cryogenic-hypergolic-space-propulsion",
       "name": "Cryogenic upper stage and hypergolic propulsion",
       "domain": "mobility-aerospace",
@@ -1581,6 +2484,80 @@
         {
           "title": "About the Shinkansen | Central Japan Railway Company",
           "url": "https://global.jr-central.co.jp/en/company/about_shinkansen/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "spacecraft-stellar-attitude-reference",
+      "name": "Automatic stellar attitude-reference tracker",
+      "domain": "mobility-aerospace",
+      "subdomain": "navigation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1964,
+      "date_label": "1964",
+      "era": "atomic-digital",
+      "summary": "Mariner 4 launched in November 1964 with a Canopus tracker controlled by its onboard computer and sequencer.",
+      "novelty": "Optical acquisition of a known star supplements Sun sensing to establish a stable spacecraft attitude reference.",
+      "sources": [
+        {
+          "title": "NASA JPL · Mariner IV Charts Vast Expanse Between Earth and Mars",
+          "url": "https://www.jpl.nasa.gov/news/mariner-iv-charts-vast-expanse-between-earth-and-mars/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hypergolic-attitude-thrusters",
+      "name": "Storable hypergolic spacecraft maneuvering thrusters",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1965,
+      "date_label": "1965 Gemini flights",
+      "era": "atomic-digital",
+      "summary": "Gemini's orbital attitude and maneuvering system demonstrated hypergolic bipropellant control propulsion in crewed orbital flight during 1965.",
+      "novelty": "Restartable storable-propellant thrusters provide controlled attitude and orbit corrections in vacuum during rendezvous.",
+      "sources": [
+        {
+          "title": "NASA · Guidance, control, and propulsion systems (1966)",
+          "url": "https://ntrs.nasa.gov/citations/19660020339",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · Gemini pioneered the technology driving today's exploration",
+          "url": "https://www.nasa.gov/missions/gemini/gemini-pioneered-the-technology-driving-todays-exploration/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "orbital-rendezvous-maneuver",
+      "name": "Controlled orbital rendezvous and stationkeeping",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1965,
+      "date_label": "1965",
+      "era": "atomic-digital",
+      "summary": "Gemini VI-A approached Gemini VII in Earth orbit in December 1965, enabling close controlled relative flight before Gemini VIII's docking.",
+      "novelty": "Orbit changes and relative navigation bring separately launched vehicles together with matching position and velocity.",
+      "sources": [
+        {
+          "title": "NASA · First Rendezvous in Space",
+          "url": "https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/",
           "kind": "institutional"
         }
       ]
@@ -1694,6 +2671,61 @@
       ]
     },
     {
+      "id": "analog-electronic-fuel-metering",
+      "name": "Electronic injection pulse-width fuel metering",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967",
+      "era": "atomic-digital",
+      "summary": "Bosch introduced the mass-produced Jetronic electronic gasoline injection system in 1967.",
+      "novelty": "An electronic controller meters fuel through commanded injector openings based on engine operating conditions before exhaust aftertreatment is added.",
+      "sources": [
+        {
+          "title": "Bosch · History of gasoline injection",
+          "url": "https://www.bosch.com/stories/the-history-of-the-bosch-gasoline-injection/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lunar-orbit-rendezvous-architecture",
+      "name": "Lunar-orbit rendezvous mission architecture",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1969,
+      "date_label": "1962 adoption; 1969 flight test",
+      "era": "atomic-digital",
+      "summary": "NASA selected lunar-orbit rendezvous in 1962; Apollo 10 exercised the approach in lunar orbit in May 1969 before the first crewed landing.",
+      "novelty": "Landing only a small dedicated vehicle reduces the burden of bringing the entire return spacecraft to the lunar surface.",
+      "sources": [
+        {
+          "title": "NASA · Apollo's Lunar Module Bridged Technological Leap to the Moon",
+          "url": "https://www.nasa.gov/history/apollos-lunar-module-bridged-technological-leap-to-the-moon/",
+          "kind": "institutional"
+        },
+        {
+          "title": "NASA · Apollo 9: Mission Details",
+          "url": "https://www.nasa.gov/missions/apollo/apollo-9-mission-details/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1962,
+        1969
+      ]
+    },
+    {
       "id": "moon-landing",
       "name": "Crewed Moon landing",
       "domain": "mobility-aerospace",
@@ -1717,6 +2749,29 @@
         {
           "title": "Former Astronaut Edwin \"Buzz\" Aldrin - NASA",
           "url": "https://www.nasa.gov/former-astronaut-edwin-buzz-aldrin/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "throttleable-lunar-descent-engine",
+      "name": "Throttleable lunar module descent engine",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1969,
+      "date_label": "1969",
+      "era": "atomic-digital",
+      "summary": "Apollo 9 flight-tested the lunar module's descent propulsion system in Earth orbit in March 1969, including simulated lunar landing throttle patterns.",
+      "novelty": "Variable thrust permits controlled descent and hovering while guidance accounts for diminishing mass and surface-relative motion.",
+      "sources": [
+        {
+          "title": "NASA · Apollo 9: Mission Details",
+          "url": "https://www.nasa.gov/missions/apollo/apollo-9-mission-details/",
           "kind": "institutional"
         }
       ]
@@ -1768,6 +2823,29 @@
       ]
     },
     {
+      "id": "supercritical-transonic-airfoil",
+      "name": "Supercritical transonic wing section",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1971,
+      "date_label": "1971",
+      "era": "atomic-digital",
+      "summary": "NASA's F-8 flight research in 1971 evaluated Richard Whitcomb's supercritical wing design developed in transonic wind tunnels.",
+      "novelty": "A tailored pressure distribution weakens shock formation and delays the drag rise at high subsonic cruise speed.",
+      "sources": [
+        {
+          "title": "NASA · F-8 Supercritical Wing",
+          "url": "https://www.nasa.gov/image-article/where-are-they-now-f-8-supercritical-wing/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "digital-fly-by-wire",
       "name": "Digital fly-by-wire flight controls",
       "domain": "mobility-aerospace",
@@ -1793,6 +2871,33 @@
           "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a320-family",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "aircraft-carbon-disc-brakes",
+      "name": "Carbon-carbon aircraft disc brake stack",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1974,
+      "date_label": "1972–1974",
+      "era": "atomic-digital",
+      "summary": "Dunlop carbon brakes entered airline trials on a VC10 in 1972 and were selected as standard equipment for Concorde in 1974.",
+      "novelty": "Lightweight heat-resistant carbon friction discs absorb the kinetic energy of high-speed aircraft landings.",
+      "sources": [
+        {
+          "title": "Heritage Concorde · Landing gear braking systems",
+          "url": "https://www.heritageconcorde.com/landing-gear-braking-systems",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1972,
+        1974
       ]
     },
     {
@@ -1847,6 +2952,29 @@
       ]
     },
     {
+      "id": "wingtip-winglet",
+      "name": "Wingtip winglet for induced-drag reduction",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1976,
+      "date_label": "1976",
+      "era": "atomic-digital",
+      "summary": "Richard Whitcomb published winglet wind-tunnel findings in 1976, preceding later transport-aircraft flight tests.",
+      "novelty": "A shaped wingtip surface reduces induced drag by altering the trailing vortex flow without greatly increasing span.",
+      "sources": [
+        {
+          "title": "NASA Spinoff · Winglets Save Billions of Dollars in Fuel Costs",
+          "url": "https://spinoff.nasa.gov/Spinoff2010/t_5.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "electronic-anti-lock-brakes",
       "name": "Electronic anti-lock braking system (ABS)",
       "domain": "mobility-aerospace",
@@ -1888,6 +3016,56 @@
         {
           "title": "GPS.gov · History of the GPS system",
           "url": "https://archive.gps.gov/news/2009/COPUOS/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "automotive-airbag-restraint",
+      "name": "Production airbag and belt pretensioner",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1981,
+      "date_label": "1981",
+      "era": "atomic-digital",
+      "summary": "Mercedes-Benz introduced a driver's airbag and seat-belt tensioner in its S-Class, with initial cars delivered in late 1980 and series availability in 1981.",
+      "novelty": "Impact-triggered occupant cushioning and belt tightening distribute deceleration forces across the restrained body.",
+      "sources": [
+        {
+          "title": "Mercedes-Benz Media · Driver’s airbag and seat belt tensioner",
+          "url": "https://media.mercedes-benz.com/en/article/223ee089-9b69-4ef8-981a-3fcce31922b3",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1980,
+        1981
+      ]
+    },
+    {
+      "id": "reusable-ceramic-thermal-tiles",
+      "name": "Reusable ceramic orbital reentry tiles",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1981,
+      "date_label": "1981",
+      "era": "atomic-digital",
+      "summary": "Space Shuttle Columbia flew its first orbital mission in 1981 with reusable insulating thermal protection tiles over much of its airframe.",
+      "novelty": "Low-conductivity ceramic tiles protect the reusable load-bearing vehicle from reentry heating while limiting heat transfer inward.",
+      "sources": [
+        {
+          "title": "NASA · The Space Shuttle",
+          "url": "https://www.nasa.gov/reference/the-space-shuttle/",
           "kind": "institutional"
         }
       ]
@@ -1946,6 +3124,33 @@
           "url": "https://www.ulalaunch.com/docs/default-source/supporting-technologies/incorporation-of-rd-180-failure-response-2011.pdf#page=3",
           "kind": "paper"
         }
+      ]
+    },
+    {
+      "id": "full-authority-digital-engine-control",
+      "name": "Full-authority digital aircraft engine control",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1985,
+      "date_label": "mid-1980s",
+      "era": "atomic-digital",
+      "summary": "During the 1980s digital electronic engine controls evolved into full-authority systems for turbine engines.",
+      "novelty": "A dedicated digital controller closes the engine control loops across operating conditions and coordinates actuators with sensed engine limits.",
+      "sources": [
+        {
+          "title": "Distributed Engine Controls Working Group · History",
+          "url": "https://decwg.org/pages/history.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1980,
+        1989
       ]
     },
     {
@@ -2039,6 +3244,29 @@
       ]
     },
     {
+      "id": "vertical-rocket-landing-demonstrator",
+      "name": "Reusable vertical rocket landing demonstrator",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 1993,
+      "date_label": "1993",
+      "era": "contemporary",
+      "summary": "DC-X first flew and landed vertically in 1993 as an experimental suborbital reusable-launch technology demonstrator.",
+      "novelty": "Repeated controlled vertical descents established practical powered landing and rapid turnaround for an experimental rocket vehicle.",
+      "sources": [
+        {
+          "title": "NASA · Space Transportation System Concepts",
+          "url": "https://ntrs.nasa.gov/api/citations/19950019888/downloads/19950019888.pdf#page=4",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "hybrid-electric-powertrain",
       "name": "Production hybrid-electric automobile powertrain",
       "domain": "mobility-aerospace",
@@ -2058,6 +3286,29 @@
           "title": "Toyota Launches the Revolutionary PRIUS Hybrid Passenger Vehicle",
           "url": "https://global.toyota/en/detail/7905316/",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "hybrid-regenerative-braking",
+      "name": "Traction-motor regenerative braking",
+      "domain": "mobility-aerospace",
+      "subdomain": "land",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1997,
+      "date_label": "1997",
+      "era": "contemporary",
+      "summary": "The 1997 Prius recovered part of its braking energy through its electrical drivetrain and rechargeable hybrid battery.",
+      "novelty": "A traction machine operates as a generator during deceleration to capture kinetic energy for later propulsion.",
+      "sources": [
+        {
+          "title": "Toyota UK · The Prius Story",
+          "url": "https://www.toyota.co.uk/discover-toyota/stories-news-events/the-prius-story",
+          "kind": "institutional"
         }
       ]
     },
@@ -2118,6 +3369,29 @@
       ]
     },
     {
+      "id": "spt100-commercial-stationkeeping",
+      "name": "Commercial SPT-100 Hall thruster stationkeeping",
+      "domain": "mobility-aerospace",
+      "subdomain": "spacecraft",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2004,
+      "date_label": "2004 MBSAT launch",
+      "era": "contemporary",
+      "summary": "The Mobile Broadcasting Satellite launched in 2004 with four Fakel SPT-100 Hall thrusters for north-south stationkeeping in geosynchronous orbit.",
+      "novelty": "Long-lived Hall electric thrusters provide repeated efficient orbit maintenance on a commercial communications spacecraft.",
+      "sources": [
+        {
+          "title": "National Academies · Aerospace Propulsion Needs, chapter 5",
+          "url": "https://www.nationalacademies.org/read/11780/chapter/7",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "autonomous-road-trial",
       "name": "Driverless desert navigation",
       "domain": "mobility-aerospace",
@@ -2146,6 +3420,29 @@
       ]
     },
     {
+      "id": "feedback-stabilized-quadrotor",
+      "name": "Feedback-stabilized electric quadrotor",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2007,
+      "date_label": "2007",
+      "era": "contemporary",
+      "summary": "EPFL's quadrotor research demonstrated small vertical-takeoff platforms with modeled actuators, sensors and feedback flight control by 2007.",
+      "novelty": "Independent motor thrust commands controlled from attitude measurements stabilize a multirotor without mechanical cyclic-pitch linkages.",
+      "sources": [
+        {
+          "title": "EPFL · Design and control of quadrotors with application to autonomous flying",
+          "url": "https://infoscience.epfl.ch/entities/publication/4fbc8fc8-1a21-4a08-a24d-98f8302630f8/thesisdetails",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "composite-primary-wingbox",
       "name": "Composite primary airframe wing box",
       "domain": "mobility-aerospace",
@@ -2164,6 +3461,34 @@
         {
           "title": "Boeing Completes Destructive Testing on 787 Dreamliner Wing Box",
           "url": "https://boeing.mediaroom.com/2008-11-15-Boeing-Completes-Destructive-Testing-on-787-Dreamliner-Wing-Box",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "composite-fuselage-flight-test",
+      "name": "Composite primary fuselage flight qualification",
+      "domain": "mobility-aerospace",
+      "subdomain": "aviation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 7,
+      "year": 2009,
+      "date_label": "2009",
+      "era": "contemporary",
+      "summary": "Boeing's 787 first flew in December 2009, beginning the flight qualification campaign for a transport with composite primary structure.",
+      "novelty": "Flight testing a full-scale composite fuselage demonstrates structural integration of stiff lightweight shells with aircraft systems.",
+      "sources": [
+        {
+          "title": "Boeing · 787 Dreamliner Completes First Flight",
+          "url": "https://boeing.mediaroom.com/2009-12-15-Boeing-787-Dreamliner-Completes-First-Flight",
+          "kind": "institutional"
+        },
+        {
+          "title": "Boeing · Composite fuselage sections delivered to Everett",
+          "url": "https://boeing.mediaroom.com/2007-05-11-Fuselage-Sections-for-Boeing-787-Dreamliner-Delivered-to-Everett",
           "kind": "primary"
         }
       ]
@@ -2223,6 +3548,38 @@
           "url": "https://www.toray.com/aboutus/history/his_1990_01.html",
           "kind": "primary"
         }
+      ]
+    },
+    {
+      "id": "convex-powered-descent-guidance",
+      "name": "Convex-optimization powered descent guidance",
+      "domain": "mobility-aerospace",
+      "subdomain": "launch",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 2013,
+      "date_label": "2007 algorithm; 2013 flight tests",
+      "era": "contemporary",
+      "summary": "G-FOLD flight-test research in 2013 validated trajectories computed with a fuel-optimal convex guidance method developed from earlier 2007 work.",
+      "novelty": "Constrained trajectory optimization generates feasible powered descent trajectories for accurate landing under changing conditions.",
+      "sources": [
+        {
+          "title": "Flight Testing of Trajectories Computed by G-FOLD, AAS 13-386",
+          "url": "https://govindchari.com/assets/pdf/gfold_paper.pdf#page=2",
+          "kind": "paper"
+        },
+        {
+          "title": "Lars Blackmore · Autonomous Precision Landing of Space Rockets",
+          "url": "https://gwern.net/doc/technology/2017-blackmore.pdf#page=3",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        2007,
+        2013
       ]
     },
     {
@@ -3278,6 +4635,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "carbon-fiber",
+      "to": "aircraft-carbon-disc-brakes",
+      "type": "enables",
+      "note": "Carbon reinforcement provides heat-tolerant lightweight friction structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "jet-airliner",
+      "to": "aircraft-carbon-disc-brakes",
+      "type": "enables",
+      "note": "Heavy, high-speed airliners created demand for lighter high-energy brakes.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "aircraft-piston-engine",
+      "type": "enables",
+      "note": "Exhaust-driven supercharging supports piston aircraft propulsion at higher altitude.",
+      "confidence": "inferred",
+      "from": "exhaust-turbocharger"
+    },
+    {
       "from": "four-stroke-engine",
       "to": "aircraft-piston-engine",
       "type": "requires",
@@ -3285,10 +4663,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "high-voltage-magneto-ignition",
+      "to": "aircraft-piston-engine",
+      "type": "enables",
+      "note": "Reliable independent ignition enabled practical lightweight spark-ignition aero engines.",
+      "confidence": "inferred"
+    },
+    {
       "from": "powered-flight",
       "to": "aircraft-piston-engine",
       "type": "enables",
       "note": "Powered airplanes drive demand for reliable lightweight engines capable of sustained power.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automotive-carburetion",
+      "to": "analog-electronic-fuel-metering",
+      "type": "derives-from",
+      "note": "Electronic injectors replace earlier fuel-mixing systems.",
       "confidence": "inferred"
     },
     {
@@ -3376,6 +4768,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "three-point-seatbelt",
+      "to": "automotive-airbag-restraint",
+      "type": "enables",
+      "note": "Airbags and belt pretensioners supplement the existing three-point restraint.",
+      "confidence": "inferred"
+    },
+    {
       "from": "four-stroke-engine",
       "to": "automotive-carburetion",
       "type": "enables",
@@ -3390,11 +4789,25 @@
       "confidence": "inferred"
     },
     {
+      "from": "automobile",
+      "to": "automotive-rack-pinion-steering",
+      "type": "enables",
+      "note": "Automobiles provided the application for direct front-wheel steering controls.",
+      "confidence": "inferred"
+    },
+    {
       "from": "autonomous-ship-trial",
       "to": "autonomous-cargo-shipping",
       "type": "derives-from",
       "note": "The navigation system extends coastal route trials to repeated international passages.",
       "confidence": "projected"
+    },
+    {
+      "to": "autonomous-cargo-shipping",
+      "type": "enables",
+      "note": "Dedicated box-handling machinery supports mechanized ship-to-shore freight transfer.",
+      "confidence": "projected",
+      "from": "container-gantry-crane"
     },
     {
       "from": "radar",
@@ -3429,6 +4842,20 @@
       "to": "autonomous-road-trial",
       "type": "requires",
       "note": "The controller actuates a road vehicle’s steering, throttle and brakes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automotive-rack-pinion-steering",
+      "to": "autonomous-road-trial",
+      "type": "enables",
+      "note": "A steerable road chassis allows the driverless controller to command wheel angle.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "independent-torsion-bar-suspension",
+      "to": "autonomous-road-trial",
+      "type": "enables",
+      "note": "Independent wheel suspension is a chassis development supporting wheel contact during rough-terrain travel.",
       "confidence": "inferred"
     },
     {
@@ -3488,10 +4915,45 @@
       "confidence": "inferred"
     },
     {
+      "from": "turbojet",
+      "to": "axial-flow-turbojet-compressor",
+      "type": "derives-from",
+      "note": "Early turbojet operation established the application for axial-flow compression.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "beau-de-rochas-cycle",
+      "type": "enables",
+      "note": "Heat-engine theory provides the basis for analyzing compressed-charge combustion cycles.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pound-lock",
+      "to": "canal-paddle-tug",
+      "type": "enables",
+      "note": "Existing navigable canals furnished early operating waterways.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "canal-paddle-tug",
+      "type": "requires",
+      "note": "A steam prime mover powers the paddle-wheel drive.",
+      "confidence": "inferred"
+    },
+    {
       "from": "sailing",
       "to": "carvel-lateen-rig",
       "type": "derives-from",
       "note": "Caravels develop hull construction and controllable rigging on established sailing vessels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sternpost-rudder",
+      "to": "carvel-lateen-rig",
+      "type": "enables",
+      "note": "Stern-mounted steering was an established maneuvering technology for later sailing vessels.",
       "confidence": "inferred"
     },
     {
@@ -3502,10 +4964,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "newtonian-mechanics",
+      "to": "cayley-fixed-wing-configuration",
+      "type": "enables",
+      "note": "Force and motion analysis supports separating lift and thrust.",
+      "confidence": "inferred"
+    },
+    {
       "from": "carvel-lateen-rig",
       "to": "celestial-navigation-instruments",
       "type": "enables",
       "note": "Ocean-going sail routes made reliable celestial position observations valuable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "powered-flight",
+      "to": "centrifugal-turbojet-ground-test",
+      "type": "enables",
+      "note": "Existing aircraft set the propulsion problem addressed by experimental turbojets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-turbine",
+      "to": "centrifugal-turbojet-ground-test",
+      "type": "enables",
+      "note": "Turbine and compressor machinery provided the engineering basis for the gas turbine.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "centrifugal-turbojet-ground-test",
+      "type": "enables",
+      "note": "Heat-engine analysis supports continuous combustion and turbine work extraction.",
       "confidence": "inferred"
     },
     {
@@ -3527,6 +5017,13 @@
       "to": "ceramic-gas-turbine",
       "type": "enables",
       "note": "Aircraft turbine practice supplied experience with high-temperature rotating machinery.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lilienthal-cambered-wing-glider",
+      "to": "chanute-braced-biplane",
+      "type": "enables",
+      "note": "Demonstrated cambered-wing glides informed later glider experiments.",
       "confidence": "inferred"
     },
     {
@@ -3558,6 +5055,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "marine-chronometer",
+      "to": "chronometric-ocean-navigation",
+      "type": "requires",
+      "note": "A sea-going reference clock is necessary for chronometric longitude fixing.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Australian National Maritime Museum · How did they navigate?",
+          "url": "https://www.sea.museum/en/learn/resource/navigators/james-cook-and-tupaia/how-did-they-navigate",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "marine-sextant",
+      "to": "chronometric-ocean-navigation",
+      "type": "enables",
+      "note": "Celestial angle observations provide the local astronomical time reference.",
+      "confidence": "inferred"
+    },
+    {
       "from": "newtonian-mechanics",
       "to": "circulation-lift-theory",
       "type": "enables",
@@ -3572,18 +5090,11 @@
       "confidence": "inferred"
     },
     {
-      "from": "composite-primary-wingbox",
+      "from": "composite-fuselage-flight-test",
       "to": "composite-airliner",
       "type": "requires",
-      "note": "A qualified primary wing box carries bending and torsional flight loads in the 787.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Boeing Completes Destructive Testing on 787 Dreamliner Wing Box",
-          "url": "https://boeing.mediaroom.com/2008-11-15-Boeing-Completes-Destructive-Testing-on-787-Dreamliner-Wing-Box",
-          "kind": "primary"
-        }
-      ]
+      "note": "Integrated flight qualification precedes airline service.",
+      "confidence": "inferred"
     },
     {
       "from": "glass-cockpit-tcas",
@@ -3628,10 +5139,59 @@
       ]
     },
     {
+      "to": "composite-fuselage-flight-test",
+      "type": "enables",
+      "note": "Aircraft brake technology supports landing tests of the complete transport airframe.",
+      "confidence": "inferred",
+      "from": "aircraft-carbon-disc-brakes"
+    },
+    {
+      "from": "composite-primary-wingbox",
+      "to": "composite-fuselage-flight-test",
+      "type": "requires",
+      "note": "Tested primary composite structure formed part of the integrated flight-test airframe.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "composite-fuselage-flight-test",
+      "type": "enables",
+      "note": "The flight-test transport relies on digitally regulated turbine propulsion.",
+      "confidence": "inferred",
+      "from": "full-authority-digital-engine-control"
+    },
+    {
+      "to": "composite-fuselage-flight-test",
+      "type": "enables",
+      "note": "Integrated landing performance is part of transport-aircraft flight qualification.",
+      "confidence": "inferred",
+      "from": "jet-thrust-reverser"
+    },
+    {
+      "from": "stressed-skin-transport-airframe",
+      "to": "composite-fuselage-flight-test",
+      "type": "enables",
+      "note": "Load-bearing shell design was extended to composite structure.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "composite-fuselage-flight-test",
+      "type": "enables",
+      "note": "Efficient transonic wings form part of the integrated transport flight-test article.",
+      "confidence": "inferred",
+      "from": "supercritical-transonic-airfoil"
+    },
+    {
       "from": "carbon-fiber",
       "to": "composite-primary-wingbox",
       "type": "requires",
       "note": "Carbon fiber reinforcement provides the load-bearing material in the 787 composite wing structure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "epoxy-thermoset",
+      "to": "composite-primary-wingbox",
+      "type": "enables",
+      "note": "Cured epoxy holds the carbon fibres in alignment and transfers shear between them as the wing bends.",
       "confidence": "inferred"
     },
     {
@@ -3642,10 +5202,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "finite-volume-cfd",
+      "to": "composite-primary-wingbox",
+      "type": "enables",
+      "note": "Calculated pressure distributions over the wing help engineers specify the loads to reproduce in a structural test.",
+      "confidence": "inferred"
+    },
+    {
       "from": "stressed-skin-transport-airframe",
       "to": "composite-primary-wingbox",
       "type": "enables",
       "note": "Load-bearing shell construction provides the structural precedent for composite primary structure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gunpowder-rocket",
+      "to": "congreve-solid-rocket",
+      "type": "derives-from",
+      "note": "Earlier solid rockets provided the historical propulsion lineage.",
       "confidence": "inferred"
     },
     {
@@ -3656,10 +5230,66 @@
       "confidence": "inferred"
     },
     {
+      "from": "centrifugal-governor",
+      "to": "constant-speed-propeller",
+      "type": "derives-from",
+      "note": "Spinning flyweights sense a change in shaft speed and move a valve that adjusts blade pitch until the engine returns to the selected speed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "interchangeable-parts",
+      "to": "container-corner-lock",
+      "type": "enables",
+      "note": "Repeatable mating dimensions permit coupling hardware to fit standardized freight boxes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "interior-point-linear-optimization",
+      "to": "convex-powered-descent-guidance",
+      "type": "enables",
+      "note": "Interior-point methods extend to the cone constraints used to compute a fuel-efficient landing trajectory within a short flight time.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kalman-filter",
+      "to": "convex-powered-descent-guidance",
+      "type": "enables",
+      "note": "State estimation supports guidance updates during powered descent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kkt-constrained-optimality",
+      "to": "convex-powered-descent-guidance",
+      "type": "enables",
+      "note": "A convex solver can test whether a candidate trajectory meets its constraints and whether any feasible change could lower fuel use.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pontryagin-maximum-principle",
+      "to": "convex-powered-descent-guidance",
+      "type": "enables",
+      "note": "Optimal control theory supplies conditions for checking when a constrained descent can minimize fuel use.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vertical-rocket-landing-demonstrator",
+      "to": "convex-powered-descent-guidance",
+      "type": "enables",
+      "note": "Experimental powered descent vehicles provide context for validating optimized landing trajectories.",
+      "confidence": "inferred"
+    },
+    {
       "from": "liquid-fuel-rocket",
       "to": "cooled-steerable-rocket-engine",
       "type": "requires",
       "note": "Liquid-fed rocket engines provide the basis for regenerative heat removal and controlled thrust direction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "liquid-rocket-turbopump",
+      "to": "cooled-steerable-rocket-engine",
+      "type": "enables",
+      "note": "Large liquid engines supplied experience with high-throughput rocket propulsion.",
       "confidence": "inferred"
     },
     {
@@ -3747,6 +5377,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "diesel-engine",
+      "to": "diesel-electric-traction",
+      "type": "requires",
+      "note": "Diesel prime movers provide onboard mechanical power.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electric-motor",
+      "to": "diesel-electric-traction",
+      "type": "requires",
+      "note": "Traction motors convert generator output into wheel torque.",
+      "confidence": "inferred"
+    },
+    {
       "from": "four-stroke-engine",
       "to": "diesel-engine",
       "type": "derives-from",
@@ -3815,6 +5459,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "electric-railway",
+      "to": "distributed-mainline-emu",
+      "type": "requires",
+      "note": "Electric traction is distributed into several passenger vehicles.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "distributed-mainline-emu",
+      "type": "enables",
+      "note": "Overhead electrical collection and distributed urban traction preceded mainline electric multiple units.",
+      "confidence": "inferred",
+      "from": "overhead-electric-tramway"
+    },
+    {
+      "from": "railway-swivel-bogie",
+      "to": "distributed-mainline-emu",
+      "type": "enables",
+      "note": "Pivoted wheel trucks accommodate curves underneath powered passenger vehicles.",
+      "confidence": "inferred"
+    },
+    {
       "from": "high-speed-rail",
       "to": "driverless-high-speed-rail",
       "type": "requires",
@@ -3847,6 +5512,13 @@
       "to": "dugout-boat",
       "type": "enables",
       "note": "Flakes could trim the rim and smooth cuts left by heavier tools.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cayley-fixed-wing-configuration",
+      "to": "early-wind-tunnel",
+      "type": "enables",
+      "note": "Separate aerodynamic lift and propulsion created the experimental wing-force problem.",
       "confidence": "inferred"
     },
     {
@@ -3896,6 +5568,13 @@
       "to": "electric-cargo-tug",
       "type": "requires",
       "note": "A mechanical interface couples each new freight module to the tug.",
+      "confidence": "projected"
+    },
+    {
+      "from": "spt100-commercial-stationkeeping",
+      "to": "electric-cargo-tug",
+      "type": "enables",
+      "note": "Long-duration commercial Hall propulsion supports the development of reusable high-efficiency orbital transfer vehicles.",
       "confidence": "projected"
     },
     {
@@ -3953,6 +5632,13 @@
           "kind": "primary"
         }
       ]
+    },
+    {
+      "from": "lithium-ion-battery",
+      "to": "electric-seaglider",
+      "type": "enables",
+      "note": "Rechargeable cells supply electrical power to the distributed propellers during the transition from hydrofoils to flight.",
+      "confidence": "inferred"
     },
     {
       "from": "automobile",
@@ -4028,6 +5714,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "hydraulic-disc-brake",
+      "to": "electronic-anti-lock-brakes",
+      "type": "enables",
+      "note": "Disc brake hydraulics provide a service-braking actuator for electronically modulated wheel-slip control.",
+      "confidence": "inferred"
+    },
+    {
       "from": "integrated-circuit",
       "to": "electronic-anti-lock-brakes",
       "type": "enables",
@@ -4035,10 +5728,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "automotive-carburetion",
+      "from": "analog-electronic-fuel-metering",
       "to": "electronic-injection-catalytic-control",
-      "type": "derives-from",
-      "note": "Electronic injection takes over controllable fuel delivery previously performed by the carburettor.",
+      "type": "enables",
+      "note": "Electronically timed fuel metering made coordinated exhaust emissions control practical.",
       "confidence": "inferred"
     },
     {
@@ -4049,10 +5742,73 @@
       "confidence": "inferred"
     },
     {
+      "from": "diesel-engine",
+      "to": "exhaust-turbocharger",
+      "type": "enables",
+      "note": "Exhaust-driven compression was developed for diesel powerplants.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "brushless-dc-motor",
+      "to": "feedback-stabilized-quadrotor",
+      "type": "enables",
+      "note": "Independently driven brushless motors vary the thrust at each corner so the controller can correct tilt.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "helicopter-rotor-control",
+      "to": "feedback-stabilized-quadrotor",
+      "type": "enables",
+      "note": "Rotor lift and attitude-control principles motivated multirotor feedback methods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "linear-quadratic-regulator",
+      "to": "feedback-stabilized-quadrotor",
+      "type": "enables",
+      "note": "Bouabdallah compared linear-quadratic and PID controllers for stabilizing quadrotor attitude.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "EPFL · Design and control of quadrotors with application to autonomous flying",
+          "url": "https://graphsearch.epfl.ch/en/publication/4fbc8fc8-1a21-4a08-a24d-98f8302630f8",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "mems-accelerometer",
+      "to": "feedback-stabilized-quadrotor",
+      "type": "enables",
+      "note": "Compact inertial measurements permit feedback stabilization on a small airborne platform.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microprocessor",
+      "to": "feedback-stabilized-quadrotor",
+      "type": "enables",
+      "note": "Embedded computation runs the vehicle's attitude feedback loops.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rolled-railway-track",
+      "to": "flat-bottom-rail",
+      "type": "requires",
+      "note": "Rolling techniques produce the continuous shaped rail section.",
+      "confidence": "inferred"
+    },
+    {
       "from": "al-jazari-crankshaft",
       "to": "four-stroke-engine",
       "type": "enables",
       "note": "The crank principle also works in reverse, turning a piston’s stroke into shaft rotation. Direct transmission of the design is uncertain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "beau-de-rochas-cycle",
+      "to": "four-stroke-engine",
+      "type": "enables",
+      "note": "The four-stroke thermodynamic cycle was articulated before the practical Otto engine.",
       "confidence": "inferred"
     },
     {
@@ -4067,6 +5823,27 @@
       "to": "four-stroke-engine",
       "type": "enables",
       "note": "Cylinders, pistons and cranks transferred readily to an engine burning fuel inside the cylinder.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "high-bypass-turbofan",
+      "to": "full-authority-digital-engine-control",
+      "type": "enables",
+      "note": "Complex turbine engine operation motivates coordinated full-range control.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microprocessor",
+      "to": "full-authority-digital-engine-control",
+      "type": "requires",
+      "note": "Programmable computation sequences fuel and actuator commands.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pid-feedback-control",
+      "to": "full-authority-digital-engine-control",
+      "type": "enables",
+      "note": "A feedback loop can correct fuel flow as measured shaft speed departs from the commanded speed.",
       "confidence": "inferred"
     },
     {
@@ -4112,6 +5889,13 @@
       "confidence": "projected"
     },
     {
+      "from": "stainless-steel",
+      "to": "fully-reusable-heavy-launch",
+      "type": "enables",
+      "note": "Tough stainless steel could let a reusable stage’s tank walls withstand repeated cycles of cryogenic loading and atmospheric heating.",
+      "confidence": "projected"
+    },
+    {
       "from": "fusion-grid-power",
       "to": "fusion-propulsion-stage",
       "type": "enables",
@@ -4144,6 +5928,13 @@
       "to": "glass-cockpit-tcas",
       "type": "enables",
       "note": "Airborne radio surveillance technology provides principles for monitoring nearby transponders.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "goddard-vacuum-propulsion",
+      "type": "enables",
+      "note": "Reaction mechanics predicts propulsion without an external atmosphere.",
       "confidence": "inferred"
     },
     {
@@ -4203,6 +5994,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "aerospace-investment-casting",
+      "to": "high-bypass-turbofan",
+      "type": "enables",
+      "note": "Casting turbine blades close to their final shape reproduces the curved surfaces needed to extract shaft power for the large fan.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "axial-flow-turbojet-compressor",
+      "to": "high-bypass-turbofan",
+      "type": "requires",
+      "note": "Axial compressor stages provide high mass-flow compression in turbofan cores.",
+      "confidence": "inferred"
+    },
+    {
       "from": "jet-airliner",
       "to": "high-bypass-turbofan",
       "type": "enables",
@@ -4215,6 +6020,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "kroll-titanium-process",
+      "to": "high-bypass-turbofan",
+      "type": "enables",
+      "note": "Titanium alloys combine low mass with the strength needed to resist centrifugal loads on long fan blades.",
+      "confidence": "inferred"
     },
     {
       "from": "supersonic-area-rule",
@@ -4238,17 +6050,24 @@
       "confidence": "inferred"
     },
     {
-      "from": "electric-railway",
+      "from": "distributed-mainline-emu",
       "to": "high-speed-rail",
       "type": "requires",
-      "note": "Distributed electric traction accelerates the train and maintains speed on the dedicated line.",
-      "confidence": "inferred"
+      "note": "Distributed electric traction underlies the Shinkansen trainset arrangement.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Japan Railway & Transport Review · JNR's Choice of Traction System",
+          "url": "https://www.ejrcf.or.jp/jrtr/jrtr27/f40_ina.html",
+          "kind": "institutional"
+        }
+      ]
     },
     {
-      "from": "overhead-electric-tramway",
+      "from": "flat-bottom-rail",
       "to": "high-speed-rail",
       "type": "enables",
-      "note": "Overhead supply and moving current collection support long-distance electric traction.",
+      "note": "Flat-foot steel rail profiles provide continuous high-load track support.",
       "confidence": "inferred"
     },
     {
@@ -4270,6 +6089,20 @@
       "to": "high-speed-rail",
       "type": "enables",
       "note": "Viaducts carry tracks across roads without level crossings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "high-voltage-magneto-ignition",
+      "type": "requires",
+      "note": "A changing magnetic field supplies the ignition voltage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "four-stroke-engine",
+      "to": "high-voltage-magneto-ignition",
+      "type": "enables",
+      "note": "Combustion engines created a need for reliably timed ignition.",
       "confidence": "inferred"
     },
     {
@@ -4357,17 +6190,87 @@
       "confidence": "inferred"
     },
     {
-      "from": "electronic-anti-lock-brakes",
+      "from": "hybrid-regenerative-braking",
       "to": "hybrid-electric-powertrain",
       "type": "enables",
-      "note": "Wheel-slip feedback helps manage braking as electrical energy recovery is blended with friction braking.",
+      "note": "Energy recovery under braking is one of the production hybrid system's integrated mechanisms.",
       "confidence": "inferred"
     },
     {
-      "from": "electronic-injection-catalytic-control",
+      "from": "three-way-exhaust-catalyst",
       "to": "hybrid-electric-powertrain",
       "type": "enables",
-      "note": "Engine management allows coordinated control of combustion torque and low exhaust emissions.",
+      "note": "The Prius motor smoothed engine load, keeping the air–fuel ratio steady so the catalyst could reduce three pollutants at once.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Toyota · Launch of the Prius, 1997",
+          "url": "https://global.toyota/en/detail/7905316/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "electric-motor",
+      "to": "hybrid-regenerative-braking",
+      "type": "requires",
+      "note": "Reversible electric machinery generates electrical power from wheel motion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "hybrid-regenerative-braking",
+      "type": "enables",
+      "note": "Turning the traction machine as a generator induces the voltage that drives energy back into storage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-anti-lock-brakes",
+      "to": "hybrid-regenerative-braking",
+      "type": "enables",
+      "note": "Wheel-speed feedback lets the brake controller reduce generator torque when the driven wheels begin to slip.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nickel-metal-hydride-battery",
+      "to": "hybrid-regenerative-braking",
+      "type": "enables",
+      "note": "Rechargeable battery storage captures regenerated energy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automotive-hydraulic-brakes",
+      "to": "hydraulic-disc-brake",
+      "type": "requires",
+      "note": "Hydraulic pressure actuates disc brake calipers.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "hypergolic-attitude-thrusters",
+      "type": "enables",
+      "note": "Storable liquid-propellant technology provides the lineage for orbital maneuvering jets.",
+      "confidence": "inferred",
+      "from": "cryogenic-hypergolic-space-propulsion"
+    },
+    {
+      "to": "hypergolic-attitude-thrusters",
+      "type": "enables",
+      "note": "Crewed orbital spacecraft required attitude and trajectory corrections.",
+      "confidence": "inferred",
+      "from": "human-spaceflight"
+    },
+    {
+      "from": "automobile",
+      "to": "independent-torsion-bar-suspension",
+      "type": "enables",
+      "note": "Road vehicles provided a platform for independent wheel linkage development.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "leaf-spring-carriage",
+      "to": "independent-torsion-bar-suspension",
+      "type": "enables",
+      "note": "Spring suspension established mechanical wheel isolation before independent arrangements.",
       "confidence": "inferred"
     },
     {
@@ -4406,10 +6309,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "silicon-solar-cell",
+      "from": "satellite-photovoltaic-power",
       "to": "ion-propulsion",
       "type": "enables",
-      "note": "Early photovoltaic power systems established how to run spacecraft equipment from solar arrays.",
+      "note": "Space-qualified photovoltaics supply electrical power for sustained electric thrust.",
       "confidence": "inferred"
     },
     {
@@ -4453,10 +6356,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "radar",
+      "from": "radio-instrument-landing",
       "to": "jet-airliner",
       "type": "enables",
-      "note": "Ground controllers could track fast traffic approaching airports.",
+      "note": "Radio precision approaches support scheduled transport operations in low visibility.",
       "confidence": "inferred"
     },
     {
@@ -4471,6 +6374,20 @@
       "to": "jet-airliner",
       "type": "requires",
       "note": "The Comet used four turbojet engines for propulsion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vhf-omnidirectional-range",
+      "to": "jet-airliner",
+      "type": "enables",
+      "note": "VOR beacons provide airway navigation infrastructure for airline routes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "jet-airliner",
+      "to": "jet-thrust-reverser",
+      "type": "enables",
+      "note": "Higher landing speeds of jet airliners motivated supplemental engine braking.",
       "confidence": "inferred"
     },
     {
@@ -4516,6 +6433,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "early-wind-tunnel",
+      "to": "lilienthal-cambered-wing-glider",
+      "type": "enables",
+      "note": "Experimental airfoil work created a basis for measured curved-wing gliders.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "goddard-vacuum-propulsion",
+      "to": "liquid-fuel-rocket",
+      "type": "enables",
+      "note": "Vacuum thrust experiments established the physical principle used by liquid rocket propulsion.",
+      "confidence": "inferred"
+    },
+    {
       "from": "gunpowder-rocket",
       "to": "liquid-fuel-rocket",
       "type": "derives-from",
@@ -4534,6 +6465,13 @@
       "to": "liquid-fuel-rocket",
       "type": "enables",
       "note": "The mass-ratio relation explains the performance advantage of suitable exhaust velocities.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "liquid-fuel-rocket",
+      "to": "liquid-rocket-turbopump",
+      "type": "requires",
+      "note": "Liquid propulsion established the engine technology later scaled with powered pumps.",
       "confidence": "inferred"
     },
     {
@@ -4556,6 +6494,13 @@
       "type": "bottlenecks",
       "note": "The occupied base supplies and maintains the surface terminal for repeated cargo dispatches.",
       "confidence": "projected"
+    },
+    {
+      "from": "rocket-equation",
+      "to": "lunar-orbit-rendezvous-architecture",
+      "type": "enables",
+      "note": "Mass-ratio constraints motivate reducing the vehicle landed on the Moon.",
+      "confidence": "inferred"
     },
     {
       "from": "electric-cargo-tug",
@@ -4628,10 +6573,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "compound-steam-engine",
+      "to": "marine-compound-expansion",
+      "type": "requires",
+      "note": "Compound expansion supplies the two-pressure engine cycle adapted to long sea voyages.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "iron-ocean-steamship",
+      "to": "marine-compound-expansion",
+      "type": "enables",
+      "note": "Ocean-going metal screw steamers provided the ship platform for compound propulsion.",
+      "confidence": "inferred"
+    },
+    {
       "from": "steamship",
       "to": "marine-screw-propeller",
       "type": "enables",
       "note": "Established steam marine propulsion motivated improved thrust arrangements for ocean-going steam vessels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "celestial-navigation-instruments",
+      "to": "marine-sextant",
+      "type": "derives-from",
+      "note": "The reflecting octant established the optical principle extended by the sextant.",
       "confidence": "inferred"
     },
     {
@@ -4640,6 +6606,20 @@
       "type": "requires",
       "note": "The rover provided power, thermal management and communications for the experiment.",
       "confidence": "inferred"
+    },
+    {
+      "from": "space-radioisotope-thermoelectric-power",
+      "to": "mars-oxygen",
+      "type": "enables",
+      "note": "Perseverance uses radioisotope-generated electrical power for onboard experiments.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA · Radioisotope Power Systems Missions",
+          "url": "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/missions/",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "water-electrolysis",
@@ -4684,25 +6664,6 @@
       "confidence": "inferred"
     },
     {
-      "from": "cryogenic-hypergolic-space-propulsion",
-      "to": "moon-landing",
-      "type": "requires",
-      "note": "Apollo needed high-performance cryogenic launch stages and reliable storable propulsion for crew return.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "Centaur: America's Workhorse in Space — NASA",
-          "url": "https://www.nasa.gov/history/centaur-americas-workhorse-in-space/",
-          "kind": "institutional"
-        },
-        {
-          "title": "First Test Firing of the Apollo Service Propulsion System — NASA",
-          "url": "https://www.nasa.gov/history/60-years-ago-first-test-firing-of-the-apollo-service-propulsion-system/",
-          "kind": "institutional"
-        }
-      ]
-    },
-    {
       "from": "human-spaceflight",
       "to": "moon-landing",
       "type": "requires",
@@ -4731,10 +6692,10 @@
       ]
     },
     {
-      "from": "lunar-soft-landing",
+      "from": "lunar-orbit-rendezvous-architecture",
       "to": "moon-landing",
       "type": "enables",
-      "note": "Surveyor showed how lunar soil supported a landed vehicle.",
+      "note": "The lunar mission architecture separates the lander and Earth-return spacecraft.",
       "confidence": "inferred"
     },
     {
@@ -4742,6 +6703,13 @@
       "to": "moon-landing",
       "type": "requires",
       "note": "The ascent stage rejoined the command module in lunar orbit for the return journey.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "throttleable-lunar-descent-engine",
+      "to": "moon-landing",
+      "type": "requires",
+      "note": "Controllable descent thrust is essential for the Apollo lunar module landing.",
       "confidence": "inferred"
     },
     {
@@ -4757,6 +6725,20 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "liquid-rocket-turbopump",
+      "to": "multistage-liquid-rocket",
+      "type": "enables",
+      "note": "Large liquid launch stages established the propulsion lineage for early staged experimental rockets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "oberth-spaceflight-analysis",
+      "to": "multistage-liquid-rocket",
+      "type": "enables",
+      "note": "The mathematical treatment of rocket spaceflight supported later staging concepts.",
+      "confidence": "inferred"
     },
     {
       "from": "rocket-equation",
@@ -4787,6 +6769,20 @@
       ]
     },
     {
+      "from": "wing-testing",
+      "to": "naca-laminar-flow-airfoil",
+      "type": "enables",
+      "note": "Controlled wing-section force measurements enabled refinements to pressure distribution.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "aircraft-piston-engine",
+      "to": "naca-low-drag-cowling",
+      "type": "enables",
+      "note": "Radial aero engines created the need for controlled cooling air and reduced installation drag.",
+      "confidence": "inferred"
+    },
+    {
       "from": "liquid-fuel-rocket",
       "to": "nuclear-thermal-propulsion",
       "type": "enables",
@@ -4808,6 +6804,13 @@
       "confidence": "projected"
     },
     {
+      "to": "oberth-spaceflight-analysis",
+      "type": "enables",
+      "note": "Oberth independently applied the mechanics of reaction propulsion to spaceflight.",
+      "confidence": "inferred",
+      "from": "newtonian-mechanics"
+    },
+    {
       "from": "iron-ocean-steamship",
       "to": "ocean-canal-navigation",
       "type": "enables",
@@ -4815,23 +6818,39 @@
       "confidence": "inferred"
     },
     {
-      "from": "pound-lock",
       "to": "ocean-canal-navigation",
       "type": "requires",
-      "note": "Panama scales gated water-level-changing lock chambers to ocean-going vessels.",
+      "note": "Trial lockage demonstrated the hydraulic mechanism necessary for Panama's elevated route.",
       "confidence": "documented",
+      "from": "panama-gravity-lock-hydraulics",
       "sources": [
         {
-          "title": "Suez Canal — ASCE",
-          "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/suez-canal",
-          "kind": "institutional"
-        },
-        {
-          "title": "History of the Panama Canal — Canal Authority",
-          "url": "https://pancanal.com/en/history-of-the-panama-canal/",
+          "title": "Panama Canal Authority · Design of the Locks",
+          "url": "https://pancanal.com/en/design-of-the-locks/",
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "steam-bucket-canal-dredging",
+      "to": "ocean-canal-navigation",
+      "type": "enables",
+      "note": "Mechanized excavation enabled the construction and maintenance of ship-scale channels.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "diesel-engine",
+      "to": "ocean-diesel-motorship",
+      "type": "requires",
+      "note": "Compression-ignition propulsion provides the ship's prime mover.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steel-merchant-hull",
+      "to": "ocean-diesel-motorship",
+      "type": "enables",
+      "note": "Strong metal merchant hulls carried the direct-drive diesel machinery.",
+      "confidence": "inferred"
     },
     {
       "from": "artificial-satellite",
@@ -4841,25 +6860,18 @@
       "confidence": "inferred"
     },
     {
-      "from": "human-spaceflight",
+      "from": "orbital-rendezvous-maneuver",
       "to": "orbital-docking",
-      "type": "enables",
-      "note": "Astronauts piloted the final approach and controlled the coupling.",
+      "type": "requires",
+      "note": "Matching the two spacecraft's relative position and velocity enables physical docking.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "March 16, 1966: Gemini's First Docking of Two Spacecraft in Earth Orbit - NASA",
-          "url": "https://www.nasa.gov/image-article/march-16-1966-geminis-first-docking-of-two-spacecraft-earth-orbit/",
+          "title": "NASA · First Rendezvous in Space",
+          "url": "https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/",
           "kind": "institutional"
         }
       ]
-    },
-    {
-      "from": "radar",
-      "to": "orbital-docking",
-      "type": "enables",
-      "note": "Range measurements help crews judge closing speed.",
-      "confidence": "inferred"
     },
     {
       "from": "orbital-repair",
@@ -4932,6 +6944,34 @@
       "confidence": "projected"
     },
     {
+      "from": "human-spaceflight",
+      "to": "orbital-rendezvous-maneuver",
+      "type": "enables",
+      "note": "Crewed orbital craft allow controlled relative flight.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "orbital-rendezvous-maneuver",
+      "type": "requires",
+      "note": "Gemini maneuvering jets permit orbit changes and attitude corrections needed for approach.",
+      "confidence": "documented",
+      "from": "hypergolic-attitude-thrusters",
+      "sources": [
+        {
+          "title": "NASA · Gemini pioneered the technology driving today's exploration",
+          "url": "https://www.nasa.gov/missions/gemini/gemini-pioneered-the-technology-driving-todays-exploration/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "radar",
+      "to": "orbital-rendezvous-maneuver",
+      "type": "enables",
+      "note": "Range and relative position observations support approach to another spacecraft.",
+      "confidence": "inferred"
+    },
+    {
       "from": "interchangeable-parts",
       "to": "orbital-repair",
       "type": "enables",
@@ -4965,6 +7005,13 @@
       "type": "derives-from",
       "note": "Continuous electric traction is adapted to street routes through overhead power collection.",
       "confidence": "inferred"
+    },
+    {
+      "to": "panama-gravity-lock-hydraulics",
+      "type": "requires",
+      "note": "The pound-lock principle supplies the hydraulic chamber arrangement scaled to ocean vessels.",
+      "confidence": "inferred",
+      "from": "pound-lock"
     },
     {
       "from": "electric-cargo-tug",
@@ -5044,6 +7091,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "spacecraft-stellar-attitude-reference",
+      "to": "planetary-gravity-assist",
+      "type": "enables",
+      "note": "Attitude reference supports deep-space communications and spacecraft pointing during flybys.",
+      "confidence": "inferred"
+    },
+    {
       "from": "safety-bicycle",
       "to": "pneumatic-tire",
       "type": "enables",
@@ -5100,6 +7154,20 @@
       "confidence": "inferred"
     },
     {
+      "to": "radio-instrument-landing",
+      "type": "enables",
+      "note": "Radio ranging and approach-aid infrastructure supported all-weather instrument flight.",
+      "confidence": "inferred",
+      "from": "radar"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "radio-instrument-landing",
+      "type": "enables",
+      "note": "Radio transmission allows runway information to reach an aircraft through low visibility.",
+      "confidence": "inferred"
+    },
+    {
       "from": "rolled-railway-track",
       "to": "railway-block-signaling",
       "type": "enables",
@@ -5111,6 +7179,20 @@
       "to": "railway-block-signaling",
       "type": "requires",
       "note": "Block instruments communicate section status electrically between signal boxes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-locomotive",
+      "to": "railway-swivel-bogie",
+      "type": "enables",
+      "note": "Railway locomotives provided the frame and wheelset problem addressed by pivoting trucks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "convex-powered-descent-guidance",
+      "to": "retropropulsive-grid-fin-landing",
+      "type": "enables",
+      "note": "Convex optimization research established onboard constrained landing trajectory computation used in precision rocket landing.",
       "confidence": "inferred"
     },
     {
@@ -5139,6 +7221,41 @@
       "to": "retropropulsive-grid-fin-landing",
       "type": "enables",
       "note": "Stage separation permits a first stage to return while another stage continues toward orbit.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vertical-rocket-landing-demonstrator",
+      "to": "retropropulsive-grid-fin-landing",
+      "type": "enables",
+      "note": "Experimental vertical landing established the controlled powered-descent approach.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ablative-reentry-shield",
+      "to": "reusable-ceramic-thermal-tiles",
+      "type": "enables",
+      "note": "Reentry thermal protection established the heating problem addressed by reusable tiles.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "reusable-ceramic-thermal-tiles",
+      "type": "enables",
+      "note": "Thermal protection required suitable materials for securely bonding insulation to the vehicle.",
+      "confidence": "inferred",
+      "from": "silicone-polymers"
+    },
+    {
+      "from": "finite-element-method",
+      "to": "reusable-rocket",
+      "type": "enables",
+      "note": "Structural models estimate how landing loads pass from the legs into the thin shell of the returning stage.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "finite-volume-cfd",
+      "to": "reusable-rocket",
+      "type": "enables",
+      "note": "Flow simulations estimate how exhaust plumes interact with the oncoming air during a returning stage’s supersonic deceleration.",
       "confidence": "inferred"
     },
     {
@@ -5194,6 +7311,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "congreve-solid-rocket",
+      "to": "rocket-equation",
+      "type": "enables",
+      "note": "Solid rocket operation furnished practical context for quantitative rocketry.",
+      "confidence": "inferred"
+    },
+    {
       "from": "newtonian-mechanics",
       "to": "rocket-equation",
       "type": "requires",
@@ -5225,6 +7349,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "finite-element-method",
+      "to": "rotating-space-habitat",
+      "type": "enables",
+      "note": "A structural model could predict how the truss flexes as the joined modules spin up.",
+      "confidence": "projected"
     },
     {
       "from": "kevlar-aramid",
@@ -5318,6 +7449,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "chronometric-ocean-navigation",
+      "to": "satellite-navigation",
+      "type": "enables",
+      "note": "Position fixing by precise reference time anticipated time-based satellite positioning.",
+      "confidence": "inferred"
+    },
+    {
       "from": "general-relativity",
       "to": "satellite-navigation",
       "type": "enables",
@@ -5339,13 +7477,6 @@
       ]
     },
     {
-      "from": "marine-chronometer",
-      "to": "satellite-navigation",
-      "type": "enables",
-      "note": "Navigation by time comparison established the practice of carrying a reference time across distances.",
-      "confidence": "inferred"
-    },
-    {
       "from": "transit-satellite-navigation",
       "to": "satellite-navigation",
       "type": "derives-from",
@@ -5365,31 +7496,45 @@
       ]
     },
     {
-      "from": "diesel-engine",
-      "to": "shipping-container",
-      "type": "enables",
-      "note": "Diesel tractors could haul loaded container chassis inland.",
+      "from": "artificial-satellite",
+      "to": "satellite-photovoltaic-power",
+      "type": "requires",
+      "note": "Orbital platforms provided the environment for qualification of solar-cell power.",
       "confidence": "inferred"
     },
     {
-      "from": "interchangeable-parts",
-      "to": "shipping-container",
-      "type": "enables",
-      "note": "Standard attachment geometry lets a box fit multiple vehicles and lifting frames.",
+      "from": "silicon-solar-cell",
+      "to": "satellite-photovoltaic-power",
+      "type": "requires",
+      "note": "Photovoltaic cells convert sunlight to electrical power aboard the satellite.",
       "confidence": "inferred"
     },
     {
-      "from": "iron-ocean-steamship",
+      "from": "container-corner-lock",
       "to": "shipping-container",
       "type": "enables",
-      "note": "Large durable metal-hulled cargo vessels provide the platform for later container ships.",
+      "note": "Compatible handling and securing fittings enabled transfer of boxes between transport modes.",
       "confidence": "inferred"
+    },
+    {
+      "to": "shipping-container",
+      "type": "enables",
+      "note": "Diesel-electric freight locomotives provided reliable inland rail haulage for intermodal freight.",
+      "confidence": "inferred",
+      "from": "diesel-electric-traction"
     },
     {
       "from": "ocean-canal-navigation",
       "to": "shipping-container",
       "type": "enables",
       "note": "Interoceanic canals cut distances on shared long-haul cargo routes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ocean-diesel-motorship",
+      "to": "shipping-container",
+      "type": "enables",
+      "note": "Ocean motor cargo vessels established a platform for efficient freight service.",
       "confidence": "inferred"
     },
     {
@@ -5400,10 +7545,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "steamship",
-      "to": "shipping-container",
+      "from": "artificial-satellite",
+      "to": "space-radioisotope-thermoelectric-power",
       "type": "enables",
-      "note": "Powered cargo ships could keep the sailing schedules needed to coordinate dockside transfers.",
+      "note": "Orbiting spacecraft provided an environment for radioisotope power operation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radioactivity",
+      "to": "space-radioisotope-thermoelectric-power",
+      "type": "enables",
+      "note": "Radioactive decay supplies the long-lived thermal energy source.",
       "confidence": "inferred"
     },
     {
@@ -5428,18 +7580,11 @@
       "confidence": "inferred"
     },
     {
-      "from": "silicone-polymers",
+      "from": "reusable-ceramic-thermal-tiles",
       "to": "space-shuttle",
-      "type": "enables",
-      "note": "Silicone rubber bonded the orbiter’s heat shield tiles to felt pads that isolated them from flexing of the aluminium skin.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "NASA · Space Shuttle tile attachment system",
-          "url": "https://ntrs.nasa.gov/api/citations/19830003890/downloads/19830003890.pdf#page=5",
-          "kind": "institutional"
-        }
-      ]
+      "type": "requires",
+      "note": "Reusable thermal protection tiles enable the orbiter to survive repeated atmospheric entries.",
+      "confidence": "inferred"
     },
     {
       "from": "staged-combustion-rocket-engine",
@@ -5477,10 +7622,24 @@
       "confidence": "inferred"
     },
     {
-      "from": "silicon-solar-cell",
+      "from": "satellite-photovoltaic-power",
       "to": "space-station",
       "type": "enables",
-      "note": "Solar arrays supplied power over repeated orbits.",
+      "note": "On-orbit solar power established durable spacecraft electricity generation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "spacecraft-stellar-attitude-reference",
+      "type": "enables",
+      "note": "Orbiting spacecraft created the need for autonomous attitude determination.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "inertial-navigation",
+      "to": "spacecraft-stellar-attitude-reference",
+      "type": "enables",
+      "note": "Inertial orientation can be referenced to externally observed celestial directions.",
       "confidence": "inferred"
     },
     {
@@ -5498,6 +7657,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "hall-effect-thruster",
+      "to": "spt100-commercial-stationkeeping",
+      "type": "requires",
+      "note": "Earlier stationary plasma thrust provided the propulsion mechanism for the commercial SPT-100.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cooled-steerable-rocket-engine",
       "to": "staged-combustion-rocket-engine",
       "type": "enables",
@@ -5509,6 +7675,13 @@
       "to": "staged-combustion-rocket-engine",
       "type": "enables",
       "note": "Cryogenic handling and engine development support hydrogen-fueled staged combustion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steam-engine",
+      "to": "steam-bucket-canal-dredging",
+      "type": "requires",
+      "note": "Steam machinery supplied continuous mechanical excavation power.",
       "confidence": "inferred"
     },
     {
@@ -5543,6 +7716,13 @@
       "type": "requires",
       "note": "Guided wheels carry the engine and load along rails.",
       "confidence": "inferred"
+    },
+    {
+      "to": "steamship",
+      "type": "derives-from",
+      "note": "The early steam paddle tug demonstrated propulsion used in subsequent scheduled steam navigation.",
+      "confidence": "inferred",
+      "from": "canal-paddle-tug"
     },
     {
       "from": "carvel-lateen-rig",
@@ -5592,6 +7772,41 @@
       ]
     },
     {
+      "from": "bessemer-steel",
+      "to": "steel-merchant-hull",
+      "type": "enables",
+      "note": "Industrial steelmaking supplied strong structural stock for shipbuilding.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "iron-ocean-steamship",
+      "to": "steel-merchant-hull",
+      "type": "derives-from",
+      "note": "Steel plating and framing developed from established metal hull construction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "marine-compound-expansion",
+      "to": "steel-merchant-hull",
+      "type": "enables",
+      "note": "Efficient steam propulsion improved the economics of larger long-distance steel ships.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "watertight-ship-bulkheads",
+      "to": "steel-merchant-hull",
+      "type": "enables",
+      "note": "Compartmentation is an established hull safety technique retained in metal ships.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sailing",
+      "to": "sternpost-rudder",
+      "type": "enables",
+      "note": "A sail-driven hull requires a controllable heading.",
+      "confidence": "inferred"
+    },
+    {
       "from": "horse-riding",
       "to": "stirrup-horseshoe",
       "type": "enables",
@@ -5634,10 +7849,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "electrolytic-aluminum",
+      "from": "duralumin-age-hardening",
       "to": "stressed-skin-transport-airframe",
       "type": "enables",
-      "note": "Light alloy sheet can carry flight loads while reducing airframe mass.",
+      "note": "Age hardening gave thin aluminium alloy sheet the strength to carry loads as part of the fuselage while keeping the aircraft light.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "naca-low-drag-cowling",
+      "to": "stressed-skin-transport-airframe",
+      "type": "enables",
+      "note": "Low-drag powerplant installation improved the efficiency of clean transport airframes.",
       "confidence": "inferred"
     },
     {
@@ -5653,6 +7875,20 @@
       "type": "enables",
       "note": "Remote radar measurements help identify promising cavities before a crew visits the site.",
       "confidence": "projected"
+    },
+    {
+      "from": "naca-laminar-flow-airfoil",
+      "to": "supercritical-transonic-airfoil",
+      "type": "enables",
+      "note": "Systematic pressure-distribution design informed later drag-reduction research.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "supersonic-area-rule",
+      "to": "supercritical-transonic-airfoil",
+      "type": "enables",
+      "note": "Transonic shock and drag research provided a foundation for later wing pressure shaping.",
+      "confidence": "inferred"
     },
     {
       "from": "swept-wing-aerodynamics",
@@ -5673,6 +7909,13 @@
       "to": "swept-wing-aerodynamics",
       "type": "enables",
       "note": "Airfoil force theory provides the framework for analyzing flow normal to swept wings.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "chanute-braced-biplane",
+      "to": "three-axis-glider",
+      "type": "enables",
+      "note": "The braced biplane supplied the lightweight structural arrangement for the Wright glider.",
       "confidence": "inferred"
     },
     {
@@ -5704,6 +7947,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "cryogenic-hypergolic-space-propulsion",
+      "to": "throttleable-lunar-descent-engine",
+      "type": "requires",
+      "note": "Space-qualified liquid propulsion provides the basis for restartable controllable descent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lunar-soft-landing",
+      "to": "throttleable-lunar-descent-engine",
+      "type": "enables",
+      "note": "Earlier powered lunar touchdown established descent-system requirements.",
+      "confidence": "inferred"
+    },
+    {
       "from": "artificial-satellite",
       "to": "transit-satellite-navigation",
       "type": "requires",
@@ -5718,24 +7975,17 @@
       ]
     },
     {
+      "from": "centrifugal-turbojet-ground-test",
+      "to": "turbojet",
+      "type": "enables",
+      "note": "Ground runs demonstrated continuous jet propulsion before airborne operation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "powered-flight",
       "to": "turbojet",
       "type": "requires",
       "note": "An airframe with aerodynamic controls allowed a pilot to fly under jet thrust.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "steam-turbine",
-      "to": "turbojet",
-      "type": "enables",
-      "note": "Turbine design supplied methods for extracting shaft power from expanding gas.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "thermodynamics",
-      "to": "turbojet",
-      "type": "enables",
-      "note": "Engineers could balance compression work against the power available from a hot gas stream.",
       "confidence": "inferred"
     },
     {
@@ -5744,6 +7994,13 @@
       "type": "requires",
       "note": "A roadworthy passenger car supplies the steering, braking and crash protection systems.",
       "confidence": "projected"
+    },
+    {
+      "to": "unrestricted-driverless-car",
+      "type": "enables",
+      "note": "Road-going autonomous passenger vehicles can use production passive occupant restraints.",
+      "confidence": "projected",
+      "from": "automotive-airbag-restraint"
     },
     {
       "from": "autonomous-road-trial",
@@ -5774,11 +8031,32 @@
       "confidence": "projected"
     },
     {
-      "from": "three-point-seatbelt",
-      "to": "unrestricted-driverless-car",
+      "from": "cooled-steerable-rocket-engine",
+      "to": "vertical-rocket-landing-demonstrator",
       "type": "enables",
-      "note": "Occupant restraints support passenger safety in road vehicles independently of how the driving task is performed.",
-      "confidence": "projected"
+      "note": "Controllable rocket thrust permits vertical descent and attitude correction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "digital-fly-by-wire",
+      "to": "vertical-rocket-landing-demonstrator",
+      "type": "enables",
+      "note": "Digital feedback flight controls support a stable powered descent.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "vhf-omnidirectional-range",
+      "type": "enables",
+      "note": "Radio transmitters and receivers support station-based course measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sailing",
+      "to": "watertight-ship-bulkheads",
+      "type": "enables",
+      "note": "Larger seagoing hulls created a need for protection from localized flooding.",
+      "confidence": "inferred"
     },
     {
       "from": "domestication",
@@ -5809,6 +8087,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "lilienthal-cambered-wing-glider",
+      "to": "wing-testing",
+      "type": "enables",
+      "note": "Lilienthal's wing-force data formed an empirical starting point for later wind-tunnel tests.",
+      "confidence": "inferred"
+    },
+    {
       "from": "newtonian-mechanics",
       "to": "wing-testing",
       "type": "enables",
@@ -5820,6 +8105,13 @@
       "to": "wing-testing",
       "type": "enables",
       "note": "A cycle workshop provided light parts and the precision tools needed to construct sensitive balances.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "circulation-lift-theory",
+      "to": "wingtip-winglet",
+      "type": "enables",
+      "note": "Lift and induced-flow theory support reduction of wingtip vortex losses.",
       "confidence": "inferred"
     }
   ]

@@ -304,6 +304,29 @@
       ]
     },
     {
+      "id": "snell-refraction-law",
+      "name": "Snell law of refraction",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1621,
+      "date_label": "c. 1621",
+      "era": "early-modern",
+      "summary": "Snell discovered the refraction law in 1621, preserved in manuscript. The invariant linking incident and refracted ray angles at an interface is expressed today as n₁ sin θ₁ = n₂ sin θ₂.",
+      "novelty": "Made ray bending at an interface quantitatively predictable.",
+      "sources": [
+        {
+          "title": "MacTutor — Willebrord Snell",
+          "url": "https://mathshistory.st-andrews.ac.uk//Biographies/Snell/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "vernier-scale",
       "name": "Vernier scale",
       "domain": "physics-instrumentation",
@@ -410,6 +433,29 @@
       ]
     },
     {
+      "id": "huygens-light-wave-theory",
+      "name": "Huygens wavefront theory of light",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1678,
+      "date_label": "1678 (published 1690)",
+      "era": "early-modern",
+      "summary": "Huygens proposed his wavefront construction in 1678, published in 1690. Each point of a wavefront emits secondary waves whose envelope gives the later front, accounting for reflection and refraction.",
+      "novelty": "Introduced geometrical propagation of light through advancing wavefronts.",
+      "sources": [
+        {
+          "title": "MacTutor — Christiaan Huygens",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "newtonian-mechanics",
       "name": "Laws of motion and gravitation",
       "domain": "physics-instrumentation",
@@ -511,6 +557,29 @@
       ]
     },
     {
+      "id": "coulomb-electrostatic-law",
+      "name": "Coulomb inverse-square electrostatic law",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1785,
+      "date_label": "1785",
+      "era": "industrial",
+      "summary": "Coulomb's 1785 torsion-balance memoir described experiments quantifying how repulsive electrostatic force varies with distance. Subsequent work extended his measurements to attractive forces.",
+      "novelty": "Made electrostatic force a measurable inverse-square relation.",
+      "sources": [
+        {
+          "title": "University of Flensburg — Coulomb's torsion balance",
+          "url": "https://www.uni-flensburg.de/en/working-group-physics/histolab/thematical-subsections/electricity/coulombs-torsion-balance/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "torsion-balance",
       "name": "Precision torsion balance",
       "domain": "physics-instrumentation",
@@ -530,6 +599,29 @@
           "title": "University of Toronto · The Cavendish Experiment",
           "url": "https://www.physics.utoronto.ca/~phy224_324/LabManuals/OLD_CavendishExperiment.pdf#page=1",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "young-optical-interference",
+      "name": "Young optical interference principle",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1801,
+      "date_label": "1801",
+      "era": "industrial",
+      "summary": "Young presented his optical interference principle in 1801 and later described experiments in which light passing on opposite sides of an obstruction formed fringes through superposition.",
+      "novelty": "Showed that combining light paths can produce darkness as well as brightness.",
+      "sources": [
+        {
+          "title": "Mollon — The origins of the concept of interference",
+          "url": "https://vision.psychol.cam.ac.uk/jdmollon/papers/Mollon%282002%29Interference.pdf#page=1",
+          "kind": "paper"
         }
       ]
     },
@@ -562,6 +654,29 @@
       ]
     },
     {
+      "id": "fresnel-wave-diffraction",
+      "name": "Fresnel wave diffraction and polarization",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1818,
+      "date_label": "1818",
+      "era": "industrial",
+      "summary": "Fresnel's 1818 diffraction memoir developed a quantitative wave theory by summing contributions across a wavefront. Subsequent work with transverse waves accounted for polarization.",
+      "novelty": "Predicted diffraction patterns and connected polarization with transverse optical oscillations.",
+      "sources": [
+        {
+          "title": "Wiley — A short survey of the history of optics",
+          "url": "https://www.wiley-vch.de/books/sample/3527407766_c01.pdf#page=9",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "galvanometer",
       "name": "Galvanometer",
       "domain": "physics-instrumentation",
@@ -580,6 +695,29 @@
         {
           "title": "National High Magnetic Field Laboratory · Galvanometer (1820)",
           "url": "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/museum/galvanometer-1820/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "oersted-current-magnetism",
+      "name": "Current-induced magnetic deflection",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1820,
+      "date_label": "1820",
+      "era": "industrial",
+      "summary": "In 1820 Hans Christian Ørsted showed that a current in a wire deflects a nearby compass needle, with the direction reversing when the current reverses.",
+      "novelty": "Linked moving charge to magnetism through a reproducible directional experiment.",
+      "sources": [
+        {
+          "title": "Linda Hall Library — Hans Christian Oersted",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hans-christian-oersted/",
           "kind": "institutional"
         }
       ]
@@ -613,6 +751,52 @@
       ]
     },
     {
+      "id": "ampere-electrodynamic-force",
+      "name": "Ampère electrodynamic force law",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1826,
+      "date_label": "1826",
+      "era": "industrial",
+      "summary": "Ampère's 1826 memoir summarized his quantitative investigation of forces between currents, including attraction between parallel currents flowing in the same direction.",
+      "novelty": "Replaced qualitative magnetic deflection with a mathematical law relating current elements to mechanical force.",
+      "sources": [
+        {
+          "title": "MacTutor — André-Marie Ampère",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ampere/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ohm-resistance-law",
+      "name": "Ohm electrical resistance law",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1827,
+      "date_label": "1827",
+      "era": "industrial",
+      "summary": "Ohm's 1827 treatise identified the quantitative relation between applied potential, steady current and conducting resistance, expressed for ohmic conductors as V = IR.",
+      "novelty": "Established resistance as a measurable circuit property linking voltage and current.",
+      "sources": [
+        {
+          "title": "National High Magnetic Field Laboratory — Georg Ohm",
+          "url": "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/pioneers/georg-ohm/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "electromagnetic-induction",
       "name": "Electromagnetic induction",
       "domain": "physics-instrumentation",
@@ -636,6 +820,29 @@
       ]
     },
     {
+      "id": "faraday-dielectric-field",
+      "name": "Dielectric polarization and electric field lines",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1837,
+      "date_label": "1837",
+      "era": "industrial",
+      "summary": "Faraday investigated how different insulating materials change electrostatic induction in 1837. His specific inductive capacity and emphasis on the intervening dielectric supported a local-field description.",
+      "novelty": "Made the intervening medium an experimentally significant part of electric interaction.",
+      "sources": [
+        {
+          "title": "Faraday — Experimental researches in electricity, volume 1",
+          "url": "https://classicslaunch.org/works/faraday-experimental-researches-in-electricity/read/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "mechanical-equivalent-of-heat",
       "name": "Mechanical equivalent of heat",
       "domain": "physics-instrumentation",
@@ -655,6 +862,98 @@
           "title": "Joule · On the Mechanical Equivalent of Heat (1850)",
           "url": "https://www2.lawrence.edu/fast/STONEKIM/COURSES/Joule_1850.pdf#page=4",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "ruhmkorff-induction-coil",
+      "name": "Ruhmkorff high-voltage induction coil",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1851,
+      "date_label": "1851",
+      "era": "industrial",
+      "summary": "Ruhmkorff developed induction coils in the early 1850s in which interrupted primary current induces brief high-voltage pulses in a many-turn insulated secondary winding.",
+      "novelty": "Made repeatable high-voltage excitation available from a low-voltage electrical supply.",
+      "sources": [
+        {
+          "title": "University of Queensland Physics Museum — Ruhmkorff induction coil",
+          "url": "https://physicsmuseum.uq.edu.au/ruhmkorff-induction-coil",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "geissler-mercury-pump",
+      "name": "Geissler mercury-displacement vacuum pump",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1855,
+      "date_label": "1855",
+      "era": "industrial",
+      "summary": "Geissler devised a mercury air pump in 1855. Moving a mercury column repeatedly displaced and isolated gas, allowing glass vessels to reach pressures below those of ordinary mechanical air pumps.",
+      "novelty": "Extended experimental evacuation through liquid seals and displacement.",
+      "sources": [
+        {
+          "title": "Science Museum Group — Heinrich Geissler",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp55599/heinrich-geissler",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "geissler-discharge-tube",
+      "name": "Geissler low-pressure gas-discharge tube",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1857,
+      "date_label": "1857",
+      "era": "industrial",
+      "summary": "Geissler introduced sealed glass tubes containing rarefied gas and electrodes in 1857. Electrical excitation produced glowing discharges whose appearance varied with the gas and pressure.",
+      "novelty": "Turned low-pressure electrical conduction into a stable visible laboratory phenomenon.",
+      "sources": [
+        {
+          "title": "Science History Institute — Geissler tube",
+          "url": "https://digital.sciencehistory.org/works/pty356d",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "kirchhoff-thermal-radiation-law",
+      "name": "Kirchhoff equilibrium radiation law",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1859,
+      "date_label": "1859",
+      "era": "industrial",
+      "summary": "In 1859 Kirchhoff related emission to absorption at a fixed wavelength and temperature for bodies in thermal equilibrium. This led to the ideal blackbody, whose emission depends only on temperature and wavelength.",
+      "novelty": "Established a universal spectral function for equilibrium thermal radiation.",
+      "sources": [
+        {
+          "title": "MacTutor — Gustav Robert Kirchhoff",
+          "url": "https://mathshistory.st-andrews.ac.uk/BEA/kirchhoff_bea.pdf#page=2",
+          "kind": "institutional"
         }
       ]
     },
@@ -705,6 +1004,79 @@
       ]
     },
     {
+      "id": "sprengel-mercury-vacuum-pump",
+      "name": "Sprengel falling-mercury high-vacuum pump",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1865,
+      "date_label": "1865",
+      "era": "industrial",
+      "summary": "Sprengel's 1865 pump entrained successive pockets of gas between falling drops of mercury, discharging them from the evacuated vessel.",
+      "novelty": "Provided a practical higher-vacuum route for discharge experiments.",
+      "sources": [
+        {
+          "title": "Science Museum Group — Sprengel's mercury pump",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co3120/sprengels-mercury-pump-with-funnel-and-mercury-t",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "abbe-diffraction-limit",
+      "name": "Abbe diffraction theory of microscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1873,
+      "date_label": "1873",
+      "era": "industrial",
+      "summary": "Abbe's 1873 analysis of optical image formation showed that an objective must collect diffracted orders from a specimen to reconstruct detail. Wavelength and the illumination and objective apertures jointly bound resolution.",
+      "novelty": "Made microscope optics design and achievable spatial resolution quantitatively predictable.",
+      "sources": [
+        {
+          "title": "EPFL — Fluorescence microscopy, historical overview",
+          "url": "https://bigwww.epfl.ch/publications/aguet0903.pdf#page=30",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "crookes-cathode-ray-tube",
+      "name": "Crookes high-vacuum cathode-ray tube",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1875,
+      "year_range": [
+        1875,
+        1879
+      ],
+      "date_label": "c. 1875",
+      "era": "industrial",
+      "summary": "In the mid-to-late 1870s Crookes studied discharges in highly evacuated glass tubes. Rays from the cathode propagated across the vessel and caused glass fluorescence, making their trajectories and shadows observable.",
+      "novelty": "Distinguished directional cathode-ray phenomena from diffuse glow discharges.",
+      "sources": [
+        {
+          "title": "Science Museum Group — Crookes tube for the study of cathode rays",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co115301/crookes-tube-england-1874-1900-x-ray-tube",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "hall-effect",
       "name": "Hall effect",
       "domain": "physics-instrumentation",
@@ -723,6 +1095,29 @@
         {
           "title": "NIST · Hall effect measurements introduction",
           "url": "https://www.nist.gov/pml/nanoscale-device-characterization-division/popular-links/hall-effect/hall-effect-measurements-3",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "stefan-boltzmann-law",
+      "name": "Stefan–Boltzmann radiation law",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1879,
+      "date_label": "1879–84",
+      "era": "industrial",
+      "summary": "Stefan proposed in 1879 that total blackbody emission scales with the fourth power of absolute temperature. Boltzmann obtained the relation theoretically in 1884 using thermodynamics and radiation pressure.",
+      "novelty": "Specified the integrated radiative power of an equilibrium blackbody.",
+      "sources": [
+        {
+          "title": "Müller — A history of thermodynamics, radiation thermodynamics",
+          "url": "https://www.perplex.ethz.ch/thermo_course/various_thermodynamics_texts/Muller%202007%20A%20history%20of%20thermodynamics.pdf#page=207",
           "kind": "institutional"
         }
       ]
@@ -774,6 +1169,75 @@
       ]
     },
     {
+      "id": "hertz-electromagnetic-waves",
+      "name": "Hertz electromagnetic-wave generation and detection",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1887,
+      "date_label": "1887",
+      "era": "industrial",
+      "summary": "Starting in 1887 Hertz generated electromagnetic oscillations with a spark transmitter and detected them through sparks in a resonant receiver. Reflections and interference established their wave character.",
+      "novelty": "Demonstrated propagation of electromagnetic radiation outside a wire.",
+      "sources": [
+        {
+          "title": "OpenStax — Maxwell's equations: electromagnetic waves predicted and observed",
+          "url": "https://openstax.org/books/college-physics-2e/pages/24-1-maxwells-equations-electromagnetic-waves-predicted-and-observed",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lorentz-electron-force",
+      "name": "Lorentz electron theory and electromagnetic force",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1892,
+      "date_label": "1892",
+      "era": "industrial",
+      "summary": "Lorentz's 1892 electron-theory framework connected microscopic charges and electromagnetic fields. His later formulation expressed force as the sum of electric force and the velocity-dependent magnetic force.",
+      "novelty": "Established a particle-level equation of motion in electromagnetic fields.",
+      "sources": [
+        {
+          "title": "Russell McCormmach — H. A. Lorentz and the electromagnetic view of nature",
+          "url": "https://fisica.unipv.it/percorsi/pdf/mcCormmach_elettrone.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "wien-displacement-law",
+      "name": "Wien blackbody displacement law",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1893,
+      "date_label": "1893",
+      "era": "industrial",
+      "summary": "Wien's 1893 displacement relation links the shift of the blackbody spectrum to temperature. Its wavelength-domain peak moves in inverse proportion to absolute temperature.",
+      "novelty": "Constrained the spectral shape of thermal radiation and enabled optical temperature inference.",
+      "sources": [
+        {
+          "title": "NIST — Optical pyrometry",
+          "url": "https://nvlpubs.nist.gov/nistpubs/bulletin/01/nbsbulletinv1n2p189_A2b.pdf#page=14",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "radioactivity",
       "name": "Spontaneous radioactivity",
       "domain": "physics-instrumentation",
@@ -793,6 +1257,29 @@
           "title": "Becquerel · On radioactivity, a new property of matter",
           "url": "https://www.nobelprize.org/uploads/2018/06/becquerel-lecture.pdf#page=1",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "zeeman-spectral-splitting",
+      "name": "Zeeman magnetic splitting of spectral lines",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1896,
+      "date_label": "1896",
+      "era": "industrial",
+      "summary": "Zeeman observed magnetic-field-induced splitting and polarization of spectral lines in 1896. Lorentz interpreted the effect through oscillating electric charges affected by a magnetic field.",
+      "novelty": "Made magnetic interactions measurable through changes in optical frequency.",
+      "sources": [
+        {
+          "title": "National High Magnetic Field Laboratory — Zeeman effect",
+          "url": "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/museum/zeeman-effect-1896/",
+          "kind": "institutional"
         }
       ]
     },
@@ -867,6 +1354,29 @@
           "title": "Pierre Curie · Radioactive substances, especially radium",
           "url": "https://www.nobelprize.org/uploads/2018/06/pierre-curie-lecture.pdf#page=1",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "fabry-perot-interferometer",
+      "name": "Fabry–Perot multiple-beam interferometer",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1899,
+      "date_label": "1899",
+      "era": "industrial",
+      "summary": "Fabry and Perot described their interferometer in 1899. Multiple reflections between parallel partially reflecting surfaces reinforce only resonant optical frequencies, yielding narrow transmission fringes.",
+      "novelty": "Increased spectral resolving power through repeated coherent optical paths.",
+      "sources": [
+        {
+          "title": "IEEE — Fabry-Perot interferometers",
+          "url": "https://technav.ieee.org/topic/fabry-perot-interferometers/",
+          "kind": "institutional"
         }
       ]
     },
@@ -982,6 +1492,29 @@
           "title": "Wilson · Nobel lecture on condensation and particle tracks",
           "url": "https://www.nobelprize.org/uploads/2018/06/wilson-lecture.pdf#page=7",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "fluorescence-microscope",
+      "name": "Ultraviolet-excited fluorescence microscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1911,
+      "date_label": "1911",
+      "era": "industrial",
+      "summary": "Heimstädt's 1911 fluorescence microscope illuminated biological specimens with ultraviolet light and rejected the excitation light to display visible fluorescence from the specimen.",
+      "novelty": "Separated molecular emission contrast from the ordinary transmitted or reflected-light image.",
+      "sources": [
+        {
+          "title": "EPFL — Fluorescence microscopy, historical overview",
+          "url": "https://bigwww.epfl.ch/publications/aguet0903.pdf#page=30",
+          "kind": "institutional"
         }
       ]
     },
@@ -1152,6 +1685,29 @@
       ]
     },
     {
+      "id": "pauli-exclusion-principle",
+      "name": "Pauli exclusion principle",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1925,
+      "date_label": "1925",
+      "era": "industrial",
+      "summary": "Pauli announced his exclusion rule for electrons in 1925. In its later generalized form identical fermions cannot occupy the same one-particle quantum state.",
+      "novelty": "Explained shell occupancy and the organization of electronic configurations.",
+      "sources": [
+        {
+          "title": "ETH Zurich — The Pauli principle",
+          "url": "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/wolfgang-pauli-and-modern-physics/the-pauli-principle.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "quantum-mechanics",
       "name": "Quantum mechanics",
       "domain": "physics-instrumentation",
@@ -1207,6 +1763,29 @@
       ]
     },
     {
+      "id": "heisenberg-uncertainty-principle",
+      "name": "Heisenberg quantum uncertainty principle",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1927,
+      "date_label": "1927",
+      "era": "industrial",
+      "summary": "Heisenberg formulated uncertainty relations in 1927. For canonically conjugate quantities such as position and momentum, quantum state preparation imposes a lower bound on their joint statistical spread.",
+      "novelty": "Established a fundamental precision constraint in quantum-state description.",
+      "sources": [
+        {
+          "title": "Heisenberg-Gesellschaft — The development of quantum mechanics",
+          "url": "https://www.heisenberg-gesellschaft.de/3-the-development-of-quantum-mechanics-1925-ndash-1927.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "quartz-clock",
       "name": "Quartz clock",
       "domain": "physics-instrumentation",
@@ -1235,6 +1814,29 @@
       ]
     },
     {
+      "id": "dirac-relativistic-electron",
+      "name": "Dirac relativistic electron equation",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1928,
+      "date_label": "1928",
+      "era": "industrial",
+      "summary": "Dirac formulated a relativistic quantum equation for electrons in 1928. It incorporates electron spin and contains negative-energy solutions that led to the prediction of the positron.",
+      "novelty": "Unified relativistic kinematics with spin-one-half wave mechanics and opened antimatter theory.",
+      "sources": [
+        {
+          "title": "MacTutor — The quantum age begins",
+          "url": "https://mathshistory.st-andrews.ac.uk//HistTopics/The_Quantum_age_begins/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "geiger-muller-counter",
       "name": "Geiger–Müller counter",
       "domain": "physics-instrumentation",
@@ -1253,6 +1855,33 @@
         {
           "title": "Europa-Universität Flensburg · Geiger Müller counter tube",
           "url": "https://www.uni-flensburg.de/en/working-group-physics/histolab/thematical-subsections/particle-physics-and-radioactivity/geiger-mueller-counter-tube",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "lyot-coronagraph",
+      "name": "Lyot solar coronagraph",
+      "domain": "physics-instrumentation",
+      "subdomain": "optics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1930,
+      "year_range": [
+        1930,
+        1932
+      ],
+      "date_label": "c. 1930",
+      "era": "industrial",
+      "summary": "Lyot developed a solar coronagraph around 1930. A focal-plane occulting disk blocks the direct solar image while stray-light and diffraction control make the faint surrounding corona visible.",
+      "novelty": "Enabled direct study of the solar corona without waiting for a total eclipse.",
+      "sources": [
+        {
+          "title": "UCAR Archives — The coronagraph",
+          "url": "https://www.archives.ucar.edu/exhibits/hao/facilities/climax-observatory/coronagraph",
           "kind": "institutional"
         }
       ]
@@ -1415,6 +2044,29 @@
       ]
     },
     {
+      "id": "phase-contrast-microscope",
+      "name": "Zernike phase-contrast microscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1934,
+      "date_label": "1933–34",
+      "era": "industrial",
+      "summary": "Zernike described phase contrast in 1933 and published his account in 1934. A phase element in the microscope Fourier plane alters direct relative to diffracted light so specimen phase shifts become intensity contrast.",
+      "novelty": "Made transparent specimens visible through refractive phase shifts without staining.",
+      "sources": [
+        {
+          "title": "University of Groningen — Zernike's research",
+          "url": "https://www.rug.nl/fse/nobelprize-zernike/zernike_s-research-in-physical-optics-?lang=en",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "radar",
       "name": "Radar",
       "domain": "physics-instrumentation",
@@ -1443,6 +2095,29 @@
       ]
     },
     {
+      "id": "yukawa-meson-force",
+      "name": "Yukawa finite-range meson exchange theory",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1935,
+      "date_label": "1935",
+      "era": "industrial",
+      "summary": "In 1935 Yukawa proposed that an exchanged massive particle mediates the short-range interaction binding nucleons. The mediator's mass determines the characteristic force range.",
+      "novelty": "Explained finite-range nuclear forces by exchange of a massive quantum.",
+      "sources": [
+        {
+          "title": "Yukawa — Nobel lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/yukawa-lecture.pdf#page=1",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "liquid-drop-nuclear-model",
       "name": "Liquid-drop and compound-nucleus model",
       "domain": "physics-instrumentation",
@@ -1461,6 +2136,29 @@
         {
           "title": "Max Planck Research Library · The Meitner-Frisch interpretation of nuclear fission",
           "url": "https://www.mprl-series.mpg.de/proceedings/5/11/index.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "parabolic-radio-telescope",
+      "name": "Reber parabolic radio telescope",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1937,
+      "date_label": "1937",
+      "era": "industrial",
+      "summary": "Reber built a parabolic radio telescope in 1937 and used it to map astronomical radio brightness. The reflecting dish concentrated radio waves onto a feed coupled to a sensitive receiver.",
+      "novelty": "Provided directional radio astronomy measurements with a steerable focusing reflector.",
+      "sources": [
+        {
+          "title": "Physics Today — Grote Reber",
+          "url": "https://physicstoday.aip.org/obituaries/grote-reber",
           "kind": "institutional"
         }
       ]
@@ -1517,6 +2215,29 @@
         {
           "title": "Meitner & Frisch · Disintegration of uranium by neutrons",
           "url": "https://doi.org/10.1038/143239a0",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "delayed-neutron-emission",
+      "name": "Delayed neutron emission after fission",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1939,
+      "date_label": "1939",
+      "era": "atomic-digital",
+      "summary": "In 1939 Roberts and collaborators reported neutrons emitted after uranium fission on timescales associated with radioactive decay of fission products.",
+      "novelty": "Distinguished a time-delayed component of fission neutron emission.",
+      "sources": [
+        {
+          "title": "Roberts et al. — Delayed neutron emission accompanying uranium fission",
+          "url": "https://www.nature.com/articles/144830a0",
           "kind": "paper"
         }
       ]
@@ -1623,6 +2344,98 @@
       ]
     },
     {
+      "id": "lamb-shift",
+      "name": "Lamb–Retherford hydrogen energy-level shift",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1947,
+      "date_label": "1947",
+      "era": "atomic-digital",
+      "summary": "In 1947 Lamb and Retherford used microwave spectroscopy of excited hydrogen to detect a separation between levels that the Dirac equation predicted to be degenerate.",
+      "novelty": "Established a precise experimental discrepancy demanding quantized electromagnetic field corrections.",
+      "sources": [
+        {
+          "title": "MIT OpenCourseWare — QED and renormalization",
+          "url": "https://ocw.mit.edu/courses/sts-042-einstein-oppenheimer-feynman-physics-in-the-20th-century-fall-2020/mitsts_042j_f20_lec20.pdf#page=11",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "scintillation-photomultiplier-counter",
+      "name": "Scintillation photomultiplier particle counter",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1947,
+      "date_label": "1947",
+      "era": "atomic-digital",
+      "summary": "Kallmann's work in 1947 helped develop scintillation counting with transparent scintillators and photomultipliers. Ionizing particles create light flashes which are converted into amplified electrical pulses.",
+      "novelty": "Enabled electronic counting of faint, brief radiation-induced flashes.",
+      "sources": [
+        {
+          "title": "Max Planck Institute for the History of Science — Preprint 121",
+          "url": "https://www.mpiwg-berlin.mpg.de/Preprints/P121.PDF#page=8",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "renormalized-qed",
+      "name": "Renormalized quantum electrodynamics",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1948,
+      "date_label": "1947–49",
+      "era": "atomic-digital",
+      "summary": "Work by Tomonaga, Schwinger, Feynman and others culminated in finite relativistic quantum-electrodynamic calculations in the late 1940s, absorbing divergent contributions into physical parameters such as mass and charge.",
+      "novelty": "Provided quantitative radiative corrections for charged particles and photons.",
+      "sources": [
+        {
+          "title": "RIKEN — Renormalization theory",
+          "url": "https://www.riken.jp/en/about/history/story/renormalization/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "nuclear-spin-echo",
+      "name": "Hahn nuclear magnetic resonance spin echo",
+      "domain": "physics-instrumentation",
+      "subdomain": "quantum-sensing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1950,
+      "date_label": "1950",
+      "era": "atomic-digital",
+      "summary": "Hahn's 1950 spin-echo work showed that a subsequent radiofrequency pulse can refocus an ensemble of spins whose phases dispersed after an earlier excitation.",
+      "novelty": "Separated reversible phase dispersion from intrinsic decoherence and relaxation.",
+      "sources": [
+        {
+          "title": "Hahn — Spin Echoes",
+          "url": "https://ece-classes.usc.edu/ee591/library/Hahn-SpinEchoes.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "bubble-chamber",
       "name": "Bubble chamber",
       "domain": "physics-instrumentation",
@@ -1692,6 +2505,52 @@
       ]
     },
     {
+      "id": "confocal-scanning-microscope",
+      "name": "Confocal point-scanning microscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1957,
+      "date_label": "1957",
+      "era": "atomic-digital",
+      "summary": "Minsky filed his microscope patent in 1957. Conjugate illumination and detection apertures isolate a focal volume while relative scanning builds an image. Later laser scanning provided efficient optical sectioning.",
+      "novelty": "Suppressed out-of-focus light and enabled depth-resolved optical images.",
+      "sources": [
+        {
+          "title": "Minsky — Microscopy apparatus patent US3013467A",
+          "url": "https://patents.google.com/patent/US3013467",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "weak-parity-violation",
+      "name": "Parity violation in weak interactions",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1957,
+      "date_label": "1957",
+      "era": "atomic-digital",
+      "summary": "Wu and collaborators measured directional beta emission from polarized cobalt-60 in 1957, establishing that the weak interaction does not obey mirror symmetry.",
+      "novelty": "Revealed an experimentally measurable handedness of the weak interaction.",
+      "sources": [
+        {
+          "title": "National Bureau of Standards — Annual report for fiscal year 1957",
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/MP/nbsmiscellaneouspub223.pdf#page=33",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "mossbauer-spectroscopy",
       "name": "Mössbauer spectroscopy",
       "domain": "physics-instrumentation",
@@ -1711,6 +2570,39 @@
           "title": "Mössbauer · Nobel lecture on recoil-free nuclear resonance",
           "url": "https://atomfizika.elte.hu/akos/orak/archive/atfsz/mosb/mossbauer-lecture.pdf#page=1",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "electromagnetic-ion-trap",
+      "name": "Paul and Penning electromagnetic ion trapping",
+      "domain": "physics-instrumentation",
+      "subdomain": "quantum-sensing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1959,
+      "date_label": "1953–59",
+      "era": "atomic-digital",
+      "summary": "Paul introduced radio-frequency quadrupole ion trapping in the 1950s. Dehmelt demonstrated a Penning-type electromagnetic trap in 1959. Both approaches confine charged particles through field-driven motion for spectroscopy.",
+      "novelty": "Isolated charged particles in controllable fields for precision spectroscopy and measurement.",
+      "sources": [
+        {
+          "title": "Paul — Nobel lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/paul-lecture.pdf#page=8",
+          "kind": "primary"
+        },
+        {
+          "title": "Aarhus University — Ion trapping, chapter 2",
+          "url": "https://phys.au.dk/fileadmin/user_upload/Phd_thesis/thesis_hans_2015_final.pdf#page=14",
+          "kind": "paper"
+        },
+        {
+          "title": "Max Planck Institute — Design of a negative ion beam apparatus, historical introduction",
+          "url": "https://pure.mpg.de/rest/items/item_965646_6/component/file_965645/content#page=14",
+          "kind": "paper"
         }
       ]
     },
@@ -1867,6 +2759,29 @@
       ]
     },
     {
+      "id": "quark-model",
+      "name": "Quark constituent model of hadrons",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1964,
+      "date_label": "1964",
+      "era": "atomic-digital",
+      "summary": "In 1964 Gell-Mann and Zweig independently proposed constituent particles with fractional electric charges to organize mesons and baryons and account for their symmetry patterns.",
+      "novelty": "Reduced the rapidly expanding hadron catalogue to combinations of elementary constituents.",
+      "sources": [
+        {
+          "title": "CERN Courier — Tribute to Murray Gell-Mann",
+          "url": "https://repository.cern/records/1mfzw-nn179/files/CCJulAug19-digital.pdf?download=1#page=15",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "squid-magnetometer",
       "name": "SQUID magnetometer",
       "domain": "physics-instrumentation",
@@ -1890,6 +2805,80 @@
       ]
     },
     {
+      "id": "helium-dilution-refrigerator",
+      "name": "Helium-3/helium-4 dilution refrigeration",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1965,
+      "date_label": "1965",
+      "era": "atomic-digital",
+      "summary": "In 1965 a Leiden team operated the first helium-3/helium-4 dilution refrigerator. Cooling derives from the enthalpy change when helium-3 enters a helium-4-rich phase. Continuous circulation was demonstrated in 1965–66.",
+      "novelty": "Provided sustained cooling into the millikelvin regime for precision cryogenic experiments.",
+      "sources": [
+        {
+          "title": "University of Washington — Liquid mixtures and the first dilution refrigerators",
+          "url": "https://phys.washington.edu/events/2019-04-04/liquid-mixtures-3he-and-4he-and-first-dilution-refrigerators",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fourier-transform-nmr",
+      "name": "Pulsed Fourier-transform NMR spectroscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "quantum-sensing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1966,
+      "date_label": "1966",
+      "era": "atomic-digital",
+      "summary": "Ernst and Anderson reported pulsed Fourier-transform NMR in 1966. Broadband excitation generates a time-domain signal whose frequency components are recovered mathematically.",
+      "novelty": "Acquired a complete resonance spectrum from a transient signal, allowing signal averaging and improved sensitivity.",
+      "sources": [
+        {
+          "title": "Ernst and Anderson — Application of Fourier transform spectroscopy to magnetic resonance",
+          "url": "https://mri-q.com/uploads/3/4/5/7/34572113/ernst_and_anderson.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "electroweak-higgs-unification",
+      "name": "Higgs mechanism and electroweak theory",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1964–68",
+      "era": "atomic-digital",
+      "summary": "The 1964 symmetry-breaking mechanism introduced by Brout, Englert, Higgs and others enabled gauge-boson masses. Weinberg and Salam incorporated it in electroweak theory in 1967–68 alongside the massless photon.",
+      "novelty": "Unified weak and electromagnetic forces with massive weak carriers generated by symmetry breaking.",
+      "sources": [
+        {
+          "title": "Nobel Committee — The Brout–Englert–Higgs mechanism",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2013.pdf#page=13",
+          "kind": "institutional"
+        },
+        {
+          "title": "Lindau Nobel — Steven Weinberg research profile",
+          "url": "https://mediatheque.lindau-nobel.org/laureates/weinberg/research-profile",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "vlbi",
       "name": "Very-long-baseline radio interferometry",
       "domain": "physics-instrumentation",
@@ -1908,6 +2897,52 @@
         {
           "title": "NSF · EHT VLBI history fact sheet",
           "url": "https://nsf-gov-resources.nsf.gov/2022-04/EHT_VLBI_History_v1.pdf#page=1",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "deep-inelastic-scattering",
+      "name": "Deep-inelastic electron scattering on nucleons",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1968,
+      "date_label": "1968",
+      "era": "atomic-digital",
+      "summary": "SLAC–MIT electron-scattering results reported in 1968 revealed scaling behavior consistent with pointlike charged scattering centers within nucleons.",
+      "novelty": "Provided experimental access to the internal constituent structure of protons and neutrons.",
+      "sources": [
+        {
+          "title": "David Gross — Nobel lecture",
+          "url": "https://www.nobelprize.org/uploads/2024/10/gross-lecture-1.pdf#page=8",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "multiwire-proportional-chamber",
+      "name": "Multiwire proportional chamber",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1968,
+      "date_label": "1968",
+      "era": "atomic-digital",
+      "summary": "Charpak's 1968 detector used a plane of separately read out anode wires in a gas volume. Charged tracks generated localized avalanche signals, giving electronic spatial measurements.",
+      "novelty": "Replaced slow photographic track readout with fast, position-sensitive electronic particle detection.",
+      "sources": [
+        {
+          "title": "CERN — Charpak and the multiwire proportional chamber (1968 original paper reprinted)",
+          "url": "https://indico.cern.ch/event/331478/contributions/771133/attachments/645842/888404/10_Titov_Charpak_21072014_Final.pdf#page=9",
           "kind": "institutional"
         }
       ]
@@ -1954,6 +2989,98 @@
         {
           "title": "Boyle & Smith · Charge coupled semiconductor devices",
           "url": "https://doi.org/10.1002/j.1538-7305.1970.tb01790.x",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "accretion-powered-xray-pulsar",
+      "name": "Discovery of an accreting X-ray pulsar",
+      "domain": "physics-instrumentation",
+      "subdomain": "theory",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1971,
+      "date_label": "1971",
+      "era": "atomic-digital",
+      "summary": "Analysis of Uhuru observations in 1971 revealed coherent X-ray pulsations from Centaurus X-3, later interpreted as periodic radiation from a rotating neutron star accreting matter from a companion.",
+      "novelty": "Established a new observational probe of compact binary stars and neutron-star rotation.",
+      "sources": [
+        {
+          "title": "NASA — Broadband measurements of Cen X-3 with XTE and CGRO",
+          "url": "https://ntrs.nasa.gov/citations/19990078756",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "bell-inequality-test",
+      "name": "Experimental violation of Bell inequalities",
+      "domain": "physics-instrumentation",
+      "subdomain": "quantum-sensing",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1972,
+      "date_label": "1972",
+      "era": "atomic-digital",
+      "summary": "Freedman and Clauser measured polarization correlations between paired photons in 1972, violating a Bell inequality. Aspect's 1982 experiments refined the tests with improved analyzers and changing settings.",
+      "novelty": "Converted local hidden-variable bounds into experimentally testable correlation limits.",
+      "sources": [
+        {
+          "title": "Nobel Committee — Physics prize 2022 popular information",
+          "url": "https://www.nobelprize.org/uploads/2022/10/popular-physicsprize2022-2.pdf#page=5",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "qcd-asymptotic-freedom",
+      "name": "Quantum chromodynamics and asymptotic freedom",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1973,
+      "date_label": "1973",
+      "era": "atomic-digital",
+      "summary": "Gross, Wilczek and Politzer showed in 1973 that a non-Abelian gauge interaction can weaken at high momentum transfer. QCD applied that result to color-charged quarks interacting through gluons.",
+      "novelty": "Explained weak short-distance quark interactions despite strong binding of hadrons.",
+      "sources": [
+        {
+          "title": "CERN — historical account of quantum chromodynamics",
+          "url": "https://www.hep.phy.cam.ac.uk/theory/webber/asymf.pdf#page=22",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "astronomical-ccd-imaging",
+      "name": "CCD imaging on astronomical telescopes",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1976,
+      "date_label": "1976",
+      "era": "atomic-digital",
+      "summary": "In 1976 Brad Smith reported CCD imaging of planetary, galactic and extragalactic objects with a JPL camera on a professional telescope. Charge collection and digital readout yielded stable quantitative measurements of focal-plane photon distributions.",
+      "novelty": "Replaced photographic image recording with sensitive quantitative digital astronomical imaging.",
+      "sources": [
+        {
+          "title": "Smith — Astronomical imaging applications for CCDs (1976)",
+          "url": "https://ntrs.nasa.gov/citations/19770010339",
           "kind": "paper"
         }
       ]
@@ -2055,6 +3182,29 @@
       ]
     },
     {
+      "id": "silicon-microstrip-vertex-detector",
+      "name": "Silicon microstrip particle vertex detector",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1981,
+      "date_label": "1981",
+      "era": "atomic-digital",
+      "summary": "The NA11 experiment at CERN used silicon microstrip detectors in 1981. Segmented semiconductor electrodes measured precise charged-particle crossing coordinates near the beam interaction point. Later pixel sensors provided two-dimensional hit coordinates.",
+      "novelty": "Enabled precise reconstruction of short-lived particles from displaced decay vertices.",
+      "sources": [
+        {
+          "title": "CERN — Silicon detector technology historical lecture",
+          "url": "https://indico.cern.ch/event/1068553/contributions/4538100/attachments/2334925/3979702/LM_RAPID2021.pdf#page=12",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "chirped-pulse-amplification",
       "name": "Chirped pulse amplification",
       "domain": "physics-instrumentation",
@@ -2147,6 +3297,29 @@
       ]
     },
     {
+      "id": "magneto-optical-trap",
+      "name": "Magneto-optical trap for neutral atoms",
+      "domain": "physics-instrumentation",
+      "subdomain": "quantum-sensing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1987,
+      "date_label": "1987",
+      "era": "atomic-digital",
+      "summary": "Raab and colleagues demonstrated a magneto-optical trap in 1987. Counterpropagating laser beams cool atoms while a spatially varying magnetic field makes light scattering provide a restoring force.",
+      "novelty": "Combined cooling with spatial confinement to produce dense, controllable cold atom clouds.",
+      "sources": [
+        {
+          "title": "Open University — Optical molasses and the magneto-optical trap",
+          "url": "https://oro.open.ac.uk/64498/1/27532748.pdf",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "adaptive-optics",
       "name": "Astronomical adaptive optics",
       "domain": "physics-instrumentation",
@@ -2165,6 +3338,29 @@
         {
           "title": "ESO · Catching a Twinkling Star: Successful Tests of Adaptive Optics",
           "url": "https://eso.org/public/unitedkingdom/news/eso8908/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "suspended-fabry-perot-interferometer",
+      "name": "Suspended Fabry–Perot gravitational-wave prototype",
+      "domain": "physics-instrumentation",
+      "subdomain": "metrology",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1989,
+      "date_label": "By 1989",
+      "era": "atomic-digital",
+      "summary": "By May 1989 Caltech's 40-m prototype demonstrated Fabry–Perot arm cavities, suspended test mirrors, seismic isolation and electro-optical feedback for gravitational-wave interferometry.",
+      "novelty": "Established techniques for extending optical phase sensitivity while suppressing terrestrial motion.",
+      "sources": [
+        {
+          "title": "LIGO — 40-meter prototype interferometer",
+          "url": "https://dcc.ligo.org/public/0065/M890001/003/M890001-03%20edited.pdf",
           "kind": "institutional"
         }
       ]
@@ -2216,6 +3412,29 @@
       ]
     },
     {
+      "id": "atmospheric-neutrino-oscillations",
+      "name": "Super-Kamiokande neutrino oscillation detector",
+      "domain": "physics-instrumentation",
+      "subdomain": "particle-physics",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1998,
+      "date_label": "1998",
+      "era": "contemporary",
+      "summary": "In 1998 Super-Kamiokande reported a direction-dependent deficit of atmospheric muon neutrinos. Its large water Cherenkov detector used photomultipliers to reconstruct the directions and flavors of neutrino interaction events.",
+      "novelty": "Established evidence for flavor oscillations and therefore nonzero neutrino mass differences.",
+      "sources": [
+        {
+          "title": "Super-Kamiokande Collaboration — Results from Super-Kamiokande",
+          "url": "https://www.slac.stanford.edu/econf/C9808031/pdf/ssi98-027.pdf#page=1",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "optical-frequency-comb",
       "name": "Optical frequency comb",
       "domain": "physics-instrumentation",
@@ -2239,6 +3458,29 @@
           "title": "Jones et al. · Carrier-envelope phase control",
           "url": "https://doi.org/10.1126/science.288.5466.635",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "sted-microscopy",
+      "name": "Stimulated emission depletion microscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2000,
+      "date_label": "1994 proposal, 2000 demonstration",
+      "era": "contemporary",
+      "summary": "Hell and Wichmann proposed STED in 1994. Klar and colleagues demonstrated sub-diffraction microscopy in 2000 by using a structured depletion beam to suppress fluorescence outside a small central region.",
+      "novelty": "Improved fluorescence resolution by controlling which molecules can emit.",
+      "sources": [
+        {
+          "title": "Nobel Committee — Super-resolved fluorescence microscopy",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2014.pdf#page=6",
+          "kind": "institutional"
         }
       ]
     },
@@ -2294,6 +3536,29 @@
       ]
     },
     {
+      "id": "cosmic-muon-scattering-tomography",
+      "name": "Cosmic-ray muon scattering tomography",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2003,
+      "date_label": "2003",
+      "era": "contemporary",
+      "summary": "The Los Alamos team pioneered muon scattering tomography in 2003. Position-sensitive particle trackers measured changes in cosmic-ray muon trajectories to reconstruct internal material structure.",
+      "novelty": "Allowed non-destructive imaging of dense objects with naturally incident particles.",
+      "sources": [
+        {
+          "title": "Muography of different structures using muon scattering and absorption algorithms",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6335307/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "optical-lattice-clock",
       "name": "Optical lattice clock",
       "domain": "physics-instrumentation",
@@ -2312,6 +3577,29 @@
         {
           "title": "Takamoto et al. · An optical lattice clock",
           "url": "https://doi.org/10.1038/nature03541",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "palm-microscopy",
+      "name": "Photoactivated localization microscopy",
+      "domain": "physics-instrumentation",
+      "subdomain": "imaging",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2006,
+      "date_label": "2006",
+      "era": "contemporary",
+      "summary": "Betzig and colleagues reported PALM in 2006, activating sparse sets of fluorescent proteins, localizing their isolated images, bleaching them and combining repeated observations into a high-resolution map.",
+      "novelty": "Used sequential molecular localization to resolve densely labeled structures beyond the diffraction limit.",
+      "sources": [
+        {
+          "title": "Betzig et al. — Imaging intracellular fluorescent proteins at nanometer resolution",
+          "url": "https://www.biophysik.physik.uni-muenchen.de/download/biopheinf/seminar/Betzig-PALM-Science-2006.pdf#page=2",
           "kind": "paper"
         }
       ]
@@ -2949,10 +4237,45 @@
   ],
   "edges": [
     {
+      "from": "fresnel-wave-diffraction",
+      "to": "abbe-diffraction-limit",
+      "type": "requires",
+      "note": "Diffracted waves carry spatial frequency information that a microscope objective must collect.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microscope",
+      "to": "abbe-diffraction-limit",
+      "type": "enables",
+      "note": "The existing microscope supplied the instrument whose resolving behavior Abbe analyzed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "artificial-satellite",
+      "to": "accretion-powered-xray-pulsar",
+      "type": "requires",
+      "note": "An orbiting detector observes celestial X-rays above the absorbing atmosphere.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geiger-muller-counter",
+      "to": "accretion-powered-xray-pulsar",
+      "type": "enables",
+      "note": "Gas proportional counting techniques established time-resolved detection of incident radiation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "glassmaking",
       "to": "achromatic-lens",
       "type": "requires",
       "note": "Different optical glasses supply contrasting dispersion.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "snell-refraction-law",
+      "to": "achromatic-lens",
+      "type": "enables",
+      "note": "Ray bending and refractive-index variation with wavelength underlie objective design.",
       "confidence": "inferred"
     },
     {
@@ -2970,6 +4293,13 @@
       ]
     },
     {
+      "from": "astronomical-ccd-imaging",
+      "to": "adaptive-optics",
+      "type": "enables",
+      "note": "Sensitive astronomical CCD cameras supplied quantitative images for evaluating corrected optical point-spread functions.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ccd-image-sensor",
       "to": "adaptive-optics",
       "type": "enables",
@@ -2981,6 +4311,13 @@
       "to": "adaptive-optics",
       "type": "requires",
       "note": "A telescope forms the image whose atmosphere-distorted wavefront is corrected.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "oersted-current-magnetism",
+      "to": "ampere-electrodynamic-force",
+      "type": "enables",
+      "note": "Ørsted's demonstration prompted the investigation of mechanical interactions between current-carrying wires.",
       "confidence": "inferred"
     },
     {
@@ -3012,10 +4349,66 @@
       ]
     },
     {
+      "from": "ccd-image-sensor",
+      "to": "astronomical-ccd-imaging",
+      "type": "requires",
+      "note": "A light-sensitive charge-coupled array provides the electronic focal-plane image.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Smith — Astronomical imaging applications for CCDs (1976)",
+          "url": "https://ntrs.nasa.gov/citations/19770010339",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "telescope",
+      "to": "astronomical-ccd-imaging",
+      "type": "requires",
+      "note": "A telescope delivers the focused celestial image to a calibrated electronic detector.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electroweak-higgs-unification",
+      "to": "atmospheric-neutrino-oscillations",
+      "type": "enables",
+      "note": "Weak charged-current interactions distinguish muon-like and electron-like events.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "scintillation-photomultiplier-counter",
+      "to": "atmospheric-neutrino-oscillations",
+      "type": "enables",
+      "note": "Sensitive photomultiplier readout developed for radiation counting also detects faint Cherenkov photons.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "weak-parity-violation",
+      "to": "atmospheric-neutrino-oscillations",
+      "type": "enables",
+      "note": "Weak-interaction studies established the neutrino's chiral interaction through which detectors infer its flavor.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "heisenberg-uncertainty-principle",
+      "to": "atom-interferometry",
+      "type": "enables",
+      "note": "Quantum uncertainty constrains precision in interferometric measurement with atomic matter waves.",
+      "confidence": "inferred"
+    },
+    {
       "from": "laser-cooling",
       "to": "atom-interferometry",
       "type": "requires",
       "note": "Cold, slow atoms stay in the instrument long enough to give a clear signal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "magneto-optical-trap",
+      "to": "atom-interferometry",
+      "type": "enables",
+      "note": "Cold, spatially confined ensembles give an experimentally useful source for atomic matter-wave interferometry.",
       "confidence": "inferred"
     },
     {
@@ -3124,10 +4517,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "mo-si-multilayer-mirror",
+      "to": "attosecond-pulses",
+      "type": "enables",
+      "note": "Multilayer mirrors select and focus the extreme-ultraviolet harmonics that make up the pulse.",
+      "confidence": "inferred"
+    },
+    {
       "from": "hall-effect",
       "to": "band-theory-solids",
       "type": "enables",
       "note": "Carrier transport measurements offered experimental tests for the electron and hole descriptions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pauli-exclusion-principle",
+      "to": "band-theory-solids",
+      "type": "requires",
+      "note": "Band occupancy in solids is governed by the exclusion rule for electrons.",
       "confidence": "inferred"
     },
     {
@@ -3142,6 +4549,20 @@
       "to": "band-theory-solids",
       "type": "enables",
       "note": "Experimentally determined periodic crystal structure provided a physical basis for lattice models.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "bell-inequality-test",
+      "type": "requires",
+      "note": "Quantum predictions for correlated measurements furnish the experimentally tested alternative to local hidden-variable bounds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "scintillation-photomultiplier-counter",
+      "to": "bell-inequality-test",
+      "type": "enables",
+      "note": "Sensitive photon counting enables coincidence measurements of correlated optical signals.",
       "confidence": "inferred"
     },
     {
@@ -3173,18 +4594,18 @@
       "confidence": "inferred"
     },
     {
-      "from": "laser-cooling",
+      "from": "zeeman-spectral-splitting",
+      "to": "bohr-atomic-model",
+      "type": "enables",
+      "note": "Magnetically split spectra revealed structure that any account of atomic radiation needed to explain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "magneto-optical-trap",
       "to": "bose-einstein-condensate",
       "type": "requires",
-      "note": "Laser cooling creates a cold, trapped gas suitable for subsequent evaporative cooling.",
-      "confidence": "documented",
-      "sources": [
-        {
-          "title": "NIST · Bose-Einstein Condensate: A New Form of Matter",
-          "url": "https://www.nist.gov/news-events/news/2001/10/bose-einstein-condensate-new-form-matter",
-          "kind": "institutional"
-        }
-      ]
+      "note": "Cooling and collecting a dense neutral atom cloud in a MOT supplies the gas for further evaporative cooling.",
+      "confidence": "inferred"
     },
     {
       "from": "matter-waves",
@@ -3222,17 +4643,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "glassblowing",
+      "from": "crookes-cathode-ray-tube",
       "to": "cathode-ray-tube",
       "type": "requires",
-      "note": "The tube is a sealed glass envelope with electrodes inside.",
+      "note": "Braun adapted cathode-ray discharge tubes into a controllable fluorescent beam display.",
       "confidence": "inferred"
     },
     {
-      "from": "vacuum-pump",
+      "from": "lorentz-electron-force",
       "to": "cathode-ray-tube",
-      "type": "requires",
-      "note": "Electrons cross the tube only when most of the air has been removed.",
+      "type": "enables",
+      "note": "Velocity-dependent magnetic force explains beam steering by deflection fields.",
       "confidence": "inferred"
     },
     {
@@ -3355,6 +4776,55 @@
       "confidence": "inferred"
     },
     {
+      "from": "abbe-diffraction-limit",
+      "to": "confocal-scanning-microscope",
+      "type": "enables",
+      "note": "Diffraction-limited point imaging defines the focal volume selected by confocal apertures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microscope",
+      "to": "confocal-scanning-microscope",
+      "type": "requires",
+      "note": "Confocal scanning uses a microscope objective to focus excitation and form the selected image.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "multiwire-proportional-chamber",
+      "to": "cosmic-muon-scattering-tomography",
+      "type": "enables",
+      "note": "Position-sensitive gaseous tracking detects incident and scattered cosmic-ray trajectories.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "leyden-jar",
+      "to": "coulomb-electrostatic-law",
+      "type": "enables",
+      "note": "Stored charge supplied repeatable electrostatic interactions for force measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "newtonian-mechanics",
+      "to": "coulomb-electrostatic-law",
+      "type": "enables",
+      "note": "Mechanical equilibrium and inverse-square force models provided a quantitative framework for torsion measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geissler-discharge-tube",
+      "to": "crookes-cathode-ray-tube",
+      "type": "requires",
+      "note": "Established sealed glass electrode tubes and rarefied-gas discharge techniques.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sprengel-mercury-vacuum-pump",
+      "to": "crookes-cathode-ray-tube",
+      "type": "requires",
+      "note": "Higher vacuum reduced gas scattering enough for long directional cathode-ray paths.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ccd-image-sensor",
       "to": "cryo-electron-microscopy",
       "type": "enables",
@@ -3383,6 +4853,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "phase-contrast-microscope",
+      "to": "cryo-electron-microscopy",
+      "type": "enables",
+      "note": "Phase-contrast microscopy demonstrated that weakly absorbing structures can be imaged by converting phase changes to intensity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lorentz-electron-force",
+      "to": "cyclotron",
+      "type": "requires",
+      "note": "Magnetic Lorentz force determines the curved trajectories of accelerating charged particles.",
+      "confidence": "inferred"
+    },
+    {
       "from": "maxwell-electromagnetism",
       "to": "cyclotron",
       "type": "requires",
@@ -3404,10 +4888,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "electron-discovery",
+      "to": "deep-inelastic-scattering",
+      "type": "requires",
+      "note": "High-energy electrons act as the charged probes whose measured energy and angle reveal nucleon structure.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quark-model",
+      "to": "deep-inelastic-scattering",
+      "type": "enables",
+      "note": "The constituent hypothesis supplied a physical interpretation for pointlike charged scattering centers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-fission",
+      "to": "delayed-neutron-emission",
+      "type": "requires",
+      "note": "Delayed neutrons were identified as radiation originating from fission products.",
+      "confidence": "inferred"
+    },
+    {
       "from": "atomic-force-microscope",
       "to": "diamond-quantum-sensor",
       "type": "enables",
       "note": "Scanning-probe instruments position nanoscale sensors near a surface.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourier-transform-nmr",
+      "to": "diamond-quantum-sensor",
+      "type": "enables",
+      "note": "Frequency-selective magnetic resonance detection and pulsed readout support nanoscale spin spectroscopy.",
       "confidence": "inferred"
     },
     {
@@ -3422,6 +4934,34 @@
       "to": "diamond-quantum-sensor",
       "type": "derives-from",
       "note": "It controls a spin with pulse sequences taken from magnetic resonance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-spin-echo",
+      "to": "diamond-quantum-sensor",
+      "type": "enables",
+      "note": "Spin refocusing suppresses slowly varying dephasing and permits sensitive detection of alternating magnetic fields.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "dirac-relativistic-electron",
+      "type": "requires",
+      "note": "Dirac generalized the quantum wave equation to relativistic spin-one-half particles.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "special-relativity",
+      "to": "dirac-relativistic-electron",
+      "type": "requires",
+      "note": "Relativistic energy, momentum and covariance constrain Dirac's electron equation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ampere-electrodynamic-force",
+      "to": "electromagnetic-induction",
+      "type": "enables",
+      "note": "The experimentally established interaction between currents and magnetism framed induction experiments.",
       "confidence": "inferred"
     },
     {
@@ -3453,6 +4993,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "lorentz-electron-force",
+      "to": "electromagnetic-ion-trap",
+      "type": "requires",
+      "note": "The motion of charged particles in electric and magnetic fields determines confinement dynamics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mass-spectrometry",
+      "to": "electromagnetic-ion-trap",
+      "type": "enables",
+      "note": "Charged-particle selection and focusing studies led to quadrupole confinement techniques.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "crookes-cathode-ray-tube",
+      "to": "electron-discovery",
+      "type": "requires",
+      "note": "A directional beam in an evacuated discharge tube enabled Thomson's deflection measurements.",
+      "confidence": "inferred"
+    },
+    {
       "from": "galvanometer",
       "to": "electron-discovery",
       "type": "enables",
@@ -3460,10 +5021,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "vacuum-pump",
+      "from": "lorentz-electron-force",
       "to": "electron-discovery",
-      "type": "requires",
-      "note": "Low-pressure discharge tubes make cathode rays accessible to study.",
+      "type": "enables",
+      "note": "Electric and velocity-dependent magnetic forces give the basis for interpreting deflections of charged beams.",
       "confidence": "inferred"
     },
     {
@@ -3495,6 +5056,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "renormalized-qed",
+      "to": "electroweak-higgs-unification",
+      "type": "enables",
+      "note": "Quantum gauge-field calculations provided the framework extended to weak interactions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "weak-parity-violation",
+      "to": "electroweak-higgs-unification",
+      "type": "enables",
+      "note": "Observed parity violation constrained the chiral structure of the weak interaction.",
+      "confidence": "inferred"
+    },
+    {
       "from": "glassmaking",
       "to": "eyeglasses",
       "type": "requires",
@@ -3509,10 +5084,80 @@
       "confidence": "inferred"
     },
     {
+      "from": "michelson-interferometer",
+      "to": "fabry-perot-interferometer",
+      "type": "enables",
+      "note": "Precision optical interferometry established fringe-based metrology before multiple-beam cavities improved resolving power.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "young-optical-interference",
+      "to": "fabry-perot-interferometer",
+      "type": "requires",
+      "note": "Coherent interference of repeated reflections yields the narrow transmission resonances.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "coulomb-electrostatic-law",
+      "to": "faraday-dielectric-field",
+      "type": "enables",
+      "note": "A quantitative description of electrostatic interaction provided the phenomenon modified by dielectric media.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "faraday-dielectric-field",
+      "type": "enables",
+      "note": "Faraday's induction investigations advanced a local description of electric and magnetic interactions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "leyden-jar",
+      "to": "faraday-dielectric-field",
+      "type": "enables",
+      "note": "Charge storage between separated conductors provided a means to compare insulating materials.",
+      "confidence": "inferred"
+    },
+    {
       "from": "laser",
       "to": "femtosecond-mode-locked-laser",
       "type": "requires",
       "note": "Phase locking of longitudinal laser modes produces the train of short pulses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "abbe-diffraction-limit",
+      "to": "fluorescence-microscope",
+      "type": "enables",
+      "note": "Shorter excitation wavelengths and aperture analysis motivated the development of ultraviolet microscopy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "microscope",
+      "to": "fluorescence-microscope",
+      "type": "requires",
+      "note": "A microscope objective forms the spatial image of light emitted by the specimen.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fast-fourier-transform",
+      "to": "fourier-transform-nmr",
+      "type": "enables",
+      "note": "Efficient discrete transform algorithms speed recovery of frequency-domain resonance spectra.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-magnetic-resonance",
+      "to": "fourier-transform-nmr",
+      "type": "requires",
+      "note": "The method acquires and transforms the transient nuclear magnetic resonance response.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nuclear-spin-echo",
+      "to": "fourier-transform-nmr",
+      "type": "enables",
+      "note": "Pulsed NMR and coherent transient detection established the time-domain approach exploited by Fourier spectroscopy.",
       "confidence": "inferred"
     },
     {
@@ -3537,24 +5182,38 @@
       "confidence": "inferred"
     },
     {
-      "from": "compass",
-      "to": "galvanometer",
-      "type": "derives-from",
-      "note": "The magnetic needle provides a visible indicator of current-induced magnetic fields.",
+      "from": "young-optical-interference",
+      "to": "fraunhofer-spectrometer",
+      "type": "enables",
+      "note": "Interfering grating orders make diffraction angles depend systematically on wavelength.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "huygens-light-wave-theory",
+      "to": "fresnel-wave-diffraction",
+      "type": "requires",
+      "note": "Fresnel combined Huygens' secondary-wave construction with phase-sensitive superposition.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "National High Magnetic Field Laboratory · Galvanometer (1820)",
-          "url": "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/museum/galvanometer-1820/",
+          "title": "Wiley — A short survey of the history of optics",
+          "url": "https://www.wiley-vch.de/books/sample/3527407766_c01.pdf#page=9",
           "kind": "institutional"
         }
       ]
     },
     {
-      "from": "voltaic-pile",
+      "from": "young-optical-interference",
+      "to": "fresnel-wave-diffraction",
+      "type": "requires",
+      "note": "Fresnel computed diffraction through interference of contributions from multiple portions of a wavefront.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "oersted-current-magnetism",
       "to": "galvanometer",
       "type": "requires",
-      "note": "An electric source permits the controlled currents whose magnetic effect is measured.",
+      "note": "A coil multiplies the current-induced magnetic deflection that the galvanometer reads.",
       "confidence": "inferred"
     },
     {
@@ -3562,6 +5221,13 @@
       "to": "geiger-muller-counter",
       "type": "enables",
       "note": "Electrical detection replaced visual observation of individual scintillations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geissler-discharge-tube",
+      "to": "geiger-muller-counter",
+      "type": "enables",
+      "note": "Sealed electrode tubes with controlled gas pressure established gas-discharge instrumentation.",
       "confidence": "inferred"
     },
     {
@@ -3579,10 +5245,59 @@
       ]
     },
     {
+      "from": "geissler-mercury-pump",
+      "to": "geissler-discharge-tube",
+      "type": "requires",
+      "note": "Mercury pumping permits the sealed glass vessel to contain rarefied gas.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassblowing",
+      "to": "geissler-discharge-tube",
+      "type": "requires",
+      "note": "Sealed glass vessels with electrode feedthroughs contain the rarefied gas.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ruhmkorff-induction-coil",
+      "to": "geissler-discharge-tube",
+      "type": "requires",
+      "note": "Induction-coil voltage excites low-pressure discharges between the electrodes.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Science Museum Group — Heinrich Geissler",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp55599/heinrich-geissler",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "mercury-barometer",
+      "to": "geissler-mercury-pump",
+      "type": "enables",
+      "note": "A mercury column can support an evacuated space and serve as a moving liquid seal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-pump",
+      "to": "geissler-mercury-pump",
+      "type": "derives-from",
+      "note": "Mercury displacement extended the experimental evacuation capability of early air pumps.",
+      "confidence": "inferred"
+    },
+    {
       "from": "special-relativity",
       "to": "general-relativity",
       "type": "requires",
       "note": "It extends special relativity to accelerated motion and gravity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tensor-calculus",
+      "to": "general-relativity",
+      "type": "requires",
+      "note": "Field equations that hold in any coordinates are written with tensors on curved space.",
       "confidence": "inferred"
     },
     {
@@ -3614,22 +5329,22 @@
       "confidence": "inferred"
     },
     {
-      "from": "laser",
+      "from": "optical-fused-silica",
       "to": "gravitational-wave-detection",
-      "type": "requires",
-      "note": "Laser beams compare the lengths of two 4 km arms.",
+      "type": "enables",
+      "note": "Low-loss fused silica forms the suspended test masses and their fibers.",
       "confidence": "inferred"
     },
     {
-      "from": "michelson-interferometer",
+      "from": "suspended-fabry-perot-interferometer",
       "to": "gravitational-wave-detection",
-      "type": "derives-from",
-      "note": "LIGO's detector uses the split-and-recombine Michelson optical layout.",
+      "type": "requires",
+      "note": "The cavity prototype established suspended test masses, seismic isolation and locked optical arms used in LIGO.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "LIGO Lab · LIGO's Interferometer",
-          "url": "https://www.ligo.caltech.edu/page/ligos-ifo",
+          "title": "LIGO — 40-meter prototype interferometer",
+          "url": "https://dcc.ligo.org/public/0065/M890001/003/M890001-03%20edited.pdf",
           "kind": "institutional"
         }
       ]
@@ -3649,10 +5364,59 @@
       "confidence": "inferred"
     },
     {
+      "from": "quantum-mechanics",
+      "to": "heisenberg-uncertainty-principle",
+      "type": "requires",
+      "note": "Noncommuting quantum observables produce the uncertainty relation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "helium-dilution-refrigerator",
+      "type": "enables",
+      "note": "Quantum liquid behavior explains the low-temperature helium mixture's distinct phases.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "refrigeration",
+      "to": "helium-dilution-refrigerator",
+      "type": "derives-from",
+      "note": "Continuous refrigeration principles are extended to phase mixing of helium isotopes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "hertz-electromagnetic-waves",
+      "type": "requires",
+      "note": "Maxwell's wave prediction supplied the phenomenon that Hertz sought to generate and detect.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "OpenStax — Maxwell's equations: electromagnetic waves predicted and observed",
+          "url": "https://openstax.org/books/college-physics-2e/pages/24-1-maxwells-equations-electromagnetic-waves-predicted-and-observed",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "ruhmkorff-induction-coil",
+      "to": "hertz-electromagnetic-waves",
+      "type": "requires",
+      "note": "An induction coil provided the excitation for the spark oscillator.",
+      "confidence": "inferred"
+    },
+    {
       "from": "superconductivity",
       "to": "high-field-superconducting-magnet",
       "type": "requires",
       "note": "A superconducting conductor supports sustained current with negligible electrical resistance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "snell-refraction-law",
+      "to": "huygens-light-wave-theory",
+      "type": "enables",
+      "note": "The quantitative refraction law was a target explained by Huygens' wavefront construction.",
       "confidence": "inferred"
     },
     {
@@ -3741,10 +5505,59 @@
       "confidence": "inferred"
     },
     {
+      "from": "fraunhofer-spectrometer",
+      "to": "kirchhoff-thermal-radiation-law",
+      "type": "enables",
+      "note": "Measured solar absorption lines motivated Kirchhoff's study of emission and absorption.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thermodynamics",
+      "to": "kirchhoff-thermal-radiation-law",
+      "type": "requires",
+      "note": "The radiation law concerns equality of radiative processes at thermal equilibrium.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dirac-relativistic-electron",
+      "to": "lamb-shift",
+      "type": "requires",
+      "note": "The experiment tested the energy-level degeneracy predicted by Dirac theory.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "MIT OpenCourseWare — QED and renormalization",
+          "url": "https://ocw.mit.edu/courses/sts-042-einstein-oppenheimer-feynman-physics-in-the-20th-century-fall-2020/mitsts_042j_f20_lec20.pdf#page=11",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "molecular-beam-resonance",
+      "to": "lamb-shift",
+      "type": "enables",
+      "note": "Radiofrequency-driven transitions in atomic beams established techniques for resolving small level differences.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fabry-perot-interferometer",
+      "to": "laser",
+      "type": "enables",
+      "note": "Parallel partially reflective surfaces provide the resonating optical cavity that selects laser modes.",
+      "confidence": "inferred"
+    },
+    {
       "from": "maser",
       "to": "laser",
       "type": "derives-from",
       "note": "The laser extends stimulated emission from microwaves to visible light.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-fused-silica",
+      "to": "laser",
+      "type": "enables",
+      "note": "Quartz-envelope flashlamps delivered the intense light that pumped the first ruby laser.",
       "confidence": "inferred"
     },
     {
@@ -3825,6 +5638,48 @@
       "confidence": "inferred"
     },
     {
+      "from": "maxwell-electromagnetism",
+      "to": "lorentz-electron-force",
+      "type": "derives-from",
+      "note": "Lorentz developed electromagnetic field theory into a microscopic account of moving charges.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fresnel-wave-diffraction",
+      "to": "lyot-coronagraph",
+      "type": "requires",
+      "note": "Diffraction and stray-light control are essential to distinguishing the faint corona from the occulted solar disk.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "lyot-coronagraph",
+      "type": "requires",
+      "note": "The solar telescope forms the image to be occulted while collecting the surrounding coronal light.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser-cooling",
+      "to": "magneto-optical-trap",
+      "type": "requires",
+      "note": "Doppler-dependent photon scattering damps atomic velocity in the trap.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "zeeman-spectral-splitting",
+      "to": "magneto-optical-trap",
+      "type": "requires",
+      "note": "Field-dependent transition frequencies make optical scattering produce position-dependent restoring forces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "brass-cementation",
+      "to": "marine-chronometer",
+      "type": "enables",
+      "note": "Harrison joined brass to steel in a bimetallic strip that corrects for temperature.",
+      "confidence": "inferred"
+    },
+    {
       "from": "compass",
       "to": "marine-chronometer",
       "type": "enables",
@@ -3895,6 +5750,13 @@
       ]
     },
     {
+      "from": "lorentz-electron-force",
+      "to": "mass-spectrometry",
+      "type": "requires",
+      "note": "Electric and magnetic deflection of ions maps trajectory curvature to mass-to-charge ratio.",
+      "confidence": "inferred"
+    },
+    {
       "from": "photoelectric-effect",
       "to": "matter-waves",
       "type": "derives-from",
@@ -3909,6 +5771,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "ampere-electrodynamic-force",
+      "to": "maxwell-electromagnetism",
+      "type": "requires",
+      "note": "Ampère's relation between steady current and magnetic action was generalized in Maxwell's current law.",
+      "confidence": "inferred"
+    },
+    {
       "from": "calculus",
       "to": "maxwell-electromagnetism",
       "type": "requires",
@@ -3916,10 +5785,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "coulomb-electrostatic-law",
+      "to": "maxwell-electromagnetism",
+      "type": "requires",
+      "note": "The electrostatic inverse-square law is embodied in Maxwell's electric divergence relation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electromagnetic-induction",
       "to": "maxwell-electromagnetism",
       "type": "requires",
       "note": "Faraday’s induction law is one of the relations Maxwell put in mathematical form.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "faraday-dielectric-field",
+      "to": "maxwell-electromagnetism",
+      "type": "requires",
+      "note": "Faraday's local field and dielectric induction concepts furnished the physical basis of Maxwell's field equations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fresnel-wave-diffraction",
+      "to": "maxwell-electromagnetism",
+      "type": "enables",
+      "note": "Established transverse optical waves were consistent with Maxwell's electromagnetic account of light.",
       "confidence": "inferred"
     },
     {
@@ -3993,6 +5883,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "fresnel-wave-diffraction",
+      "to": "michelson-interferometer",
+      "type": "enables",
+      "note": "Wave superposition and diffraction explain coherent fringe formation from split light paths.",
+      "confidence": "inferred"
+    },
+    {
       "from": "maxwell-electromagnetism",
       "to": "michelson-interferometer",
       "type": "enables",
@@ -4000,10 +5897,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "optics-theory",
+      "from": "young-optical-interference",
       "to": "michelson-interferometer",
       "type": "requires",
-      "note": "Beam splitting, reflection and recombination use geometric and wave optics.",
+      "note": "Optical interference produces the fringes used to measure relative path length.",
       "confidence": "inferred"
     },
     {
@@ -4018,6 +5915,13 @@
       "to": "molecular-beam-resonance",
       "type": "requires",
       "note": "Quantum magnetic energy levels define the transition frequencies measured by the method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "zeeman-spectral-splitting",
+      "to": "molecular-beam-resonance",
+      "type": "enables",
+      "note": "Magnetic splitting established the dependence of discrete atomic energies on applied field.",
       "confidence": "inferred"
     },
     {
@@ -4042,6 +5946,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "geiger-muller-counter",
+      "to": "multiwire-proportional-chamber",
+      "type": "derives-from",
+      "note": "Ionization followed by gas multiplication was adapted from single-channel counters to spatially segmented readout.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transistor",
+      "to": "multiwire-proportional-chamber",
+      "type": "enables",
+      "note": "Electronic amplification and readout permit separate channels for many anode wires.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electroweak-higgs-unification",
+      "to": "muon-collider",
+      "type": "enables",
+      "note": "Electroweak theory defines high-energy Higgs and weak-interaction processes that a muon collider could measure.",
+      "confidence": "projected"
+    },
+    {
       "from": "high-temperature-superconductor",
       "to": "muon-collider",
       "type": "enables",
@@ -4053,6 +5978,13 @@
       "to": "muon-collider",
       "type": "requires",
       "note": "It keeps the storage-ring method and changes the particle.",
+      "confidence": "projected"
+    },
+    {
+      "from": "qcd-asymptotic-freedom",
+      "to": "muon-collider",
+      "type": "enables",
+      "note": "QCD predictions organize the hadronic final states that high-energy collisions could test.",
       "confidence": "projected"
     },
     {
@@ -4213,6 +6145,34 @@
       "confidence": "projected"
     },
     {
+      "from": "nuclear-magnetic-resonance",
+      "to": "nuclear-spin-echo",
+      "type": "requires",
+      "note": "Echoes depend on coherent radiofrequency control of nuclear spin precession.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "compass",
+      "to": "oersted-current-magnetism",
+      "type": "requires",
+      "note": "A magnetic needle makes the field associated with electric current visible as a deflection.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "oersted-current-magnetism",
+      "type": "requires",
+      "note": "A sustained voltaic current was needed to demonstrate the magnetic action of a conducting wire.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galvanometer",
+      "to": "ohm-resistance-law",
+      "type": "enables",
+      "note": "Sensitive magnetic current measurement established ways to compare current under different electrical conditions.",
+      "confidence": "inferred"
+    },
+    {
       "from": "atomic-clock",
       "to": "optical-frequency-comb",
       "type": "enables",
@@ -4234,10 +6194,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "laser-cooling",
+      "from": "electromagnetic-ion-trap",
+      "to": "optical-lattice-clock",
+      "type": "enables",
+      "note": "Trapped-particle spectroscopy established a precision-clock approach based on confining particles during interrogation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "magneto-optical-trap",
       "to": "optical-lattice-clock",
       "type": "requires",
-      "note": "Atoms must be cold enough to stay trapped in the grid of light.",
+      "note": "Laser-cooled atoms from a magneto-optical trap are loaded into the optical standing-wave lattice.",
       "confidence": "inferred"
     },
     {
@@ -4304,6 +6271,55 @@
       "confidence": "inferred"
     },
     {
+      "from": "abbe-diffraction-limit",
+      "to": "palm-microscopy",
+      "type": "enables",
+      "note": "The diffraction point-spread function defines the image from which each emitter position is estimated.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ccd-image-sensor",
+      "to": "palm-microscopy",
+      "type": "enables",
+      "note": "Sensitive pixel-array imaging makes precise localization of isolated emitters possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fluorescence-microscope",
+      "to": "palm-microscopy",
+      "type": "requires",
+      "note": "PALM localizes individual fluorescent emitters by recording their isolated optical images.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "palm-microscopy",
+      "type": "requires",
+      "note": "Controlled light activates and excites sparse sets of fluorescent molecules.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hertz-electromagnetic-waves",
+      "to": "parabolic-radio-telescope",
+      "type": "enables",
+      "note": "Generation, reflection and detection of radio waves established the physical basis for radio telescopes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telescope",
+      "to": "parabolic-radio-telescope",
+      "type": "derives-from",
+      "note": "A focusing reflector adapted directional astronomical observation to radio wavelengths.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "parabolic-radio-telescope",
+      "type": "enables",
+      "note": "Radio-frequency amplification makes weak celestial radio signals detectable.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bubble-chamber",
       "to": "particle-collider",
       "type": "enables",
@@ -4318,10 +6334,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "dirac-relativistic-electron",
+      "to": "particle-collider",
+      "type": "enables",
+      "note": "Predicted antimatter counterparts to electrons furnished a charged particle species used in early electron–positron storage rings.",
+      "confidence": "inferred"
+    },
+    {
       "from": "synchrotron-principle",
       "to": "particle-collider",
       "type": "requires",
       "note": "Phase-stable accelerator beams can be captured and circulated for opposing-beam experiments.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bohr-atomic-model",
+      "to": "pauli-exclusion-principle",
+      "type": "enables",
+      "note": "Discrete electron states exposed the unexplained restrictions on shell occupancy.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "zeeman-spectral-splitting",
+      "to": "pauli-exclusion-principle",
+      "type": "enables",
+      "note": "Anomalous Zeeman patterns and fine structure helped reveal the need for additional electron quantum numbers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "brass-cementation",
+      "to": "pendulum-clock",
+      "type": "enables",
+      "note": "Cementation brass could be cast, filed and cut into accurate clock wheels and plates.",
       "confidence": "inferred"
     },
     {
@@ -4337,6 +6381,20 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "abbe-diffraction-limit",
+      "to": "phase-contrast-microscope",
+      "type": "requires",
+      "note": "Abbe's direct and diffracted image-formation model identifies the optical components whose phase difference is changed.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fraunhofer-spectrometer",
+      "to": "phase-contrast-microscope",
+      "type": "enables",
+      "note": "Zernike's grating ghost-line investigations motivated the phase-sensitive contrast method.",
+      "confidence": "inferred"
     },
     {
       "from": "electron-discovery",
@@ -4367,6 +6425,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "kirchhoff-thermal-radiation-law",
+      "to": "planck-quantum-hypothesis",
+      "type": "requires",
+      "note": "Kirchhoff's universal equilibrium radiation function defined the spectral problem solved by Planck.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mechanical-equivalent-of-heat",
       "to": "planck-quantum-hypothesis",
       "type": "enables",
@@ -4388,10 +6453,24 @@
       ]
     },
     {
-      "from": "thermodynamics",
+      "from": "statistical-mechanics",
       "to": "planck-quantum-hypothesis",
       "type": "requires",
-      "note": "Equilibrium radiation is treated through temperature, entropy and energy exchange.",
+      "note": "Planck counted ways to share energy elements among oscillators using Boltzmann's entropy method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stefan-boltzmann-law",
+      "to": "planck-quantum-hypothesis",
+      "type": "enables",
+      "note": "The established fourth-power scaling constrained the integral of Planck's proposed spectrum.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wien-displacement-law",
+      "to": "planck-quantum-hypothesis",
+      "type": "enables",
+      "note": "Wien's displacement relation constrained the thermal spectrum that Planck sought to derive.",
       "confidence": "inferred"
     },
     {
@@ -4416,10 +6495,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "crystal-rectifier",
+      "to": "pn-junction",
+      "type": "enables",
+      "note": "Study of rectifying crystals led Ohl to the silicon sample that contained a junction.",
+      "confidence": "inferred"
+    },
+    {
       "from": "photovoltaic-effect",
       "to": "pn-junction",
       "type": "enables",
       "note": "A photo-generated voltage across the silicon barrier helped identify the junction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hertz-electromagnetic-waves",
+      "to": "pulse-radio-ranging",
+      "type": "enables",
+      "note": "Laboratory transmission, reflection and detection demonstrated the wave propagation used in later radio echo measurements.",
       "confidence": "inferred"
     },
     {
@@ -4434,6 +6527,27 @@
       "to": "pulse-radio-ranging",
       "type": "requires",
       "note": "Transmitters and receivers generate and detect delayed radio echoes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "deep-inelastic-scattering",
+      "to": "qcd-asymptotic-freedom",
+      "type": "enables",
+      "note": "The observed scaling behavior demanded a theory with effectively weak short-distance interactions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quark-model",
+      "to": "qcd-asymptotic-freedom",
+      "type": "requires",
+      "note": "QCD describes the color interactions of quark constituents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "renormalized-qed",
+      "to": "qcd-asymptotic-freedom",
+      "type": "enables",
+      "note": "Renormalized field calculations provided methods for studying scale-dependent gauge coupling.",
       "confidence": "inferred"
     },
     {
@@ -4470,6 +6584,13 @@
           "kind": "primary"
         }
       ]
+    },
+    {
+      "from": "helium-dilution-refrigerator",
+      "to": "quantum-hall-resistance",
+      "type": "enables",
+      "note": "Millikelvin refrigeration supports high-precision studies of quantum transport, including Hall plateaus.",
+      "confidence": "inferred"
     },
     {
       "from": "high-field-superconducting-magnet",
@@ -4521,6 +6642,13 @@
       "confidence": "projected"
     },
     {
+      "from": "analytical-mechanics",
+      "to": "quantum-mechanics",
+      "type": "enables",
+      "note": "The Hamiltonian form of mechanics carried over into the quantum equations of motion.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bohr-atomic-model",
       "to": "quantum-mechanics",
       "type": "derives-from",
@@ -4560,6 +6688,13 @@
       "to": "quantum-mechanics",
       "type": "requires",
       "note": "Spectral lines were the evidence that the new theory had to explain.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "yukawa-meson-force",
+      "to": "quark-model",
+      "type": "enables",
+      "note": "Meson physics built the hadron catalogue whose particle organization motivated the constituent model.",
       "confidence": "inferred"
     },
     {
@@ -4675,6 +6810,27 @@
       ]
     },
     {
+      "from": "dirac-relativistic-electron",
+      "to": "renormalized-qed",
+      "type": "requires",
+      "note": "The relativistic spinor electron is the charged matter field of quantum electrodynamics.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lamb-shift",
+      "to": "renormalized-qed",
+      "type": "enables",
+      "note": "The observed discrepancy furnished a quantitative test for radiative energy-level corrections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "renormalized-qed",
+      "type": "enables",
+      "note": "The classical electromagnetic field provides the interaction promoted to a quantized field.",
+      "confidence": "inferred"
+    },
+    {
       "from": "laser",
       "to": "ring-laser-gyroscope",
       "type": "requires",
@@ -4686,6 +6842,20 @@
       "to": "ring-laser-gyroscope",
       "type": "enables",
       "note": "Interferometric optical-path measurement provides a precedent for sensing phase shifts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "ruhmkorff-induction-coil",
+      "type": "requires",
+      "note": "Mutual induction produces a high-voltage secondary pulse when primary current changes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ohm-resistance-law",
+      "to": "ruhmkorff-induction-coil",
+      "type": "enables",
+      "note": "Resistance and current relationships inform the design of the primary circuit and windings.",
       "confidence": "inferred"
     },
     {
@@ -4710,6 +6880,41 @@
       "confidence": "inferred"
     },
     {
+      "from": "radioactivity",
+      "to": "scintillation-photomultiplier-counter",
+      "type": "enables",
+      "note": "Radiation-induced luminescence supplied the signal for scintillation counting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "scintillation-photomultiplier-counter",
+      "type": "enables",
+      "note": "Vacuum electronics enabled sensitive multiplication and processing of brief electrical pulses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "multiwire-proportional-chamber",
+      "to": "silicon-microstrip-vertex-detector",
+      "type": "enables",
+      "note": "Segmented electronic tracking established the need for smaller pitch and precise hit localization.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photolithography",
+      "to": "silicon-microstrip-vertex-detector",
+      "type": "requires",
+      "note": "Lithographic patterning defines closely spaced independent strip electrodes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pn-junction",
+      "to": "silicon-microstrip-vertex-detector",
+      "type": "requires",
+      "note": "Reverse-biased depleted semiconductor junctions collect charge from passing particles.",
+      "confidence": "inferred"
+    },
+    {
       "from": "geiger-muller-counter",
       "to": "silicon-photomultiplier",
       "type": "enables",
@@ -4721,6 +6926,13 @@
       "to": "silicon-photomultiplier",
       "type": "requires",
       "note": "Reverse-biased semiconductor junctions produce the avalanche signal at the sensing microcells.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "scintillation-photomultiplier-counter",
+      "to": "silicon-photomultiplier",
+      "type": "enables",
+      "note": "Solid-state photomultipliers substitute avalanche microcells for vacuum photomultiplication in photon counting.",
       "confidence": "inferred"
     },
     {
@@ -4736,6 +6948,13 @@
       "type": "requires",
       "note": "Only such pulses are bright and short enough to outrun damage to the molecule.",
       "confidence": "projected"
+    },
+    {
+      "from": "optics-theory",
+      "to": "snell-refraction-law",
+      "type": "enables",
+      "note": "Earlier geometrical optics established refraction as an experimentally measurable change of ray direction.",
+      "confidence": "inferred"
     },
     {
       "from": "artificial-satellite",
@@ -4773,6 +6992,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "kirchhoff-thermal-radiation-law",
+      "to": "spectroscopy",
+      "type": "enables",
+      "note": "Kirchhoff's emission and absorption relation explains coincidence of element-specific bright and dark spectral lines.",
+      "confidence": "inferred"
+    },
+    {
       "from": "optics-theory",
       "to": "spectroscopy",
       "type": "requires",
@@ -4784,6 +7010,13 @@
       "to": "spectroscopy",
       "type": "enables",
       "note": "The first instrument viewed the spectrum through small telescopes.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "geissler-mercury-pump",
+      "to": "sprengel-mercury-vacuum-pump",
+      "type": "derives-from",
+      "note": "Sprengel improved mercury-based evacuation using falling drops that trap gas.",
       "confidence": "inferred"
     },
     {
@@ -4799,6 +7032,34 @@
           "kind": "paper"
         }
       ]
+    },
+    {
+      "from": "confocal-scanning-microscope",
+      "to": "sted-microscopy",
+      "type": "requires",
+      "note": "A focused scanning optical system confines excitation and detects fluorescence from the selected region.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fluorescence-microscope",
+      "to": "sted-microscopy",
+      "type": "requires",
+      "note": "STED manipulates excited fluorophores and collects their spontaneous emission to form an image.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "sted-microscopy",
+      "type": "requires",
+      "note": "Shaped excitation and depletion beams require controllable intense optical illumination.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kirchhoff-thermal-radiation-law",
+      "to": "stefan-boltzmann-law",
+      "type": "enables",
+      "note": "The universal blackbody spectrum defines the integrated radiant power whose temperature dependence Stefan measured.",
+      "confidence": "inferred"
     },
     {
       "from": "bohr-atomic-model",
@@ -4826,6 +7087,34 @@
       "to": "su-song-escapement",
       "type": "requires",
       "note": "The waterwheel both drove the clock and acted as its escapement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fabry-perot-interferometer",
+      "to": "suspended-fabry-perot-interferometer",
+      "type": "requires",
+      "note": "Optical arm cavities multiply effective path length through repeated coherent reflections.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "general-relativity",
+      "to": "suspended-fabry-perot-interferometer",
+      "type": "enables",
+      "note": "Predicted gravitational waves motivated an instrument for tiny differential changes in distance.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "suspended-fabry-perot-interferometer",
+      "type": "requires",
+      "note": "Coherent laser light is the probe of displacement in the cavity and differential arm signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "michelson-interferometer",
+      "to": "suspended-fabry-perot-interferometer",
+      "type": "requires",
+      "note": "Two interferometer arms supply differential optical distance readout.",
       "confidence": "inferred"
     },
     {
@@ -4913,6 +7202,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "coulomb-electrostatic-law",
+      "to": "torsion-balance",
+      "type": "enables",
+      "note": "Coulomb's torsion measurements established precision force measurement through fiber twist before Cavendish's gravitational experiment.",
+      "confidence": "inferred"
+    },
+    {
       "from": "newtonian-mechanics",
       "to": "torsion-balance",
       "type": "requires",
@@ -4969,6 +7265,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "parabolic-radio-telescope",
+      "to": "vlbi",
+      "type": "requires",
+      "note": "Directional radio antennas collect signals to correlate between separately operated observatories.",
+      "confidence": "inferred"
+    },
+    {
       "from": "radar",
       "to": "vlbi",
       "type": "enables",
@@ -4980,6 +7283,34 @@
       "to": "water-clock",
       "type": "enables",
       "note": "Clay and stone vessels gave a container whose outflow could be marked off.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "induced-radioactivity",
+      "to": "weak-parity-violation",
+      "type": "enables",
+      "note": "Prepared radioactive nuclei provided controlled beta-decay sources for symmetry measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "scintillation-photomultiplier-counter",
+      "to": "weak-parity-violation",
+      "type": "enables",
+      "note": "Sensitive electronic radiation counting enabled the directional beta-gamma measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "wien-displacement-law",
+      "type": "enables",
+      "note": "Electromagnetic radiation pressure underlies Wien's thermodynamic reasoning about cavity radiation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "stefan-boltzmann-law",
+      "to": "wien-displacement-law",
+      "type": "enables",
+      "note": "The integrated thermal-radiation law supplied a constraint on how spectral distributions change with temperature.",
       "confidence": "inferred"
     },
     {
@@ -5025,6 +7356,41 @@
       "confidence": "inferred"
     },
     {
+      "from": "huygens-light-wave-theory",
+      "to": "young-optical-interference",
+      "type": "enables",
+      "note": "The wavefront model supplied an optical-wave framework for superposition.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "neutron-discovery",
+      "to": "yukawa-meson-force",
+      "type": "enables",
+      "note": "Neutron discovery clarified the short-range binding problem between nuclear constituents.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "yukawa-meson-force",
+      "type": "requires",
+      "note": "A quantized massive mediator gives a wave-mechanical model for finite-range interaction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lorentz-electron-force",
+      "to": "zeeman-spectral-splitting",
+      "type": "enables",
+      "note": "Lorentz's charged oscillator model interpreted the magnetic splitting of spectral lines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spectroscopy",
+      "to": "zeeman-spectral-splitting",
+      "type": "requires",
+      "note": "Narrow spectral lines must be resolved to observe magnetic-field-induced splitting.",
+      "confidence": "inferred"
+    },
+    {
       "from": "bronze-casting",
       "to": "zhang-heng-seismoscope",
       "type": "requires",
@@ -5032,66 +7398,66 @@
       "confidence": "inferred"
     },
     {
-      "from": "statistical-mechanics",
-      "to": "planck-quantum-hypothesis",
-      "type": "requires",
-      "note": "Planck counted ways to share energy elements among oscillators using Boltzmann's entropy method.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "tensor-calculus",
+      "from": "riemann-manifold-metric",
       "to": "general-relativity",
       "type": "requires",
-      "note": "Field equations that hold in any coordinates are written with tensors on curved space.",
+      "note": "The spacetime metric extends the position-dependent line element that Riemann introduced.",
       "confidence": "inferred"
     },
     {
-      "from": "analytical-mechanics",
-      "to": "quantum-mechanics",
+      "from": "hilbert-function-space",
+      "to": "heisenberg-uncertainty-principle",
       "type": "enables",
-      "note": "The Hamiltonian form of mechanics carried over into the quantum equations of motion.",
+      "note": "In function-space form, the bound follows from an inner-product inequality for non-commuting operators.",
       "confidence": "inferred"
     },
     {
-      "from": "optical-fused-silica",
-      "to": "laser",
+      "from": "noether-symmetry-conservation",
+      "to": "electroweak-higgs-unification",
       "type": "enables",
-      "note": "Quartz-envelope flashlamps delivered the intense light that pumped the first ruby laser.",
+      "note": "Noether linked continuous and local symmetries to conserved currents, the basis on which gauge theories are built.",
       "confidence": "inferred"
     },
     {
-      "from": "optical-fused-silica",
-      "to": "gravitational-wave-detection",
+      "from": "galois-group-theory",
+      "to": "quark-model",
       "type": "enables",
-      "note": "Low-loss fused silica forms the suspended test masses and their fibers.",
+      "note": "Group theory, later extended to continuous symmetries, sorted hadrons into the families that quarks explain.",
       "confidence": "inferred"
     },
     {
-      "from": "brass-cementation",
-      "to": "pendulum-clock",
+      "from": "planar-process",
+      "to": "silicon-microstrip-vertex-detector",
       "type": "enables",
-      "note": "Cementation brass could be cast, filed and cut into accurate clock wheels and plates.",
+      "note": "Oxide-passivated planar processing allowed many low-leakage diode strips on one silicon wafer.",
       "confidence": "inferred"
     },
     {
-      "from": "brass-cementation",
-      "to": "marine-chronometer",
+      "from": "float-zone-silicon",
+      "to": "silicon-microstrip-vertex-detector",
       "type": "enables",
-      "note": "Harrison joined brass to steel in a bimetallic strip that corrects for temperature.",
+      "note": "Float-zone crystals are pure enough to be depleted through the full thickness of a detector.",
       "confidence": "inferred"
     },
     {
-      "from": "crystal-rectifier",
-      "to": "pn-junction",
+      "from": "silicon-microstrip-vertex-detector",
+      "to": "muon-collider",
       "type": "enables",
-      "note": "Study of rectifying crystals led Ohl to the silicon sample that contained a junction.",
+      "note": "Fine silicon tracking is needed to separate short-lived particles from the background of decaying muons.",
+      "confidence": "projected"
+    },
+    {
+      "from": "magnetic-tape-recording",
+      "to": "vlbi",
+      "type": "requires",
+      "note": "Each observatory recorded its signal on tape so that the records could be correlated later.",
       "confidence": "inferred"
     },
     {
-      "from": "mo-si-multilayer-mirror",
-      "to": "attosecond-pulses",
+      "from": "direct-detector-cryo-em",
+      "to": "cryo-electron-microscopy",
       "type": "enables",
-      "note": "Multilayer mirrors select and focus the extreme-ultraviolet harmonics that make up the pulse.",
+      "note": "Direct electron counting and motion correction recovered the fine detail needed for near-atomic structures.",
       "confidence": "inferred"
     }
   ]

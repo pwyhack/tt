@@ -328,6 +328,33 @@
       ]
     },
     {
+      "id": "metal-type-punch-matrix",
+      "name": "Punch-and-matrix metal type founding",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1450,
+      "date_label": "c. 1450",
+      "era": "early-modern",
+      "summary": "Gutenberg-era type founders cut a reversed character in steel, impressed a copper matrix and cast reusable sorts in an adjustable mould using lead, tin and antimony or bismuth alloys.",
+      "novelty": "A single master could yield repeatable, dimensionally consistent metal letters for composing pages.",
+      "sources": [
+        {
+          "title": "National Diet Library: Art of printing",
+          "url": "https://www.ndl.go.jp/incunabula/e/chapter1/chapter1_01.html",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1450,
+        1455
+      ]
+    },
+    {
       "id": "printing-press",
       "name": "Movable-type printing press",
       "domain": "information-comms",
@@ -373,6 +400,29 @@
         {
           "title": "Royal Society · History of Philosophical Transactions",
           "url": "https://www.royalsociety.org/journals/publishing-activities/publishing350/history-philosophical-transactions/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "silver-salt-photosensitivity",
+      "name": "Light sensitivity of silver compounds",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1727,
+      "date_label": "1727",
+      "era": "early-modern",
+      "summary": "Schulze reported experiments in 1727 showing that light caused silver compounds to darken. Masking the exposed material produced the shapes of letters.",
+      "novelty": "A chemically sensitive surface could register spatial patterns of light.",
+      "sources": [
+        {
+          "title": "Swiss Camera Museum: Johann Heinrich Schulze",
+          "url": "https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-origins-of-photography/the-precursors-johann-heinrich-schulze/",
           "kind": "institutional"
         }
       ]
@@ -429,6 +479,33 @@
       ]
     },
     {
+      "id": "plaster-stereotype-printing",
+      "name": "Plaster-mould stereotyping",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1800,
+      "date_label": "c. 1800",
+      "era": "industrial",
+      "summary": "Around 1800 Stanhope's stereotyping method reproduced a composed type forme as a cast metal plate using a plaster mould.",
+      "novelty": "Printers could retain a complete page image and release individual sorts for further composition.",
+      "sources": [
+        {
+          "title": "Science Museum Group: Stanhope stereotype mould",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co38045/plaster-stereotype-mould-reproducing-stanhopes-method-of-c-1800",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1799,
+        1802
+      ]
+    },
+    {
       "id": "steam-rotary-printing",
       "name": "Steam-powered cylinder and rotary press",
       "domain": "information-comms",
@@ -480,6 +557,56 @@
       ]
     },
     {
+      "id": "bitumen-heliography",
+      "name": "Bitumen heliographic camera image",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1826,
+      "date_label": "c. 1826",
+      "era": "industrial",
+      "summary": "Niépce's surviving View from the Window at Le Gras, dated 1826, used a bitumen-coated pewter plate. Light hardened the coating differentially so unexposed material could be removed.",
+      "novelty": "A camera-made image persisted after exposure and could be examined in daylight.",
+      "sources": [
+        {
+          "title": "Getty Conservation Institute: Applied research of photographic processes",
+          "url": "https://www.getty.edu/projects/photographic-processes-research/applied-research-of-photographic-processes/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1826,
+        1827
+      ]
+    },
+    {
+      "id": "needle-electric-telegraph",
+      "name": "Cooke–Wheatstone needle telegraph",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1837,
+      "date_label": "1837",
+      "era": "industrial",
+      "summary": "Cooke and Wheatstone demonstrated their five-needle telegraph in 1837. Currents in selected conductors deflected magnetic needles to indicate letters; railway service began in 1839.",
+      "novelty": "Remote letters could be read directly from the deflection of electrically actuated needles.",
+      "sources": [
+        {
+          "title": "Science Museum Group Journal: Cooke and Wheatstone’s electric telegraphy",
+          "url": "https://journal.sciencemuseum.ac.uk/article/cooke-and-wheatstones/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "morse-code",
       "name": "Morse short-and-long pulse code",
       "domain": "information-comms",
@@ -521,6 +648,52 @@
         {
           "title": "Library of Congress · Daguerreian timeline",
           "url": "https://www.loc.gov/pictures/collection/dag/timeline.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "thiosulfate-photo-fixing",
+      "name": "Thiosulfate photographic fixing",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1839,
+      "date_label": "1839",
+      "era": "industrial",
+      "summary": "Herschel's notebook of January 1839 records using sodium thiosulfate to dissolve remaining photosensitive silver salts after exposure.",
+      "novelty": "An image could be stabilized against further darkening in ordinary light.",
+      "sources": [
+        {
+          "title": "University of Houston: Cyanotypes and Herschel’s notebooks",
+          "url": "https://www.digitalhistory.uh.edu/exhibits/calhoun/cyanotypes.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "calotype-negative",
+      "name": "Calotype paper-negative photography",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1841,
+      "date_label": "1841",
+      "era": "industrial",
+      "summary": "Talbot announced the calotype in 1841. A sensitized paper negative was chemically developed and used to contact-print positive images.",
+      "novelty": "One camera exposure could yield many positive photographs.",
+      "sources": [
+        {
+          "title": "Metropolitan Museum of Art: Impressed by Light",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2007/impressed-by-light",
           "kind": "institutional"
         }
       ]
@@ -577,6 +750,29 @@
       ]
     },
     {
+      "id": "wet-collodion-photography",
+      "name": "Wet-collodion glass photography",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1851,
+      "date_label": "1851",
+      "era": "industrial",
+      "summary": "Archer introduced wet collodion in 1851. A silver-halide emulsion on glass was exposed and developed while the coating was still wet.",
+      "novelty": "Shorter exposures and sharper reproducible negatives made portrait and architectural photography practical.",
+      "sources": [
+        {
+          "title": "National Science and Media Museum: A brief guide to photographs on glass",
+          "url": "https://blog.scienceandmediamuseum.org.uk/a-brief-guide-to-photographs-on-glass/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "transatlantic-cable",
       "name": "Transatlantic telegraph cable",
       "domain": "information-comms",
@@ -624,6 +820,29 @@
           "title": "US patent 79,265",
           "url": "https://patents.google.com/patent/US79265A/en",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "gelatin-dry-plate",
+      "name": "Gelatin silver-halide dry plates",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1871,
+      "date_label": "1871",
+      "era": "industrial",
+      "summary": "Maddox proposed silver bromide held in gelatin on glass in 1871. Improved emulsions allowed dry plates to be manufactured, stored and exposed without coating the plate at the site of photography.",
+      "novelty": "Exposure and chemical development could be separated in time and place.",
+      "sources": [
+        {
+          "title": "National Science and Media Museum: A brief guide to photographs on glass",
+          "url": "https://blog.scienceandmediamuseum.org.uk/a-brief-guide-to-photographs-on-glass/",
+          "kind": "institutional"
         }
       ]
     },
@@ -702,6 +921,52 @@
       ]
     },
     {
+      "id": "photogravure",
+      "name": "Photographic intaglio plate making",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1879,
+      "date_label": "1879",
+      "era": "industrial",
+      "summary": "Klič refined Talbot's photogravure work in 1879 using a light-hardened gelatin resist to transfer a negative's tonal variations to etched copper.",
+      "novelty": "A photographic image could be reproduced in ink with fine tonal gradations.",
+      "sources": [
+        {
+          "title": "Florida Museum of Photographic Arts: The Photogravure Process",
+          "url": "https://www.fmopa.org/the-photogravure-process/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "halftone-screen-printing",
+      "name": "Photographic halftone screen printing",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1882,
+      "date_label": "1882",
+      "era": "industrial",
+      "summary": "Meisenbach patented a screening process in 1882 that converted tonal photographs into variable-area dots for relief printing. Ives had introduced a commercial dot-based method in 1881.",
+      "novelty": "Photographs and ordinary raised text could be reproduced together on a printing press.",
+      "sources": [
+        {
+          "title": "Museum of Fine Arts Boston: 1892 print exhibition catalogue",
+          "url": "https://www.mfa.org/beyond-the-gallery/sylvester-koehler-exploring-print-history/print-history-in-1892-catalogue",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "linotype",
       "name": "Linotype hot-metal typesetting",
       "domain": "information-comms",
@@ -727,6 +992,33 @@
           "url": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0666.pdf#page=5",
           "kind": "institutional"
         }
+      ]
+    },
+    {
+      "id": "transmission-line-equations",
+      "name": "Distributed transmission-line theory",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1887,
+      "date_label": "c. 1887",
+      "era": "industrial",
+      "summary": "Heaviside's 1880s analysis described wires using distributed resistance, inductance, capacitance and leakage. His distortionless-line condition showed how their relationship governed signal propagation.",
+      "novelty": "Long cables could be engineered to limit frequency-dependent waveform distortion.",
+      "sources": [
+        {
+          "title": "Physics Today: Oliver Heaviside, a first-rate oddity",
+          "url": "https://physicstoday.aip.org/features/oliver-heaviside-a-first-rate-oddity",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        1885,
+        1887
       ]
     },
     {
@@ -758,6 +1050,57 @@
       ]
     },
     {
+      "id": "spark-gap-radio-transmitter",
+      "name": "Spark-gap radio-frequency generation",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1888,
+      "date_label": "1888",
+      "era": "industrial",
+      "summary": "Hertz's experiments of 1886–1888 generated electromagnetic waves using oscillatory spark discharges. A distant resonant detector responded to the radiated waves.",
+      "novelty": "Electric oscillations could launch detectable radio waves through free space.",
+      "sources": [
+        {
+          "title": "Hammond Museum of Radio: Spark transmitter",
+          "url": "https://www.hammondmuseumofradio.org/spark.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "coherer-radio-detector",
+      "name": "Metal-filings coherer detector",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1890,
+      "date_label": "1890",
+      "era": "industrial",
+      "summary": "Branly discovered in 1890 that loose conducting particles changed resistance under radio-frequency excitation. Coherer receivers registered radio bursts as changes in electrical conduction.",
+      "novelty": "A weak wireless impulse could control a local electrical indicating circuit.",
+      "sources": [
+        {
+          "title": "Science Museum Group: Branly tripod coherer",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co35269/branly-tripod-coherer-1900-1910",
+          "kind": "institutional"
+        },
+        {
+          "title": "Museums Victoria: Significant items from the early spark era of radio",
+          "url": "https://collections.museumsvictoria.com.au/articles/12543",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "strowger-switch",
       "name": "Strowger automatic telephone switch",
       "domain": "information-comms",
@@ -776,6 +1119,52 @@
         {
           "title": "Communications Museum Trust · Automatic switching",
           "url": "https://www.communicationsmuseum.org.uk/emuseum/phoneswitching/3.php",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "automatic-telephone-exchange",
+      "name": "Automatic step-by-step telephone exchange",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1892,
+      "date_label": "1892",
+      "era": "industrial",
+      "summary": "The first commercial Strowger exchange opened at La Porte, Indiana, in 1892, using electromechanical selectors to connect calls in response to subscriber signals.",
+      "novelty": "Subscribers could establish switched calls without an operator selecting each circuit.",
+      "sources": [
+        {
+          "title": "SPARK Museum: Almon B. Strowger and the telephone exchange",
+          "url": "https://www.sparkmuseum.org/almon-b-strowger-the-undertaker-who-revolutionized-telephone-technology/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "kinetoscope-motion-viewer",
+      "name": "Kinetoscope moving-film viewer",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1894,
+      "date_label": "1894",
+      "era": "industrial",
+      "summary": "Commercial Kinetoscope parlors opened in 1894. Dickson and Edison's apparatus ran successive photographic frames past an illuminated viewing aperture and shutter.",
+      "novelty": "A recorded sequence of movement could be replayed from a continuous film loop.",
+      "sources": [
+        {
+          "title": "Science Museum Group: Edison Kinetoscope",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co18643/edison-kinetoscope",
           "kind": "institutional"
         }
       ]
@@ -883,6 +1272,52 @@
       ]
     },
     {
+      "id": "amplitude-modulated-radiotelephony",
+      "name": "Amplitude-modulated radiotelephony",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1906,
+      "date_label": "1906",
+      "era": "industrial",
+      "summary": "Fessenden's continuous-wave radiotelephony experiments culminated in 1906 demonstrations using an alternator and a microphone to vary carrier amplitude with sound.",
+      "novelty": "Radio could carry intelligible speech and music through a varying transmitted envelope.",
+      "sources": [
+        {
+          "title": "IEEE Canada: Fessenden and the Early History of Radio Science",
+          "url": "https://ewh.ieee.org/reg/7/millennium/radio/radio_radioscientist.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "continuous-wave-radio-alternator",
+      "name": "Continuous-wave radio alternator",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1906,
+      "date_label": "1906",
+      "era": "industrial",
+      "summary": "Alexanderson's high-frequency alternator delivered continuous radio-frequency power in 1906. Unlike the earlier pulsed transmitters, it generated a sustained carrier for transmission.",
+      "novelty": "A stable radio carrier could carry continuous modulation or narrowband telegraph signals.",
+      "sources": [
+        {
+          "title": "IEEE Milestone: Alexanderson Radio Alternator",
+          "url": "https://ethw.org/Milestones%3AAlexanderson_Radio_Alternator%2C_1904",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "crystal-radio-detector",
       "name": "Point-contact crystal radio detector",
       "domain": "information-comms",
@@ -962,6 +1397,29 @@
       ]
     },
     {
+      "id": "carrier-frequency-multiplexing",
+      "name": "Carrier frequency-division multiplexing",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1918,
+      "date_label": "1918",
+      "era": "industrial",
+      "summary": "By 1918 AT&T had deployed carrier telephone equipment that moved separate voice signals into distinct frequency bands, allowing simultaneous channels on one pair of wires.",
+      "novelty": "Multiple calls could share a transmission path concurrently while remaining separately recoverable.",
+      "sources": [
+        {
+          "title": "Schwartz: Origins of Carrier Multiplexing",
+          "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ethw/7/77/Schwartz.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "superheterodyne-receiver",
       "name": "Superheterodyne radio receiver",
       "domain": "information-comms",
@@ -1008,6 +1466,56 @@
       ]
     },
     {
+      "id": "rotor-enigma-cipher",
+      "name": "Electromechanical Enigma rotor cipher",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1923,
+      "date_label": "c. 1923",
+      "era": "industrial",
+      "summary": "Scherbius founded a company to produce commercial Enigma rotor ciphers in 1923. Stepping wired rotors changed the substitution applied to successive letters, permitting a keyed, reversible electromechanical cipher.",
+      "novelty": "Machines could produce long sequences of changing letter substitutions during typing.",
+      "sources": [
+        {
+          "title": "Powerhouse Museum: Enigma cipher machine",
+          "url": "https://collection.powerhouse.com.au/object/141921",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1923,
+        1925
+      ]
+    },
+    {
+      "id": "mechanical-television-scanning",
+      "name": "Nipkow-disc mechanical television",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1925,
+      "date_label": "1925",
+      "era": "industrial",
+      "summary": "Baird produced recognizable moving images in 1925 using a rotating perforated scanning disc based on Nipkow's 1884 proposal. Matched scanning at the receiver reconstructed the image line by line.",
+      "novelty": "Moving images could be serialized into a time-varying electrical signal and reconstructed remotely.",
+      "sources": [
+        {
+          "title": "Science Museum Group: Baird televisor",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8067245/baird-televisor-televisor",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "microfilm-archive",
       "name": "Microfilm document preservation",
       "domain": "information-comms",
@@ -1026,6 +1534,52 @@
         {
           "title": "Library of Congress · A brief history of microfilm",
           "url": "https://blogs.loc.gov/preservation/2026/11/history-of-microfilm-at-the-library/?loclr=blogser",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "negative-feedback-amplifier",
+      "name": "Negative-feedback linear amplifier",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1927,
+      "date_label": "1927",
+      "era": "industrial",
+      "summary": "Black conceived the negative-feedback amplifier in 1927. Returning an opposing fraction of output to the input traded gain for improved linearity, stability and predictable frequency response.",
+      "novelty": "Cascaded repeaters could amplify signals while limiting accumulation of nonlinear distortion.",
+      "sources": [
+        {
+          "title": "IEEE Cincinnati: Scanning the Past, Harold Black",
+          "url": "https://ieeecincinnati.org/2011/12/15/scanning-the-past-a-history-of-electrical-engineering-from-the-past-3/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "optical-sound-film",
+      "name": "Synchronized optical sound on film",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1927,
+      "date_label": "1927",
+      "era": "industrial",
+      "summary": "Commercial sound-on-film systems such as Fox Movietone reached audiences in 1927. A photographed track beside the image modulated light at a photoelectric reader during projection.",
+      "novelty": "Sound and picture traveled on the same strip with a fixed spatial relationship.",
+      "sources": [
+        {
+          "title": "Motion Picture Editors Guild: When Movies Learned to Talk",
+          "url": "https://cinemontage.org/sound-early-motion-pictures/",
           "kind": "institutional"
         }
       ]
@@ -1059,6 +1613,29 @@
       ]
     },
     {
+      "id": "nyquist-pulse-transmission",
+      "name": "Nyquist bandlimited pulse transmission",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1928,
+      "date_label": "1928",
+      "era": "industrial",
+      "summary": "Nyquist's 1928 telegraph transmission paper analyzed pulse shapes and bandwidth constraints for transmitting discrete symbols without interference between adjacent symbol instants.",
+      "novelty": "A finite-bandwidth link could be designed for reliable high-rate symbol transmission.",
+      "sources": [
+        {
+          "title": "COIT historical archive: Certain Topics in Telegraph Transmission Theory",
+          "url": "https://forohistorico.coit.es/index.php/biblioteca/articulos-seminales/item/certain-topics-in-telegraph-transmission-theory",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "coaxial-cable",
       "name": "Broadband coaxial transmission cable",
       "domain": "information-comms",
@@ -1082,6 +1659,52 @@
       ]
     },
     {
+      "id": "technicolor-three-strip",
+      "name": "Three-strip Technicolor cinema",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1932,
+      "date_label": "1932",
+      "era": "industrial",
+      "summary": "Technicolor introduced its three-strip camera in 1932. A prism and filters separated the incoming light into red, green and blue records on black-and-white film for recombination in dye printing.",
+      "novelty": "Full-color moving images could be recorded using separate color negatives and reproduced in register.",
+      "sources": [
+        {
+          "title": "George Eastman Museum: Three-strip camera",
+          "url": "https://www.eastman.org/technicolor/technology/three-strip-camera",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "bandlimited-sampling-theorem",
+      "name": "Exact reconstruction by uniform sampling",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1933,
+      "date_label": "1933",
+      "era": "industrial",
+      "summary": "Kotelnikov's 1933 communications paper gave an engineering formulation of sampling: a bandlimited waveform can be recovered from sufficiently frequent, uniformly spaced samples.",
+      "novelty": "An analog signal could be represented unambiguously by a sequence of sample values.",
+      "sources": [
+        {
+          "title": "Eduard Rhein Foundation: Kotelnikov’s formulation of sampling",
+          "url": "https://www.eduard-rhein-stiftung.de/en/fur-die-erstmalige-theoretisch-exakte-formulierung-des-abtasttheorems/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "fm-radio",
       "name": "Wideband frequency-modulation radio",
       "domain": "information-comms",
@@ -1100,6 +1723,29 @@
         {
           "title": "IEEE Communications Society · Frequency modulation (FM radio) demonstrated",
           "url": "https://www.comsoc.org/node/18986",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "iconoscope-camera-tube",
+      "name": "Charge-storage iconoscope camera tube",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1933,
+      "date_label": "1933",
+      "era": "industrial",
+      "summary": "Zworykin's practical iconoscope was introduced in 1933. A photosensitive mosaic stored electrical charge from illumination, and a scanning electron beam recovered the pattern as video.",
+      "novelty": "Electronic television cameras could integrate light between successive scans to improve sensitivity.",
+      "sources": [
+        {
+          "title": "Lebanese American University Zahi Hakim Museum: The Iconoscope",
+          "url": "https://medicine.lau.edu.lb/related-entities/zahi-hakim-museum/collection/tv-camera-tubes/the-iconoscope.php",
           "kind": "institutional"
         }
       ]
@@ -1179,6 +1825,29 @@
         {
           "title": "Computer History Museum · Laser printer invented at Xerox PARC",
           "url": "https://www.computerhistory.org/timeline/1971/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "bombe-cryptanalysis",
+      "name": "Electromechanical Bombe cryptanalysis",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1940,
+      "date_label": "1940",
+      "era": "atomic-digital",
+      "summary": "The first British Bombe became operational in March 1940, implementing Turing's and Welchman's work on mechanized analysis of Enigma traffic. It extended earlier Polish cryptanalytic work.",
+      "novelty": "Machine-based testing of candidate cipher settings accelerated cryptanalytic work.",
+      "sources": [
+        {
+          "title": "National Museum of Computing: Turing-Welchman Bombe",
+          "url": "https://www.tnmoc.org/bombe?adhoc_referrer=41609075002",
           "kind": "institutional"
         }
       ]
@@ -1268,6 +1937,52 @@
       ]
     },
     {
+      "id": "huffman-entropy-coding",
+      "name": "Huffman minimum-redundancy coding",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1952,
+      "date_label": "1952",
+      "era": "atomic-digital",
+      "summary": "Huffman's 1952 paper showed how to construct a minimum-average-length binary prefix code for a source with known symbol frequencies.",
+      "novelty": "Common symbols could use shorter codes while every encoded symbol remained unambiguously decodable.",
+      "sources": [
+        {
+          "title": "MIT: Lecture 34 on entropy and noiseless coding",
+          "url": "https://math.mit.edu/~sheffield/600/Lecture34.pdf",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ntsc-compatible-color-tv",
+      "name": "NTSC compatible color television",
+      "domain": "information-comms",
+      "subdomain": "broadcasting",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1953,
+      "date_label": "1953",
+      "era": "atomic-digital",
+      "summary": "The FCC approved NTSC color television in 1953. Luminance remained available to black-and-white receivers while chrominance information occupied a modulated subcarrier within the broadcast band.",
+      "novelty": "Existing monochrome sets could display compatible color broadcasts in grayscale.",
+      "sources": [
+        {
+          "title": "ATSC: Cooperation Created NTSC Color TV",
+          "url": "https://www.atsc.org/news/cooperation-created-compatible-color-tv/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "reed-solomon-codes",
       "name": "Reed–Solomon error correction",
       "domain": "information-comms",
@@ -1314,6 +2029,34 @@
       ]
     },
     {
+      "id": "ldpc-sparse-parity-check",
+      "name": "Low-density parity-check coding",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962",
+      "era": "atomic-digital",
+      "summary": "Gallager published sparse parity-check codes in 1962. Their sparse constraints permitted iterative probabilistic decoding, later made practical by increased computing capacity.",
+      "novelty": "Very long error-correcting codes could exploit sparse graphs to approach channel capacity.",
+      "sources": [
+        {
+          "title": "MIT: Robert Gallager biography and original LDPC publications",
+          "url": "https://www.mit.edu/~gallager/pages/bio.html",
+          "kind": "institutional"
+        },
+        {
+          "title": "MIT News: Gallager’s codes and the revival of practical LDPC decoding",
+          "url": "https://news.mit.edu/2020/robert-gallager-wins-2020-japan-prize-0207",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "semiconductor-laser-diode",
       "name": "Semiconductor injection laser diode",
       "domain": "information-comms",
@@ -1332,6 +2075,29 @@
         {
           "title": "IEEE Spectrum · The invention of the semiconductor laser",
           "url": "https://spectrum.ieee.org/invention-semiconductor-laser",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "geostationary-communications-relay",
+      "name": "Geostationary communications satellite relay",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1964,
+      "date_label": "1964",
+      "era": "atomic-digital",
+      "summary": "Syncom 2 reached a geosynchronous inclined orbit in 1963; Syncom 3 became geostationary in 1964 and relayed television from the Tokyo Olympics. Intelsat I provided commercial service in 1965.",
+      "novelty": "Ground stations could use fixed-pointing antennas for continuous long-distance satellite links.",
+      "sources": [
+        {
+          "title": "NASA history: Experimental communications satellites, 1958–1995",
+          "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm",
           "kind": "institutional"
         }
       ]
@@ -1360,6 +2126,29 @@
         {
           "title": "IEEE · Orthogonal frequency-division multiplexing",
           "url": "https://technav.ieee.org/topic/ofdm/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "viterbi-convolutional-decoding",
+      "name": "Viterbi trellis decoding",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1967,
+      "date_label": "1967",
+      "era": "atomic-digital",
+      "summary": "Viterbi's 1967 convolutional-code decoding algorithm retained the best candidate path to each possible encoder state rather than examining every complete message.",
+      "novelty": "Reliable sequence detection became computationally tractable on noisy links.",
+      "sources": [
+        {
+          "title": "IEEE Communications Society: 1960s Era of Communications",
+          "url": "https://www.comsoc.org/node/19186",
           "kind": "institutional"
         }
       ]
@@ -1457,6 +2246,29 @@
       ]
     },
     {
+      "id": "aloha-packet-radio",
+      "name": "ALOHAnet random-access packet radio",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1971,
+      "date_label": "1971",
+      "era": "atomic-digital",
+      "summary": "The University of Hawaii's ALOHAnet began operations in 1971 using a shared radio channel for packets, acknowledgments and retransmission of unsuccessful transmissions.",
+      "novelty": "Independent terminals could contend for a common wireless medium without dedicated circuits.",
+      "sources": [
+        {
+          "title": "University of Hawaii: ALOHAnet engineering milestone",
+          "url": "https://www.hawaii.edu/news/2020/10/13/alohanet-honored-as-engineering-milestone/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "email",
       "name": "Networked email",
       "domain": "information-comms",
@@ -1476,6 +2288,29 @@
           "title": "Internet Hall of Fame · Ray Tomlinson",
           "url": "https://www.internethalloffame.org/2022/07/19/meet-man-who-put-your-e-mail-0/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "laser-xerographic-printer",
+      "name": "Laser-scanned xerographic printing",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1971,
+      "date_label": "1971",
+      "era": "atomic-digital",
+      "summary": "Starkweather's early 1970s Xerox PARC printer used a modulated, scanned laser beam to write a charge pattern on an electrophotographic drum, then developed and transferred toner to paper.",
+      "novelty": "Computer-generated graphics and text could be printed at page resolution without physical type.",
+      "sources": [
+        {
+          "title": "Computer History Museum: Oral history of Gary Starkweather",
+          "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf#page=21",
+          "kind": "primary"
         }
       ]
     },
@@ -1587,6 +2422,29 @@
       ]
     },
     {
+      "id": "discrete-cosine-transform",
+      "name": "Discrete cosine transform coding",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1974,
+      "date_label": "1974",
+      "era": "atomic-digital",
+      "summary": "Ahmed, Natarajan and Rao published the DCT in 1974. It represents finite data blocks using cosine basis functions, concentrating correlated image and signal energy into relatively few coefficients.",
+      "novelty": "Lossy coding could allocate precision to dominant spatial or frequency components.",
+      "sources": [
+        {
+          "title": "IEEE Signal Processing Society: DCT and Its Impact on Visual Compression",
+          "url": "https://signalprocessingsociety.org/publications-resources/ieee-signal-processing-magazine/2023/09/discrete-cosine-transform-and-its-impact-visual-compression-fifty-years-its-invention",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "public-key-crypto",
       "name": "Public-key cryptography",
       "domain": "information-comms",
@@ -1606,6 +2464,121 @@
           "title": "Diffie and Hellman · New directions in cryptography",
           "url": "https://ee.stanford.edu/~hellman/publications/24.pdf#page=1",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "des-block-cipher",
+      "name": "Data Encryption Standard block cipher",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1977,
+      "date_label": "1977",
+      "era": "atomic-digital",
+      "summary": "NBS published DES in 1977, standardizing a symmetric fixed-block cipher developed from IBM work using repeated substitutions and permutations.",
+      "novelty": "Interoperable keyed encryption of digital records could be implemented in hardware and software.",
+      "sources": [
+        {
+          "title": "NIST FIPS 46: Data Encryption Standard",
+          "url": "https://csrc.nist.gov/pubs/fips/46/final",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "lz77-dictionary-compression",
+      "name": "Lempel–Ziv sliding-window compression",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1977,
+      "date_label": "1977",
+      "era": "atomic-digital",
+      "summary": "Ziv and Lempel published their sequential compression algorithm in 1977. Repeated source substrings were represented by references to earlier data rather than emitted again.",
+      "novelty": "Previously unknown sources could be compressed losslessly without a fixed probability table.",
+      "sources": [
+        {
+          "title": "IEEE Information Theory Society: A universal algorithm for sequential data compression",
+          "url": "https://www.itsoc.org/publications/papers/a-universal-algorithm-for-sequential-data-compression",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "laserdisc-optical-video",
+      "name": "LaserDisc optical video playback",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "device",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1978,
+      "date_label": "1978",
+      "era": "atomic-digital",
+      "summary": "Commercial LaserDisc players appeared in 1978. A focused laser read a spiral of microscopic features on a reflective disc carrying encoded analog video.",
+      "novelty": "Contactless optical playback supported long recorded audiovisual programs without a mechanical stylus.",
+      "sources": [
+        {
+          "title": "University of Queensland Physics Museum: Laser Disc Player",
+          "url": "https://physicsmuseum.uq.edu.au/laser-disc-player",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "rsa-public-key-signatures",
+      "name": "RSA public-key encryption and signatures",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1978,
+      "date_label": "1978",
+      "era": "atomic-digital",
+      "summary": "Rivest, Shamir and Adleman's 1978 paper described a public-key cryptosystem based on modular exponentiation and the difficulty of factoring large composite numbers.",
+      "novelty": "A recipient could decrypt with a private key, and a verifier could authenticate a digital signature with a public key.",
+      "sources": [
+        {
+          "title": "Rivest, Shamir and Adleman: A method for obtaining digital signatures and public-key cryptosystems",
+          "url": "https://people.csail.mit.edu/rivest/pubs/RSA78.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "udp-datagram-transport",
+      "name": "User Datagram Protocol",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1980,
+      "date_label": "1980",
+      "era": "atomic-digital",
+      "summary": "RFC 768 specified UDP in 1980, defining application port numbers and a lightweight datagram interface atop IP without connection establishment or ordered delivery.",
+      "novelty": "Applications could exchange datagrams directly and implement their own timing and reliability policies.",
+      "sources": [
+        {
+          "title": "RFC 768: User Datagram Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc768.html",
+          "kind": "standard"
         }
       ]
     },
@@ -1707,6 +2680,29 @@
       ]
     },
     {
+      "id": "postscript-page-description",
+      "name": "PostScript page description",
+      "domain": "information-comms",
+      "subdomain": "printing",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1984,
+      "date_label": "1984",
+      "era": "atomic-digital",
+      "summary": "Adobe introduced PostScript in 1984 as a page description language that expressed text, paths and images in device-independent coordinates for rasterization by a printer.",
+      "novelty": "The same digital document could drive different printers while maintaining its layout.",
+      "sources": [
+        {
+          "title": "Computer History Museum: PostScript, a digital printing press",
+          "url": "https://computerhistory.org/blog/postscript-a-digital-printing-press/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "erbium-fiber-amplifier",
       "name": "Erbium-doped fiber amplifier (EDFA)",
       "domain": "information-comms",
@@ -1736,6 +2732,29 @@
           "title": "ITU · Handbook on optical fibres, cables and systems",
           "url": "https://www.itu.int/dms_pub/itu-t/opb/hdb/t-hdb-out.10-2009-1-pdf-e.pdf#page=6",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "tcp-congestion-control",
+      "name": "TCP adaptive congestion control",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1988,
+      "date_label": "1988",
+      "era": "atomic-digital",
+      "summary": "Jacobson's 1988 congestion-control work introduced window adaptation and improved retransmission timing in response to network conditions.",
+      "novelty": "Shared packet networks could reduce congestion collapse by having senders adapt their offered load.",
+      "sources": [
+        {
+          "title": "Jacobson: Congestion Avoidance and Control",
+          "url": "https://www.eecs.umich.edu/courses/eecs589/papers/TCP88.pdf",
+          "kind": "paper"
         }
       ]
     },
@@ -1787,6 +2806,29 @@
           "title": "IETF · RFC 1105, Border Gateway Protocol",
           "url": "https://datatracker.ietf.org/doc/rfc1105/",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "cdma-cellular-access",
+      "name": "Spread-spectrum CDMA cellular access",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1989,
+      "date_label": "1989",
+      "era": "atomic-digital",
+      "summary": "Qualcomm demonstrated cellular CDMA in 1989. Multiple users shared a wide radio band using distinct spreading sequences and receiver correlation, with power control limiting interference.",
+      "novelty": "Concurrent calls could share the same carrier allocation and be separated by code.",
+      "sources": [
+        {
+          "title": "IEEE Milestone proposal: Development of CDMA for Cellular Communications",
+          "url": "https://ieeemilestones.ethw.org/Milestone-Proposal%3ADevelopment_of_CDMA_for_Cellular_Communications%2C_1989",
+          "kind": "institutional"
         }
       ]
     },
@@ -1860,6 +2902,34 @@
         {
           "title": "Bundesnetzagentur · GSM",
           "url": "https://www.bundesnetzagentur.de/EN/Areas/Telecommunications/Technology/Standardisation/RadioApplications/GSM/GSM_node.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "mpeg-motion-compensation",
+      "name": "MPEG motion-compensated video coding",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1991,
+      "date_label": "1991",
+      "era": "contemporary",
+      "summary": "Le Gall described the emerging MPEG video compression standard in 1991. It combined block transform coding with motion-estimated prediction between pictures to represent temporal changes.",
+      "novelty": "Moving images could be compressed by representing temporal changes and residual detail instead of coding every picture independently.",
+      "sources": [
+        {
+          "title": "Worcester Polytechnic Institute: MPEG overview of Le Gall’s 1991 paper",
+          "url": "https://web.cs.wpi.edu/~claypool/courses/525-S01/slides/Le91.pdf#page=1",
+          "kind": "institutional"
+        },
+        {
+          "title": "Moving Picture Experts Group: MPEG-1 Video",
+          "url": "https://mpeg.chiariglione.org/standards/mpeg-1/video.html",
           "kind": "institutional"
         }
       ]
@@ -1972,6 +3042,52 @@
       ]
     },
     {
+      "id": "sha-cryptographic-hash",
+      "name": "Secure Hash Algorithm",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1993,
+      "date_label": "1993",
+      "era": "contemporary",
+      "summary": "NIST's 1993 FIPS 180 standardized a cryptographic digest function that mapped variable-length digital input to a fixed-length value for digital signature workflows.",
+      "novelty": "Messages could be represented by compact digests for integrity and authentication systems.",
+      "sources": [
+        {
+          "title": "NIST FIPS 180: Secure Hash Standard",
+          "url": "https://csrc.nist.gov/pubs/fips/180/final",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "mimo-spatial-multiplexing",
+      "name": "MIMO multi-antenna spatial multiplexing",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1994,
+      "date_label": "1994",
+      "era": "contemporary",
+      "summary": "Paulraj and Kailath's 1994 patent described using distributed antennas to increase wireless capacity. Foschini's later layered space-time architecture developed simultaneous streams over multipath channels.",
+      "novelty": "Multiple independent data streams could occupy the same frequency and time resources when spatial channels were distinguishable.",
+      "sources": [
+        {
+          "title": "IEEE Communications Society: MIMO Concept Patented",
+          "url": "https://www.comsoc.org/node/20051",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "ipv6",
       "name": "Internet Protocol version 6",
       "domain": "information-comms",
@@ -2024,6 +3140,75 @@
       "year_range": [
         1994,
         1996
+      ]
+    },
+    {
+      "id": "css-stylesheets",
+      "name": "Cascading Style Sheets",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "standard",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1996,
+      "date_label": "1996",
+      "era": "contemporary",
+      "summary": "W3C recommended CSS1 in December 1996. Reusable selector-based style rules controlled presentation of structured web documents through a cascade.",
+      "novelty": "Web pages could share formatting across documents and vary presentation without rewriting markup.",
+      "sources": [
+        {
+          "title": "W3C: Cascading Style Sheets Recommendation",
+          "url": "https://www.w3.org/press-releases/1996/css1-rec/",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "deflate-lossless-compression",
+      "name": "DEFLATE lossless compression format",
+      "domain": "information-comms",
+      "subdomain": "storage-media",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1996,
+      "date_label": "1996",
+      "era": "contemporary",
+      "summary": "RFC 1951 specified DEFLATE in 1996. It combines LZ77 references to recently decoded strings with Huffman coding of literals and references, enabling compact interoperable compressed data.",
+      "novelty": "The same lossless bitstream format could carry compressed files and internet payloads.",
+      "sources": [
+        {
+          "title": "RFC 1951: DEFLATE compressed data format",
+          "url": "https://www.rfc-editor.org/rfc/rfc1951.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "hmac-message-authentication",
+      "name": "Hash-based message authentication",
+      "domain": "information-comms",
+      "subdomain": "cryptography",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1997,
+      "date_label": "1997",
+      "era": "contemporary",
+      "summary": "RFC 2104 specified HMAC in 1997, defining a keyed construction built around a cryptographic hash function to authenticate messages.",
+      "novelty": "A shared secret could protect message integrity using existing hash implementations.",
+      "sources": [
+        {
+          "title": "RFC 2104: HMAC keyed hashing",
+          "url": "https://www.rfc-editor.org/rfc/rfc2104.html",
+          "kind": "standard"
+        }
       ]
     },
     {
@@ -2142,6 +3327,29 @@
         {
           "title": "NIST · FIPS 197, Advanced Encryption Standard",
           "url": "https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.197.pdf#page=1",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "nfc-inductive-communication",
+      "name": "Near-field communication by inductive coupling",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2002,
+      "date_label": "2002",
+      "era": "contemporary",
+      "summary": "ECMA-340 standardized NFC interface and protocol in December 2002, using closely coupled 13.56 MHz radio interfaces in active and passive modes.",
+      "novelty": "Very close devices could exchange short data records and communicate with unpowered compatible targets.",
+      "sources": [
+        {
+          "title": "ECMA-340: Near Field Communication Interface and Protocol, first edition",
+          "url": "https://www.ecma-international.org/wp-content/uploads/ECMA-340_1st_edition_december_2002.pdf",
           "kind": "standard"
         }
       ]
@@ -2287,6 +3495,57 @@
       ]
     },
     {
+      "id": "tokenized-nfc-mobile-payment",
+      "name": "Tokenized NFC smartphone payments",
+      "domain": "information-comms",
+      "subdomain": "telecommunications",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2014,
+      "date_label": "2014",
+      "era": "contemporary",
+      "summary": "Apple Pay launched in 2014 using NFC, a secure element and user authentication. A device-specific payment credential and transaction-specific authentication data traveled to a contactless terminal.",
+      "novelty": "A smartphone could transmit authenticated payment credentials without revealing the underlying card number at checkout.",
+      "sources": [
+        {
+          "title": "Apple: Apple Announces Apple Pay",
+          "url": "https://www.apple.com/newsroom/2014/09/09Apple-Announces-Apple-Pay/",
+          "kind": "primary"
+        },
+        {
+          "title": "Apple Pay set to launch October 20",
+          "url": "https://www.apple.com/newsroom/2014/10/16Apple-Pay-Set-to-Transform-Mobile-Payments-Starting-October-20/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "http2-multiplexed-streams",
+      "name": "HTTP/2 binary stream multiplexing",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2015,
+      "date_label": "2015",
+      "era": "contemporary",
+      "summary": "RFC 7540 specified binary framing and multiple logical streams over a shared HTTP connection in 2015, including compressed header fields and per-stream flow control.",
+      "novelty": "Independent resource requests could overlap on one connection with lower framing overhead.",
+      "sources": [
+        {
+          "title": "RFC 7540: HTTP/2",
+          "url": "https://www.rfc-editor.org/rfc/rfc7540.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
       "id": "random-access-dna-storage",
       "name": "Random-access DNA file storage",
       "domain": "information-comms",
@@ -2400,6 +3659,52 @@
           "title": "Advances in Archaeological Practice · The Khipu-Biblio Cross-Reference",
           "url": "https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/connecting-objects-and-literature-a-case-study-with-khipus-the-khipubiblio-crossreference/2736F37CFEC0FD9A041B6B92B8D5BEA5",
           "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "quic-udp-transport",
+      "name": "QUIC encrypted multiplexed transport",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2021,
+      "date_label": "2021",
+      "era": "contemporary",
+      "summary": "RFC 9000 standardized QUIC in 2021. The UDP-based transport integrated encryption, independent reliable streams, congestion control and connection migration.",
+      "novelty": "Loss on one stream need not block delivery of complete data on another stream sharing the connection.",
+      "sources": [
+        {
+          "title": "RFC 9000: QUIC transport protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "id": "http3-quic-web",
+      "name": "HTTP/3 over QUIC",
+      "domain": "information-comms",
+      "subdomain": "networking",
+      "kind": "protocol",
+      "layer": "L2",
+      "tier": 1,
+      "status": "achieved",
+      "trl": 9,
+      "year": 2022,
+      "date_label": "2022",
+      "era": "contemporary",
+      "summary": "RFC 9114 specified mapping HTTP semantics onto QUIC in 2022. HTTP messages use independently delivered QUIC streams and transport-level security.",
+      "novelty": "Web requests could exploit QUIC's stream-level delivery and connection setup behavior.",
+      "sources": [
+        {
+          "title": "RFC 9114: HTTP/3",
+          "url": "https://www.rfc-editor.org/rfc/rfc9114.html",
+          "kind": "standard"
         }
       ]
     },
@@ -3058,6 +4363,13 @@
       ]
     },
     {
+      "from": "mimo-spatial-multiplexing",
+      "to": "5g-new-radio",
+      "type": "requires",
+      "note": "5G massive-MIMO systems depend on multi-antenna spatial multiplexing and joint channel estimation.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mobile-broadband-lte",
       "to": "5g-new-radio",
       "type": "derives-from",
@@ -3108,6 +4420,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "des-block-cipher",
+      "to": "aes-encryption",
+      "type": "enables",
+      "note": "The standardized block-cipher interface and the need to replace DES motivated a new interoperable symmetric cipher.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electronic-computer",
       "to": "aes-encryption",
       "type": "enables",
@@ -3115,10 +4434,45 @@
       "confidence": "inferred"
     },
     {
+      "from": "packet-switching",
+      "to": "aloha-packet-radio",
+      "type": "requires",
+      "note": "Packet boundaries provided units for contention, acknowledgment and retransmission on the radio channel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "aloha-packet-radio",
+      "type": "enables",
+      "note": "Radio link technology supplied the shared wireless medium for transmitting digital packets.",
+      "confidence": "inferred"
+    },
+    {
       "from": "writing",
       "to": "alphabet",
       "type": "derives-from",
       "note": "Alphabetic scripts repurposed familiar signs to stand for individual sounds.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "continuous-wave-radio-alternator",
+      "to": "amplitude-modulated-radiotelephony",
+      "type": "requires",
+      "note": "A sustained carrier could be varied continuously by the audio signal.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "IEEE Canada: Fessenden and the Early History of Radio Science",
+          "url": "https://ewh.ieee.org/reg/7/millennium/radio/radio_radioscientist.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "telephone",
+      "to": "amplitude-modulated-radiotelephony",
+      "type": "enables",
+      "note": "Microphones transduced sound pressure into electrical variations for modulation.",
       "confidence": "inferred"
     },
     {
@@ -3164,6 +4518,55 @@
       "confidence": "inferred"
     },
     {
+      "from": "strowger-switch",
+      "to": "automatic-telephone-exchange",
+      "type": "requires",
+      "note": "A bank of stepping selectors connected an incoming subscriber line with the called line.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "SPARK Museum: Almon B. Strowger and the telephone exchange",
+          "url": "https://www.sparkmuseum.org/almon-b-strowger-the-undertaker-who-revolutionized-telephone-technology/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "bandlimited-sampling-theorem",
+      "type": "requires",
+      "note": "A bandlimited Fourier representation made exact waveform reconstruction from sample values possible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "camera-obscura",
+      "to": "bitumen-heliography",
+      "type": "requires",
+      "note": "An optical projection provided the light pattern recorded on the bitumen plate.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Getty Conservation Institute: Applied research of photographic processes",
+          "url": "https://www.getty.edu/projects/photographic-processes-research/applied-research-of-photographic-processes/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "intaglio-printing",
+      "to": "bitumen-heliography",
+      "type": "enables",
+      "note": "Niépce's work on photochemical image transfer emerged from attempts to reproduce engraved images.",
+      "confidence": "inferred",
+      "sources": [
+        {
+          "title": "Florida Museum of Photographic Arts: The Photogravure Process",
+          "url": "https://www.fmopa.org/the-photogravure-process/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "frequency-hopping",
       "to": "bluetooth-radio",
       "type": "requires",
@@ -3190,6 +4593,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "rotor-enigma-cipher",
+      "to": "bombe-cryptanalysis",
+      "type": "requires",
+      "note": "The Bombe was developed to analyze the electromechanical Enigma cipher and recover its settings.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "National Museum of Computing: Turing-Welchman Bombe",
+          "url": "https://www.tnmoc.org/bombe?adhoc_referrer=41609075002",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "tcp-ip",
       "to": "border-gateway-protocol",
       "type": "requires",
@@ -3211,10 +4628,66 @@
       "confidence": "inferred"
     },
     {
-      "from": "strowger-switch",
+      "from": "paper",
+      "to": "calotype-negative",
+      "type": "requires",
+      "note": "A thin paper support carried the photosensitive image and transmitted enough light for contact printing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silver-salt-photosensitivity",
+      "to": "calotype-negative",
+      "type": "requires",
+      "note": "Sensitized paper used silver compounds to register the exposed negative image.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thiosulfate-photo-fixing",
+      "to": "calotype-negative",
+      "type": "enables",
+      "note": "Thiosulfate made silver-based paper negatives more stable for repeated printing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "quadruplex-telegraph",
+      "to": "carrier-frequency-multiplexing",
+      "type": "enables",
+      "note": "Earlier multiplexing established the value of sending multiple messages on one physical circuit.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Schwartz: Origins of Carrier Multiplexing",
+          "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ethw/7/77/Schwartz.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "from": "telephone-line-loading",
+      "to": "carrier-frequency-multiplexing",
+      "type": "enables",
+      "note": "Loaded telephone circuits and improved transmission design supported long-distance multichannel service.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cellular-frequency-reuse",
+      "to": "cdma-cellular-access",
+      "type": "enables",
+      "note": "Cell planning and handoff mechanisms supplied the cellular architecture in which code access was demonstrated.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "frequency-hopping",
+      "to": "cdma-cellular-access",
+      "type": "enables",
+      "note": "Earlier spread-spectrum radio work established broadband signaling and interference rejection methods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "automatic-telephone-exchange",
       "to": "cellular-frequency-reuse",
       "type": "enables",
-      "note": "Telephone exchange control furnished a mechanism for establishing calls across network paths.",
+      "note": "Automatic call switching established network-side routing mechanisms needed to connect subscribers through cell sites.",
       "confidence": "inferred"
     },
     {
@@ -3225,10 +4698,24 @@
       "confidence": "inferred"
     },
     {
-      "from": "maxwell-electromagnetism",
+      "from": "carrier-frequency-multiplexing",
       "to": "coaxial-cable",
       "type": "enables",
-      "note": "Guided-wave theory explains transmission and shielding between conductors.",
+      "note": "Combining many independent voice bands created demand for a low-interference broadband cable.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transmission-line-equations",
+      "to": "coaxial-cable",
+      "type": "enables",
+      "note": "Distributed impedance and loss analysis guided choice of transmission-line geometry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "spark-gap-radio-transmitter",
+      "to": "coherer-radio-detector",
+      "type": "enables",
+      "note": "Radio-frequency pulses provided the excitation that made granular detectors useful in signaling.",
       "confidence": "inferred"
     },
     {
@@ -3284,6 +4771,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "ntsc-compatible-color-tv",
+      "to": "communication-satellite",
+      "type": "enables",
+      "note": "Compatible television waveforms provided a broadcast signal format for wide-area microwave relaying.",
+      "confidence": "inferred"
+    },
+    {
       "from": "silicon-solar-cell",
       "to": "communication-satellite",
       "type": "enables",
@@ -3319,10 +4813,31 @@
       "confidence": "inferred"
     },
     {
+      "from": "laserdisc-optical-video",
+      "to": "compact-disc",
+      "type": "enables",
+      "note": "Commercial optical playback established noncontact tracking and reading of encoded features on rotating discs.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "University of Queensland Physics Museum: Laser Disc Player",
+          "url": "https://physicsmuseum.uq.edu.au/laser-disc-player",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "magnetic-tape-recording",
       "to": "compact-disc",
       "type": "enables",
       "note": "Recording and editing audio on tape supplied mastered recordings for digital disc production.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "polycarbonate",
+      "to": "compact-disc",
+      "type": "enables",
+      "note": "A transparent polycarbonate substrate reproduces the fine relief of the master and lets the reading beam reach the reflective layer.",
       "confidence": "inferred"
     },
     {
@@ -3361,6 +4876,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "dynamo",
+      "to": "continuous-wave-radio-alternator",
+      "type": "enables",
+      "note": "Rotating electrical machines provided the mechanical basis of high-frequency continuous signal generation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wireless-telegraphy",
+      "to": "continuous-wave-radio-alternator",
+      "type": "enables",
+      "note": "Long-distance wireless traffic motivated a sustained, narrowband carrier in place of spark discharge.",
+      "confidence": "inferred"
+    },
+    {
       "from": "mobile-phone",
       "to": "cross-border-mobile-alerts",
       "type": "requires",
@@ -3382,6 +4911,13 @@
       "confidence": "projected"
     },
     {
+      "from": "coherer-radio-detector",
+      "to": "crystal-radio-detector",
+      "type": "enables",
+      "note": "The established radio-detection stage identified the need for a more sensitive detector that did not require resetting.",
+      "confidence": "inferred"
+    },
+    {
       "from": "wireless-telegraphy",
       "to": "crystal-radio-detector",
       "type": "enables",
@@ -3392,6 +4928,20 @@
           "title": "Computer History Museum · Semiconductor rectifiers as cat's-whisker detectors",
           "url": "https://www.computerhistory.org/siliconengine/semiconductor-rectifiers-patented-as-cats-whisker-detectors/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "http-html",
+      "to": "css-stylesheets",
+      "type": "requires",
+      "note": "Markup supplied structured document elements to which style selectors applied.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "W3C: Cascading Style Sheets Recommendation",
+          "url": "https://www.w3.org/press-releases/1996/css1-rec/",
+          "kind": "standard"
         }
       ]
     },
@@ -3431,6 +4981,13 @@
       ]
     },
     {
+      "from": "adaptive-optics",
+      "to": "deep-space-optical-network",
+      "type": "enables",
+      "note": "Correcting distortions from atmospheric turbulence could help ground receivers concentrate faint signals onto small detectors.",
+      "confidence": "projected"
+    },
+    {
       "from": "artificial-satellite",
       "to": "deep-space-optical-network",
       "type": "requires",
@@ -3459,6 +5016,34 @@
       "confidence": "projected"
     },
     {
+      "from": "huffman-entropy-coding",
+      "to": "deflate-lossless-compression",
+      "type": "requires",
+      "note": "DEFLATE uses prefix codes for literal, length and distance symbols.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RFC 1951: DEFLATE compressed data format",
+          "url": "https://www.rfc-editor.org/rfc/rfc1951.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "from": "lz77-dictionary-compression",
+      "to": "deflate-lossless-compression",
+      "type": "requires",
+      "note": "The DEFLATE format encodes repeated strings using LZ77 length-distance references.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RFC 1951: DEFLATE compressed data format",
+          "url": "https://www.rfc-editor.org/rfc/rfc1951.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
       "from": "communication-satellite",
       "to": "delay-tolerant-networking",
       "type": "enables",
@@ -3473,17 +5058,24 @@
       "confidence": "inferred"
     },
     {
-      "from": "information-theory",
-      "to": "digital-video-coding",
+      "from": "bombe-cryptanalysis",
+      "to": "des-block-cipher",
       "type": "enables",
-      "note": "Coding theory guided trade-offs between data rate and distortion.",
+      "note": "Practical machine-assisted cipher analysis demonstrated the need to judge digital cipher resistance against automated search.",
       "confidence": "inferred"
     },
     {
-      "from": "jpeg-compression",
+      "from": "electronic-computer",
+      "to": "des-block-cipher",
+      "type": "enables",
+      "note": "Digital logic provided the substrate for repeatedly applying keyed substitutions and permutations to data blocks.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ccd-image-sensor",
       "to": "digital-video-coding",
       "type": "enables",
-      "note": "Block transforms and quantization developed in still-image coding are also used in hybrid video codecs.",
+      "note": "Electronic image arrays produced digital video frames for coding.",
       "confidence": "inferred"
     },
     {
@@ -3494,10 +5086,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "mpeg-motion-compensation",
+      "to": "digital-video-coding",
+      "type": "derives-from",
+      "note": "H.264 further developed predictive block coding and transform coding of residual picture data.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ntsc-compatible-color-tv",
+      "to": "digital-video-coding",
+      "type": "enables",
+      "note": "Separating brightness from chrominance established a representation later exploited by video compression.",
+      "confidence": "inferred"
+    },
+    {
       "from": "television",
       "to": "digital-video-coding",
       "type": "enables",
       "note": "Broadcast standards supplied picture formats and timing requirements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fast-fourier-transform",
+      "to": "discrete-cosine-transform",
+      "type": "enables",
+      "note": "A fast Fourier transform of an even extension computes cosine coefficients without summing each frequency separately.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "discrete-cosine-transform",
+      "type": "derives-from",
+      "note": "Cosine basis decomposition specialized Fourier analysis for finite data blocks.",
       "confidence": "inferred"
     },
     {
@@ -3543,6 +5163,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "udp-datagram-transport",
+      "to": "domain-name-system",
+      "type": "enables",
+      "note": "Low-overhead UDP datagrams supported routine name queries and replies.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ascii-network",
       "to": "email",
       "type": "enables",
@@ -3585,10 +5212,24 @@
       "confidence": "inferred"
     },
     {
+      "from": "rare-earth-ion-exchange",
+      "to": "erbium-fiber-amplifier",
+      "type": "enables",
+      "note": "Separating erbium from neighbouring rare earths supplies a purified dopant for the light-amplifying fibre core.",
+      "confidence": "inferred"
+    },
+    {
       "from": "semiconductor-laser-diode",
       "to": "erbium-fiber-amplifier",
       "type": "enables",
       "note": "Compact pump lasers powered practical optical amplifiers.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "aloha-packet-radio",
+      "to": "ethernet",
+      "type": "derives-from",
+      "note": "Ethernet adapted the random-access packet idea to a wired shared medium.",
       "confidence": "inferred"
     },
     {
@@ -3726,6 +5367,41 @@
       "confidence": "inferred"
     },
     {
+      "from": "wet-collodion-photography",
+      "to": "gelatin-dry-plate",
+      "type": "derives-from",
+      "note": "Dry gelatin emulsions retained the glass-negative format while removing the need for immediate wet processing.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "National Science and Media Museum: A brief guide to photographs on glass",
+          "url": "https://blog.scienceandmediamuseum.org.uk/a-brief-guide-to-photographs-on-glass/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "communication-satellite",
+      "to": "geostationary-communications-relay",
+      "type": "requires",
+      "note": "Active transponders relayed ground signals; geostationary placement kept the relay at a fixed apparent position.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "NASA history: Experimental communications satellites, 1958–1995",
+          "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4217/ch6.htm",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "automatic-telephone-exchange",
+      "to": "gsm-cellular",
+      "type": "enables",
+      "note": "Automatic call selection and switching supplied a foundation for mobile switching centers.",
+      "confidence": "inferred"
+    },
+    {
       "from": "cellular-frequency-reuse",
       "to": "gsm-cellular",
       "type": "requires",
@@ -3747,6 +5423,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "viterbi-convolutional-decoding",
+      "to": "gsm-cellular",
+      "type": "enables",
+      "note": "Efficient convolutional decoding recovered speech and signaling bits corrupted by mobile radio noise.",
+      "confidence": "inferred"
+    },
+    {
       "from": "telegraph",
       "to": "gutta-percha-cable",
       "type": "enables",
@@ -3757,6 +5440,48 @@
           "title": "Science History Institute · Communicating Underwater",
           "url": "https://www.sciencehistory.org/stories/magazine/communicating-underwater/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "gelatin-dry-plate",
+      "to": "halftone-screen-printing",
+      "type": "enables",
+      "note": "Prepared negative plates captured screened dot patterns for transfer to printing blocks.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Museum of Fine Arts Boston: 1892 print exhibition catalogue",
+          "url": "https://www.mfa.org/beyond-the-gallery/sylvester-koehler-exploring-print-history/print-history-in-1892-catalogue",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "photogravure",
+      "to": "halftone-screen-printing",
+      "type": "enables",
+      "note": "Photomechanical plate-making methods demonstrated how photographic tonal information could be transferred to inked printing surfaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "printing-press",
+      "to": "halftone-screen-printing",
+      "type": "enables",
+      "note": "Relief printing could reproduce screened dots as raised ink-bearing features.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sha-cryptographic-hash",
+      "to": "hmac-message-authentication",
+      "type": "enables",
+      "note": "Iterative hash functions such as SHA served as primitives for the keyed authenticator.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RFC 2104: HMAC keyed hashing",
+          "url": "https://www.rfc-editor.org/rfc/rfc2104.html",
+          "kind": "standard"
         }
       ]
     },
@@ -3773,6 +5498,90 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "http-html",
+      "to": "http2-multiplexed-streams",
+      "type": "requires",
+      "note": "HTTP/2 preserves the original HTTP application semantics while changing its wire framing.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RFC 7540: HTTP/2",
+          "url": "https://www.rfc-editor.org/rfc/rfc7540.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "from": "huffman-entropy-coding",
+      "to": "http2-multiplexed-streams",
+      "type": "enables",
+      "note": "HPACK's optional Huffman code reduced header field representation size.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "deflate-lossless-compression",
+      "to": "http3-quic-web",
+      "type": "enables",
+      "note": "HTTP content coding can use DEFLATE to reduce payload size across transport versions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "http2-multiplexed-streams",
+      "to": "http3-quic-web",
+      "type": "derives-from",
+      "note": "HTTP/3 adapts HTTP/2 stream framing and semantics to independent QUIC streams.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RFC 9114: HTTP/3",
+          "url": "https://www.rfc-editor.org/rfc/rfc9114.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "from": "quic-udp-transport",
+      "to": "http3-quic-web",
+      "type": "requires",
+      "note": "QUIC provides the reliable independent streams and connection security on which HTTP/3 runs.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RFC 9114: HTTP/3",
+          "url": "https://www.rfc-editor.org/rfc/rfc9114.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "from": "information-theory",
+      "to": "huffman-entropy-coding",
+      "type": "enables",
+      "note": "Quantified source entropy supplied a benchmark for reducing average symbol code length.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cathode-ray-tube",
+      "to": "iconoscope-camera-tube",
+      "type": "requires",
+      "note": "A controlled electron beam scanned the photosensitive charge mosaic.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photoelectric-effect",
+      "to": "iconoscope-camera-tube",
+      "type": "enables",
+      "note": "Photoemission linked illumination to charge stored at each mosaic element.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "television",
+      "to": "iconoscope-camera-tube",
+      "type": "enables",
+      "note": "Electronic scanning television established the need for a camera tube that converted a light image into a serial signal.",
+      "confidence": "inferred"
     },
     {
       "from": "mineral-acids",
@@ -3836,6 +5645,34 @@
       ]
     },
     {
+      "from": "ldpc-sparse-parity-check",
+      "to": "iterative-channel-coding",
+      "type": "derives-from",
+      "note": "Gallager's sparse codes were rediscovered as an important class of iteratively decodable capacity-approaching codes.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "MIT: Robert Gallager biography and original LDPC publications",
+          "url": "https://www.mit.edu/~gallager/pages/bio.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "viterbi-convolutional-decoding",
+      "to": "iterative-channel-coding",
+      "type": "enables",
+      "note": "Trellis-based soft sequence estimation provided methods used in iterative convolutional-code decoding.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "ccd-image-sensor",
+      "to": "jpeg-compression",
+      "type": "enables",
+      "note": "Electronic imaging supplied raster sample arrays suitable for still-image transform compression.",
+      "confidence": "inferred"
+    },
+    {
       "from": "color-photography",
       "to": "jpeg-compression",
       "type": "enables",
@@ -3843,10 +5680,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "fourier-analysis",
+      "from": "discrete-cosine-transform",
       "to": "jpeg-compression",
-      "type": "enables",
-      "note": "Cosine transforms apply frequency-domain decomposition to image blocks.",
+      "type": "requires",
+      "note": "Baseline JPEG converts image blocks to cosine coefficients before quantization.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "huffman-entropy-coding",
+      "to": "jpeg-compression",
+      "type": "requires",
+      "note": "Baseline JPEG uses prefix entropy codes for quantized transform coefficients.",
       "confidence": "inferred"
     },
     {
@@ -3862,6 +5706,69 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "photographic-roll-film",
+      "to": "kinetoscope-motion-viewer",
+      "type": "requires",
+      "note": "Flexible film carried a rapid sequence of photographic frames through the viewer.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "laser-xerographic-printer",
+      "type": "enables",
+      "note": "Digital raster data controlled beam modulation at each position on the drum.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "laser",
+      "to": "laser-xerographic-printer",
+      "type": "requires",
+      "note": "A modulated light beam wrote the digital image in the drum's charge pattern.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Computer History Museum: Oral history of Gary Starkweather",
+          "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf#page=21",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "xerography",
+      "to": "laser-xerographic-printer",
+      "type": "requires",
+      "note": "A photosensitive charged drum and toner transfer supplied the physical print mechanism.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Computer History Museum: Oral history of Gary Starkweather",
+          "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf#page=21",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "laser",
+      "to": "laserdisc-optical-video",
+      "type": "requires",
+      "note": "A focused coherent light beam interrogated the disc's reflective microscopic track.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "television",
+      "to": "laserdisc-optical-video",
+      "type": "enables",
+      "note": "Standard video signals provided a representation of moving pictures suitable for optical recording and playback.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "error-correcting-codes",
+      "to": "ldpc-sparse-parity-check",
+      "type": "derives-from",
+      "note": "Sparse parity constraints specialized earlier linear error-correcting code methods.",
+      "confidence": "inferred"
     },
     {
       "from": "integrated-circuit",
@@ -3909,6 +5816,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "geostationary-communications-relay",
+      "to": "leo-satellite-broadband",
+      "type": "enables",
+      "note": "Operational satellite services established ground gateways and microwave relay infrastructure subsequently adapted to moving constellations.",
+      "confidence": "inferred"
     },
     {
       "from": "reusable-rocket",
@@ -4010,6 +5924,34 @@
       "confidence": "projected"
     },
     {
+      "from": "vlbi",
+      "to": "lunar-relay-network",
+      "type": "enables",
+      "note": "Comparing arrival times at distant radio telescopes could refine relay orbits so that far-side users know where to point their antennas.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "International VLBI Service · Shanghai Correlator, Queqiao-2 tracking",
+          "url": "https://ivscc.gsfc.nasa.gov/publications/br2023%2B2024/NASA-TP-20260002317.pdf#page=135",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "electronic-computer",
+      "to": "lz77-dictionary-compression",
+      "type": "enables",
+      "note": "Memory and programmable data processing made previous-string lookup and reference encoding practical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "information-theory",
+      "to": "lz77-dictionary-compression",
+      "type": "enables",
+      "note": "Source-coding theory defined the lossless compression problem for unknown data sources.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electromagnetic-induction",
       "to": "magnetic-tape-recording",
       "type": "requires",
@@ -4035,6 +5977,48 @@
       "to": "mail-transfer",
       "type": "derives-from",
       "note": "The protocol standardized message handoff between existing mail systems.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "motion-pictures",
+      "to": "mechanical-television-scanning",
+      "type": "enables",
+      "note": "Sequential image frames provided the picture timing model for television scanning.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "radio-broadcasting",
+      "to": "mechanical-television-scanning",
+      "type": "enables",
+      "note": "Radio transmitters and receivers provided a path for the serial picture signal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bronze-casting",
+      "to": "metal-type-punch-matrix",
+      "type": "enables",
+      "note": "Metal casting supplied the ability to reproduce an engraved master in a mould.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "intaglio-printing",
+      "to": "metal-type-punch-matrix",
+      "type": "enables",
+      "note": "Engraving supplied methods for producing fine recessed character shapes.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "National Diet Library: Art of printing",
+          "url": "https://www.ndl.go.jp/incunabula/e/chapter1/chapter1_01.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "ironworking",
+      "to": "metal-type-punch-matrix",
+      "type": "enables",
+      "note": "Steel working provided hard punches capable of impressing softer matrix metal.",
       "confidence": "inferred"
     },
     {
@@ -4066,6 +6050,20 @@
       "confidence": "projected"
     },
     {
+      "from": "colloidal-quantum-dots",
+      "to": "microled-interconnect",
+      "type": "enables",
+      "note": "Quantum dots could convert modulated blue light to other wavelengths so that receivers could separate several data channels by colour.",
+      "confidence": "projected",
+      "sources": [
+        {
+          "title": "MicroLED-pumped perovskite quantum dot color converter for visible light communications",
+          "url": "https://pureportal.strath.ac.uk/en/publications/microled-pumped-perovskite-quantum-dot-color-converter-for-visibl/",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "from": "fiber-optics",
       "to": "microled-interconnect",
       "type": "enables",
@@ -4092,6 +6090,13 @@
       "type": "enables",
       "note": "Addressing many emitters independently draws on display manufacturing experience.",
       "confidence": "projected"
+    },
+    {
+      "from": "carrier-frequency-multiplexing",
+      "to": "microwave-relay",
+      "type": "requires",
+      "note": "Separate voice channels were grouped into frequency bands for transmission on the broadband microwave link.",
+      "confidence": "inferred"
     },
     {
       "from": "coaxial-cable",
@@ -4122,6 +6127,13 @@
       ]
     },
     {
+      "from": "negative-feedback-amplifier",
+      "to": "microwave-relay",
+      "type": "enables",
+      "note": "Linear gain helped preserve the integrity of multiplexed signals through repeater chains.",
+      "confidence": "inferred"
+    },
+    {
       "from": "radar",
       "to": "microwave-relay",
       "type": "enables",
@@ -4150,10 +6162,10 @@
       ]
     },
     {
-      "from": "telephone-line-loading",
-      "to": "microwave-relay",
-      "type": "enables",
-      "note": "Experience with long telephone circuits established transmission quality requirements for broadband radio relay routes.",
+      "from": "matrix-algebra",
+      "to": "mimo-spatial-multiplexing",
+      "type": "requires",
+      "note": "Matrix channel descriptions enabled joint detection of simultaneously transmitted spatial streams.",
       "confidence": "inferred"
     },
     {
@@ -4168,6 +6180,13 @@
       "to": "mobile-2030-framework",
       "type": "enables",
       "note": "Mobile video and interactive applications shaped the performance goals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cdma-cellular-access",
+      "to": "mobile-broadband-lte",
+      "type": "enables",
+      "note": "Wideband CDMA provided the radio access mechanism for the 3G broadband generation preceding LTE.",
       "confidence": "inferred"
     },
     {
@@ -4325,6 +6344,20 @@
       ]
     },
     {
+      "from": "kinetoscope-motion-viewer",
+      "to": "motion-pictures",
+      "type": "enables",
+      "note": "Continuous photographic sequences and film transport established image replay before public projection.",
+      "confidence": "inferred",
+      "sources": [
+        {
+          "title": "Science Museum Group: Edison Kinetoscope",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co18643/edison-kinetoscope",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "phonograph",
       "to": "motion-pictures",
       "type": "enables",
@@ -4374,6 +6407,13 @@
       ]
     },
     {
+      "from": "fast-fourier-transform",
+      "to": "mp3-audio",
+      "type": "enables",
+      "note": "Encoders use fast Fourier transforms to estimate which sounds mask nearby tones before allocating bits to frequency bands.",
+      "confidence": "inferred"
+    },
+    {
       "from": "fourier-analysis",
       "to": "mp3-audio",
       "type": "enables",
@@ -4381,10 +6421,129 @@
       "confidence": "inferred"
     },
     {
+      "from": "huffman-entropy-coding",
+      "to": "mp3-audio",
+      "type": "requires",
+      "note": "MP3 uses Huffman codes to represent quantized spectral values efficiently.",
+      "confidence": "inferred"
+    },
+    {
       "from": "pulse-code-modulation",
       "to": "mp3-audio",
       "type": "requires",
       "note": "The audio encoder operates on sampled digital audio.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "discrete-cosine-transform",
+      "to": "mpeg-motion-compensation",
+      "type": "requires",
+      "note": "MPEG-1 codes block prediction residuals with a discrete cosine transform.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "huffman-entropy-coding",
+      "to": "mpeg-motion-compensation",
+      "type": "enables",
+      "note": "Variable-length entropy coding compressed the symbols representing motion vectors and quantized coefficients.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pulse-code-modulation",
+      "to": "mpeg-motion-compensation",
+      "type": "enables",
+      "note": "Digitized sample values provided the numerical frame representation consumed by video encoding.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "galvanometer",
+      "to": "needle-electric-telegraph",
+      "type": "requires",
+      "note": "Deflecting a magnetic needle with a current supplied the instrument's letter-indication mechanism.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-telegraph",
+      "to": "needle-electric-telegraph",
+      "type": "enables",
+      "note": "Existing coded signaling networks established the utility of remote letter transmission.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "telephone-line-loading",
+      "to": "negative-feedback-amplifier",
+      "type": "enables",
+      "note": "Long-distance telephone channels created the need for stable, linear repeater amplification.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vacuum-triode",
+      "to": "negative-feedback-amplifier",
+      "type": "requires",
+      "note": "An electronic amplifier stage provided gain for a circuit that fed back an opposing fraction of the output.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electromagnetic-induction",
+      "to": "nfc-inductive-communication",
+      "type": "requires",
+      "note": "Magnetically coupled loop antennas transfer signals and can energize passive targets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "integrated-circuit",
+      "to": "nfc-inductive-communication",
+      "type": "enables",
+      "note": "Compact signal-processing and modulation circuits made interoperable contactless interfaces practical.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "carrier-frequency-multiplexing",
+      "to": "ntsc-compatible-color-tv",
+      "type": "enables",
+      "note": "A modulated subcarrier placed color information within the available television channel.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "iconoscope-camera-tube",
+      "to": "ntsc-compatible-color-tv",
+      "type": "enables",
+      "note": "Practical electronic camera channels provided separate scan signals from color-filtered images.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "technicolor-three-strip",
+      "to": "ntsc-compatible-color-tv",
+      "type": "enables",
+      "note": "Practical three-color capture and reproduction demonstrated how separate primary-color records could reconstruct full-color images.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "television",
+      "to": "ntsc-compatible-color-tv",
+      "type": "requires",
+      "note": "The new color specification preserved the monochrome broadcast's scanning and luminance signal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "carrier-frequency-multiplexing",
+      "to": "nyquist-pulse-transmission",
+      "type": "enables",
+      "note": "Carrier transmission posed the problem of symbol rate under restricted bandwidth.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "nyquist-pulse-transmission",
+      "type": "requires",
+      "note": "Frequency-domain analysis characterized the bandwidth and intersymbol interference of pulse trains.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "carrier-frequency-multiplexing",
+      "to": "ofdm",
+      "type": "enables",
+      "note": "Parallel carrier modulation established the multicarrier principle later improved through orthogonality.",
       "confidence": "inferred"
     },
     {
@@ -4411,6 +6570,20 @@
       "to": "ofdm",
       "type": "requires",
       "note": "Orthogonal sinusoids form independently recoverable frequency-domain components.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nyquist-pulse-transmission",
+      "to": "ofdm",
+      "type": "enables",
+      "note": "Orthogonal signaling and control of intersymbol interference supplied principles for packing subcarriers without mutual interference.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "halftone-screen-printing",
+      "to": "offset-lithography",
+      "type": "enables",
+      "note": "Halftone dot patterns made photographic illustrations reproducible alongside text on lithographic plates.",
       "confidence": "inferred"
     },
     {
@@ -4484,6 +6657,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "motion-pictures",
+      "to": "optical-sound-film",
+      "type": "requires",
+      "note": "The moving film carried the picture frames and a synchronized photographic sound track.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photoelectric-effect",
+      "to": "optical-sound-film",
+      "type": "enables",
+      "note": "Photoelectric conversion allowed light passing through the sound track to become an electrical audio signal.",
+      "confidence": "inferred"
+    },
+    {
       "from": "postal-relay",
       "to": "optical-telegraph",
       "type": "enables",
@@ -4531,6 +6718,20 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "metalorganic-vapor-phase-epitaxy",
+      "to": "optical-wdm",
+      "type": "enables",
+      "note": "Epitaxial growth controls the composition of semiconductor laser layers so transmitters can operate in distinct wavelength bands.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "molecular-beam-epitaxy",
+      "to": "optical-wdm",
+      "type": "enables",
+      "note": "Molecular beams can grow the thin quantum wells that set the gain spectrum of a semiconductor laser for a fibre channel.",
+      "confidence": "inferred"
     },
     {
       "from": "arpanet-imp",
@@ -4617,43 +6818,94 @@
       "confidence": "inferred"
     },
     {
-      "from": "photography",
+      "from": "celluloid",
+      "to": "photographic-roll-film",
+      "type": "enables",
+      "note": "Transparent flexible nitrocellulose provided support for the later clear roll film.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "gelatin-dry-plate",
       "to": "photographic-roll-film",
       "type": "requires",
-      "note": "Roll film carries light-sensitive photographic emulsion for repeated exposures.",
+      "note": "Storable gelatin silver-halide coatings supported exposure and later development on a flexible film base.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bitumen-heliography",
+      "to": "photography",
+      "type": "derives-from",
+      "note": "Daguerre continued the photographic experiments he had pursued in partnership with Niépce.",
       "confidence": "documented",
       "sources": [
         {
-          "title": "George Eastman Museum · Early Kodak films",
-          "url": "https://www.eastman.org/two-rare-rolls-early-kodak-film-acquired-george-eastman-museum",
-          "kind": "institutional"
-        },
-        {
-          "title": "National Science and Media Museum · Celluloid roll film",
-          "url": "https://blog.scienceandmediamuseum.org.uk/celluloid-and-photography-part-2-the-development-of-celluloid-roll-film/",
+          "title": "Florida Museum of Photographic Arts: The Photogravure Process",
+          "url": "https://www.fmopa.org/the-photogravure-process/",
           "kind": "institutional"
         }
       ]
-    },
-    {
-      "from": "camera-obscura",
-      "to": "photography",
-      "type": "derives-from",
-      "note": "Early photographic cameras placed light-sensitive plates inside a camera obscura to fix its projected image.",
-      "confidence": "inferred"
-    },
-    {
-      "from": "glassmaking",
-      "to": "photography",
-      "type": "enables",
-      "note": "Clear glass let lenses focus light onto the plate.",
-      "confidence": "inferred"
     },
     {
       "from": "optics-theory",
       "to": "photography",
       "type": "enables",
       "note": "Geometric optics guided the choice and placement of lenses.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "silver-salt-photosensitivity",
+      "to": "photography",
+      "type": "requires",
+      "note": "The daguerreotype's silver halide surface recorded spatial exposure as a photochemical latent image.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thiosulfate-photo-fixing",
+      "to": "photography",
+      "type": "enables",
+      "note": "Hypo offered a durable means of removing unexposed silver salts from daguerreotype plates.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "University of Houston: Cyanotypes and Herschel’s notebooks",
+          "url": "https://www.digitalhistory.uh.edu/exhibits/calhoun/cyanotypes.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "calotype-negative",
+      "to": "photogravure",
+      "type": "enables",
+      "note": "A reproducible photographic negative served as a master for transferring tonal information to an etched plate.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Florida Museum of Photographic Arts: The Photogravure Process",
+          "url": "https://www.fmopa.org/the-photogravure-process/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "intaglio-printing",
+      "to": "photogravure",
+      "type": "requires",
+      "note": "Ink held in etched recesses supplied the printing mechanism for photogravure.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Florida Museum of Photographic Arts: The Photogravure Process",
+          "url": "https://www.fmopa.org/the-photogravure-process/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "printing-press",
+      "to": "plaster-stereotype-printing",
+      "type": "requires",
+      "note": "A composed page supplied the master forme for casting a duplicate printing plate.",
       "confidence": "inferred"
     },
     {
@@ -4713,6 +6965,20 @@
       ]
     },
     {
+      "from": "laser-xerographic-printer",
+      "to": "postscript-page-description",
+      "type": "enables",
+      "note": "Digital printers provided the raster-output target for a portable page description language.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Computer History Museum: PostScript, a digital printing press",
+          "url": "https://computerhistory.org/blog/postscript-a-digital-printing-press/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "alphabet",
       "to": "printing-press",
       "type": "enables",
@@ -4720,11 +6986,18 @@
       "confidence": "inferred"
     },
     {
-      "from": "bronze-casting",
+      "from": "metal-type-punch-matrix",
       "to": "printing-press",
-      "type": "enables",
-      "note": "Metal casting allowed printers to reproduce many matching pieces of type.",
-      "confidence": "inferred"
+      "type": "requires",
+      "note": "Matching metal sorts cast from reusable matrices allowed a page of type to be assembled repeatedly.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "National Diet Library: Art of printing",
+          "url": "https://www.ndl.go.jp/incunabula/e/chapter1/chapter1_01.html",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "movable-type",
@@ -4783,6 +7056,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "bandlimited-sampling-theorem",
+      "to": "pulse-code-modulation",
+      "type": "requires",
+      "note": "The sampling condition specified how frequently a bandlimited voice signal must be measured for reconstruction.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nyquist-pulse-transmission",
+      "to": "pulse-code-modulation",
+      "type": "enables",
+      "note": "Bandlimited pulse shaping supported transmission of quantized samples as discrete symbols.",
+      "confidence": "inferred"
+    },
+    {
       "from": "telephone",
       "to": "pulse-code-modulation",
       "type": "enables",
@@ -4816,6 +7103,20 @@
       ]
     },
     {
+      "from": "bell-inequality-test",
+      "to": "quantum-entanglement-distribution",
+      "type": "enables",
+      "note": "In 2017 a Bell test verified that photons sent from a satellite to two distant ground stations retained their entanglement.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Yin et al. · Satellite-Based Entanglement Distribution Over 1200 Kilometers",
+          "url": "https://arxiv.org/abs/1707.01339",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "from": "optics-theory",
       "to": "quantum-entanglement-distribution",
       "type": "enables",
@@ -4842,6 +7143,48 @@
       "type": "requires",
       "note": "Each segment must deliver entanglement to spatially separated receivers.",
       "confidence": "projected"
+    },
+    {
+      "from": "tcp-congestion-control",
+      "to": "quic-udp-transport",
+      "type": "enables",
+      "note": "Adaptive congestion windows and retransmission feedback informed QUIC congestion algorithms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "tls",
+      "to": "quic-udp-transport",
+      "type": "requires",
+      "note": "QUIC incorporates the TLS 1.3 handshake to establish encrypted transport keys.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RFC 9000: QUIC transport protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "from": "udp-datagram-transport",
+      "to": "quic-udp-transport",
+      "type": "requires",
+      "note": "QUIC encapsulates its transport packets in UDP datagrams.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RFC 9000: QUIC transport protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+          "kind": "standard"
+        }
+      ]
+    },
+    {
+      "from": "amplitude-modulated-radiotelephony",
+      "to": "radio-broadcasting",
+      "type": "requires",
+      "note": "An amplitude-modulated radio carrier carried speech and music to broadcast receivers.",
+      "confidence": "inferred"
     },
     {
       "from": "crystal-radio-detector",
@@ -4921,6 +7264,27 @@
       ]
     },
     {
+      "from": "typewriter",
+      "to": "rotor-enigma-cipher",
+      "type": "enables",
+      "note": "A keyboard provided a practical interface for entering letters to drive the electromechanical cipher.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "voltaic-pile",
+      "to": "rotor-enigma-cipher",
+      "type": "enables",
+      "note": "An electrical source powered the selection and display circuits.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "rsa-public-key-signatures",
+      "type": "derives-from",
+      "note": "Public-key cryptography established the asymmetric-key model implemented by RSA.",
+      "confidence": "inferred"
+    },
+    {
       "from": "printing-press",
       "to": "scientific-journal",
       "type": "enables",
@@ -4939,6 +7303,13 @@
       "to": "search-engine",
       "type": "enables",
       "note": "Disk storage held page copies and indexes larger than working memory.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pagerank-eigenvector-ranking",
+      "to": "search-engine",
+      "type": "enables",
+      "note": "PageRank gave the search engine a measure of a page’s importance from the number and importance of pages linking to it.",
       "confidence": "inferred"
     },
     {
@@ -4981,6 +7352,13 @@
       "to": "semiconductor-laser-diode",
       "type": "enables",
       "note": "Semiconductor-junction fabrication enabled electrical injection in the diode.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "public-key-crypto",
+      "to": "sha-cryptographic-hash",
+      "type": "enables",
+      "note": "Digital-signature systems created a need for a compact digest of a message before authentication.",
       "confidence": "inferred"
     },
     {
@@ -5028,6 +7406,13 @@
       "to": "signal-ratchet",
       "type": "enables",
       "note": "Mobile internet applications provided a platform for asynchronous encrypted messaging.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cupellation",
+      "to": "silver-salt-photosensitivity",
+      "type": "enables",
+      "note": "Purified silver provided material for preparing and testing photosensitive silver compounds.",
       "confidence": "inferred"
     },
     {
@@ -5087,6 +7472,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "css-stylesheets",
+      "to": "smartphone",
+      "type": "enables",
+      "note": "Declarative web layout rules enabled a full mobile browser to render richly formatted pages.",
+      "confidence": "inferred"
+    },
+    {
       "from": "flash-memory",
       "to": "smartphone",
       "type": "enables",
@@ -5106,6 +7498,13 @@
           "kind": "primary"
         }
       ]
+    },
+    {
+      "from": "ion-exchange-strengthened-glass",
+      "to": "smartphone",
+      "type": "enables",
+      "note": "Surface compression helps a thin glass cover resist cracks while leaving the display visible and responsive to touch.",
+      "confidence": "inferred"
     },
     {
       "from": "mp3-audio",
@@ -5178,6 +7577,27 @@
       "confidence": "inferred"
     },
     {
+      "from": "hertz-electromagnetic-waves",
+      "to": "spark-gap-radio-transmitter",
+      "type": "derives-from",
+      "note": "Hertz’s resonant receiver showed that a spark excites waves detectable across an air gap, establishing a test for a transmitting circuit.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "maxwell-electromagnetism",
+      "to": "spark-gap-radio-transmitter",
+      "type": "enables",
+      "note": "Hertz tested Maxwell's prediction of radiated electromagnetic waves with spark excitation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "plaster-stereotype-printing",
+      "to": "steam-rotary-printing",
+      "type": "enables",
+      "note": "Reusable page plates supported longer newspaper print runs and later rotary plate mounting.",
+      "confidence": "inferred"
+    },
+    {
       "from": "printing-press",
       "to": "steam-rotary-printing",
       "type": "requires",
@@ -5234,6 +7654,13 @@
       ]
     },
     {
+      "from": "tcp-ip",
+      "to": "tcp-congestion-control",
+      "type": "requires",
+      "note": "The TCP window and acknowledgment mechanism supplied feedback for adapting the sending rate.",
+      "confidence": "inferred"
+    },
+    {
       "from": "dijkstra-shortest-path",
       "to": "tcp-ip",
       "type": "enables",
@@ -5276,6 +7703,34 @@
       "confidence": "inferred"
     },
     {
+      "from": "color-photography",
+      "to": "technicolor-three-strip",
+      "type": "enables",
+      "note": "Color separation and recombination supplied the principles of the three-record film process.",
+      "confidence": "inferred",
+      "sources": [
+        {
+          "title": "George Eastman Museum: Three-strip camera",
+          "url": "https://www.eastman.org/technicolor/technology/three-strip-camera",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "motion-pictures",
+      "to": "technicolor-three-strip",
+      "type": "requires",
+      "note": "Repeated photographic frame capture provided the basis for recording three separate motion-picture color records.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "optical-sound-film",
+      "to": "technicolor-three-strip",
+      "type": "enables",
+      "note": "A common film-based sound track supported synchronized exhibition of full-color sound features.",
+      "confidence": "inferred"
+    },
+    {
       "from": "morse-code",
       "to": "telegraph",
       "type": "requires",
@@ -5290,10 +7745,10 @@
       ]
     },
     {
-      "from": "optical-telegraph",
+      "from": "needle-electric-telegraph",
       "to": "telegraph",
       "type": "enables",
-      "note": "Semaphore networks had established the value of paid long-distance message relays.",
+      "note": "Practical railway telegraph installations established the viability of electrical long-distance signaling.",
       "confidence": "inferred"
     },
     {
@@ -5358,6 +7813,20 @@
       ]
     },
     {
+      "from": "transmission-line-equations",
+      "to": "telephone-line-loading",
+      "type": "requires",
+      "note": "The distortionless-line condition indicated the benefit of increasing series inductance in capacitive cables.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Physics Today: Oliver Heaviside, a first-rate oddity",
+          "url": "https://physicstoday.aip.org/features/oliver-heaviside-a-first-rate-oddity",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "from": "cathode-ray-tube",
       "to": "television",
       "type": "enables",
@@ -5365,10 +7834,17 @@
       "confidence": "inferred"
     },
     {
-      "from": "motion-pictures",
+      "from": "mechanical-television-scanning",
       "to": "television",
       "type": "enables",
-      "note": "Cinema had established the use of successive frames to convey motion.",
+      "note": "Raster scanning established how moving images could be transmitted as a sequential signal.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photoelectric-effect",
+      "to": "television",
+      "type": "enables",
+      "note": "In Farnsworth’s camera, light freed electrons from a photosensitive surface to form an electronic image for scanning.",
       "confidence": "inferred"
     },
     {
@@ -5386,10 +7862,38 @@
       "confidence": "inferred"
     },
     {
+      "from": "silver-salt-photosensitivity",
+      "to": "thiosulfate-photo-fixing",
+      "type": "requires",
+      "note": "Selective dissolution addressed the residual photosensitive silver salts on an exposed image.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "University of Houston: Cyanotypes and Herschel’s notebooks",
+          "url": "https://www.digitalhistory.uh.edu/exhibits/calhoun/cyanotypes.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "from": "hmac-message-authentication",
+      "to": "tls",
+      "type": "requires",
+      "note": "TLS 1.0 used keyed hash-based message authentication for record integrity.",
+      "confidence": "inferred"
+    },
+    {
       "from": "public-key-crypto",
       "to": "tls",
       "type": "enables",
       "note": "Public keys let a browser verify a server’s identity.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "rsa-public-key-signatures",
+      "to": "tls",
+      "type": "enables",
+      "note": "RSA provided public-key authentication and key transport for early TLS cipher suites.",
       "confidence": "inferred"
     },
     {
@@ -5421,6 +7925,41 @@
       ]
     },
     {
+      "from": "nfc-inductive-communication",
+      "to": "tokenized-nfc-mobile-payment",
+      "type": "requires",
+      "note": "Short-range inductive interfaces exchange payment credential data with contactless readers.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Apple: Apple Announces Apple Pay",
+          "url": "https://www.apple.com/newsroom/2014/09/09Apple-Announces-Apple-Pay/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "smartphone",
+      "to": "tokenized-nfc-mobile-payment",
+      "type": "requires",
+      "note": "The phone provided an authenticated user interface and a host for secure payment credential storage.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Apple: Apple Announces Apple Pay",
+          "url": "https://www.apple.com/newsroom/2014/09/09Apple-Announces-Apple-Pay/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "from": "galvanometer",
+      "to": "transatlantic-cable",
+      "type": "enables",
+      "note": "A mirror galvanometer turned weak current pulses at the end of the long cable into visible movements of a spot of light.",
+      "confidence": "inferred"
+    },
+    {
       "from": "gutta-percha-cable",
       "to": "transatlantic-cable",
       "type": "requires",
@@ -5449,6 +7988,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "maxwell-electromagnetism",
+      "to": "transmission-line-equations",
+      "type": "enables",
+      "note": "Electromagnetic field equations supported analysis of the distributed inductance and capacitance of lines.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "transatlantic-cable",
+      "to": "transmission-line-equations",
+      "type": "enables",
+      "note": "Long undersea cables exposed the pulse distortion and attenuation that distributed line theory addressed.",
+      "confidence": "inferred"
+    },
+    {
       "from": "interchangeable-parts",
       "to": "typewriter",
       "type": "enables",
@@ -5468,6 +8021,20 @@
       "type": "enables",
       "note": "A moving sheet received successive impressions.",
       "confidence": "inferred"
+    },
+    {
+      "from": "packet-switching",
+      "to": "udp-datagram-transport",
+      "type": "requires",
+      "note": "IP packet delivery provided the connectionless datagram service beneath UDP.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "RFC 768: User Datagram Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc768.html",
+          "kind": "standard"
+        }
+      ]
     },
     {
       "from": "border-gateway-protocol",
@@ -5512,6 +8079,20 @@
       "confidence": "projected"
     },
     {
+      "from": "continuous-wave-radio-alternator",
+      "to": "vacuum-tube-oscillator",
+      "type": "enables",
+      "note": "The need for a continuous carrier established a function later fulfilled by regenerative electronic oscillators.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Hammond Museum of Radio: Spark transmitter",
+          "url": "https://www.hammondmuseumofradio.org/spark.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "vacuum-triode",
       "to": "vacuum-tube-oscillator",
       "type": "requires",
@@ -5526,10 +8107,24 @@
       ]
     },
     {
+      "from": "error-correcting-codes",
+      "to": "viterbi-convolutional-decoding",
+      "type": "derives-from",
+      "note": "Convolutional encoder redundancy defined the trellis constraints used by the decoder.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electronic-computer",
       "to": "volumetric-holographic-display",
       "type": "requires",
       "note": "A computer calculates changing holograms for each frame.",
+      "confidence": "projected"
+    },
+    {
+      "from": "fast-fourier-transform",
+      "to": "volumetric-holographic-display",
+      "type": "enables",
+      "note": "Fast transforms let a graphics processor calculate how a light field propagates between depth planes within each frame.",
       "confidence": "projected"
     },
     {
@@ -5545,6 +8140,55 @@
       "type": "requires",
       "note": "Coherent illumination lets the display reconstruct the optical wavefront.",
       "confidence": "projected"
+    },
+    {
+      "from": "nematic-cyanobiphenyl",
+      "to": "volumetric-holographic-display",
+      "type": "enables",
+      "note": "An electric field can rotate nematic molecules pixel by pixel, changing the phase of laser light to reconstruct a wavefront.",
+      "confidence": "projected"
+    },
+    {
+      "from": "orthogonal-wavelet-bases",
+      "to": "volumetric-holographic-display",
+      "type": "enables",
+      "note": "Wavelet compression could reduce the amount of hologram data sent to the panel for each frame.",
+      "confidence": "projected"
+    },
+    {
+      "from": "calotype-negative",
+      "to": "wet-collodion-photography",
+      "type": "enables",
+      "note": "The negative-positive procedure supplied the model for producing multiple prints from a transparent negative.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "glassmaking",
+      "to": "wet-collodion-photography",
+      "type": "requires",
+      "note": "Flat transparent glass formed a smooth support for the photographic coating.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "photography",
+      "to": "wet-collodion-photography",
+      "type": "enables",
+      "note": "Practical silver-based photographic processing established camera exposure and chemical image development techniques.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "thiosulfate-photo-fixing",
+      "to": "wet-collodion-photography",
+      "type": "enables",
+      "note": "Chemical fixing removed residual light-sensitive silver compounds from the glass negative.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "aloha-packet-radio",
+      "to": "wifi",
+      "type": "enables",
+      "note": "Packet contention and randomized retransmission demonstrated shared wireless medium access.",
+      "confidence": "inferred"
     },
     {
       "from": "ethernet",
@@ -5582,18 +8226,25 @@
       "confidence": "inferred"
     },
     {
-      "from": "wireless-telegraphy",
-      "to": "wifi",
-      "type": "enables",
-      "note": "Radio can carry digital signals across a room without wiring each desk.",
+      "from": "coherer-radio-detector",
+      "to": "wireless-telegraphy",
+      "type": "requires",
+      "note": "The early receiver's coherer converted received radio impulses into circuit changes for a signal indicator.",
       "confidence": "inferred"
     },
     {
-      "from": "maxwell-electromagnetism",
+      "from": "spark-gap-radio-transmitter",
       "to": "wireless-telegraphy",
-      "type": "enables",
-      "note": "Electromagnetic theory explained how oscillating fields could travel through space.",
-      "confidence": "inferred"
+      "type": "requires",
+      "note": "Marconi's early transmitters radiated keyed bursts using spark gaps.",
+      "confidence": "documented",
+      "sources": [
+        {
+          "title": "Hammond Museum of Radio: Spark transmitter",
+          "url": "https://www.hammondmuseumofradio.org/spark.html",
+          "kind": "institutional"
+        }
+      ]
     },
     {
       "from": "telegraph",
@@ -5666,6 +8317,25 @@
       ]
     },
     {
+      "from": "postscript-page-description",
+      "to": "world-wide-web",
+      "type": "enables",
+      "note": "Device-independent rendering in NeXT's Display PostScript environment supported the first graphical web browser.",
+      "confidence": "inferred",
+      "sources": [
+        {
+          "title": "Centre for Computing History: NeXTSTEP and Display PostScript",
+          "url": "https://www.computinghistory.org.uk/det/54806/NextSTEP%203.1/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Tim Berners-Lee: WorldWideWeb, the first Web client",
+          "url": "https://www.w3.org/People/Berners-Lee/WorldWideWeb.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "from": "agriculture",
       "to": "writing",
       "type": "enables",
@@ -5711,6 +8381,13 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "rsa-public-key-signatures",
+      "to": "x509-pki",
+      "type": "enables",
+      "note": "Publicly verifiable signatures allowed certificate issuers to authenticate bindings of identities and keys.",
+      "confidence": "inferred"
     },
     {
       "from": "offset-lithography",

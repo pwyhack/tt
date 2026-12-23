@@ -339,6 +339,33 @@
       ]
     },
     {
+      "id": "pozzolanic-harbor-breakwater",
+      "name": "Roman hydraulic concrete harbor works",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": -25,
+      "date_label": "c. 25 BCE",
+      "era": "classical",
+      "summary": "The harbor of Caesarea Maritima used massive submerged breakwaters cast with hydraulic lime-pozzolan concrete. Cores document mortars and aggregate from the harbor built around 25 BCE.",
+      "novelty": "Hydraulic concrete placed in submerged forms enabled permanent deep-water harbor structures.",
+      "sources": [
+        {
+          "title": "Vola et al. · Roman ancient hydraulic concretes",
+          "url": "https://rosa.uniroma1.it/rosa04/periodico_di_mineralogia/article/view/15761",
+          "kind": "paper"
+        }
+      ],
+      "year_range": [
+        -50,
+        -10
+      ]
+    },
+    {
       "id": "roman-surveying",
       "name": "Groma and dioptra surveying",
       "domain": "infrastructure-math",
@@ -362,6 +389,56 @@
         {
           "title": "Dioptra — Surveying in Early America",
           "url": "https://ucincinnatipress.manifoldapp.org/projects/surveying-in-early-america/resource-collection/photographs-from-surveying-in-early-america/resource/k-dioptra",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "diophantine-syncopated-algebra",
+      "name": "Diophantine syncopated algebra",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 250,
+      "date_label": "c. 250 CE",
+      "era": "classical",
+      "summary": "Diophantus used abbreviated symbols for an unknown and its powers in Arithmetica, manipulating equations to find particular rational solutions. The date approximates the surviving work.",
+      "novelty": "An unknown quantity could be transformed as a symbolic object.",
+      "sources": [
+        {
+          "title": "MacTutor · Diophantus",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        200,
+        284
+      ]
+    },
+    {
+      "id": "aryabhata-sine-tables",
+      "name": "Aryabhata sine-difference tables",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 499,
+      "date_label": "499",
+      "era": "classical",
+      "summary": "The Aryabhatiya tabulated half-chords at 24 equal intervals in a quadrant, using a recurrence for successive sine differences to obtain approximate astronomical values.",
+      "novelty": "Recursive numerical computation of trigonometric quantities replaced direct chord construction.",
+      "sources": [
+        {
+          "title": "MacTutor · Aryabhata I",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/",
           "kind": "institutional"
         }
       ]
@@ -427,6 +504,33 @@
       ]
     },
     {
+      "id": "decimal-algorism",
+      "name": "Hindu-Arabic decimal algorism",
+      "domain": "infrastructure-math",
+      "subdomain": "arithmetic",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 825,
+      "date_label": "c. 825",
+      "era": "medieval",
+      "summary": "Al-Khwarizmi described arithmetic using Indian positional decimal numerals. Later Latin translations transmitted algorithms for calculating with written digits and place value.",
+      "novelty": "A fixed sequence of digit operations could perform arithmetic without a counting board.",
+      "sources": [
+        {
+          "title": "MacTutor · Al-Khwarizmi",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        820,
+        850
+      ]
+    },
+    {
       "id": "pound-lock",
       "name": "Pound lock",
       "domain": "infrastructure-math",
@@ -451,6 +555,52 @@
           "title": "Wikipedia · Lock (water navigation)",
           "url": "https://en.wikipedia.org/wiki/Lock_(water_navigation)",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "gothic-rib-vault-buttressing",
+      "name": "Gothic rib vault and buttress construction",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1144,
+      "date_label": "1144",
+      "era": "medieval",
+      "summary": "The rebuilt choir of Saint-Denis, consecrated in 1144, used pointed arches and ribbed vaults to focus loads along ribs and piers, with buttressing to resist lateral thrust.",
+      "novelty": "Masonry vault loads were concentrated along structural ribs and external supports.",
+      "sources": [
+        {
+          "title": "Saint-Denis Basilica · The cradle of Gothic art",
+          "url": "https://www.saint-denis-basilique.fr/en/discover/le-berceau-de-l-art-gothique",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "liber-abaci-arithmetic",
+      "name": "Merchant decimal arithmetic",
+      "domain": "infrastructure-math",
+      "subdomain": "arithmetic",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1202,
+      "date_label": "1202",
+      "era": "medieval",
+      "summary": "Fibonacci’s Liber abaci applied decimal positional calculation to exchange rates, profits, fractions, weights and other problems of merchants.",
+      "novelty": "Written decimal algorithms became a practical alternative to counting-board arithmetic in European commerce.",
+      "sources": [
+        {
+          "title": "MacTutor · Fibonacci",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+          "kind": "institutional"
         }
       ]
     },
@@ -509,6 +659,29 @@
       ]
     },
     {
+      "id": "cubic-equation-radicals",
+      "name": "Cubic equations by radicals",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1545,
+      "date_label": "1545",
+      "era": "early-modern",
+      "summary": "Cardano published methods of del Ferro and Tartaglia in Ars Magna, reducing cubic cases to expressions with radicals. Ferrari’s quartic solution appeared in the same work.",
+      "novelty": "A general family of higher-degree equations became solvable by prescribed algebraic operations.",
+      "sources": [
+        {
+          "title": "MacTutor · Quadratic and higher equations",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Quadratic_etc_equations/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "timber-truss-bridge",
       "name": "Timber truss bridge",
       "domain": "infrastructure-math",
@@ -555,6 +728,52 @@
       ]
     },
     {
+      "id": "literal-symbolic-algebra",
+      "name": "Literal symbolic algebra",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1591,
+      "date_label": "1591",
+      "era": "early-modern",
+      "summary": "Viète’s In artem analyticem isagoge used letters for known quantities as well as unknowns, distinguishing coefficients from variables in general equations.",
+      "novelty": "One written equation could represent a whole class of numerical problems.",
+      "sources": [
+        {
+          "title": "MacTutor · Viete",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Viete/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "wind-pumped-polder",
+      "name": "Wind-pumped polder drainage network",
+      "domain": "infrastructure-math",
+      "subdomain": "water-sanitation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1612,
+      "date_label": "1612",
+      "era": "early-modern",
+      "summary": "The Beemster lake was drained and reclaimed behind dikes using wind-driven pumping and a coordinated drainage canal network; the polder was completed in 1612.",
+      "novelty": "A maintained drainage network kept reclaimed land below surrounding water levels.",
+      "sources": [
+        {
+          "title": "UNESCO · Beemster Polder",
+          "url": "https://whc.unesco.org/en/list/899/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "logarithms",
       "name": "Logarithms",
       "domain": "infrastructure-math",
@@ -578,6 +797,33 @@
       ]
     },
     {
+      "id": "triangulation-surveying",
+      "name": "Geodetic triangulation surveying",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1615,
+      "date_label": "1615–1617",
+      "era": "early-modern",
+      "summary": "Snell measured a baseline and a connected triangle network across the Netherlands to estimate the length of a meridian arc, deriving distances from measured angles.",
+      "novelty": "A small number of measured lengths could propagate scale through a regional survey.",
+      "sources": [
+        {
+          "title": "MacTutor · Snell",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Snell/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1615,
+        1617
+      ]
+    },
+    {
       "id": "analytic-geometry",
       "name": "Analytic geometry",
       "domain": "infrastructure-math",
@@ -596,6 +842,29 @@
         {
           "title": "Stanford Encyclopedia of Philosophy · Descartes’ mathematics",
           "url": "https://plato.stanford.edu/entries/descartes-mathematics/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "binomial-combinatorics",
+      "name": "Pascal triangle and binomial counting",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1654,
+      "date_label": "1654",
+      "era": "early-modern",
+      "summary": "Pascal’s treatise on the arithmetic triangle systematized recurrence relations among binomial coefficients and their use in counting combinations and dividing stakes.",
+      "novelty": "Counts of combinations could be obtained recursively rather than enumerating all possible outcomes.",
+      "sources": [
+        {
+          "title": "MacTutor · Pascal",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/",
           "kind": "institutional"
         }
       ]
@@ -679,6 +948,52 @@
       ]
     },
     {
+      "id": "binary-arithmetic",
+      "name": "Positional binary arithmetic",
+      "domain": "infrastructure-math",
+      "subdomain": "arithmetic",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1703,
+      "date_label": "1703",
+      "era": "early-modern",
+      "summary": "Leibniz published a system of arithmetic using only two digit symbols, with positional powers of two and rules for binary operations.",
+      "novelty": "Arithmetic could be encoded using two discrete symbols.",
+      "sources": [
+        {
+          "title": "Leibniz · Binary arithmetic",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "saccheri-quadrilateral",
+      "name": "Saccheri quadrilateral geometry",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1733,
+      "date_label": "1733",
+      "era": "early-modern",
+      "summary": "Saccheri examined the consequences of acute, right and obtuse summit angles in a quadrilateral with equal perpendicular sides, trying to prove the parallel postulate.",
+      "novelty": "Alternatives to the Euclidean parallel axiom were investigated by systematic deduction.",
+      "sources": [
+        {
+          "title": "MacTutor · Saccheri",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Saccheri/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "differential-equations",
       "name": "Differential equations in mechanics",
       "domain": "infrastructure-math",
@@ -725,6 +1040,29 @@
         {
           "title": "Leonhard Euler — MacTutor History of Mathematics",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "bayes-inverse-probability",
+      "name": "Bayes inverse probability theorem",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1763,
+      "date_label": "1763",
+      "era": "industrial",
+      "summary": "Bayes’s posthumous essay, communicated by Richard Price, computed a conditional probability for an unknown event probability from observed successes and failures.",
+      "novelty": "Observations could update probabilities assigned to unknown causes or parameters.",
+      "sources": [
+        {
+          "title": "MacTutor · Bayes",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bayes/",
           "kind": "institutional"
         }
       ]
@@ -809,6 +1147,29 @@
       ]
     },
     {
+      "id": "telford-drained-roadbed",
+      "name": "Telford engineered stone roadbed",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1801,
+      "date_label": "1801",
+      "era": "industrial",
+      "summary": "Telford’s road projects used engineered foundations, layered stone, camber and drainage to improve durability and maintain gradients, beginning with early nineteenth-century road works.",
+      "novelty": "Road structure and drainage were designed together for dependable all-weather travel.",
+      "sources": [
+        {
+          "title": "ICE · Telford’s roads",
+          "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/telfords-roads",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "least-squares",
       "name": "Method of least squares",
       "domain": "infrastructure-math",
@@ -855,6 +1216,85 @@
         {
           "title": "Abraham de Moivre — MacTutor History of Mathematics",
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/De_Moivre/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "laplace-integral-transform",
+      "name": "Laplace transforms and analytical celestial mechanics",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1812,
+      "date_label": "1812 (celestial work from 1799)",
+      "era": "industrial",
+      "summary": "Laplace published Mécanique céleste from 1799, calculating gravitational perturbations, then developed generating-function and integral-transform methods in his 1812 Théorie analytique des probabilités.",
+      "novelty": "Differential and integral calculations could be converted into algebraic operations in a transformed domain.",
+      "sources": [
+        {
+          "title": "MacTutor · Laplace",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Laplace · Preface to Mécanique céleste",
+          "url": "https://mathshistory.st-andrews.ac.uk/Extras/Laplace_mechanique_celeste/",
+          "kind": "primary"
+        },
+        {
+          "title": "Royal Holloway · Laplace on probability and statistics",
+          "url": "https://www.gtfp.cs.rhul.ac.uk/pulskamp/Laplace/index.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "wire-suspension-footbridge",
+      "name": "Drawn-wire suspension footbridge",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1816,
+      "date_label": "1816",
+      "era": "industrial",
+      "summary": "White and Hazard suspended a narrow pedestrian deck over the Schuylkill River using multiple drawn iron wires anchored at opposite banks and dependent wire hangers.",
+      "novelty": "Slender iron wires could carry a suspended deck in tension without heavy linked iron chains.",
+      "sources": [
+        {
+          "title": "STRUCTURE · Fairmount Bridge across the Schuylkill River",
+          "url": "https://www.structuremag.org/article/fairmount-bridge-across-the-schuylkill-river/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "cauchy-limit-analysis",
+      "name": "Cauchy limit-based real analysis",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1821,
+      "date_label": "1821",
+      "era": "industrial",
+      "summary": "Cauchy’s Cours d’analyse defined continuity and convergence through variable quantities and limits, and formulated criteria for convergence of sequences and series.",
+      "novelty": "Proofs about infinite processes could be based on explicit control of limiting error.",
+      "sources": [
+        {
+          "title": "MacTutor · Cauchy",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cauchy/",
           "kind": "institutional"
         }
       ]
@@ -945,6 +1385,57 @@
           "title": "Wikipedia · Tunnelling shield",
           "url": "https://en.wikipedia.org/wiki/Tunnelling_shield",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "navier-elastic-beam-theory",
+      "name": "Navier elasticity and beam bending",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1826,
+      "date_label": "1826",
+      "era": "industrial",
+      "summary": "Navier’s engineering treatise applied linear elasticity and mechanics to calculate deflections and stresses in beams and other structural members under load.",
+      "novelty": "Structural dimensions could be selected from calculated elastic response.",
+      "sources": [
+        {
+          "title": "MacTutor · Claude-Louis Navier",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Navier/",
+          "kind": "institutional"
+        },
+        {
+          "title": "A History of the Theory of Structures · Beam systems",
+          "url": "https://www.cambridge.org/core/books/abs/history-of-the-theory-of-structures-in-the-nineteenth-century/beam-systems/818789D94EDC73B99C66CCBE5021E335",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "gauss-intrinsic-curvature",
+      "name": "Intrinsic Gaussian surface curvature",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1827,
+      "date_label": "1827",
+      "era": "industrial",
+      "summary": "Gauss’s Disquisitiones generales showed that surface curvature can be calculated from the metric measured within a surface, independent of its particular embedding.",
+      "novelty": "Curvature became a property of internal distance relations.",
+      "sources": [
+        {
+          "title": "MacTutor · Gauss",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/",
+          "kind": "institutional"
         }
       ]
     },
@@ -1190,6 +1681,52 @@
       ]
     },
     {
+      "id": "riemann-manifold-metric",
+      "name": "Riemannian manifolds and metric",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1854,
+      "date_label": "1854",
+      "era": "industrial",
+      "summary": "In his habilitation lecture Riemann generalized geometry to multidimensional manifolds with a variable quadratic line element, allowing distances and curvature to vary by position.",
+      "novelty": "Geometry could describe intrinsically curved spaces of arbitrary dimension.",
+      "sources": [
+        {
+          "title": "Riemann · On the hypotheses which lie at the bases of geometry",
+          "url": "https://mathshistory.st-andrews.ac.uk/Extras/Riemann_geometry/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "ferrocement-wire-mesh",
+      "name": "Iron-mesh cement composite",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 6,
+      "year": 1855,
+      "date_label": "1855",
+      "era": "industrial",
+      "summary": "Joseph-Louis Lambot displayed an experimental boat made from a framework of iron reinforcement covered by cement mortar, patented in 1855.",
+      "novelty": "Embedded iron mesh and mortar formed a thin composite shell with tensile resistance.",
+      "sources": [
+        {
+          "title": "Cimbéton · History of concrete",
+          "url": "https://www.infociments.fr/sites/default/files/article/fichier/CT-B90A.pdf#page=10",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "matrix-algebra",
       "name": "Matrix algebra",
       "domain": "infrastructure-math",
@@ -1238,6 +1775,33 @@
           "url": "https://plato.stanford.edu/entries/statphys-Boltzmann/",
           "kind": "encyclopedia"
         }
+      ]
+    },
+    {
+      "id": "weierstrass-epsilon-delta",
+      "name": "Epsilon–delta analysis",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1861,
+      "date_label": "c. 1861",
+      "era": "industrial",
+      "summary": "Weierstrass developed an arithmetized analysis in his lectures, expressing continuity by quantified bounds on input and output differences rather than infinitesimal quantities.",
+      "novelty": "The accuracy of a limiting statement could be expressed using ordered explicit quantifiers.",
+      "sources": [
+        {
+          "title": "MacTutor · Weierstrass",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/",
+          "kind": "institutional"
+        }
+      ],
+      "year_range": [
+        1859,
+        1865
       ]
     },
     {
@@ -1292,6 +1856,29 @@
           "title": "Wikipedia · London sewer system",
           "url": "https://en.wikipedia.org/wiki/London_sewer_system",
           "kind": "encyclopedia"
+        }
+      ]
+    },
+    {
+      "id": "sewer-lift-pumping-station",
+      "name": "Metropolitan sewage lift station",
+      "domain": "infrastructure-math",
+      "subdomain": "water-sanitation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1865,
+      "date_label": "1865",
+      "era": "industrial",
+      "summary": "At Crossness, large steam-driven pumping engines lifted sewage from south London’s intercepting sewers into an elevated reservoir for discharge with the tide.",
+      "novelty": "Mechanical lifting allowed gravity interceptors below discharge level to serve an entire drainage basin.",
+      "sources": [
+        {
+          "title": "Historic England · Crossness Pumping Station",
+          "url": "https://historicengland.org.uk/education/schools-resources/educational-images/crossness-pumping-station-bexley-greater-london-op04620",
+          "kind": "institutional"
         }
       ]
     },
@@ -1351,6 +1938,29 @@
         {
           "title": "Asphalt Pavement History — Washington Asphalt Pavement Association",
           "url": "https://www.asphaltwa.com/welcome-asphalt-pavement-history/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "dedekind-real-number-cuts",
+      "name": "Dedekind cuts and real completeness",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1872,
+      "date_label": "1872",
+      "era": "industrial",
+      "summary": "Dedekind’s Continuity and Irrational Numbers constructed real numbers using partitions of rational numbers and explained continuity through the existence of a number at each cut.",
+      "novelty": "A complete number system could be defined using rational order alone.",
+      "sources": [
+        {
+          "title": "MacTutor · Dedekind",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Dedekind/",
           "kind": "institutional"
         }
       ]
@@ -1453,6 +2063,126 @@
       ]
     },
     {
+      "id": "peano-arithmetic-axioms",
+      "name": "Peano axioms for natural numbers",
+      "domain": "infrastructure-math",
+      "subdomain": "logic",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1889,
+      "date_label": "1889",
+      "era": "industrial",
+      "summary": "Peano’s Arithmetices principia formally specified natural numbers, successor, equality and mathematical induction through axioms, following related work by Dedekind.",
+      "novelty": "Arithmetic proofs could be derived from explicit rules for successor and induction.",
+      "sources": [
+        {
+          "title": "MacTutor · Peano",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Peano/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "poincare-dynamical-chaos",
+      "name": "Poincaré qualitative dynamics",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1890,
+      "date_label": "1890",
+      "era": "industrial",
+      "summary": "Poincaré’s revised three-body prize memoir studied qualitative trajectories and homoclinic intersections, revealing complex behavior even in deterministic gravitational systems.",
+      "novelty": "Trajectory geometry exposed instability and recurrence beyond closed-form solutions.",
+      "sources": [
+        {
+          "title": "MacTutor · Poincare",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Poincare/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "steel-frame-curtain-wall",
+      "name": "Skeleton frame and nonbearing facade",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1890,
+      "date_label": "1890",
+      "era": "industrial",
+      "summary": "The 1890 Rand McNally Building in Chicago used steel skeleton construction. Exterior wall panels could be supported at each story by the frame, reducing their role in carrying building loads.",
+      "novelty": "Separating the weather enclosure from primary load-bearing framing permitted larger openings and taller buildings.",
+      "sources": [
+        {
+          "title": "University of Waterloo · Historical development of the enclosure",
+          "url": "https://www.civil.uwaterloo.ca/beg/arch673/historical%20development%20of%20the%20enclosure.pdf#page=2",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "trickling-filter-biofilm",
+      "name": "Trickling-filter biological sewage treatment",
+      "domain": "infrastructure-math",
+      "subdomain": "water-sanitation",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1893,
+      "date_label": "1893",
+      "era": "industrial",
+      "summary": "Corbett installed a spray-distributed trickling filter at Salford in 1893, spreading sewage across porous media where attached aerobic microbes oxidized biodegradable pollutants.",
+      "novelty": "Fixed microbial biofilms could remove biodegradable organic pollution from flowing sewage.",
+      "sources": [
+        {
+          "title": "EPA · Progress in Water Quality",
+          "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=200044R5.TXT",
+          "kind": "institutional"
+        },
+        {
+          "title": "EPA · Critical Analysis of Biological Trickling Filter Studies",
+          "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101QL4R.TXT",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "algebraic-topology",
+      "name": "Algebraic topology and fundamental group",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1895,
+      "date_label": "1895",
+      "era": "industrial",
+      "summary": "Poincaré’s Analysis situs developed invariants of spaces through cycles, homology and the fundamental group, distinguishing manifolds through their connectivity.",
+      "novelty": "Topological structure could be represented and compared using algebraic invariants.",
+      "sources": [
+        {
+          "title": "MacTutor · Topology in mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Topology_in_mathematics/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "tensor-calculus",
       "name": "Tensor calculus",
       "domain": "infrastructure-math",
@@ -1476,6 +2206,29 @@
       ]
     },
     {
+      "id": "lebesgue-measure-integral",
+      "name": "Lebesgue measure and integral",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1902,
+      "date_label": "1902",
+      "era": "industrial",
+      "summary": "Lebesgue’s thesis constructed integration from measures of sets of function values, generalizing Riemann integration and making stronger convergence results possible.",
+      "novelty": "Integration accommodated irregular measurable functions and controlled limits of sequences.",
+      "sources": [
+        {
+          "title": "MacTutor · Lebesgue",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lebesgue/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "mechanical-air-conditioning",
       "name": "Mechanical air conditioning",
       "domain": "infrastructure-math",
@@ -1494,6 +2247,84 @@
         {
           "title": "Global Cooling: The History of Air Conditioning — ASME",
           "url": "https://www.asme.org/topics-resources/content/global-cooling-the-history-of-air-conditioning",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "continuous-concrete-slipform",
+      "name": "Continuous concrete slip forming",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "process",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1903,
+      "date_label": "1903",
+      "era": "industrial",
+      "summary": "A 1903 storage elevator at Port Arthur, Ontario, was built using raised forms to cast vertical concrete walls continuously. The technique produced long uniform walls without successive fixed-height molds.",
+      "novelty": "Continuous casting avoided repeated dismantling and resetting of fixed-height forms.",
+      "sources": [
+        {
+          "title": "HAER · Washburn Crosby Company elevators",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/mn/mn0500/mn0555/data/mn0555data.pdf#page=9",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "hilbert-function-space",
+      "name": "Hilbert infinite-dimensional function spaces",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1904,
+      "date_label": "1904–1910",
+      "era": "industrial",
+      "summary": "Hilbert’s work on integral equations used infinite sequences and quadratic forms, extending linear-algebraic orthogonality and spectral reasoning to infinite-dimensional problems.",
+      "novelty": "Functions and infinite sequences could be treated as geometric vectors.",
+      "sources": [
+        {
+          "title": "MacTutor · Hilbert",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hilbert/",
+          "kind": "institutional"
+        },
+        {
+          "title": "Hilbert · Grundzüge einer allgemeinen Theorie der linearen Integralrechnungen",
+          "url": "https://geodesic.mathdoc.fr/item/NGWGMP_1904__1904_58572/",
+          "kind": "primary"
+        }
+      ],
+      "year_range": [
+        1904,
+        1910
+      ]
+    },
+    {
+      "id": "markov-dependent-chains",
+      "name": "Markov chains of dependent events",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1906,
+      "date_label": "1906",
+      "era": "industrial",
+      "summary": "Markov investigated sequences of dependent random variables and showed that limit results could hold when a next state depended on a preceding state.",
+      "novelty": "Transition probabilities described evolving stochastic systems with dependence.",
+      "sources": [
+        {
+          "title": "MacTutor · Markov",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Markov/",
           "kind": "institutional"
         }
       ]
@@ -1596,6 +2427,52 @@
       ]
     },
     {
+      "id": "noether-symmetry-conservation",
+      "name": "Noether symmetry–conservation theorem",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1918,
+      "date_label": "1918",
+      "era": "industrial",
+      "summary": "Noether proved that continuous symmetries of an action yield conservation identities for the corresponding variational equations, with a further theorem for local symmetries.",
+      "novelty": "Invariants of dynamics could be derived systematically from symmetries of the action.",
+      "sources": [
+        {
+          "title": "MacTutor · Noether Emmy",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "fisher-maximum-likelihood",
+      "name": "Fisher maximum-likelihood estimation",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1922,
+      "date_label": "1922",
+      "era": "industrial",
+      "summary": "Fisher’s mathematical foundations of statistics treated likelihood, sufficiency and estimation efficiency, selecting parameters by maximizing the likelihood of observations.",
+      "novelty": "A common optimization criterion estimated parameters across different sampling distributions.",
+      "sources": [
+        {
+          "title": "MacTutor · Fisher",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "pid-feedback-control",
       "name": "PID feedback control",
       "domain": "infrastructure-math",
@@ -1646,6 +2523,29 @@
         {
           "title": "Hall · R. A. Fisher and his advocacy of randomization",
           "url": "https://doi.org/10.1007/s10739-006-9119-z",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "hartley-information-bandwidth",
+      "name": "Hartley information and bandwidth law",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1928,
+      "date_label": "1928",
+      "era": "industrial",
+      "summary": "Hartley defined information by the number of possible symbol sequences and showed that transmission over a restricted frequency range was limited by bandwidth and available time.",
+      "novelty": "Information transmission became a quantifiable physical constraint before Shannon’s probabilistic theory.",
+      "sources": [
+        {
+          "title": "Hartley · Transmission of Information",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1928.tb01236.x",
           "kind": "paper"
         }
       ]
@@ -1720,6 +2620,80 @@
         {
           "title": "Primitive recursive functions — University of Hamburg logic lecture",
           "url": "https://www.math.uni-hamburg.de/home/loewe/Michaelmas2024/M24_AFL_XVI.pdf#page=7",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "nyquist-stability-criterion",
+      "name": "Nyquist–Bode frequency-domain stability",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1932,
+      "date_label": "1932 (Bode extension 1940)",
+      "era": "industrial",
+      "summary": "Nyquist’s 1932 regeneration theory related loop response to stability. Bode’s 1940 analysis linked attenuation and phase around a feedback loop, establishing frequency-domain design constraints.",
+      "novelty": "Stability could be inferred from open-loop frequency response without solving the full time-domain equation.",
+      "sources": [
+        {
+          "title": "Nyquist · Regeneration Theory",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/j.1538-7305.1932.tb02344.x",
+          "kind": "paper"
+        },
+        {
+          "title": "Bode · Relations Between Attenuation and Phase in Feedback Amplifier Design",
+          "url": "https://ridleyengineering.com/design-center-ridley-engineering/37-introductory/371-bode-1940-feedback-amplifier-design.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "kolmogorov-probability-axioms",
+      "name": "Kolmogorov axiomatic probability",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1933,
+      "date_label": "1933",
+      "era": "industrial",
+      "summary": "Kolmogorov’s Foundations of the Theory of Probability represented events as sets and probability as a normalized countably additive measure.",
+      "novelty": "Discrete and continuous stochastic models shared one measure-theoretic foundation.",
+      "sources": [
+        {
+          "title": "MacTutor · Kolmogorov",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kolmogorov/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "neyman-pearson-testing",
+      "name": "Neyman–Pearson hypothesis testing",
+      "domain": "infrastructure-math",
+      "subdomain": "statistics",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1933,
+      "date_label": "1933",
+      "era": "industrial",
+      "summary": "Neyman and Pearson developed tests comparing likelihoods under competing hypotheses and selected rejection regions with controlled type-I error and maximal power against specified alternatives.",
+      "novelty": "Testing became an explicit decision procedure with quantifiable long-run errors.",
+      "sources": [
+        {
+          "title": "MacTutor · Pearson Egon",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pearson_Egon/",
           "kind": "institutional"
         }
       ]
@@ -1913,6 +2887,29 @@
       ]
     },
     {
+      "id": "kkt-constrained-optimality",
+      "name": "Karush–Kuhn–Tucker optimality conditions",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1951,
+      "date_label": "1951",
+      "era": "atomic-digital",
+      "summary": "Kuhn and Tucker published conditions for differentiable nonlinear programs with inequality constraints, including stationarity, feasibility and complementary slackness, independently anticipated by Karush.",
+      "novelty": "Active constraints and their multipliers characterized constrained optima.",
+      "sources": [
+        {
+          "title": "Kuhn and Tucker · Nonlinear Programming",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1525/9780520411586-036/html",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "tunnel-boring-machine",
       "name": "Tunnel boring machine",
       "domain": "infrastructure-math",
@@ -2015,6 +3012,75 @@
       ]
     },
     {
+      "id": "hard-rock-disc-cutterhead",
+      "name": "Hard-rock rotary disc cutterhead",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1956,
+      "date_label": "1956",
+      "era": "atomic-digital",
+      "summary": "Robbins developed rolling disc cutters for full-face rotary rock excavation, concentrating contact stress to fracture rock chips rather than relying on scraping cutters.",
+      "novelty": "Replaceable rolling discs enabled continuous mechanical excavation in harder rock.",
+      "sources": [
+        {
+          "title": "Robbins · Company history",
+          "url": "https://www.robbinstbm.com/about/history/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "pontryagin-maximum-principle",
+      "name": "Pontryagin maximum principle",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1956,
+      "date_label": "1956",
+      "era": "atomic-digital",
+      "summary": "Pontryagin’s group derived necessary conditions for optimal control of differential systems using an adjoint variable and pointwise optimization of a Hamiltonian.",
+      "novelty": "A constrained trajectory optimization was reduced to coupled state and adjoint equations.",
+      "sources": [
+        {
+          "title": "MacTutor · Pontryagin",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pontryagin/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "precast-prestressed-bridge-girder",
+      "name": "Precast prestressed bridge girders",
+      "domain": "infrastructure-math",
+      "subdomain": "transport-works",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1957,
+      "date_label": "1957",
+      "era": "atomic-digital",
+      "summary": "Minnesota’s Bridge 9053 used pretensioned concrete beams fabricated in a Roseville casting yard, transported to the site and assembled into a highway overpass. Earlier post-tensioned beams were cast at the site.",
+      "novelty": "Bridge superstructures could be assembled from factory-produced prestressed girders.",
+      "sources": [
+        {
+          "title": "MnDOT · Prestressed concrete bridges",
+          "url": "https://www.mndot.net/historicbridges/prestressed-concrete.html",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "container-gantry-crane",
       "name": "High-speed intermodal container crane",
       "domain": "infrastructure-math",
@@ -2066,6 +3132,52 @@
       ]
     },
     {
+      "id": "municipal-water-scada",
+      "name": "Municipal water distribution telemetry and SCADA",
+      "domain": "infrastructure-math",
+      "subdomain": "water-sanitation",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1959,
+      "date_label": "1959",
+      "era": "atomic-digital",
+      "summary": "A metropolitan water department began operating a load-control system in 1959. Remote flow, pressure and elevation measurements reached a central control room via microwave links, which also commanded pumps.",
+      "novelty": "A distributed municipal water network could be monitored and commanded from one control center.",
+      "sources": [
+        {
+          "title": "US government report · City water distribution automation",
+          "url": "https://files.eric.ed.gov/fulltext/ED023832.pdf#page=22",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "asymmetric-ro-membrane",
+      "name": "Asymmetric reverse-osmosis membrane",
+      "domain": "infrastructure-math",
+      "subdomain": "water-sanitation",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1960,
+      "date_label": "1960",
+      "era": "atomic-digital",
+      "summary": "Loeb and Sourirajan filed a patent for a cellulose-acetate membrane with a thin dense selective skin supported by a porous substructure, supplying practical water flux and salt rejection.",
+      "novelty": "An asymmetric membrane combined selective separation with substantially reduced transport resistance.",
+      "sources": [
+        {
+          "title": "UCLA Samueli · Clean Water for All",
+          "url": "https://samueli.ucla.edu/clean-water/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "id": "kalman-filter",
       "name": "Kalman filter",
       "domain": "infrastructure-math",
@@ -2089,6 +3201,57 @@
         {
           "title": "Math Invented for Moon Landing Helps Your Flight Arrive on Time — NASA",
           "url": "https://www.nasa.gov/aeronautics/math-invented-for-moon-landing-helps-your-flight-arrive-on-time/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "linear-quadratic-regulator",
+      "name": "Linear-quadratic state-space regulator",
+      "domain": "infrastructure-math",
+      "subdomain": "control",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1960,
+      "date_label": "1960",
+      "era": "atomic-digital",
+      "summary": "Kalman formulated optimal linear feedback for a state-space system with a quadratic cost, using controllability, observability and the matrix Riccati equation to characterize the regulator.",
+      "novelty": "State-variable dynamics and a quantitative performance cost determine feedback gains.",
+      "sources": [
+        {
+          "title": "Kalman · Contributions to the Theory of Optimal Control",
+          "url": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/AD724842.xhtml",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
+      "id": "district-chilled-water-network",
+      "name": "District chilled-water distribution",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "system",
+      "layer": "L4",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1962,
+      "date_label": "1962",
+      "era": "atomic-digital",
+      "summary": "Central district cooling systems circulated chilled water through insulated pipes to multiple buildings; Hartford’s early system supplied cooling as a shared utility.",
+      "novelty": "Cooling generation and heat rejection could be centralized while buildings used distributed heat exchangers.",
+      "sources": [
+        {
+          "title": "EIA · District Energy Services Market Characterization",
+          "url": "https://www.eia.gov/analysis/studies/buildings/districtservices/pdf/districtservices.pdf#page=23",
+          "kind": "institutional"
+        },
+        {
+          "title": "World Bank · History and present state of district cooling in the United States",
+          "url": "https://documents.worldbank.org/curated/en/812171468740154521/pdf/multi0page.pdf#page=71",
           "kind": "institutional"
         }
       ]
@@ -2233,6 +3396,29 @@
       "rediscovery": "For decades few mathematicians used proof checkers, because writing formal proofs was so laborious. Language models that draft such proofs have brought the idea back since the 2020s."
     },
     {
+      "id": "reverse-mode-differentiation",
+      "name": "Reverse-mode automatic differentiation",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1970,
+      "date_label": "1970",
+      "era": "atomic-digital",
+      "summary": "Linnainmaa described propagating derivatives backward through the intermediate operations of an executed calculation to evaluate sensitivities to many input variables.",
+      "novelty": "A scalar output gradient could be computed with work proportional to the forward computation.",
+      "sources": [
+        {
+          "title": "Baydin et al. · Automatic Differentiation in Machine Learning",
+          "url": "https://arxiv.org/abs/1502.05767",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "np-completeness",
       "name": "NP-completeness",
       "domain": "infrastructure-math",
@@ -2285,6 +3471,80 @@
           "title": "Dependent Type Theory — Theorem Proving in Lean 4",
           "url": "https://lean-lang.org/theorem_proving_in_lean4/Dependent-Type-Theory/?highlight=universes",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "finite-volume-cfd",
+      "name": "Finite-volume CFD with pressure correction",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1972,
+      "date_label": "1972",
+      "era": "atomic-digital",
+      "summary": "Patankar and Spalding published SIMPLE, a finite-volume approach to fluid flow in which momentum equations and pressure corrections are iterated to enforce continuity over discretized control volumes.",
+      "novelty": "Mass and momentum balances could be solved numerically for three-dimensional engineering flows.",
+      "sources": [
+        {
+          "title": "ASME · Suhas V. Patankar biography",
+          "url": "https://files.asme.org/Divisions/HTD/19304.pdf#page=2",
+          "kind": "institutional"
+        },
+        {
+          "title": "NAFEMS · Suhas Patankar",
+          "url": "https://www.nafems.org/downloads/edocs/2011_10_suhas_patankar.pdf#page=3",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "building-description-model",
+      "name": "Object-based building information model",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "system",
+      "layer": "L3",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 4,
+      "year": 1974,
+      "date_label": "1974",
+      "era": "atomic-digital",
+      "summary": "Eastman’s 1974 Building Description System report described tested shape data structures and an implemented element database under preliminary testing, for graphical editing, drawings and building analysis.",
+      "novelty": "A building could be represented as coordinated objects carrying geometry and descriptive information.",
+      "sources": [
+        {
+          "title": "Eastman et al. · An Outline of the Building Description System",
+          "url": "https://files.eric.ed.gov/fulltext/ED113833.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "lead-rubber-seismic-bearing",
+      "name": "Lead-rubber seismic isolation bearing",
+      "domain": "infrastructure-math",
+      "subdomain": "construction",
+      "kind": "device",
+      "layer": "L2",
+      "tier": 2,
+      "status": "demonstrated",
+      "trl": 5,
+      "year": 1977,
+      "date_label": "1977",
+      "era": "atomic-digital",
+      "summary": "Robinson and Tucker reported cyclic tests of a laminated rubber bearing with a central lead insert, combining lateral flexibility and plastic energy dissipation with vertical load capacity.",
+      "novelty": "An individual bearing could support gravity load while limiting seismic force transmission and dissipating motion.",
+      "sources": [
+        {
+          "title": "Robinson and Tucker · A lead-rubber shear damper",
+          "url": "https://bulletin.nzsee.org.nz/index.php/bnzsee/article/view/1144",
+          "kind": "paper"
         }
       ]
     },
@@ -2377,6 +3637,29 @@
       ]
     },
     {
+      "id": "interior-point-linear-optimization",
+      "name": "Polynomial-time interior-point optimization",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1984,
+      "date_label": "1984",
+      "era": "atomic-digital",
+      "summary": "Karmarkar published a polynomial-time linear-programming algorithm using projective transformations and feasible interior iterates.",
+      "novelty": "Large constrained optimization problems could be approached through the interior of the feasible region.",
+      "sources": [
+        {
+          "title": "Karmarkar · A new polynomial-time algorithm for linear programming",
+          "url": "https://www.stat.uchicago.edu/~lekheng/courses/302/classics/karmarkar.pdf",
+          "kind": "paper"
+        }
+      ]
+    },
+    {
       "id": "elliptic-curve-cryptography",
       "name": "Elliptic-curve cryptography mathematics",
       "domain": "infrastructure-math",
@@ -2396,6 +3679,52 @@
           "title": "2020 Eduard Rhein Technology Award — elliptic-curve cryptography",
           "url": "https://www.eduard-rhein-stiftung.de/en/fuer-die-erfindung-der-auf-elliptischen-kurven-basierenden-kryptographie/",
           "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "orthogonal-wavelet-bases",
+      "name": "Compactly supported orthogonal wavelets",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "theory",
+      "layer": "L0",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1988,
+      "date_label": "1988",
+      "era": "atomic-digital",
+      "summary": "Daubechies constructed families of orthonormal wavelet bases with compact support and increasing regularity, enabling multiresolution signal representation.",
+      "novelty": "Localized basis functions represented transient features at different scales.",
+      "sources": [
+        {
+          "title": "MacTutor · Daubechies",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Daubechies/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "pagerank-eigenvector-ranking",
+      "name": "PageRank eigenvector link analysis",
+      "domain": "infrastructure-math",
+      "subdomain": "algebra-analysis",
+      "kind": "technique",
+      "layer": "L2",
+      "tier": 2,
+      "status": "achieved",
+      "trl": 9,
+      "year": 1998,
+      "date_label": "1998",
+      "era": "contemporary",
+      "summary": "Page, Brin and colleagues ranked linked web documents using a stationary distribution of a link-following random walk with random jumps.",
+      "novelty": "Network importance could be computed recursively from the importance of incoming links.",
+      "sources": [
+        {
+          "title": "Page et al. · The PageRank Citation Ranking",
+          "url": "https://storm.cis.fordham.edu/~gweiss/selected-papers/classic-pagerank-paper.pdf",
+          "kind": "paper"
         }
       ]
     },
@@ -3070,6 +4399,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "trickling-filter-biofilm",
+      "to": "activated-sludge",
+      "type": "enables",
+      "note": "Biological oxidation of sewage provided a precedent for cultivating aerobic microbes in suspension.",
+      "confidence": "inferred"
+    },
+    {
       "from": "autoformalized-mathematics",
       "to": "ai-open-conjecture-proofs",
       "type": "requires",
@@ -3112,10 +4448,24 @@
       "confidence": "inferred"
     },
     {
-      "from": "algebra",
-      "to": "analytic-geometry",
-      "type": "requires",
-      "note": "Curves are written as algebraic equations.",
+      "to": "algebraic-topology",
+      "type": "enables",
+      "note": "Groups provide the algebraic structures used to encode loops and connectivity.",
+      "confidence": "inferred",
+      "from": "galois-group-theory"
+    },
+    {
+      "to": "algebraic-topology",
+      "type": "enables",
+      "note": "Eulerian incidence and connectivity inspired topological invariants independent of metric geometry.",
+      "confidence": "inferred",
+      "from": "graph-theory"
+    },
+    {
+      "from": "riemann-manifold-metric",
+      "to": "algebraic-topology",
+      "type": "enables",
+      "note": "Manifolds furnished the spaces whose connectivity Poincaré studied.",
       "confidence": "inferred"
     },
     {
@@ -3123,6 +4473,13 @@
       "to": "analytic-geometry",
       "type": "requires",
       "note": "The method was made to solve classical problems of geometry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "literal-symbolic-algebra",
+      "to": "analytic-geometry",
+      "type": "requires",
+      "note": "General symbolic equations gave coordinates and curve relations a reusable notation.",
       "confidence": "inferred"
     },
     {
@@ -3163,6 +4520,20 @@
     {
       "to": "arch-gravity-dam",
       "type": "enables",
+      "note": "Arch and buttress construction supplied precedents for distributing structural thrust.",
+      "confidence": "inferred",
+      "from": "gothic-rib-vault-buttressing"
+    },
+    {
+      "from": "hydroelectric",
+      "to": "arch-gravity-dam",
+      "type": "enables",
+      "note": "Revenue from hydroelectric power helped justify and repay very large concrete dams.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "arch-gravity-dam",
+      "type": "enables",
       "note": "Arch action transmits horizontal loads through compression into the abutments.",
       "confidence": "inferred",
       "from": "masonry-arch"
@@ -3187,6 +4558,20 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "geometry",
+      "to": "aryabhata-sine-tables",
+      "type": "requires",
+      "note": "Half-chords were defined by the geometry of circles.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "asymmetric-ro-membrane",
+      "type": "requires",
+      "note": "The osmotic pressure difference establishes the driving force for separation.",
+      "confidence": "inferred",
+      "from": "thermodynamics"
     },
     {
       "to": "autoformalized-mathematics",
@@ -3215,6 +4600,13 @@
       "type": "enables",
       "note": "Learned models could flag faults from continuous sensor data.",
       "confidence": "projected"
+    },
+    {
+      "to": "automated-urban-water-reuse",
+      "type": "enables",
+      "note": "Central acquisition of water infrastructure measurements and pump control supports coordinated automation.",
+      "confidence": "projected",
+      "from": "municipal-water-scada"
     },
     {
       "from": "potable-water-reuse",
@@ -3259,6 +4651,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "lead-rubber-seismic-bearing",
+      "to": "base-isolation",
+      "type": "requires",
+      "note": "The bearing was tested before deployment in the isolated William Clayton Building.",
+      "confidence": "inferred"
+    },
+    {
       "from": "reinforced-concrete",
       "to": "base-isolation",
       "type": "requires",
@@ -3266,17 +4665,38 @@
       "confidence": "inferred"
     },
     {
-      "from": "vulcanized-rubber",
-      "to": "base-isolation",
+      "from": "probability-theory",
+      "to": "bayes-inverse-probability",
       "type": "requires",
-      "note": "The bearings are layers of rubber and steel around a lead core.",
+      "note": "Conditional probabilities of outcomes make inference over unknown probabilities possible.",
       "confidence": "inferred"
     },
     {
-      "from": "algebra",
+      "from": "decimal-algorism",
+      "to": "binary-arithmetic",
+      "type": "derives-from",
+      "note": "Base-two notation applies positional arithmetic rules with two digit values.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "literal-symbolic-algebra",
+      "to": "binomial-combinatorics",
+      "type": "enables",
+      "note": "Symbolic powers and coefficients supplied a representation for combination counts.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "binary-arithmetic",
+      "to": "boolean-algebra",
+      "type": "enables",
+      "note": "Two-valued arithmetic provided an antecedent for a calculus of two-valued logical quantities.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "literal-symbolic-algebra",
       "to": "boolean-algebra",
       "type": "derives-from",
-      "note": "Boole extended algebraic method to logic.",
+      "note": "Symbolic transformations with literal variables provided Boole with a model of formal calculation.",
       "confidence": "inferred"
     },
     {
@@ -3299,6 +4719,20 @@
       "type": "enables",
       "note": "Electrochemical cells split salt solution into acid and alkali.",
       "confidence": "projected"
+    },
+    {
+      "from": "interactive-geometric-cad",
+      "to": "building-description-model",
+      "type": "enables",
+      "note": "Interactive graphical editing supplied the interface for composing building geometry.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "steel-frame-curtain-wall",
+      "to": "building-description-model",
+      "type": "enables",
+      "note": "The separation of enclosure and load-bearing frame supplies distinct geometric building elements for the model.",
+      "confidence": "inferred"
     },
     {
       "to": "building-electrical-grounding",
@@ -3336,6 +4770,13 @@
       "from": "calculus"
     },
     {
+      "from": "dedekind-real-number-cuts",
+      "to": "cantorian-set-theory",
+      "type": "enables",
+      "note": "Ordered sets of rationals offered a foundational construction of the continuum.",
+      "confidence": "inferred"
+    },
+    {
       "to": "cast-iron-water-mains",
       "type": "enables",
       "note": "Channels and reservoirs for water conveyance furnished supply and available hydraulic head.",
@@ -3350,15 +4791,22 @@
       "from": "cast-iron"
     },
     {
+      "from": "calculus",
+      "to": "cauchy-limit-analysis",
+      "type": "requires",
+      "note": "Limits put differential and integral operations on a rigorous footing.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cubic-equation-radicals",
       "to": "complex-numbers",
-      "type": "derives-from",
-      "note": "Bombelli extended algebraic manipulation to imaginary quantities in solving cubic equations.",
+      "type": "requires",
+      "note": "The irreducible cubic case forced computation with square roots of negative quantities.",
       "confidence": "documented",
-      "from": "algebra",
       "sources": [
         {
-          "title": "Rafael Bombelli — MacTutor History of Mathematics",
-          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/",
+          "title": "MacTutor · Quadratic and higher equations",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Quadratic_etc_equations/",
           "kind": "institutional"
         }
       ]
@@ -3371,11 +4819,32 @@
       "from": "fourier-analysis"
     },
     {
+      "from": "interior-point-linear-optimization",
+      "to": "compressed-sensing",
+      "type": "enables",
+      "note": "Convex reconstruction can use interior-point solvers.",
+      "confidence": "inferred"
+    },
+    {
       "to": "compressed-sensing",
       "type": "enables",
       "note": "L1 norm minimization can be formulated as a linear program to find sparse solutions.",
       "confidence": "inferred",
       "from": "linear-programming"
+    },
+    {
+      "from": "orthogonal-wavelet-bases",
+      "to": "compressed-sensing",
+      "type": "enables",
+      "note": "Sparse wavelet representations enable reconstruction from undersampled signals.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "continuous-concrete-slipform",
+      "to": "concrete-3d-printing",
+      "type": "enables",
+      "note": "Layer-by-layer continuous casting provided experience with material deposition and setting.",
+      "confidence": "inferred"
     },
     {
       "from": "industrial-robot",
@@ -3389,6 +4858,13 @@
       "to": "concrete-3d-printing",
       "type": "requires",
       "note": "The printed mix is a fast-setting cement mortar.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "precast-prestressed-bridge-girder",
+      "to": "concrete-3d-printing",
+      "type": "enables",
+      "note": "Prefabricated structural bridge elements provide precedents for off-site deck fabrication.",
       "confidence": "inferred"
     },
     {
@@ -3420,11 +4896,46 @@
       ]
     },
     {
+      "from": "reinforced-concrete",
+      "to": "continuous-concrete-slipform",
+      "type": "enables",
+      "note": "A continuous reinforced wall can carry its own weight after setting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "algebra",
+      "to": "cubic-equation-radicals",
+      "type": "requires",
+      "note": "Equation transformations and radical solutions of quadratics furnished the method.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "nyquist-stability-criterion",
+      "to": "cybernetics",
+      "type": "enables",
+      "note": "Feedback stability supplied a mathematical tool for general control theory.",
+      "confidence": "inferred"
+    },
+    {
       "to": "cybernetics",
       "type": "enables",
       "note": "Existing negative-feedback control devices exemplified the regulation mechanisms formalized in cybernetics.",
       "confidence": "inferred",
       "from": "pid-feedback-control"
+    },
+    {
+      "from": "place-value-zero",
+      "to": "decimal-algorism",
+      "type": "requires",
+      "note": "Indian decimal positions and zero underpin the written digit operations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "weierstrass-epsilon-delta",
+      "to": "dedekind-real-number-cuts",
+      "type": "enables",
+      "note": "Analysis motivated a precise construction of the complete ordered real field.",
+      "confidence": "inferred"
     },
     {
       "to": "dependent-type-theory",
@@ -3509,6 +5020,27 @@
       "from": "graph-theory"
     },
     {
+      "from": "geometry",
+      "to": "diophantine-syncopated-algebra",
+      "type": "enables",
+      "note": "Earlier Greek work on numerical relations and rational quantities provided the setting.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "district-heating-cogeneration",
+      "to": "district-chilled-water-network",
+      "type": "enables",
+      "note": "Shared insulated piping and centralized thermal distribution were adapted for cooling.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "mechanical-air-conditioning",
+      "to": "district-chilled-water-network",
+      "type": "requires",
+      "note": "Central chilling supplies cooling to distributed building heat exchangers.",
+      "confidence": "inferred"
+    },
+    {
       "to": "dynamic-programming",
       "type": "enables",
       "note": "Multistage dynamical decisions require modeling how actions change the state over time.",
@@ -3565,6 +5097,13 @@
       "from": "urban-drainage"
     },
     {
+      "from": "ziegler-natta-polymerization",
+      "to": "engineered-landfill-liner",
+      "type": "enables",
+      "note": "Low-pressure catalysis made high-density polyethylene suitable for tough synthetic liners.",
+      "confidence": "inferred"
+    },
+    {
       "from": "electronic-computer",
       "to": "error-correcting-codes",
       "type": "enables",
@@ -3593,11 +5132,18 @@
       "confidence": "inferred"
     },
     {
-      "to": "finite-element-method",
-      "type": "enables",
-      "note": "Variational energy formulations can be discretized into stiffness equations for structural analysis.",
-      "confidence": "inferred",
-      "from": "analytical-mechanics"
+      "from": "ironworking",
+      "to": "ferrocement-wire-mesh",
+      "type": "requires",
+      "note": "Iron reinforcement takes tensile stress in the thin mortar shell.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "portland-cement",
+      "to": "ferrocement-wire-mesh",
+      "type": "requires",
+      "note": "Cement mortar provides the rigid mineral matrix.",
+      "confidence": "inferred"
     },
     {
       "from": "electronic-computer",
@@ -3611,6 +5157,13 @@
       "to": "finite-element-method",
       "type": "requires",
       "note": "The pieces are assembled into one large matrix equation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "navier-elastic-beam-theory",
+      "to": "finite-element-method",
+      "type": "enables",
+      "note": "Discretized structural stiffness generalizes elastic-member analysis.",
       "confidence": "inferred"
     },
     {
@@ -3633,6 +5186,34 @@
       "note": "Vector derivatives characterize strain and displacement fields in structural elements.",
       "confidence": "inferred",
       "from": "vector-calculus"
+    },
+    {
+      "to": "finite-volume-cfd",
+      "type": "enables",
+      "note": "Flow equations describe continuous changes in momentum and mass.",
+      "confidence": "inferred",
+      "from": "differential-equations"
+    },
+    {
+      "to": "finite-volume-cfd",
+      "type": "enables",
+      "note": "Numerical pressure and velocity iterations require repeated numerical solution.",
+      "confidence": "inferred",
+      "from": "electronic-computer"
+    },
+    {
+      "to": "finite-volume-cfd",
+      "type": "requires",
+      "note": "Flux divergence and integral conservation equations underpin discretized flow balances.",
+      "confidence": "inferred",
+      "from": "vector-calculus"
+    },
+    {
+      "from": "gaussian-error-model",
+      "to": "fisher-maximum-likelihood",
+      "type": "enables",
+      "note": "The likelihood of noisy observations generalizes Gaussian estimation.",
+      "confidence": "inferred"
     },
     {
       "to": "fourier-analysis",
@@ -3677,6 +5258,20 @@
       "from": "probability-theory"
     },
     {
+      "from": "calculus",
+      "to": "gauss-intrinsic-curvature",
+      "type": "requires",
+      "note": "Differentiation of the metric provides intrinsic surface curvature.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "bayes-inverse-probability",
+      "to": "gaussian-error-model",
+      "type": "enables",
+      "note": "Inverse probability supplied a framework for inferring true quantities from noisy observations.",
+      "confidence": "inferred"
+    },
+    {
       "to": "gaussian-error-model",
       "type": "enables",
       "note": "Gauss tied the probability law of errors to the least-squares criterion for observations.",
@@ -3719,11 +5314,25 @@
       "from": "axiomatic-set-theory"
     },
     {
+      "from": "peano-arithmetic-axioms",
+      "to": "godel-incompleteness",
+      "type": "requires",
+      "note": "Explicit arithmetic axioms provided a system whose proofs could be encoded as integers.",
+      "confidence": "inferred"
+    },
+    {
       "to": "godel-incompleteness",
       "type": "requires",
       "note": "Incompleteness depends on formally encoded predicates, formulas, axioms and rules of deduction.",
       "confidence": "inferred",
       "from": "predicate-logic"
+    },
+    {
+      "from": "masonry-arch",
+      "to": "gothic-rib-vault-buttressing",
+      "type": "requires",
+      "note": "Ribs and buttresses combine pointed arches to resolve masonry thrust.",
+      "confidence": "inferred"
     },
     {
       "to": "grade-separated-interchange",
@@ -3747,11 +5356,53 @@
       "from": "iron-truss-bridge"
     },
     {
+      "from": "binomial-combinatorics",
+      "to": "graph-theory",
+      "type": "enables",
+      "note": "Counting arrangements and incidences supplied the discrete reasoning used in path and degree problems.",
+      "confidence": "inferred"
+    },
+    {
       "to": "graph-theory",
       "type": "enables",
       "note": "The bridge problem abstracts spatial adjacency from cartographic geometry into a set of discrete connections.",
       "confidence": "inferred",
       "from": "geometry"
+    },
+    {
+      "from": "tunnel-boring-machine",
+      "to": "hard-rock-disc-cutterhead",
+      "type": "enables",
+      "note": "Full-face rotary excavation supplies the machine and loading arrangement.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "hartley-information-bandwidth",
+      "type": "enables",
+      "note": "Frequency decomposition supplies the definition of signal bandwidth.",
+      "confidence": "inferred",
+      "from": "fourier-analysis"
+    },
+    {
+      "to": "hartley-information-bandwidth",
+      "type": "enables",
+      "note": "Telephone transmission posed the problem of limited bandwidth.",
+      "confidence": "inferred",
+      "from": "telephone"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "hilbert-function-space",
+      "type": "enables",
+      "note": "Orthogonal expansions motivated treating functions as infinite-dimensional vectors.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lebesgue-measure-integral",
+      "to": "hilbert-function-space",
+      "type": "enables",
+      "note": "Measure-theoretic integration supplies inner products for square-integrable functions.",
+      "confidence": "inferred"
     },
     {
       "to": "hot-mix-asphalt",
@@ -3768,10 +5419,17 @@
       "from": "petroleum"
     },
     {
-      "from": "fourier-analysis",
+      "to": "information-theory",
+      "type": "derives-from",
+      "note": "The logarithmic information measure and bandwidth constraint anticipated the general probabilistic theory.",
+      "confidence": "inferred",
+      "from": "hartley-information-bandwidth"
+    },
+    {
+      "from": "kolmogorov-probability-axioms",
       "to": "information-theory",
       "type": "enables",
-      "note": "Channels are described by the range of frequencies they carry.",
+      "note": "Entropy and noisy-channel models rest on mathematical probability distributions.",
       "confidence": "inferred"
     },
     {
@@ -3779,6 +5437,13 @@
       "to": "information-theory",
       "type": "requires",
       "note": "Information is defined from the probability of each message.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "statistical-mechanics",
+      "to": "information-theory",
+      "type": "enables",
+      "note": "Shannon's entropy has the same form as the measure used in statistical mechanics.",
       "confidence": "inferred"
     },
     {
@@ -3808,6 +5473,20 @@
           "kind": "institutional"
         }
       ]
+    },
+    {
+      "from": "kkt-constrained-optimality",
+      "to": "interior-point-linear-optimization",
+      "type": "enables",
+      "note": "Constrained optimality conditions provide the mathematical setting for interior methods.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "linear-programming",
+      "to": "interior-point-linear-optimization",
+      "type": "derives-from",
+      "note": "Karmarkar supplied a new method for existing linear programs.",
+      "confidence": "inferred"
     },
     {
       "from": "coke-smelting",
@@ -3845,6 +5524,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "navier-elastic-beam-theory",
+      "to": "iron-truss-bridge",
+      "type": "enables",
+      "note": "Structural analysis made calculated forces and deflections practical.",
+      "confidence": "inferred"
+    },
+    {
       "to": "iron-truss-bridge",
       "type": "enables",
       "note": "Triangulated frames established the axial-force load path later implemented in iron.",
@@ -3874,10 +5560,38 @@
     },
     {
       "to": "kalman-filter",
+      "type": "enables",
+      "note": "The duality of optimal linear regulation and estimation relates the two Riccati formulations.",
+      "confidence": "inferred",
+      "from": "linear-quadratic-regulator"
+    },
+    {
+      "to": "kalman-filter",
       "type": "requires",
       "note": "State transitions, observation operators and error covariances are represented and propagated as matrices.",
       "confidence": "inferred",
       "from": "matrix-algebra"
+    },
+    {
+      "from": "linear-programming",
+      "to": "kkt-constrained-optimality",
+      "type": "enables",
+      "note": "Linear optimization provides a special case of constrained nonlinear optimization.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "lebesgue-measure-integral",
+      "to": "kolmogorov-probability-axioms",
+      "type": "requires",
+      "note": "Countably additive measure is the mathematical model of probability.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probability-theory",
+      "to": "kolmogorov-probability-axioms",
+      "type": "derives-from",
+      "note": "The axioms formalized existing probability theory.",
+      "confidence": "inferred"
     },
     {
       "to": "lambda-calculus",
@@ -3894,6 +5608,27 @@
       "from": "predicate-logic"
     },
     {
+      "to": "laplace-integral-transform",
+      "type": "enables",
+      "note": "Analytical treatment of gravitational motion supplied differential and integral problems.",
+      "confidence": "inferred",
+      "from": "analytical-mechanics"
+    },
+    {
+      "from": "probability-theory",
+      "to": "laplace-integral-transform",
+      "type": "enables",
+      "note": "Laplace applied transforms to probability problems and generating functions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "vulcanized-rubber",
+      "to": "lead-rubber-seismic-bearing",
+      "type": "requires",
+      "note": "Elastomeric layers deform laterally while supporting compressive loads.",
+      "confidence": "inferred"
+    },
+    {
       "from": "calculus",
       "to": "least-squares",
       "type": "requires",
@@ -3905,6 +5640,34 @@
       "to": "least-squares",
       "type": "enables",
       "note": "Astronomers needed orbits calculated from scattered observations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "triangulation-surveying",
+      "to": "least-squares",
+      "type": "enables",
+      "note": "Overdetermined survey networks created demand for reconciliation of inconsistent measurements.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cantorian-set-theory",
+      "to": "lebesgue-measure-integral",
+      "type": "requires",
+      "note": "Measure is defined over specified families of sets.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "dedekind-real-number-cuts",
+      "to": "lebesgue-measure-integral",
+      "type": "enables",
+      "note": "Completeness of the real numbers supports convergence and measures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "decimal-algorism",
+      "to": "liber-abaci-arithmetic",
+      "type": "derives-from",
+      "note": "Fibonacci introduced the Arabic calculation methods to his merchant readers.",
       "confidence": "inferred"
     },
     {
@@ -3950,6 +5713,55 @@
       "confidence": "inferred"
     },
     {
+      "to": "linear-quadratic-regulator",
+      "type": "enables",
+      "note": "Quadratic value functions turn the dynamic-programming equation into Riccati equations.",
+      "confidence": "inferred",
+      "from": "dynamic-programming"
+    },
+    {
+      "to": "linear-quadratic-regulator",
+      "type": "requires",
+      "note": "State-space matrices represent the linear dynamics and quadratic costs.",
+      "confidence": "inferred",
+      "from": "matrix-algebra"
+    },
+    {
+      "to": "linear-quadratic-regulator",
+      "type": "enables",
+      "note": "Optimal-control theory supplies the continuous-time state and adjoint formulation.",
+      "confidence": "inferred",
+      "from": "pontryagin-maximum-principle"
+    },
+    {
+      "from": "algebra",
+      "to": "literal-symbolic-algebra",
+      "type": "requires",
+      "note": "Algebraic equation manipulations supply the underlying operations expressed in literal notation.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cubic-equation-radicals",
+      "to": "literal-symbolic-algebra",
+      "type": "enables",
+      "note": "General equation-solving motivated manipulation of coefficients as letters.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "literal-symbolic-algebra",
+      "type": "enables",
+      "note": "Syncopated notation for unknowns preceded fully literal algebraic notation.",
+      "confidence": "inferred",
+      "from": "diophantine-syncopated-algebra"
+    },
+    {
+      "to": "logarithms",
+      "type": "enables",
+      "note": "Written positional calculation and fractions furnished numerical table construction.",
+      "confidence": "inferred",
+      "from": "liber-abaci-arithmetic"
+    },
+    {
       "from": "place-value-zero",
       "to": "logarithms",
       "type": "requires",
@@ -3962,6 +5774,13 @@
       "type": "enables",
       "note": "Printing spread long tables without copying errors multiplying.",
       "confidence": "inferred"
+    },
+    {
+      "to": "low-energy-desalination",
+      "type": "enables",
+      "note": "Flow and mass-transfer simulation can optimize hydraulic losses and membrane module performance.",
+      "confidence": "projected",
+      "from": "finite-volume-cfd"
     },
     {
       "from": "metal-organic-framework",
@@ -3978,18 +5797,25 @@
       "confidence": "projected"
     },
     {
-      "to": "macadam-pavement",
-      "type": "enables",
-      "note": "Earlier graded paved roads established the practice of preparing a foundation for surface layers.",
-      "confidence": "inferred",
-      "from": "roman-roads"
-    },
-    {
       "from": "roman-surveying",
       "to": "macadam-pavement",
       "type": "enables",
       "confidence": "inferred",
       "note": "Sighting and leveling instruments descended from ancient surveying equipment allow a road surveyor to establish grades and drainage."
+    },
+    {
+      "from": "telford-drained-roadbed",
+      "to": "macadam-pavement",
+      "type": "enables",
+      "note": "The contemporary engineered-road tradition established the importance of surface drainage and durable aggregate.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "probability-theory",
+      "to": "markov-dependent-chains",
+      "type": "requires",
+      "note": "Transition probabilities extend probability models to dependent sequences.",
+      "confidence": "inferred"
     },
     {
       "from": "mudbrick-construction",
@@ -4041,6 +5867,20 @@
       "confidence": "inferred"
     },
     {
+      "from": "bayes-inverse-probability",
+      "to": "metropolis-mcmc",
+      "type": "enables",
+      "note": "The method later supported numerical sampling of Bayesian posterior distributions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "markov-dependent-chains",
+      "to": "metropolis-mcmc",
+      "type": "requires",
+      "note": "The sampling procedure constructs a Markov chain with a target stationary distribution.",
+      "confidence": "inferred"
+    },
+    {
       "to": "metropolis-mcmc",
       "type": "derives-from",
       "note": "The algorithm extends computational random sampling by accepting or rejecting a proposed transition probabilistically.",
@@ -4076,6 +5916,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "nuclear-fission",
+      "to": "monte-carlo-method",
+      "type": "enables",
+      "note": "Following neutrons through fissile material was an early problem that suited random sampling.",
+      "confidence": "inferred"
+    },
+    {
       "from": "probability-theory",
       "to": "monte-carlo-method",
       "type": "requires",
@@ -4097,18 +5944,53 @@
       "confidence": "inferred"
     },
     {
+      "to": "municipal-water-scada",
+      "type": "enables",
+      "note": "A distributed pressurized pipe network supplies the pumping and measurement points.",
+      "confidence": "inferred",
+      "from": "cast-iron-water-mains"
+    },
+    {
+      "to": "municipal-water-scada",
+      "type": "enables",
+      "note": "Remote transmission of equipment status and commands had been demonstrated in utility supervision.",
+      "confidence": "inferred",
+      "from": "grid-protection-scada"
+    },
+    {
+      "from": "analytical-mechanics",
+      "to": "navier-elastic-beam-theory",
+      "type": "enables",
+      "note": "Continuum mechanics and elastic equilibrium extended mechanics to deformable structures.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "archimedean-statics",
+      "to": "navier-elastic-beam-theory",
+      "type": "requires",
+      "note": "Force and moment equilibrium underlie beam calculations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fisher-maximum-likelihood",
+      "to": "neyman-pearson-testing",
+      "type": "requires",
+      "note": "Likelihood ratios compare competing statistical models.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "analytical-mechanics",
+      "to": "noether-symmetry-conservation",
+      "type": "requires",
+      "note": "The action principle provides the variational equations to which the theorem applies.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "saccheri-quadrilateral",
       "to": "non-euclidean-geometry",
       "type": "derives-from",
-      "note": "Lobachevsky replaced the Euclidean parallel axiom while investigating its consequences.",
-      "confidence": "documented",
-      "from": "geometry",
-      "sources": [
-        {
-          "title": "Non-Euclidean geometry — MacTutor History of Mathematics",
-          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/",
-          "kind": "institutional"
-        }
-      ]
+      "note": "Deducing consequences of non-right summit angles opened a route to non-Euclidean geometry.",
+      "confidence": "inferred"
     },
     {
       "from": "boolean-algebra",
@@ -4139,6 +6021,62 @@
       "confidence": "inferred"
     },
     {
+      "from": "laplace-integral-transform",
+      "to": "nyquist-stability-criterion",
+      "type": "enables",
+      "note": "Complex-frequency transfer functions express the behavior of linear feedback loops.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "pid-feedback-control",
+      "to": "nyquist-stability-criterion",
+      "type": "enables",
+      "note": "Feedback controllers motivate stability criteria based on loop response.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "fast-fourier-transform",
+      "to": "orthogonal-wavelet-bases",
+      "type": "enables",
+      "note": "Efficient spectral computation provided a counterpart to localized basis transforms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "hilbert-function-space",
+      "to": "orthogonal-wavelet-bases",
+      "type": "requires",
+      "note": "Wavelet bases use orthogonality and completeness in square-integrable function spaces.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "graph-theory",
+      "to": "pagerank-eigenvector-ranking",
+      "type": "requires",
+      "note": "Directed hyperlinks form the adjacency structure of the random walk.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "markov-dependent-chains",
+      "to": "pagerank-eigenvector-ranking",
+      "type": "requires",
+      "note": "A stationary Markov-chain distribution ranks the graph vertices.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "predicate-logic",
+      "to": "peano-arithmetic-axioms",
+      "type": "enables",
+      "note": "Formal quantifiers and predicates provided machinery for explicit arithmetic axioms.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "centrifugal-governor",
+      "to": "pid-feedback-control",
+      "type": "enables",
+      "note": "Governors showed that measured error could steer a machine, and that it could also oscillate.",
+      "confidence": "inferred"
+    },
+    {
       "to": "pid-feedback-control",
       "type": "requires",
       "note": "Steering dynamics and feedback corrections are modeled with differential equations.",
@@ -4158,6 +6096,13 @@
       "note": "Hydrostatic equilibrium explains the water load on the temporary enclosure and the need for bracing.",
       "confidence": "inferred",
       "from": "archimedean-statics"
+    },
+    {
+      "from": "pozzolanic-harbor-breakwater",
+      "to": "piled-cofferdam",
+      "type": "enables",
+      "note": "Marine hydraulic-concrete works established practical methods for foundations in water.",
+      "confidence": "inferred"
     },
     {
       "to": "piled-cofferdam",
@@ -4216,6 +6161,48 @@
       "from": "steam-engine"
     },
     {
+      "from": "analytical-mechanics",
+      "to": "poincare-dynamical-chaos",
+      "type": "enables",
+      "note": "Qualitative methods investigated the differential equations of celestial dynamics.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "poincare-dynamical-chaos",
+      "type": "enables",
+      "note": "The celestial-mechanics perturbation tradition provided problems for Poincaré’s qualitative analysis.",
+      "confidence": "inferred",
+      "from": "laplace-integral-transform"
+    },
+    {
+      "from": "analytical-mechanics",
+      "to": "pontryagin-maximum-principle",
+      "type": "enables",
+      "note": "Hamiltonian variational reasoning appears in the optimal control conditions.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "kkt-constrained-optimality",
+      "to": "pontryagin-maximum-principle",
+      "type": "enables",
+      "note": "Constrained optimization motivates multiplier methods for control over time.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "pontryagin-maximum-principle",
+      "type": "enables",
+      "note": "Symmetry and conservation analysis informs the Hamiltonian treatment of controlled dynamics.",
+      "confidence": "inferred",
+      "from": "noether-symmetry-conservation"
+    },
+    {
+      "to": "pontryagin-maximum-principle",
+      "type": "enables",
+      "note": "Qualitative differential dynamics motivated the study of reachable trajectories and their optimization.",
+      "confidence": "inferred",
+      "from": "poincare-dynamical-chaos"
+    },
+    {
       "from": "activated-sludge",
       "to": "potable-water-reuse",
       "type": "enables",
@@ -4248,6 +6235,20 @@
       "to": "pound-lock",
       "type": "enables",
       "note": "Cargo boats needed a safer way past changes in canal level.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-concrete",
+      "to": "pozzolanic-harbor-breakwater",
+      "type": "requires",
+      "note": "Hydraulic lime-pozzolan concrete hardened in submerged marine works.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "prestressed-concrete",
+      "to": "precast-prestressed-bridge-girder",
+      "type": "requires",
+      "note": "Pretensioned or post-tensioned steel compresses the concrete girder.",
       "confidence": "inferred"
     },
     {
@@ -4293,6 +6294,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "binomial-combinatorics",
+      "to": "probability-theory",
+      "type": "enables",
+      "note": "The triangle supplies exact counts for possible outcomes in repeated games.",
+      "confidence": "inferred"
+    },
+    {
       "to": "proof-assistant",
       "type": "enables",
       "note": "Automath and later systems use abstraction and application to represent binding and proof terms.",
@@ -4335,6 +6343,13 @@
       "confidence": "projected"
     },
     {
+      "from": "hard-rock-disc-cutterhead",
+      "to": "rapid-tunneling",
+      "type": "enables",
+      "note": "Disc cutting allows continuous excavation through competent rock.",
+      "confidence": "projected"
+    },
+    {
       "from": "industrial-robot",
       "to": "rapid-tunneling",
       "type": "enables",
@@ -4356,6 +6371,13 @@
       "confidence": "projected"
     },
     {
+      "from": "ferrocement-wire-mesh",
+      "to": "reinforced-concrete",
+      "type": "enables",
+      "note": "The thin iron-mortar composite demonstrated the material principle of embedding tensile reinforcement.",
+      "confidence": "inferred"
+    },
+    {
       "from": "ironworking",
       "to": "reinforced-concrete",
       "type": "requires",
@@ -4363,10 +6385,31 @@
       "confidence": "inferred"
     },
     {
+      "to": "reinforced-concrete",
+      "type": "enables",
+      "note": "Elastic stress and bending calculations helped engineers proportion composite structural members.",
+      "confidence": "inferred",
+      "from": "navier-elastic-beam-theory"
+    },
+    {
       "from": "portland-cement",
       "to": "reinforced-concrete",
       "type": "requires",
       "note": "Reinforced concrete uses Portland cement.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "calculus",
+      "to": "reverse-mode-differentiation",
+      "type": "requires",
+      "note": "The chain rule propagates derivatives backward through elementary operations.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "electronic-computer",
+      "to": "reverse-mode-differentiation",
+      "type": "enables",
+      "note": "An executed calculation supplies intermediate values for reverse accumulation.",
       "confidence": "inferred"
     },
     {
@@ -4377,6 +6420,20 @@
       "confidence": "inferred"
     },
     {
+      "to": "reverse-osmosis",
+      "type": "requires",
+      "note": "The practical Loeb–Sourirajan membrane was scaled up at the 1965 Coalinga plant.",
+      "confidence": "documented",
+      "from": "asymmetric-ro-membrane",
+      "sources": [
+        {
+          "title": "UCLA Samueli · Clean Water for All",
+          "url": "https://samueli.ucla.edu/clean-water/",
+          "kind": "institutional"
+        }
+      ]
+    },
+    {
       "from": "polyethylene",
       "to": "reverse-osmosis",
       "type": "enables",
@@ -4384,11 +6441,25 @@
       "confidence": "inferred"
     },
     {
-      "from": "thermodynamics",
-      "to": "reverse-osmosis",
-      "type": "requires",
-      "note": "The pressure needed follows from the thermodynamics of salt solutions.",
+      "from": "gauss-intrinsic-curvature",
+      "to": "riemann-manifold-metric",
+      "type": "derives-from",
+      "note": "Riemann generalized intrinsic metrics and curvature to arbitrary dimension.",
       "confidence": "inferred"
+    },
+    {
+      "from": "non-euclidean-geometry",
+      "to": "riemann-manifold-metric",
+      "type": "enables",
+      "note": "Non-Euclidean models established that geometries could depart from Euclid.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "robotic-building-construction",
+      "type": "enables",
+      "note": "Object geometry and construction attributes support machine-readable building fabrication.",
+      "confidence": "projected",
+      "from": "building-description-model"
     },
     {
       "from": "concrete-3d-printing",
@@ -4426,11 +6497,32 @@
       "confidence": "projected"
     },
     {
+      "from": "grooved-rolling-mill",
+      "to": "rolled-i-beam",
+      "type": "requires",
+      "note": "Profiled rolls formed constant-section structural members.",
+      "confidence": "inferred"
+    },
+    {
       "to": "rolled-i-beam",
       "type": "requires",
       "note": "Hot-workable iron stock can be shaped to carry bending loads with rolled flanges and web.",
       "confidence": "inferred",
       "from": "ironworking"
+    },
+    {
+      "from": "navier-elastic-beam-theory",
+      "to": "rolled-i-beam",
+      "type": "enables",
+      "note": "The relation between cross-sectional geometry and bending efficiency favors deep flanges.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "puddling-wrought-iron",
+      "to": "rolled-i-beam",
+      "type": "requires",
+      "note": "Puddling furnished wrought iron for early rolled sections.",
+      "confidence": "inferred"
     },
     {
       "from": "ironworking",
@@ -4468,6 +6560,13 @@
       "from": "twisted-cord"
     },
     {
+      "from": "geometry",
+      "to": "saccheri-quadrilateral",
+      "type": "derives-from",
+      "note": "Saccheri examined alternatives to the parallel postulate.",
+      "confidence": "inferred"
+    },
+    {
       "from": "portland-cement",
       "to": "sanitary-sewer",
       "type": "requires",
@@ -4475,10 +6574,10 @@
       "confidence": "inferred"
     },
     {
-      "from": "steam-engine",
+      "from": "sewer-lift-pumping-station",
       "to": "sanitary-sewer",
       "type": "requires",
-      "note": "Steam pumps lifted the sewage where gravity could not carry it.",
+      "note": "The low-level interceptors required mechanical lifting to the outfall.",
       "confidence": "inferred"
     },
     {
@@ -4486,6 +6585,13 @@
       "to": "sanitary-sewer",
       "type": "derives-from",
       "note": "It scales the covered street drain up to a whole metropolis.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "wind-pumped-polder",
+      "to": "sanitary-sewer",
+      "type": "enables",
+      "note": "Large drainage systems provided experience with coordinated channels and pumping.",
       "confidence": "inferred"
     },
     {
@@ -4543,6 +6649,20 @@
       "type": "requires",
       "note": "Cracks matter most because they let water reach the reinforcing steel.",
       "confidence": "projected"
+    },
+    {
+      "from": "steam-engine",
+      "to": "sewer-lift-pumping-station",
+      "type": "requires",
+      "note": "Steam-driven beam engines lifted sewage to the outfall reservoir.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "urban-drainage",
+      "to": "sewer-lift-pumping-station",
+      "type": "enables",
+      "note": "The intercepted sewage flow was collected in underground drainage channels.",
+      "confidence": "inferred"
     },
     {
       "from": "tally-marks",
@@ -4643,6 +6763,20 @@
       ]
     },
     {
+      "to": "spun-wire-suspension-cable",
+      "type": "enables",
+      "note": "Parallel iron wires demonstrated tensile load sharing before large cables were spun in place.",
+      "confidence": "inferred",
+      "from": "wire-suspension-footbridge"
+    },
+    {
+      "from": "fisher-maximum-likelihood",
+      "to": "statistical-experiment-design",
+      "type": "enables",
+      "note": "Likelihood-based estimation underpins the statistical analysis of designed experiments.",
+      "confidence": "inferred"
+    },
+    {
       "to": "statistical-experiment-design",
       "type": "enables",
       "note": "Normal error models underlie classical tests and analysis of variance.",
@@ -4692,6 +6826,20 @@
       ]
     },
     {
+      "from": "skyscraper",
+      "to": "steel-frame-curtain-wall",
+      "type": "enables",
+      "note": "Frame-supported floors allow an independent facade.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "building-description-model",
+      "to": "structural-digital-twin",
+      "type": "enables",
+      "note": "Object-based geometry and attributes can be connected to observations in a maintained model.",
+      "confidence": "projected"
+    },
+    {
       "to": "structural-digital-twin",
       "type": "enables",
       "note": "Sparse recovery can infer structural response from limited distributed measurements.",
@@ -4734,11 +6882,25 @@
       "from": "metropolis-mcmc"
     },
     {
+      "to": "structural-digital-twin",
+      "type": "enables",
+      "note": "Statistical detection tests can distinguish damage signals from measurement noise at controlled false-alarm rates.",
+      "confidence": "projected",
+      "from": "neyman-pearson-testing"
+    },
+    {
       "to": "structural-tuned-mass-damper",
       "type": "enables",
       "note": "Coupled vibration equations allow the auxiliary mass and its stiffness to be selected for a structural mode.",
       "confidence": "inferred",
       "from": "analytical-mechanics"
+    },
+    {
+      "to": "structural-tuned-mass-damper",
+      "type": "enables",
+      "note": "Quadratic vibration-response objectives enable optimization of damping and feedback.",
+      "confidence": "inferred",
+      "from": "linear-quadratic-regulator"
     },
     {
       "to": "structural-tuned-mass-damper",
@@ -4762,6 +6924,13 @@
       "confidence": "inferred"
     },
     {
+      "from": "roman-roads",
+      "to": "telford-drained-roadbed",
+      "type": "enables",
+      "note": "Layered stone roads and cross drainage supplied precedents.",
+      "confidence": "inferred"
+    },
+    {
       "to": "tensor-calculus",
       "type": "enables",
       "note": "Matrices express coordinate transformations and bilinear forms underlying tensor component calculations.",
@@ -4769,11 +6938,11 @@
       "from": "matrix-algebra"
     },
     {
+      "from": "riemann-manifold-metric",
       "to": "tensor-calculus",
       "type": "enables",
-      "note": "Curved geometries require mathematical quantities and differentiation that remain meaningful under coordinate changes.",
-      "confidence": "inferred",
-      "from": "non-euclidean-geometry"
+      "note": "Coordinate-independent differentiation generalizes the calculus of curved metrics.",
+      "confidence": "inferred"
     },
     {
       "to": "tensor-calculus",
@@ -4795,6 +6964,41 @@
       "note": "Connected wood members carry tension and compression through triangulated structural frames.",
       "confidence": "inferred",
       "from": "timber-joints"
+    },
+    {
+      "from": "aryabhata-sine-tables",
+      "to": "triangulation-surveying",
+      "type": "enables",
+      "note": "Tabulated sines made numerical reduction of surveyed triangles feasible.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "roman-surveying",
+      "to": "triangulation-surveying",
+      "type": "enables",
+      "note": "Instrumental measurement of bearings and distances preceded connected geodetic surveys.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "germ-theory",
+      "to": "trickling-filter-biofilm",
+      "type": "enables",
+      "note": "Microbial degradation explains the biological action of the filter.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "sanitary-sewer",
+      "to": "trickling-filter-biofilm",
+      "type": "enables",
+      "note": "Concentrated sewage streams permit centralized biological treatment.",
+      "confidence": "inferred"
+    },
+    {
+      "from": "cemented-tungsten-carbide",
+      "to": "tunnel-boring-machine",
+      "type": "enables",
+      "note": "Hard carbide cutting tips let a rotating head work rock without rapid wear.",
+      "confidence": "inferred"
     },
     {
       "from": "electric-motor",
@@ -4937,6 +7141,13 @@
       "from": "cast-iron-water-mains"
     },
     {
+      "to": "water-chlorination",
+      "type": "enables",
+      "note": "Large-scale chlorine chemistry made disinfectant compounds more readily available.",
+      "confidence": "inferred",
+      "from": "chlor-alkali-process"
+    },
+    {
       "from": "germ-theory",
       "to": "water-chlorination",
       "type": "requires",
@@ -4951,46 +7162,67 @@
       "from": "slow-sand-filtration"
     },
     {
-      "from": "centrifugal-governor",
-      "to": "pid-feedback-control",
+      "from": "cauchy-limit-analysis",
+      "to": "weierstrass-epsilon-delta",
       "type": "enables",
-      "note": "Governors showed that measured error could steer a machine, and that it could also oscillate.",
+      "note": "Weierstrass refined limit-based analysis by explicit quantitative bounds.",
       "confidence": "inferred"
     },
     {
-      "from": "nuclear-fission",
-      "to": "monte-carlo-method",
+      "from": "pound-lock",
+      "to": "wind-pumped-polder",
       "type": "enables",
-      "note": "Following neutrons through fissile material was an early problem that suited random sampling.",
+      "note": "Gated waterways supplied methods for managing differences in water elevation.",
       "confidence": "inferred"
     },
     {
-      "from": "cemented-tungsten-carbide",
-      "to": "tunnel-boring-machine",
+      "from": "urban-drainage",
+      "to": "wind-pumped-polder",
       "type": "enables",
-      "note": "Hard carbide cutting tips let a rotating head work rock without rapid wear.",
+      "note": "Drainage canals and controlled outfalls organize water removal.",
       "confidence": "inferred"
     },
     {
-      "from": "hydroelectric",
+      "from": "windmill",
+      "to": "wind-pumped-polder",
+      "type": "requires",
+      "note": "Wind-driven pumping lifted drainage water to canals outside the low-lying land.",
+      "confidence": "inferred"
+    },
+    {
+      "to": "wire-suspension-footbridge",
+      "type": "enables",
+      "note": "Suspended decks on flexible cables supplied the structural principle.",
+      "confidence": "inferred",
+      "from": "inka-rope-bridge"
+    },
+    {
+      "to": "wire-suspension-footbridge",
+      "type": "requires",
+      "note": "Iron wire provided flexible tension members and hangers.",
+      "confidence": "inferred",
+      "from": "ironworking"
+    },
+    {
+      "from": "rotary-cement-kiln",
       "to": "arch-gravity-dam",
       "type": "enables",
-      "note": "Revenue from hydroelectric power helped justify and repay very large concrete dams.",
+      "note": "Continuous kilns made cement at the volume that a massive concrete dam consumes.",
       "confidence": "inferred"
     },
     {
-      "from": "statistical-mechanics",
-      "to": "information-theory",
-      "type": "enables",
-      "note": "Shannon's entropy has the same form as the measure used in statistical mechanics.",
+      "from": "material-extrusion",
+      "to": "concrete-3d-printing",
+      "type": "derives-from",
+      "note": "Concrete printing applies the same layer-by-layer deposition from a moving nozzle to a cement mix.",
       "confidence": "inferred"
     },
     {
-      "from": "ziegler-natta-polymerization",
-      "to": "engineered-landfill-liner",
+      "from": "stainless-steel",
+      "to": "low-energy-desalination",
       "type": "enables",
-      "note": "Low-pressure catalysis made high-density polyethylene suitable for tough synthetic liners.",
-      "confidence": "inferred"
+      "note": "Corrosion-resistant steels contain seawater at reverse-osmosis pressure in pumps and pipework.",
+      "confidence": "projected"
     }
   ]
 }
