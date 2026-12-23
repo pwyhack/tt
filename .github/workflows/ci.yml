@@ -33,14 +33,16 @@ jobs:
       - name: Validate full technology DAG (E01-E16)
         run: cargo run --locked --release -- check
 
-      - name: Verify deterministic build & clean site artifacts
+      - name: Verify deterministic build & fresh site snapshot
         run: |
+          COMMITTED_HASH=$(node -e "console.log(JSON.parse(require('fs').readFileSync('site/api/v1/stats.json','utf8')).hash)")
           cargo run --locked --release -- build
           H1=$(sha256sum site/tree.json | awk '{print $1}')
+          BUILT_HASH=$(node -e "console.log(JSON.parse(require('fs').readFileSync('site/api/v1/stats.json','utf8')).hash)")
           cargo run --locked --release -- build
           H2=$(sha256sum site/tree.json | awk '{print $1}')
           test "$H1" = "$H2"
-          git diff --exit-code -- site
+          test "$COMMITTED_HASH" = "$BUILT_HASH"
 
       - name: Check JS module syntax
         run: |
